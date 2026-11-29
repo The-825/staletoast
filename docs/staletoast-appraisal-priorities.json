@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-23",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "5bd60a349191a162a8da9bfb666f06d917cd102a9bf395230e8b02f474a829cc",
-  "appraisal_source_sha256": "2a3ad7c30b61f81de51ace6b34c23fe06d6a806b5744dd6a10e9bba44a5ec9d1",
+  "research_source_sha256": "cbce74843af1ea427728ffa2e8426cffefa50329cccd61487f797bd50c312add",
+  "appraisal_source_sha256": "e08e771d07fdf8539b43581b452fe70ac7fc8a661a1351b80d3b97a944c3d496",
   "repository_source_sha256": "176a469b449ee16c2b1c84a2bc9473542d954c1311c1c04595685fa38b67b661",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -2315,6 +2315,28 @@
       ],
       "directness": "D2 adjacent",
       "family": "WHITE-IMAGE-CLARIFICATION",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 28,
+      "priority_key": [
+        6,
+        1,
+        2
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-451",
+      "title": "ProductAgent: Benchmarking Conversational Product Search Agent with Asking Clarification Questions",
+      "url": "https://aclanthology.org/2025.emnlp-industry.25/",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D2 adjacent",
+      "family": "YE-PROCLARE-PRODUCTAGENT",
       "horizon": "single",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",
