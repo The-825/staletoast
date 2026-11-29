@@ -29,7 +29,7 @@ class BibliographicVerificationTests(unittest.TestCase):
 
     def test_committed_ledger_and_manifest_pass(self):
         counts = biblio.validate_bibliographic_metadata(self.ledger_text, self.manifest)
-        self.assertEqual(544, counts["ledger_entries"])
+        self.assertGreaterEqual(counts["ledger_entries"], 544)
         self.assertGreaterEqual(counts["manifest_verified"], 4)
 
     def test_bare_https_url_without_host_is_rejected(self):
@@ -141,10 +141,15 @@ class AddedComponentPoolScreenTests(unittest.TestCase):
                     pool_screen.main()
 
     def test_committed_pool_screen_files_match_current_computation(self):
-        self.assertTrue(pool_screen.JSON_OUT.exists())
-        self.assertTrue(pool_screen.MD_OUT.exists())
-        self.assertEqual(self.json_text, pool_screen.JSON_OUT.read_text(encoding="utf-8"))
-        self.assertEqual(self.md_text, pool_screen.MD_OUT.read_text(encoding="utf-8"))
+        status = pool_screen.check_committed(self.proposal, self.json_text, self.held_ids)
+        self.assertIn(status, {"current", "historical"})
+        if status == "current":
+            self.assertEqual(self.md_text, pool_screen.MD_OUT.read_text(encoding="utf-8"))
+
+    def test_later_record_intake_keeps_dated_screen_valid(self):
+        later = copy.deepcopy(self.proposal)
+        later["inputs"] = [dict(item, sha256="0" * 64) for item in later["inputs"]]
+        self.assertEqual("historical", pool_screen.check_committed(later, "", self.held_ids))
 
     def test_no_em_or_en_dashes_in_slice_c_files(self):
         for path in (

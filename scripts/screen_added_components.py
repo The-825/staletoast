@@ -306,6 +306,27 @@ def compute_current() -> tuple[dict, str, str, set[str]]:
     return proposal, json_text, md_text, held_ids
 
 
+def check_committed(proposal: dict, json_text: str, held_ids: set[str]) -> str:
+    """Return "current" or "historical" for the committed dated snapshot.
+
+    The screen is a dated routing proposal. Record intake edits the ledger and
+    landscape it hashes, so a snapshot computed on older inputs is history, not
+    drift. It must still match its own recorded inputs' rendering and invariants.
+    """
+    if not JSON_OUT.exists() or not MD_OUT.exists():
+        raise ValueError(f"{display_path(JSON_OUT)} or {display_path(MD_OUT)} is missing or stale")
+    committed_text = JSON_OUT.read_text(encoding="utf-8")
+    committed = json.loads(committed_text)
+    validate_proposal_invariants(committed, held_ids)
+    if MD_OUT.read_text(encoding="utf-8") != render_markdown(committed):
+        raise ValueError(f"{display_path(MD_OUT)} is missing or stale against {display_path(JSON_OUT)}")
+    if committed.get("inputs") == proposal["inputs"]:
+        if committed_text != json_text:
+            raise ValueError(f"{display_path(JSON_OUT)} is missing or stale for its recorded inputs")
+        return "current"
+    return "historical"
+
+
 def display_path(path: Path) -> str:
     return path.relative_to(ROOT).as_posix() if path.is_relative_to(ROOT) else str(path)
 
@@ -316,20 +337,13 @@ def main() -> None:
     args = parser.parse_args()
     proposal, json_text, md_text, held_ids = compute_current()
     if args.check:
-        if not JSON_OUT.exists() or JSON_OUT.read_text(encoding="utf-8") != json_text:
-            raise SystemExit(
-                f"{display_path(JSON_OUT)} is missing or stale; "
-                "run python scripts/screen_added_components.py"
-            )
-        if not MD_OUT.exists() or MD_OUT.read_text(encoding="utf-8") != md_text:
-            raise SystemExit(
-                f"{display_path(MD_OUT)} is missing or stale; "
-                "run python scripts/screen_added_components.py"
-            )
-        committed = json.loads(JSON_OUT.read_text(encoding="utf-8"))
-        validate_proposal_invariants(committed, held_ids)
+        try:
+            status = check_committed(proposal, json_text, held_ids)
+        except ValueError as exc:
+            raise SystemExit(f"{exc}; run python scripts/screen_added_components.py")
         print(
-            f"added-component pool screen check: candidates={proposal['counts']['candidates_with_any_match']} "
+            f"added-component pool screen check: {status} "
+            f"candidates={proposal['counts']['candidates_with_any_match']} "
             f"held_excluded={proposal['counts']['held_excluded_total']}"
         )
         return
