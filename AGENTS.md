@@ -9,6 +9,9 @@ Keep everything public or synthetic. Never publish credentials, private records
 or production state. Attribute sources, pin versions and separate source screens,
 finding validation, runtime execution and adoption. Do not infer quality from
 stars, freshness or rank. Preserve all stable IDs and frozen chart history.
+A number quoted from a paper names the version it was read from (arXiv v1, v2 and
+so on) and the date. A later version is a new check, never a silent edit, because
+a preprint can change its sample, its results and its first-submission year.
 
 Use plain English and no em dashes. Confirm before deleting files, branches or
 published content. Use claude/<slug> branches and PRs for changes after initial
