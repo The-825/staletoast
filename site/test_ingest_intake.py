@@ -24,6 +24,11 @@ class IngestIntakeTests(unittest.TestCase):
             text='Lisanne Bainbridge, ["Ironies of Automation"](https://doi.org/10.1016/0005-1098(83)90046-8), 1983',
         )
         self.assertIn("doi:10.1016/0005-1098(83)90046-8", elsevier_keys)
+        second_link_keys = intake.canonical_identities(
+            url="https://publisher.example.org/article/42",
+            text='[Paper](https://publisher.example.org/article/42), [DOI](https://doi.org/10.1145/3544548.3580000)',
+        )
+        self.assertIn("doi:10.1145/3544548.3580000", second_link_keys)
 
         repo_keys = intake.canonical_identities(
             url="https://www.github.com/OpenAI/OpenAI-Agents-Python.git/",

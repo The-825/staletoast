@@ -141,7 +141,8 @@ def canonical_identities(url: str | None = None, text: str = "", repository: str
     for match in ARXIV_TEXT_RE.finditer(combined):
         keys.add(f"arxiv:{match.group(1).lower()}")
 
-    for match in DOI_URL_RE.finditer(url or ""):
+    # A ledger source cell can carry the DOI as its second link, after the primary URL.
+    for match in DOI_URL_RE.finditer(combined):
         cleaned = match.group(1).rstrip(".,;")
         while cleaned.endswith(")") and cleaned.count(")") > cleaned.count("("):
             cleaned = cleaned[:-1].rstrip(".,;")
