@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-29",
+  "execution": "on-demand primary metadata recheck of two reviewed records after a citation check; not a scheduled run or full evidence reassessment",
+  "research": {
+    "date": "2026-11-29",
+    "status": "metadata and abstract version check complete",
+    "records": [
+      {
+        "id": "012",
+        "cited_url": "https://www.microsoft.com/en-us/research/publication/shifting-work-patterns-with-generative-ai/",
+        "cited_url_status": "HTTP 403 to the checking tool; text not compared",
+        "matched_preprint": "https://arxiv.org/abs/2504.11436",
+        "appraised_version": "https://arxiv.org/abs/2504.11436v1",
+        "observed_version": "https://arxiv.org/abs/2504.11436v4",
+        "version_changed": true,
+        "first_submitted": "2025-04-15",
+        "updated": "2025-11-13",
+        "appraisal_reading": "v1 abstract: 6,000 workers; about 3 fewer email hours per week (intent to treat 1.4); documents completed moderately faster; no significant change in meeting time.",
+        "intermediate_versions": "v2 (2025-05-13) and v3 (2025-07-10): 7,137 workers; document and meeting findings retained.",
+        "observed_reading": "v4 abstract: 66 firms and 7,137 workers; in the second half of the 6-month experiment the 80% of treated workers who used the tool spent two fewer hours on email each week and less time working outside regular hours; no detected shift in the quantity or composition of tasks. No document-completion or meeting claim.",
+        "effect_on_record": "The record's 6,000-worker count and its document and meeting findings are v1 to v3 readings. The latest abstract keeps the individual email saving and drops the faster-documents claim. Reappraise before relying on those two findings."
+      },
+      {
+        "id": "017",
+        "cited_url": "https://arxiv.org/abs/2503.18238",
+        "appraised_version": "https://arxiv.org/abs/2503.18238v1",
+        "observed_version": "https://arxiv.org/abs/2503.18238v4",
+        "version_changed": true,
+        "first_submitted": "2025-03-23",
+        "updated": "2026-10-15",
+        "appraisal_reading": "v1 abstract: 2,310 participants with randomized AI personality traits; 11,138 ads. v2 (2025-08-15) keeps 2,310 participants and drops the trait wording.",
+        "intermediate_versions": "v3 (2026-02-05): 2,234 participants, 11,024 ads.",
+        "observed_reading": "v4 abstract: 2,234 participants produced 11,024 ads; field test of about 5 million impressions on X; human-AI teams produced 50% more ads per worker and higher text quality, human-human teams higher image quality; human-AI outputs more homogeneous; task-oriented communication linked to higher productivity and quality.",
+        "effect_on_record": "The record's 2,310-participant count and trait-pairing finding are earlier-version readings, and its source year should read first submitted 2025, revised 2026. The v4 abstract does not restate a trait-pairing result or a similar-overall campaign result. Abstracts only; full text not reread."
+      }
+    ],
+    "limits": "Abstracts of every arXiv version were read on 2026-11-29. Full texts, the Microsoft Research page and grades were not reassessed."
+  },
+  "new_canonical_identities": 0,
+  "catalog_promotions": 0,
+  "limits": "Records 012 and 017 stay unchanged under the immutable-history rule. This file is the dated recheck; any reappraisal is a new reviewed record change."
+}
