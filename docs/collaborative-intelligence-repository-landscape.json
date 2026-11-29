@@ -50850,6 +50850,74 @@
       "license_status": "Apache-2.0 root license. Dependency licenses and maintenance cadence unverified.",
       "aliases": [],
       "readme_content_sha256": "6ac04acd33e71d99204c21e1673f703e12bc2d832c0ad4f4d6186ca44147a262"
+    },
+    {
+      "id": "R-1119",
+      "repository": "davidjurgens/potato",
+      "url": "https://github.com/davidjurgens/potato",
+      "snapshot_commit": "307924fb68d623655419ce920f7c2166c3650f96",
+      "upstream_revision": "307924fb68d623655419ce920f7c2166c3650f96",
+      "snapshot_date": "2026-11-29",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "machine-rater-provenance-in-adjudication",
+      "category": "human-feedback-learning",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/davidjurgens/potato/blob/307924fb68d623655419ce920f7c2166c3650f96/potato/adjudication.py",
+      "evidence_note": "Potato distinguishes machine raters from people when building a disagreement queue. Machine annotations are excluded by default. When included, the queue can require a minimum number of human annotations. Unit fixtures cover excluding all-machine items when a human is required and retaining a mixed item. Tests also check origin information on the serialized item. A proposed synthetic check enables machine inclusion and requires one human annotation: compare an otherwise eligible all-machine disagreement with a mixed human-machine disagreement. Check which enters the queue and whether the machine origin survives serialization. Source and test assertions inspected only. Declared origin is not independent proof of authorship. The separate server span-submission test allows HTTP 500 and cannot establish successful persistence. No live annotations, quality improvement or runtime behavior verified.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "P",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "Rights and maintenance cadence unverified. Link to upstream only.",
+      "aliases": [],
+      "readme_content_sha256": "bb2f85c044a0cb81e286c255ade21be02b2c0c5de0d2010366724fab0c79df3e"
+    },
+    {
+      "id": "R-1121",
+      "repository": "Imbad0202/academic-research-skills",
+      "url": "https://github.com/Imbad0202/academic-research-skills",
+      "snapshot_commit": "1d42587c373890394edf0d0f9976069e13804b34",
+      "upstream_revision": "1d42587c373890394edf0d0f9976069e13804b34",
+      "snapshot_date": "2026-11-28",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "linking-revision-requests-to-version-checked-paragraph-edits",
+      "category": "writing-workflow",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/scripts/ars_apply_revision_patch.py",
+      "evidence_note": "The patch applier checks the normalized target block hash before replacement and records revision-roadmap item IDs alongside applied edits. Its replacement test expects one block to change and seven to remain byte-identical. The authors separately report claim-strength or hedge drift in 7 of 16 unguarded and 1 of 16 guarded item-replicates under a prompt comparison. Those counts do not measure the shipped patch pipeline or guarantee factual fidelity inside an edited block. Static inspection only. Replacement test: https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/scripts/test_ars_apply_revision_patch.py#L297. Reported prompt comparison: https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/evals/heldout/revision_claim_drift/measurement-2026-08-07.json",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "U",
+        "memory_context": "U",
+        "trace_recovery": "P",
+        "evaluation_surface": "U",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "P",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "CC BY-NC 4.0. Attribution: https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/LICENSE. Commercial reuse permissions and maintenance cadence unverified.",
+      "aliases": [],
+      "readme_content_sha256": "aee6d09ba4a2da3d28dff81fb49bf1e7713e8e33e53a35b3bd973b0db3f15fda"
     }
   ],
   "unresolved_identities": [],
@@ -50876,9 +50944,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 300,
+    "detailed_appraisal_count": 302,
     "portable_only_count": 105,
-    "total_repository_count": 1109,
+    "total_repository_count": 1111,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -51682,6 +51750,8 @@
     "R-1115",
     "R-1116",
     "R-1117",
-    "R-1118"
+    "R-1118",
+    "R-1119",
+    "R-1121"
   ]
 }
