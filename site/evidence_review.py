@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEPTH = {
     "discovery": ("Discovery only", 1),
     "inspected": ("Implementation or methods inspected", 2),
-    "reported": ("Source reports an observed outcome", 4),
+    "reported": ("Source reports an observed outcome", 3),
     "reproduced": ("Independent reproduction", 4),
 }
 STATES = {

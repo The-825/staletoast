@@ -22,6 +22,7 @@ class EvidenceReviewTest(unittest.TestCase):
         for depth, extras, expected in [
             ("discovery", {}, 1), ("inspected", {}, 2),
             ("reported", {}, 2), ("reported", {"outcome_evidence": "Measured outcome"}, 3),
+            ("reported", {"outcome_evidence": "Trial", "comparator_evidence": "Control"}, 3),
             ("reproduced", {"outcome_evidence": "Rerun", "comparator_evidence": "Control"}, 4),
         ]:
             with self.subTest(depth=depth, expected=expected):
