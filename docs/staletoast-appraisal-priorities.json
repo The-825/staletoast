@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "0c4984da7ffd9d32aa396ff146810a1867c6f782c4344c933c58346fadbd6a85",
   "appraisal_source_sha256": "88ed76ac2cd2be7ae5f6a17e72e9ed0963df616a0061abc9619366719cd62d05",
-  "repository_source_sha256": "532fab7557fd04dc29e3a48049a05bc7d61f85822e07a655540753f5101740dd",
+  "repository_source_sha256": "356e74147094b261a2ede0d2304e061a7e3836b3550297c93f64480b50e97440",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -17794,6 +17794,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "checking-human-edits-before-resuming-a-tool-call",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1098",
+      "repository": "joereis/context_graph_prototype",
+      "url": "https://github.com/joereis/context_graph_prototype",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "routing-requests-using-the-outcomes-of-retrieved-precedents",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
