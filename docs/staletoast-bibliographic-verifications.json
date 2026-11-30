@@ -102,6 +102,17 @@
       "canonical_url": "https://doi.org/10.24963/ijcai.2024/344",
       "verified_date": "2026-11-30",
       "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-456",
+      "verified_first_author": "Minhui Zhang",
+      "verified_title": "TriHAI: A Combination Enhanced Tri-Mode Deferral for Human-AI Team",
+      "year": 2026,
+      "venue_or_record_type": "IJCAI",
+      "canonical_url": "https://doi.org/10.24963/ijcai.2026/417",
+      "verified_date": "2026-11-30",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
     }
   ]
 }
