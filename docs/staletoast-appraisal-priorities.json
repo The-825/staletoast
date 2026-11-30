@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-23",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "2e6685e609e6fed4ae56d9b917b3eed5764a1218cccb591d95c0a9cb2769e742",
-  "appraisal_source_sha256": "81d22ceca015d7b9663ef369c731cfafb00ed8d95ef45e339c1bd417b89489d4",
+  "research_source_sha256": "a1a2610c6df870560baaed88c968450dc9f583238db7d2aeea8445a454784563",
+  "appraisal_source_sha256": "0dec1be8157001fcc64412868898747539394fd0f73de5ea3c7df034716e9f29",
   "repository_source_sha256": "176a469b449ee16c2b1c84a2bc9473542d954c1311c1c04595685fa38b67b661",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -2474,6 +2474,28 @@
       ],
       "directness": "D0 conceptual",
       "family": "FRAGIADAKIS-HAIC-METRICS",
+      "horizon": "not observed",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 31,
+      "priority_key": [
+        6,
+        3,
+        5
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-453",
+      "title": "Human-AI Writing as Distributed Cognition: Reassessing Collaborative Writing Theories in the Age of LLMs",
+      "url": "https://arxiv.org/abs/2505.16254v4",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D0 conceptual",
+      "family": "YUKITA-DISTRIBUTED-WRITING",
       "horizon": "not observed",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",
