@@ -1,0 +1,31 @@
+{
+  "id": "R-1105",
+  "effective_from": "2026-11-30",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/ctoth/research-papers-plugin/blob/fa13501acba09b06652055a0a0e7415c69ec4e07/plugins/research-papers/scripts/verify_citations.py",
+  "source_revision": "fa13501acba09b06652055a0a0e7415c69ec4e07",
+  "evidence_family": "github:ctoth/research-papers-plugin",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 1,
+      "basis": "The skill documentation assigns one grading agent per paper. The inspected fixtures exercise citation processing and report rendering. Agent handoff completion was unobserved."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The pinned implementation extracts citing sentences, resolves citation keys and renders a verdict report. The inspected fixtures exercise these bounded operations."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned source and fixtures expose which report fields reach the rendered text. The inspected tests do not establish entailment accuracy or executed agent delegation."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A citation reviewer can trace a verdict to its paper key. The renderer omits the structured citing_sentences field, so the proposed example with empty snippet and fix fields loses sentence identity. The pinned R-314 README describes bibliographic deduplication."
+    }
+  },
+  "appraisal_sha256": "2be597d62d5290dbcab0fdac95f22f01327c441776f380d34ae5c584cf636ae1"
+}

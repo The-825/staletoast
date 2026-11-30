@@ -51161,6 +51161,40 @@
       "license_status": "The pinned pyproject.toml declares MIT. No standalone root license file appears in the archive. Dependency rights and ongoing maintenance are unverified.",
       "aliases": [],
       "readme_content_sha256": "efda818359f7369814606b132023408ff5254121b11dbdd99f78d9ed3524562f"
+    },
+    {
+      "id": "R-1105",
+      "repository": "ctoth/research-papers-plugin",
+      "url": "https://github.com/ctoth/research-papers-plugin",
+      "snapshot_commit": "fa13501acba09b06652055a0a0e7415c69ec4e07",
+      "snapshot_date": "2026-11-26",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "citation-claim-evidence-binding",
+      "category": "evaluation-tools",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/ctoth/research-papers-plugin/blob/fa13501acba09b06652055a0a0e7415c69ec4e07/plugins/research-papers/scripts/verify_citations.py",
+      "evidence_note": "The pinned R-314 README describes bibliographic deduplication. This plugin maps a citation key to its citing sentences and resolves the key to a paper directory. The documentation describes one grading agent per paper and a per-claim report. The CLI exposes extraction and resolution. The render_report function returns text with the key, verdict and optional snippet and fix. It does not serialize the citing_sentences field. An optional snippet or fix could identify a sentence. The inspected test_verify_citations.py module covers extraction, key resolution, rendered substrings, allowed verdicts, rejection of an unknown verdict and keywords in the skill instructions. That module does not exercise agent delegation or sentence-to-verdict binding in rendered reports. A synthetic check would extract two sentences citing the same key. It would construct two reports with that key, one carrying only the first sentence in citing_sentences with verdict SUPPORTED, the other carrying only the second sentence with verdict UNSUPPORTED. Leave snippet and fix empty in both. The pinned renderer would return two key-and-verdict headings with neither sentence in the output. This checks traceability. Entailment accuracy remains unmeasured. Static inspection only.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "U",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "P",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "upstream_revision": "fa13501acba09b06652055a0a0e7415c69ec4e07",
+      "assessment_status": "mechanism-screened",
+      "license_status": "Software reuse rights and current maintenance are unverified. No license-named file was found in the pinned archive, and no declaration was found in the root README, pyproject, marketplace manifest or plugin manifest. Third-party paper rights require separate verification.",
+      "aliases": [],
+      "readme_content_sha256": "b1cda486eabcd4c49e122dd995f75e147391628b8de19e6ef5e277cb0262f535"
     }
   ],
   "unresolved_identities": [],
@@ -51187,9 +51221,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 309,
+    "detailed_appraisal_count": 310,
     "portable_only_count": 105,
-    "total_repository_count": 1118,
+    "total_repository_count": 1119,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52002,6 +52036,7 @@
     "R-1079",
     "R-1109",
     "R-1075",
-    "R-1098"
+    "R-1098",
+    "R-1105"
   ]
 }

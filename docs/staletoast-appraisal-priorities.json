@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "3101bf9be0633b09ce55a015c8b685ea9b95b7c894f55a6f805294f191795fd1",
   "appraisal_source_sha256": "b319ebce0b08cd8ce300cde9aa22885526e3e048b7ff7f4854db2721aeae00e4",
-  "repository_source_sha256": "356e74147094b261a2ede0d2304e061a7e3836b3550297c93f64480b50e97440",
+  "repository_source_sha256": "46ef8661a8d7e2cd34a1356c33358ea74d677b37b4124d6d113b6e3bf523774d",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -17942,6 +17942,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "matching-incident-annotations-in-agent-team-traces",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1105",
+      "repository": "ctoth/research-papers-plugin",
+      "url": "https://github.com/ctoth/research-papers-plugin",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "citation-claim-evidence-binding",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
