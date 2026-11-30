@@ -64,7 +64,7 @@ guides attention; it does not certify findings or grant adoption authority.
 The daily scout discovers up to 50 metadata leads per category, screens at most
 twenty primary sources per category, and prioritizes four to twelve deeper
 appraisals from the existing pool. Add at most twelve research articles and
-twelve repositories per day only when quality supports it.
+twenty-five repositories per day only when quality supports it.
 Zero additions is valid. Retain unselected leads in the pool. Each month,
 rank the strongest ten eligible records per category and propose the top three
 for consideration. Sources outside the current Hot100 can return to the pool
