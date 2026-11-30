@@ -123,6 +123,22 @@ class AdmissionCoverageTests(unittest.TestCase):
                 assess_repository(card, dict(repo, snapshot_commit=wrong))
         card["source"] = repo["url"] + "/blob/" + "e" * 40 + "/README.md"
         self.assertFalse(assess_repository(card, repo)["evidence_bound"])
+        for ref in ("e" * 40, "main", "eeeeeee"):
+            for route in ("blob", "tree", "commit"):
+                with self.subTest(ref=ref, route=route):
+                    stale = dict(card, source=f"{repo['url']}/{route}/{ref}",
+                                 source_revision="e" * 40)
+                    card_path.write_text(json.dumps(stale))
+                    with self.assertRaises(ValueError):
+                        admissions.check_admissions(self.docs, self.rows)
+                    with self.assertRaises(ValueError):
+                        admissions.cards_for_edition(self.docs, "2026-11-30", self.rows)
+        # A separately versioned appraisal can still cite a different repository.
+        separate = dict(card, source="https://github.com/example/appraisal/commit/" + "e" * 40,
+                        source_revision="e" * 40)
+        card_path.write_text(json.dumps(separate))
+        admissions.check_admissions(self.docs, self.rows)
+        admissions.cards_for_edition(self.docs, "2026-11-30", self.rows)
 
     def test_carry_preserves_original_and_override_requires_binding(self):
         from collaboration_rubric import METHOD

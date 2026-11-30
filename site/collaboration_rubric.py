@@ -3,7 +3,8 @@
 import json
 import re
 from pathlib import Path
-from urllib.parse import urlsplit
+from posixpath import normpath
+from urllib.parse import unquote, urlsplit
 
 METHOD = "collaborative-intelligence-v1"
 FIRST_EDITION = "2026-11-23"
@@ -196,7 +197,23 @@ def assess_repository(card, repository):
         base = repository.get("url", "").rstrip("/")
         if not base or not card["source"].startswith(base + "/blob/" + commit + "/"):
             raise ValueError("repository appraisal needs its explicit upstream revision")
-    return assess(card, expected_commit=commit)
+    result = assess(card, expected_commit=commit)
+    base = urlsplit(repository.get("url", ""))
+    source = urlsplit(card["source"])
+    if base.hostname and source.hostname == base.hostname:
+        repo_path = normpath(unquote(base.path)).strip("/").split("/")
+        parts = normpath(unquote(source.path)).strip("/").split("/")
+        prefix = parts[:len(repo_path)]
+        if base.hostname == "github.com":
+            prefix = [part.casefold() for part in prefix]
+            repo_path = [part.casefold() for part in repo_path]
+        route = parts[len(repo_path):]
+        if route[:1] == ["-"]:
+            route = route[1:]  # GitLab revision URLs.
+        if prefix == repo_path and route[:1] in (["blob"], ["tree"], ["commit"]):
+            if route[1:2] != [commit] or card.get("source_revision") != commit:
+                result.update(evidence_bound=False, revision_stale=True)
+    return result
 
 
 def prepare(rows, cards, *, repositories_by_id=None):
