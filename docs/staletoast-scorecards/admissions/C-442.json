@@ -1,0 +1,39 @@
+{
+  "id": "C-442",
+  "effective_from": "2026-11-30",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://arxiv.org/pdf/2212.06823v2",
+  "source_revision": "sha256:a3e3e19b701043b86ab407ec0b279d9a1f303a874f38458580ba41013be0c15d",
+  "evidence_family": "VASCONCELOS-MAZE",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The AI supplied a prediction. Each participant made the final maze decision and could reject an incorrect recommendation."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The participant received a prediction, with or without a highlighted explanation, before choosing an answer. Study 1 tracked how often people accepted incorrect predictions."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "Participants used the advice interface in a bounded maze experiment. The study does not establish performance on professional decisions."
+    },
+    "outcomes": {
+      "rating": 2,
+      "basis": "Table 1 compares acceptance of incorrect advice within each difficulty. The hard-maze interval excludes zero and the easy and medium intervals include zero. These contrasts do not measure time saved."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "Study 1 is a controlled experiment with prediction-only and explanation conditions. The experimental contrast and credible intervals are reported separately by maze difficulty."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A decision-support designer can test whether highlighting a proposed route changes acceptance of wrong advice within a fixed difficulty level."
+    }
+  },
+  "appraisal_sha256": "40fb0d20092e19fe93f0a0ac09f12aa9671a0fb564a810ae767db57323641713"
+}
