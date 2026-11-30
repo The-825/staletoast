@@ -14,8 +14,8 @@
     "coordination": null,
     "execution": null,
     "outcomes": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: Two randomized experiments compare a score alone with the same score plus a heatmap during expert inspection. The controlled comparison distinguishes outcomes across conditions. The recorded evidence does not establish a matched best-baseline comparison covering burden as well as gains and losses."
+      "rating": 2,
+      "basis": "The pinned appraisal reports randomized score-only versus score-plus-heatmap comparisons of accuracy in two expert samples. Decision time and override frequency are proposed local measures. The appraisal reports no observed effort comparison."
     },
     "evidence": {
       "rating": 3,

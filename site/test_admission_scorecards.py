@@ -91,3 +91,6 @@ class AdmissionCoverageTests(unittest.TestCase):
         self.card["primary_revision"] = "b" * 40
         self.assertTrue(assess(self.card, expected_commit="b" * 40)["evidence_bound"])
         self.assertFalse(assess(self.card, expected_commit="c" * 40)["evidence_bound"])
+        self.card["source_revision"] = "sha256:" + "a" * 64
+        self.assertFalse(assess(self.card, expected_commit="c" * 40)["evidence_bound"])
+        self.assertTrue(assess(self.card, expected_commit="b" * 40)["evidence_bound"])

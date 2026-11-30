@@ -12,8 +12,8 @@
     "coordination": null,
     "execution": null,
     "outcomes": {
-      "rating": 2,
-      "basis": "The pinned catalog appraisal reports: The authors compare error and coverage for symmetric and asymmetric softmax in their deferral evaluation. The recorded comparison measures a bounded outcome. It does not establish a disaggregated quality and effort comparison."
+      "rating": 3,
+      "basis": "The pinned appraisal compares system error and model coverage. Coverage determines the fraction referred to experts. Under one budget symmetric softmax remained competitive. Referral share measures workload allocation. Expert time was unmeasured."
     },
     "evidence": {
       "rating": 3,

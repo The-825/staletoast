@@ -161,7 +161,7 @@ def assess(card, *, expected_commit=None):
     revision_stale = bool(
         bound
         and expected_commit
-        and re.fullmatch(r"[0-9a-f]{40}", revision)
+        and ("primary_revision" in card or re.fullmatch(r"[0-9a-f]{40}", revision))
         and card.get("primary_revision", revision) != expected_commit
     )
     source = urlsplit(card["source"])
