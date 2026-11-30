@@ -1,0 +1,25 @@
+{
+  "id": "C-426",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "1f2b38757ae89ceb33cb2363158a23352200373db6f30d3eaad279362d986d5c",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L225",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "GHOUMMAID-SHALIT-CONFOUNDED-DEFERRAL",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The policy selects among two actions and expert deferral using estimated bounds in a simulation."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 3,
+      "basis": "Unlike C-425, which studies routing for an existing predictor, this study treats historical expert decisions as observational data subject to hidden confounding. Algorithm 1 uses estimated outcome bounds to derive action and deferral costs. The coherence guarantee requires valid bounds for the individual case. The fitted B-learner does not ensure pointwise validity. The modified IHDP exercise hides a covariate and defines a semi-synthetic expert who acts like the oracle for one subgroup. The oracle subgroup occurs with probability 0.59, so a peak near 0.6 deferral reflects the constructed setting. The paper already varies the assumed confounding bound. It leaves human response to deployment and transfer to another expert unmeasured. A synthetic native check would vary actual hidden bias below and above the assumed bound and compare human-only, model-only and deferral policies on identical cases. Record policy value, referral rate and human workload separately. The proposed check has not been run. Paper-specific reuse terms are unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/660cf2a1eabe448920a3ab6754555adb-Abstract-Conference.html"
+}

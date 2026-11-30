@@ -1,0 +1,30 @@
+{
+  "id": "C-450",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "79a38eaf677adb449f58ca58899ee15f1c37a92ecc0c089f4af558c7c97d04ea",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L633",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "WHITE-IMAGE-CLARIFICATION",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 3,
+      "basis": "People answer information-seeking questions during the image game. Target identification and the number of questions are both reported."
+    },
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "In the 25-image game with an initial description and human answers, target selection rose from 58.5 percent before questioning to 75.0 percent afterward, with 7.24 questions on average."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "A questioner uses expected information gain to distinguish candidate images. Forty participants across two experiments played ten games each, answering yes, no or N/A. Table 4 reports a before/after comparison for the 25-image task with an initial description. Table 3 concerns a different, ten-image task. Table 2 uses synthetic answerers and supplies no independent human result. C-449 separates ambiguity detection from answering in knowledge-base benchmarks. Section 3 describes how the model updates its beliefs about candidate images after each answer. The before/after design does not isolate the advantage of information-gain selection over another questioning policy. A proposed check would replay the same synthetic candidate sets under information-gain and random questioning with identical answer and stopping rules. Compare correct target selection at a fixed question budget and turns consumed. Live user workload, replication and dataset redistribution rights remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2021.emnlp-main.44/"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "R-1099",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "7e964d9e3379e33eea6b7bf008bee0b5f1b2dd9e733339d37ac2fa111e896943",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50238",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:jcambrac/ei-bench",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The annotation interface starts with a title and link. The annotator can toggle an AI-generated summary and reveal article text. The saved record includes revealed_summary, viewed_article_text, opened_url and time_spent_seconds. In annotate/annotate.py the summary flag is toggled on each summary keypress and its current value is copied into the record. Showing and then hiding the summary can therefore leave the same final flag as never showing it. The separate keypress log may provide additional evidence of interaction. R-1096 compares agreement on overlapping labels. This tool raises a different evaluation question: did the annotators whose labels are compared have access to equivalent evidence? Recorded interface state cannot show what the annotator read. A synthetic check would compare records for never showing a summary, showing it once, and showing then hiding it before saving. Static inspection only. No upstream code or native check was run."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The saved flag records final summary visibility. Showing then hiding a summary can produce the same flag as never showing it. The keypress log may distinguish these paths. Neither shows what the annotator read."
+    }
+  },
+  "primary_source": "https://github.com/jcambrac/ei-bench/blob/1ebd9d9745a3b224c1f77aff934ad60f8e1b9f3f/annotate/annotate.py",
+  "primary_revision": "1ebd9d9745a3b224c1f77aff934ad60f8e1b9f3f"
+}

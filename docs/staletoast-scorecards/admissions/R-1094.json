@@ -1,0 +1,26 @@
+{
+  "id": "R-1094",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "530729a535f395b5116d79f8248d20da09302baf98a3087cfe326c7c0b412c84",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50102",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:steward-grc/steward-workflow",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The named assignment distinguishes an individual decision from a group decision by the same person."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "In the selected Go service tests one person is both an individual approver and a member of the finance group. An approval without a group identifier decides the individual assignment and leaves the group assignment pending. Naming the finance group decides that assignment and leaves the individual one pending. If the approver has one group assignment and no individual assignment, omitting the group identifier decides that group assignment. When the fixture gives that approver assignment rows in two groups, the unqualified request returns InvalidArgument. The tests use stub stores and do not establish production authentication, durable vote storage or quorum enforcement in deployment. R-1093 checks a proposed policy graph before activation. This entry addresses which assignment receives a decision. A synthetic native check would assign one reviewer both roles, submit one group decision, restart the workflow service and replay that decision. Compare both stored assignments before and after replay. Only the named group assignment should be decided. Static inspection only. The proposed restart check and source tests were not run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/steward-grc/steward-workflow/blob/810e0181829ffe2b814c327885a62707d4bb5d22/internal/grpcsvc/seats_test.go",
+  "primary_revision": "810e0181829ffe2b814c327885a62707d4bb5d22"
+}

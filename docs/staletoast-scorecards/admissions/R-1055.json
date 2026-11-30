@@ -1,0 +1,26 @@
+{
+  "id": "R-1055",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "f178374a1aa42abd900937c85e209b75e6481bd3eab45a339a192c1f7bec0b96",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L48912",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:logicoflife/decision-trace",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The nested-scope fixture links a child decision to its parent within one thread."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The Java SDK records trace, decision and parent decision IDs on events emitted inside a decision scope. A test opens nested scopes on one thread and checks their lineage using a fixed clock and in-memory emitter. This can help distinguish a delegated subdecision from a later outcome recorded against a single decision. The test leaves cross-thread propagation, durable delivery and human decision quality unverified. On synthetic handoffs, compare reconstructed parent-child relationships with a known event tree across nested calls and asynchronous boundaries. Count lost links and wrongly attributed children separately. Selected source and tests inspected without execution. The catalog's readme-screened category records the README review. Additional evidence here is a static inspection of DecisionScope.java and DecisionScopeTest.java. The derived priority retains the existing category."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/logicoflife/decision-trace/blob/e00d8fd8deab1fb486f14ccab25d373c12c08571/sdk/java/decision-trace-core/src/main/java/io/decisiontrace/core/DecisionScope.java",
+  "primary_revision": "e00d8fd8deab1fb486f14ccab25d373c12c08571"
+}

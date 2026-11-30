@@ -1,0 +1,25 @@
+{
+  "id": "C-433",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "7fa16e2360767caa053de980aaad3a08a7da63cd2a144cc960d5b06f0589726b",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L232",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "VAN-DEN-BOSSCHE-SHARED-MAPS",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "The study relates measured overlap between team members' answers to in-game results. The association does not isolate a causal effect."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "C-432 measured agreement between spatial layouts. The researchers automatically mapped answers to two open-ended questions using deletion and thesaurus lists and a window of eight concepts. Proximity can produce accidental links. Longer answers could also inflate raw overlap counts, a possible measurement issue inferred here. The study counts concepts and statements appearing in at least two of three individual cognitive maps. The reported regression associates constructive conflict with more shared content. Co-construction showed near-zero bivariate correlations with the shared measures and negative coefficients after adjustment for the other learning behaviors. An information-sharing item moved to constructive conflict after factor analysis. Co-construction correlated 0.77 with construction, so overlapping scales may contribute to its negative adjusted coefficient. This observational pattern does not establish that encouraging or discouraging either behavior changes understanding. The small student-team sample, self-reports and simulation limit transfer to working teams with agents. A synthetic native check would score overlap in independently written causal maps and separately score correctness against a known task model before and after a structured disagreement discussion. No such check was run. The paper specifies Creative Commons Attribution Noncommercial terms."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://doi.org/10.1007/s11251-010-9128-3"
+}

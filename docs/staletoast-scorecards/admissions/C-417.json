@@ -1,0 +1,25 @@
+{
+  "id": "C-417",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "7b0b1a1374fdaa1c87f5d7e4e2cd9985f235927320895479d863985748c0ccb3",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L216",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "PERSONA-EVIDENCE-EVALUATION",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "The persona and no-persona conditions give a bounded comparison of veracity discernment by models."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "Sections 3 and 4 compare headline ratings and interpretation of numeric tables. The latter include a neutral skin-cream context and a politically framed context. Repeated model samples are dependent. A GPT-4o judge extracts final answers from open-source model responses in the numeric task. The two tested prompt mitigations did not systematically remove the effects. Section 6 limits generalization to other personas, models and tasks. This measures model behavior. Human responses to advice and team outcomes remain unmeasured. Copyright ACL 2026."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2026.findings-acl.585/"
+}

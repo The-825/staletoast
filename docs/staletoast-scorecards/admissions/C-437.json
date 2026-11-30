@@ -1,0 +1,27 @@
+{
+  "id": "C-437",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "a2c5796e493a88bb9672a1673eb069ece975a30d6155f915390cafa30bbf7d69",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L236",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "BABBAR-PREDICTION-SETS",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "The experiment distinguishes higher perceived usefulness of prediction sets from a team accuracy difference it could not detect."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "C-425 studies when to defer to an expert. This paper also examines what information a person sees when making the decision. The first study assigned 30 Prolific participants to two equal groups. Both groups saw the same 18 CIFAR-100 images. One saw the most probable label, the other a RAPS prediction set. The section 3 analysis reports higher trust and perceived usefulness for sets, with no significant difference in team accuracy. This comparison is separate from the later deferral experiment. The authors chose six images per difficulty group. For two of the six per group, the most probable label was wrong and the RAPS set contained the correct label. The displayed sets were small enough to be useful. These choices and the small image task limit transfer to routine decisions or large label sets. A synthetic check would compare single labels and sets on identical items under random assignment, with accuracy, completion time and perceived usefulness recorded separately. No native check was run. The proceedings page credits IJCAI copyright. Dataset redistribution rights remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://www.ijcai.org/proceedings/2022/341"
+}

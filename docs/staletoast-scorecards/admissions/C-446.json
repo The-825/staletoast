@@ -1,0 +1,25 @@
+{
+  "id": "C-446",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "6f41b58b4442b40ecb087bf644d21cc33e3f6abc4dde8f57f4ec9ae26284c8b7",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L629",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "MASS-PASSAGE-CLARIFICATION",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The retrieval pipeline uses conversational context and retrieved passages to select a follow-up question."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 3,
+      "basis": "C-341 records a separate paper on generating clarification questions. Mass et al. rank existing questions. On the ClariQ development set, Table 2 reports recall at 30 of 0.791 for fused scores and 0.770 for the conversation-only model. On internal Support logs the respective figures are 0.551 and 0.538, but recall at five favors conversation alone (0.358 versus 0.294). Support labels come from filtered human support dialogue. The training method assumes passages from a relevant document are relevant. Neither a better top-30 list nor the official ClariQ test result measures what happens when a person sees just one question. A proposed check fixes the candidate pool and human relevance labels and compares recall at one, five and thirty across both rankers. Native execution and independent replication remain pending. ACL publishes the article. Rights to redistribute the internal support logs remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2022.dialdoc-1.7/"
+}

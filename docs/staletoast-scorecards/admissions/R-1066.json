@@ -1,0 +1,26 @@
+{
+  "id": "R-1066",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "6e70417f2d2ad8f9e3d8708062c0ea4488a97b98bdde285f3478ef7b5508b7e7",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49252",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:cloudflare/agents",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The fixture expects cancellation during retry backoff to suppress an obsolete callback."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "A scheduled agent retry can become obsolete while waiting after a failure. The lifecycle driver distinguishes superseded work. The selected harness cancels a queue item during retry backoff and expects only the first callback and an empty queue. Another case replaces work under the same ID. The driver checks whether the queue still owns the claim before retrying. The fixture does not establish who authorized cancellation, live eviction behavior or effects in external services. A native check could cancel or replace a synthetic failed job during backoff, then compare callback payloads and the surviving schedule. No upstream execution."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/cloudflare/agents/blob/dfac7db03d2c745e5be7fe02cd5d8eb3cf89494f/packages/agents/src/tests/lifecycle/job-retry-superseded.test.ts",
+  "primary_revision": "dfac7db03d2c745e5be7fe02cd5d8eb3cf89494f"
+}

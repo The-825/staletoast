@@ -1,0 +1,28 @@
+{
+  "id": "C-425",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "4dcd91737f098412a743236b256fe4e13ba57c6ebe6c2406fb4939f2d3b0b6f1",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L224",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "TWO-STAGE-MULTI-EXPERT-DEFERRAL",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 3,
+      "basis": "A trained router chooses between a fixed base predictor and expert models under different referral costs."
+    },
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "A separately trained router can retain the base prediction or defer to one of several expert models. In Table 4, CIFAR-10 accuracy with three experts was 77.68% without an added base cost and 72.42% with expert-specific base costs. The base predictor scored 70.56%."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The predictor is trained first and kept fixed while the deferral model learns a routing rule. Record 082 already covers multiple-expert deferral. This study isolates a different design choice: training a router for an existing predictor. Section 5 uses ResNet models on CIFAR-10 and SVHN, with and without expert-specific base costs. Table 4 reports combined accuracy across three runs. It omits expert-alone accuracy, the fraction of cases deferred and realized referral costs. The chosen CIFAR-10 base costs were 0.30, 0.32 and 0.34. The authors report similar results at nearby costs without quantifying the sensitivity. The authors identify no established baseline for their specific two-stage setting. An observable synthetic check would hold the predictor, expert pool and referral budget fixed, then compare the learned router, a fixed router, the predictor alone and the best single expert. Measure accuracy, deferral rate, per-expert calls and total cost, and flag any arm exceeding the common budget. Human performance and adoption are unmeasured. Paper-specific reuse terms remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/0b17d256cf1fe1cc084922a8c6b565b7-Abstract-Conference.html"
+}

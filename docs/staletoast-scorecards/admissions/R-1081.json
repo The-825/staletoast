@@ -1,0 +1,26 @@
+{
+  "id": "R-1081",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "af79a5ad9e9d1136f746163f2cfd5a438731b906ec6fb2cc44cf78f5b0c726ff",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49660",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:olivomarco/vbd-copilot",
+  "patterns": [],
+  "ratings": {
+    "direction": {
+      "rating": 1,
+      "basis": "The pinned catalog appraisal supports this interpretation: The client constructs a starting prompt from job metadata and skips resending when the job already has an event."
+    },
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "In frontend/src/hooks/useAutoSendBrief.ts, buildPromptFromBrief constructs the initial message from job metadata and returns null for the topic Resumed session. On a job ID change the hook treats any existing job event as a reason to skip sending. With a running job, a prompt and a clear local flag, it sets that flag before calling sendMessage. This shows a client-side handoff rule. It leaves delivery acknowledgement, concurrent clients and recovery after a failed send open. The documented human review of plans is outside this code path. A synthetic check could record attempted sends and acknowledged deliveries for new, resumed and already-active jobs, including a failed send and two open clients. Selected source inspection only."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/olivomarco/vbd-copilot/blob/c7fb855680f6bb72c8c6e885d0e8e1ff095dbb56/frontend/src/hooks/useAutoSendBrief.ts",
+  "primary_revision": "c7fb855680f6bb72c8c6e885d0e8e1ff095dbb56"
+}

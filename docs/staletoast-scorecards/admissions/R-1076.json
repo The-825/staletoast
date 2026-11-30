@@ -1,0 +1,26 @@
+{
+  "id": "R-1076",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "c3bcdf725cea985dc38daf26f0f08edfbf490d7edc6dfc752cec6701e15755cc",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49524",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:1va7/skill2loop",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The proposal builder connects feedback to a proposed action and evaluation seed awaiting review."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "In skill2loop/proposals.py, build_proposal clusters feedback and includes representative examples, affected stages and proposed actions. build_review_packet combines the proposal with evaluation seeds and episode rows. One synthetic fixture test asserts that the proposal and first action await review with approval false. It checks for an action and evaluation seed, without testing adoption or improvement. Compare repeated synthetic corrections against an unrelated correction and inspect proposal attribution, evidence and initial approval state. Selected code and test inspection only."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/1va7/skill2loop/blob/1b21514ce383e4415d9d988c82a840042cb20b13/skill2loop/review.py",
+  "primary_revision": "1b21514ce383e4415d9d988c82a840042cb20b13"
+}

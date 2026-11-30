@@ -1,0 +1,25 @@
+{
+  "id": "C-440",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "354e089979a70fffa827d6c24e0acbf38b97e26e8d1ae4745249cc5aba763352",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L238",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "LYKOURIS-WENG-CONGESTION",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "Simulated queues link routing and service decisions to when the system receives human feedback."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 3,
+      "basis": "C-425 addresses routing after training a predictor. Here admission and scheduling decisions also determine when new labels become available. The numerical experiment uses previously labeled Wikipedia comments offline and Civil Comments as the arriving stream. The authors fix the simulated service rate at 0.005, vary reviewer counts and average over 50 runs. They compare a static threshold with upper-confidence-bound exploration, offline learning with congestion awareness, and COLBACID. In the stationary setting the online learner improves on the static-threshold comparator, but can underperform the offline learner at review ratios below one percent when few labels arrive. The experiment replays a dataset stream offline. It does not establish a live handoff or measured waiting times for human reviewers. A synthetic check would replay identical arrivals and reviewer availability under two policies, holding capacity fixed and measuring queue delay and final classification errors separately. No native check was run. The paper license, copyright holder and dataset redistribution rights remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://arxiv.org/abs/2402.12237v4"
+}

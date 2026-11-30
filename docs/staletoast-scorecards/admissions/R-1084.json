@@ -1,0 +1,26 @@
+{
+  "id": "R-1084",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "11a81788f8fbecd68f0fb7ea7d7a7d256ee75e22e4c81cfbc0c56edb857d64f9",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49762",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:nebius/nebius-physical-ai",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The mock namespace switch retains the fixture identity and credentials while selecting the target context."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The README describes selecting team namespaces and private SkyPilot contexts. The workbench namespace CLI forwards an explicit source context and output directory to write_namespace_context. In test_private_context_preserves_identity_and_source the Kubernetes command is mocked. The generated kubeconfig is expected to keep the fixture user, cluster and user credentials while selecting the requested namespace. The synthetic token is absent from the returned summary but the copied user entry retains it in the file. This test does not prove that a real source config remains unchanged. The selected tests were inspected and not run. No server decision or second actor is exercised. An observable synthetic check would compare two distinct identities with different server permissions, record each out-of-namespace request and verify the server decision separately from the selected client context. That check remains unrun."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/nebius/nebius-physical-ai/blob/7fef01772c951120de7345e7c86558148e57db01/npa/tests/workbench/test_namespaces.py",
+  "primary_revision": "7fef01772c951120de7345e7c86558148e57db01"
+}

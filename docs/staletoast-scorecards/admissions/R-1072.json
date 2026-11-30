@@ -1,0 +1,28 @@
+{
+  "id": "R-1072",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "7191df4b01859e569e109cea64dffa2690cf8c7e9b0cb2dd767fe6e8aa9a88ed",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49422",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:everyinc/proof-sdk",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The fixture expects a stale agent request to conflict after a simulated human edit and a fresh-revision insertion to proceed."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Proof SDK provides a shared Markdown editor and agent edit bridge. The selected regression test simulates a human edit in a live document. It expects a legacy agent request to return 409, then submits a block insertion against a fresh snapshot revision. It checks for both text markers in server state and the connected document. The fixture uses an owner credential and tests one edit sequence. It does not establish independent author authentication, human approval, or preservation of arbitrary overlapping replacements. A synthetic check would compare outcomes under fresh and stale revisions and verify both clients retain the human edit. Selected source and test inspection only."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/everyinc/proof-sdk/blob/fb2578758f1c62776301209131181643c5f4a19a/src/tests/agent-edit-live-human-race-regression.test.ts",
+  "primary_revision": "fb2578758f1c62776301209131181643c5f4a19a"
+}

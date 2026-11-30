@@ -1,0 +1,26 @@
+{
+  "id": "R-1121",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "b0b2b783c4bce0c3f75628aaf561e8b903027e57a290f57448e695c11e969a79",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50889",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:imbad0202/academic-research-skills",
+  "patterns": [],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: A revision targets a specific paragraph version. The replacement fixture checks that unrelated blocks retain their bytes."
+    },
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The patch applier checks the normalized target block hash before replacement and records revision-roadmap item IDs alongside applied edits. Its replacement test expects one block to change and seven to remain byte-identical. The authors separately report claim-strength or hedge drift in 7 of 16 unguarded and 1 of 16 guarded item-replicates under a prompt comparison. Those counts do not measure the shipped patch pipeline or guarantee factual fidelity inside an edited block. Static inspection only. Replacement test: https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/scripts/test_ars_apply_revision_patch.py#L297. Reported prompt comparison: https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/evals/heldout/revision_claim_drift/measurement-2026-08-07.json"
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/scripts/ars_apply_revision_patch.py",
+  "primary_revision": "1d42587c373890394edf0d0f9976069e13804b34"
+}

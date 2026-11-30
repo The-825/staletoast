@@ -1,0 +1,25 @@
+{
+  "id": "C-421",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "79749b3f344d18e149a4cd66fd03266cfcb36db70b38ff2de70fe207fe13185e",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L220",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "HUMAN-FIDELITY-AUDIT",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "Two readings of a numerical claim produce different mathematical checks across tools in a worked example."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Table 5 distinguishes full from partial agreement across tools. Section 9 identifies shared interpretation errors that all tools can miss and limits empirical testing to mathematics. A passing formal check alone does not establish fidelity to the original wording. Only Stage 1 ran. The example includes no human decision at H2, fidelity audit or dialog report. The same AI prepared the formulations, back-translations and audit design, so tools may share a misreading. C-420 measures later unaided human performance. This paper illustrates a checking procedure without evaluating human detection rates or time saved. arXiv lists CC BY 4.0 for v1."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://arxiv.org/abs/2611.13042v1"
+}

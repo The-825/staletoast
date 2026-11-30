@@ -1,0 +1,25 @@
+{
+  "id": "C-441",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "7dbecca5dca67236ed3af69b18b2580596487703d0bdd4ab8ee1265ce6aaa680",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L239",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "FRAGIADAKIS-HAIC-METRICS",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Figure 2 routes metric selection by AI-centric, human-centric or symbiotic collaboration. Section 3.2 proposes combining metrics with weights that vary by mode. Record 010 compares observed human-AI performance with the best standalone baseline. The decision tree helps choose metrics but supplies no evidence that a team exceeds that baseline. The authors describe their framework as unvalidated. In a proposed synthetic check, two evaluators would independently use Figure 2 to select metrics for three mode-specific scenarios and record where their choices differ. If they do not both select accuracy and completion time, record that the proposed comparison is inapplicable. Otherwise use synthetic cases lasting 0 to 60 seconds, with the same fixed 60-second reference for all three workflows. Use fraction correct and (60 minus elapsed seconds) divided by 60 as the two scores, both higher-is-better. Apply identical nonnegative weights summing to one to team, human-only and AI-only scores. Report where the team exceeds both weighted baselines, ties or never exceeds both. Include a trade-off and a dominated case. These comparisons test sensitivity to weights. No native check was run. Paper license and copyright holder remain unverified."
+    },
+    "contribution": {
+      "rating": 1,
+      "basis": "A proposed decision tree relates evaluation measures to different modes of collaboration."
+    }
+  },
+  "primary_source": "https://arxiv.org/abs/2407.19098v2"
+}

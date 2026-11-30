@@ -1,0 +1,26 @@
+{
+  "id": "R-1117",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "5d4f85edcc8f15380293ae0bad9cbfd2d3e5141f290f70b91e7f5af85acc772e",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50787",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:ragsaniarumal/personalized-meme-recommendation-from-pairwise-feedback",
+  "patterns": [],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: A person's choice updates the preference model and changes which comparison is offered next."
+    },
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "AnimeScore (R-1114) weights preference comparisons during evaluation. HumorDNA uses a choice to update a personal preference model and select the next comparison. The Streamlit interface offers two items. After a preference click it logs the choice, updates the model, excludes the seen pair, and asks the selector for another pair. Among the sampled candidates the selector chooses the pair whose predicted preference probability is closest to 0.5. The preference test checks that choosing an item increases its predicted preference probability. The evaluation script uses simulated personas. Simulations cannot establish satisfaction or workload for real users. Local preference logs may reveal personal taste. A proposed synthetic check supplies three unseen pairs with predicted probabilities 0.20, 0.49 and 0.80, then excludes the middle pair. Check that it is selected first and cannot be selected again after exclusion. No native check, upstream code or live user trial was run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/ragsaniarumal/personalized-meme-recommendation-from-pairwise-feedback/blob/47f1e660b0c01c57f5252b4e1dd31c6c6fc82b47/src/humordna/active.py",
+  "primary_revision": "47f1e660b0c01c57f5252b4e1dd31c6c6fc82b47"
+}

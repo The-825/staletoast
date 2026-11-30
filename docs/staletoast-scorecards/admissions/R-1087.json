@@ -1,0 +1,26 @@
+{
+  "id": "R-1087",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "e1664034caea3727e48aa3d369f98899db768411a5e461e7670af06ffc7044c4",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49864",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:cacheplane/threadplane",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: A synthetic stream checks whether a late tool message with an unfamiliar call ID reaches a resumed turn."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The README identifies Threadplane as an agent interface for Angular. R-1085 inspects which pending calls execute after approval. This LangGraph adapter fixture instead asks which turn owns a later tool message. Its synthetic stream first emits a saved message and a later user message, then a tool message with an unfamiliar call ID. It expects resume to succeed and the handler to remain uncalled. This selected test was inspected and not run. Cross-adapter equivalence, real multi-user isolation and production behavior remain unknown. A synthetic native check would replay identical attributed turns against two adapters, vary the timing of the later user message, and record which call IDs each handler receives. This check has not been run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/cacheplane/threadplane/blob/e914b9220f3e751c3e961f6fa8255fb4e3c5c3c6/libs/langgraph/src/runtime/resume.spec.ts",
+  "primary_revision": "e914b9220f3e751c3e961f6fa8255fb4e3c5c3c6"
+}

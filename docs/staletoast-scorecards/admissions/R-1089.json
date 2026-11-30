@@ -1,0 +1,26 @@
+{
+  "id": "R-1089",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "625bf4b30f5c057991901278d2b29d96a8fbd57b86af382d884f71b915cb3e90",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49932",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:kart-io/goagent",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The recovery fixture expects an accepted input to survive a process exit before the guarded node runs."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The Go test uses separate processes and a shared file-backed checkpoint. Its accept phase exits with code 86 after saving an approved snapshot and before the node runs. The test expects no effect file after that exit. Recovery expects state 13 from the accepted input, then a completed state of 26. Replay expects state 26 again. Unlike the same-process workflow reconstruction in R-1088, this test targets a specific process-exit boundary. The source was inspected statically. The test was not run. It does not establish behavior after a real external effect succeeds but its completion has yet to be checkpointed. A synthetic native check would interrupt on both sides of effect persistence, then count accepted inputs and attempted effects across fresh processes. This check has not been run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/kart-io/goagent/blob/c7e1edbf03d393f36ae0b4fbd35632165bb62a51/workflow/resume_process_test.go",
+  "primary_revision": "c7e1edbf03d393f36ae0b4fbd35632165bb62a51"
+}

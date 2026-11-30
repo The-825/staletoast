@@ -1,0 +1,26 @@
+{
+  "id": "R-1102",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "c666939e1aa4592c4a897bf8250bda9a033383d55d8e4876f61055f01813050f",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50340",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:rdnfn/icai",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Inverse Constitutional AI derives candidate principles from pairwise preference data. R-1096 compares agreement on overlapping annotations. The acc metric (Accuracy) divides Agree by Agree plus Disagree. The relevance metric divides Agree plus Disagree by all votes. The separately named agreement metric divides Agree by all votes, including Not applicable. For four Agree votes and one Not applicable, acc is 1.0, relevance is 0.8 and the test expects perf to be 0.8. In src/inverse_cai/experiment/core.py, run() sets preferred_text to text_a and logs a warning when the training data lacks that column. Metrics against this synthetic default cannot establish a human preference. A synthetic check would compare a narrow rule and a broad rule against held-out labeled pairs, report acc and relevance separately, and include a majority-side baseline. Static inspection only. No upstream test or native check was run."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: Separate agreement and relevance denominators distinguish preference alignment from how often a rule applies."
+    }
+  },
+  "primary_source": "https://github.com/rdnfn/icai/blob/cb88e6588e9a01e8c1f216ea3cfe1b7461ddee7d/src/inverse_cai/app/metrics_test.py",
+  "primary_revision": "cb88e6588e9a01e8c1f216ea3cfe1b7461ddee7d"
+}

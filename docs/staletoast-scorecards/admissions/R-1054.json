@@ -1,0 +1,26 @@
+{
+  "id": "R-1054",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "ae085ec8952be7688eec5a04d2559b7a6ae6ace2288e842842265e0854e4c0b1",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L48878",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "rgds/trust-autonomy-evidence",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: A conditional decision needs conditions. Declared AI assistance also requires a human review record."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "RGDS distinguishes a conditional decision to proceed from a deferral pending required evidence. The validator rejects a conditional go without conditions and requires a human review record when AI assistance is declared. The validation tests remove follow-up actions from a required-evidence deferral and expect rejection. This adds a check on what must happen after deferral. The same publisher also maintains trust-autonomy-evidence; the two projects are related evidence. Fields can be complete while the named reviewer lacks authority or a cited item is wrong. On matched synthetic decisions, remove a condition or follow-up action and count missing obligations detected separately from unsupported claims accepted. Selected validator and tests inspected without execution. Operational outcomes remain unknown."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/node-and-norm/rgds/blob/6d29766868038bf23529b2f9cd380ca0e397396c/scripts/validate_decision_log.py",
+  "primary_revision": "6d29766868038bf23529b2f9cd380ca0e397396c"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "C-420",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "fff4f0816ffc44432e61ac1758d84d66d61a833fbe8f2f3bdf3052214edbb5ca",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L219",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "ALTHEA-UNAIDED-TRANSFER",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 4,
+      "basis": "A delayed unaided follow-up separates an immediate assisted accuracy gain from a learning effect that the experiment did not detect."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "Section 5.1 distinguishes the three randomized conditions from the later self-search cohort. Section 5.5 distinguishes repeated from unseen claims. Nonconcurrent recruitment and 45.8% follow-up completion limit comparisons with the self-search cohort. Table 19 checks attrition using completers. Earlier versions report different sample sizes and count as the same evidence family. C-419 examines feedback during verification, while this study measures later unaided performance. arXiv lists CC BY 4.0 for v3. The PDF also carries an ACM permission notice."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://arxiv.org/abs/2602.11161v3"
+}

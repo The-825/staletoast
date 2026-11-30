@@ -1,0 +1,26 @@
+{
+  "id": "R-1091",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "4a86255743867ef4c57197ade2f9c613a5374b15598564b6cda5a7f11ded0988",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50000",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:restatedev/agent",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: Reusing an approval ID with a different question is rejected in the fixture while the original request remains pending."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "In the core state fixture an identical approval request can be registered twice while the list retains one pending item. A second test reuses the pending approval ID with a different question and expects rejection while preserving the first request. The first test also checks the approval decision signal for the active turn. R-1044 describes single-use approval of exact arguments. Here the selected tests exercise conflicting registration before a decision is issued. These tests were inspected statically. They do not establish that requests remain bound across deployed workflow revisions or that differently worded questions authorize equivalent effects. A synthetic native check would vary the turn and question independently while reusing a pending ID and count accepted registrations, retained requests and decision signals. This check has not been run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/restatedev/agent/blob/40802576f4d29ec94fb6640322419b14cb036091/packages/libs/core/test/approvals.test.mjs",
+  "primary_revision": "40802576f4d29ec94fb6640322419b14cb036091"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "C-449",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "206efe70819c4588d1fa2e59247973e5d7b791976bc06b0d27e0a929df7569e5",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L632",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "XU-CLAQUA-KBQA",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "The benchmark measures detecting ambiguity and answering after clarification separately. The strongest model differs by task."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "On single-turn examples, DMN leads Table 7 on clarification identification at 86.6 percent. On clarification-based answering in Table 10, DMN scores 50.9 while CNN scores 60.8. These are different tasks. Subtracting their scores would not estimate the cost of clarification. The authors describe generated questions with plausible choice structure but irrelevant entities. C-448 ranks clarification panes against an engagement-dependent target. CLAQUA instead separates detection, generation and answering from feedback. A proposed check would present two same-name entities, swap only the clarifying reply, and verify the answer follows the selected entity. Also count needless questions on unambiguous controls. Live user effort, native execution and dataset redistribution rights remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/D19-1172/"
+}

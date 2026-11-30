@@ -1,0 +1,28 @@
+{
+  "id": "R-1069",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "a8f55684511d3fb079bb648c85b2e70dd94b0bcd7a560db178ae671be34c589c",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49354",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:papilotai/papilot",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: A queued rejection removes the rejected text while preserving a later unrelated edit in the fixture."
+    },
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Papilot is an AI-assisted LaTeX editor. The selected fixture records rejection while an agent is still editing. Its assertions keep the working file intact until queued decisions apply, remove the rejected text and preserve an unrelated later edit. If the agent revises the rejected unit before application, the fixture expects the queued rejection to be skipped, the newer text to survive and the decision to return to pending. Another case undoes a queued rejection before application. These tests specify local state transitions. They establish neither durability across a crash nor improved writing quality. A synthetic check could compare the predicted and final manuscript bytes and count lost unrelated edits, overwritten conflicting edits and incorrect pending decisions after reject, undo and intervening edits. No upstream execution."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/papilotai/papilot/blob/a1d4dfffd5284e1bbbd3d36649ff82a5de897b31/engine/tests/ts/queued-reject.test.ts",
+  "primary_revision": "a1d4dfffd5284e1bbbd3d36649ff82a5de897b31"
+}

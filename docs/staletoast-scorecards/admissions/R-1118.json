@@ -1,0 +1,26 @@
+{
+  "id": "R-1118",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "2acbfcc5b437155051caa8bc6ce051dd97f7df4f7592dac55f3007e85e7bbd2e",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50821",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:pablokrupa/prefgnep",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The oracle substitutes candidate strategies for one player while holding the other players fixed."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "R-1117 updates one personal model from a click. prefGNEP fits surrogate costs for players with coupled strategies. In oracle_preference it holds the other players fixed, substitutes two candidate strategies for one player and labels the lower cost using that player's own objective. Ties select the first candidate. augment_dataset_AL appends per-player labels to one joint sample. The Picheny example supplies synthetic objectives and compares its estimated solution with best responses. This is a simulation of interacting preferences. Human agreement, real-user participation and convergence outside the examples remain unverified. A proposed check holds player B fixed and compares A at 0 versus 1: with cost equal to A the label should be 1, with cost equal to minus A it should be 0, and with equal costs it should be 1. Verify B was unchanged in all evaluations. Source inspected without execution."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/pablokrupa/prefGNEP/blob/b3b6b5c654058090b5f9b757bd02abf2ba6dc23d/src/pref_gnep.py",
+  "primary_revision": "b3b6b5c654058090b5f9b757bd02abf2ba6dc23d"
+}

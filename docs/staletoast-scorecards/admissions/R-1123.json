@@ -1,0 +1,35 @@
+{
+  "id": "R-1123",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "a7f11d63a86a0821f462ce812c0d868ba450d0a8516f9215c82697df36fa001e",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50923",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:brightbeamai/chap",
+  "patterns": [],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: An authorized reviewer can supply a patch and rationale for the pending artifact."
+    },
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The reviewer can override a pending artifact. The regression checks that the caller cannot supply its prior state."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The coordinator records the original pending state and the override result together."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "An authorized reviewer can patch the pending artifact. The coordinator records the original artifact, patch, result and rationale. A regression checks that a caller-supplied before-state is ignored. The audit module excludes some refusal classes. Completeness against an independently retained chain head and effects on people remain unverified."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The regression checks the provenance of an override by ignoring the caller-supplied before-state."
+    }
+  },
+  "primary_source": "https://github.com/brightbeamai/chap/blob/9c426e1efe2a90738074891f085ae531c50d4363/packages/coordinator-py/chap_coordinator/coordinator.py#L3011-L3053",
+  "primary_revision": "9c426e1efe2a90738074891f085ae531c50d4363"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "C-418",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "1e98bbc52bd15d6b4c844a0667e610281c140f06a22118cc8c2bb5269746af0e",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L217",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "EVIDENCE-INSPECTION-FACT-CHECKING",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 3,
+      "basis": "Participants could accept advice or research further. Their decisions differed with advice correctness."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "Of 208 participants, 64% opened both evidence documents for every claim they assessed. Across conditions, participants chose to use AI advice on 73.44% of trials with correct advice and 35.70% with incorrect advice."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "Table 2 defines the choice as using the prediction or doing more research. Table 4 separates correct from incorrect advice. Section 4 and Table 5 distinguish observed opens from self-reported evidence use. Source identities were omitted, and the task did not measure professional practice or completed downstream investigations. This differs from C-417, which evaluates prompted models without human decision makers. arXiv lists CC BY 4.0 for this version."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://arxiv.org/abs/2601.11387v1"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "R-1057",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "39e3c3e7a083c0ff7c9d451da0676db81ba9b9e8e50f92394a81539f0b4d23a6",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L48980",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:timmcleod/agent-workflows",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: A timeout can resume a parked workflow with an automatic response. This limits what completion says about human consent."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The README describes parking a workflow for a human response. Static inspection of Interrupter.php shows a conditional state transition inside a database transaction. AwaitHumanTimeoutTest.php defines a pre-deadline sweep, a gate without a deadline, and a timed-out gate with a configured rejection response. That last workflow can continue after an automatic response. Completion alone does not establish human consent. Compared with pre-execution plan approval, these cases expose what happens when nobody responds. On a synthetic clock, count early transitions, duplicate timeout actions and automatic responses incorrectly recorded as human decisions. No upstream code ran. Production concurrency and human outcomes remain unknown. The legacy depth records README coverage; selected source and tests were additionally inspected."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/timmcleod/agent-workflows/blob/50a4c79b73a98753c63c37b748e07ac4860f60cf/tests/Feature/AwaitHumanTimeoutTest.php",
+  "primary_revision": "50a4c79b73a98753c63c37b748e07ac4860f60cf"
+}

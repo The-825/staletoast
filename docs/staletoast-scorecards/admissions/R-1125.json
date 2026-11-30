@@ -1,0 +1,32 @@
+{
+  "id": "R-1125",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "3fb28397775197e20419bb0cf3464d0f83046dd8bfc866bd12d518b5f9ba5c18",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50996",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:openagentemail/openagentemail",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The update path checks task participants, and the route test rejects an outsider trying to advance a guessed ID."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: Updates after handoff are limited to participants. The replay fixture preserves the terminal result."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "R-1115 covers human review before outbound delivery. OpenAgentEmail checks who may update a shared task after handoff. updateTaskUnlocked loads the task, rejects approval tasks, checks the sender against the participants and rejects further updates to a terminal task. The test assertions cover sender attribution at creation, rejection of an outsider at the route, preservation of a terminal result during replay, and one transition from submitted to working. A synthetic check would send an outsider update followed by a participant completion and replay an older event, then compare final sender, state and result. The lease emitter is disabled at this pin. Tests and worker activation were not run. Maintenance cadence and production outcomes are unknown."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: A participant, an outsider and a replay distinguish control of a shared task from the outbound message approval in R-1115."
+    }
+  },
+  "primary_source": "https://github.com/openagentemail/openagentemail/blob/ae38fc36bce343f097a2c35b7868ffd69afa8c3a/packages/api/src/lib/tasks-internal.ts#L2998-L3003",
+  "primary_revision": "ae38fc36bce343f097a2c35b7868ffd69afa8c3a"
+}

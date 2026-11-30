@@ -1,0 +1,28 @@
+{
+  "id": "C-432",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "02904673c761c279ac44ec1a7403e434d824833d1b2277ec6702edc734485023",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L231",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "MITSUDA-COMMON-LAYOUT",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 3,
+      "basis": "Paired workers' figure layouts provide an observable measure of how shared understanding changes during dialogue."
+    },
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "In 984 dialogues the authors tracked two workers arranging figures. Differences between their relative figure positions provided an observable measure of layout agreement as the conversation progressed."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "Each worker arranges figures. The authors sum distances between corresponding pairs of displacement vectors across the two layouts, so translating an entire layout preserves the measure. The authors derived seven categories from 50 sampled final pairs. One worker outside the author team classified the final arrangements. Section 4.1 reports 25 percent success (19 percent perfect and 6 percent shifted), while Table 3 lists 19 and 7 percent respectively. The exact combined proportion is uncertain. Some layouts differed even though most workers considered the task complete. This operational definition measures relative layout agreement, while beliefs or intentions could still differ. The authors leave generalization beyond this task and integration into a dialogue agent to future work. A synthetic native check would track the layout measure over a scripted handoff with a conflicting verbal instruction, then independently score whether each party understood that instruction. No such check was run. The paper states CC BY-NC 4.0. Dataset reuse terms were not assessed."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2022.lrec-1.618/"
+}

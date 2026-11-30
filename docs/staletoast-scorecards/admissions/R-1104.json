@@ -1,0 +1,26 @@
+{
+  "id": "R-1104",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "e0e19f87bd59d907d7d4eb4672f8ef7ba284fcd7caebf26f16faff16582a197e",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50408",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:xisen-w/commsfail",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Commsfail compares two annotations of a shared agent run. R-1096 measures agreement on overlapping annotation items. Here the matching step must first decide which incidents refer to the same event. In match(), equal anchors or post-set Jaccard overlap of at least 0.5 create candidate pairs. The function takes the highest scoring available pairs greedily, using each incident ID at most once per side. In compare(), incident F1 credits matched pairs only when their classes agree. The upstream test expects F1 of 0.5 with one match and one unmatched incident on each side. A synthetic check would reverse two equal-score candidates with different classes and compare the resulting pair IDs and F1. Agreement between annotations does not establish which incident actually occurred. Static source inspection only."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: Matching candidate incidents by anchor or overlap provides a concrete comparison between two trace annotations."
+    }
+  },
+  "primary_source": "https://github.com/xisen-w/commsfail/blob/4b4680b3cca378ec7b394d2aab8adb1a3d0331ef/commsfail/annotators/standard/agree.py",
+  "primary_revision": "4b4680b3cca378ec7b394d2aab8adb1a3d0331ef"
+}

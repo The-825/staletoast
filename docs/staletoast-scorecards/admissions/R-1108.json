@@ -1,0 +1,26 @@
+{
+  "id": "R-1108",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "e42a216a6541b2ef658c1cb513335a5a867e859ff09df2d8cda78f8f62d9ba65",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50515",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:synaptic-ai-consulting/aamad",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: Validation consults the operator decision for the current project phase, including a rejected decision in a fixture."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Static inspection of R-1092's fake-adapter engine test distinguished tool permission from a later task-acceptance request. AAMAD checks a written Operator Decision against the validation phase. The review fixture accepts a pending decision. For an existing project in brownfield Define, the rejected-status fixture supplies a requirements document and expects validation to fail. The corresponding approved fixture expects success. The validator parses status text. These checks do not authenticate the author or demonstrate that a deployment is blocked. A synthetic check would keep all required artifacts fixed and vary only the status between pending, rejected and approved. Compare the Operator Decision errors in review and brownfield Define. No upstream code or native check was run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/synaptic-ai-consulting/AAMAD/blob/af3f29faa7de5f0a241209b3a25a5c67d70b3082/tests/test_validator.py",
+  "primary_revision": "af3f29faa7de5f0a241209b3a25a5c67d70b3082"
+}

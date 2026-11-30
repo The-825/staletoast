@@ -1,0 +1,26 @@
+{
+  "id": "R-1100",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "0e3da877bb75f048b95a47f6cc17801d65db8107a93011015f9ae1d5c8a6f129",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50272",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:everyinc/tend",
+  "patterns": [],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The fixture links a person's preference and later revision instruction to the relevant card."
+    },
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "R-1076 assembles skill-correction proposals from feedback. Tend addresses a prior step: retaining which version a person preferred and which card revision a later explanation concerned. In test/domain.test.ts the preference-comparison test records a preference and a subsequent voice instruction on a card, completes the voice work, then claims the queued learning work. It expects the two feedback events in order, the original preference event ID, and the voice event linked to the card ID and its content revision. It expects the separate reaction map to stay empty. In server/domain.ts the learning operation selects reading feedback events from feed history. These checks concern evidence carried to the next task. They do not measure a change in generated content, learning quality, consent or production behavior. A synthetic check would attach a later explanation to one of two similar card revisions and verify that the next task retains the intended revision without converting the explanation into a rating. Static inspection only; no upstream test or native check was run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/everyinc/tend/blob/73b5e724a8a7465741de69bb7b7fbc7b2cf593c4/test/domain.test.ts",
+  "primary_revision": "73b5e724a8a7465741de69bb7b7fbc7b2cf593c4"
+}

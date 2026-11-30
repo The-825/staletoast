@@ -1,0 +1,26 @@
+{
+  "id": "R-1073",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "6ebaa28df0d207987bd8314a681246eee7e16fd2704cb051638e286a4d38bf24",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49456",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:jkbehrens/cobos",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The scheduler can constrain work already started to its recorded agent in simulated human and robot schedules."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "CoBOS schedules tasks between simulated human and robot agents. In OverlapSchedule.refresh_variables, tasks already started or completed can have their assignment constrained to the recorded agent. A seeded test compares common job descriptions across four methods in seven cases and asserts job validity and full progress. It does not assert a shorter makespan or measure human workload. A synthetic check would delay one task with the workload and seeds held fixed, then compare assignment stability, feasible completion and makespan with a fixed schedule. Selected source and test inspection only. The linked paper and implementation share an evidence family."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/jkbehrens/cobos/blob/09f83e38db58978dc49c5205ecb0d8f3be6d5d4e/tests/test_control_logic.py",
+  "primary_revision": "09f83e38db58978dc49c5205ecb0d8f3be6d5d4e"
+}

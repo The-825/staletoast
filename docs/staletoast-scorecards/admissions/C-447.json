@@ -1,0 +1,25 @@
+{
+  "id": "C-447",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "b9ddb1c9ae8bd68faae83315cb12269a62466d397ba7e73347d846bb35074c73",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L630",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "ALIANNEJADI-CLARIFICATION-EVAL",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "Across 120 sampled dialogue pairs, 56 percent of clarification judgments favored ELECTRA. Table 7 also ranked ELECTRA above RoBERTa on NDCG at three. Agreement for two models does not establish general calibration."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "selected-full-text: C-446 compares ways to rank existing clarification questions on ClariQ and support data. This related ClariQ work asks people to compare whole dialogue pairs. It contributes a distinct evaluation method within an overlapping research line. Table 7 reports NDCG at three of 0.0553 for ELECTRA and 0.0522 for RoBERTa. The human comparison sampled 120 dialogue pairs. Table 8 reports 56 percent of clarification judgments favoring ELECTRA. The shared ordering on two models establishes neither calibration nor a general relationship between the measures. The judgment percentage is not a count of independent users. A proposed synthetic check would reverse the order of display for paired transcripts while preserving model identifiers and verify that aggregation gives the same model-level preference counts. This checks scoring plumbing only. Native execution, live task outcomes and dataset redistribution rights remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2021.emnlp-main.367/"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "C-414",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "9984815d0207be20ea3842f401e7ea6c107e7efea6c2e44a93e9cad12fc73e5a",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L213",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "CASE-BASED-POLICY-DISAGREEMENT",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "DELTA measures disagreement about whether a policy permits a concrete case. Across policies in the human comparison, simulated rater disagreement tracked observed disagreement more closely than direct model ratings of ambiguity."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "selected-full-text: Sections 3.3, 4.3 and 5.1 compare fixed-pool stability and agreement with human judgments. Each policy in the human study had 30 raters. Bootstrap intervals resample raters within political strata. Stable rankings within the sampled pool do not establish transfer to new cases or demographic validity. No production or clarification intervention was tested. PDF revision 2, November 10, 2026. Linked code and data belong to the same evidence family."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2026.emnlp-main.2483/"
+}

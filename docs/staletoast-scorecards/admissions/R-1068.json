@@ -1,0 +1,26 @@
+{
+  "id": "R-1068",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "36fa88957e74d512ade152ca3b307b4547ef1fbdedc8b00fe16823c2174b4a76",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49320",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:eclipse-inception/inception",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: Mocked roles determine which curation overlay a viewer can access. The fixture covers a limited set of viewers."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned README describes machine-assisted suggestions for text annotation. A renderer test specifies curation overlay eligibility using mocked project roles. It accepts a curator viewing the same curator's annotation, refuses an annotator viewing a curator document and refuses a request with no viewer. It does not test a curator viewing another user's document. It establishes no write authorization, suggestion quality, decision provenance or deployment behavior. A synthetic check could fix the document and vary the viewer and annotation user independently, counting unexpected grants and denials. No upstream execution."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/eclipse-inception/inception/blob/023e5ec36e8c3c6a682911d787deeea75fb867ad/inception/inception-ui-curation/src/test/java/de/tudarmstadt/ukp/inception/ui/curation/sidebar/render/CurationSidebarRendererAcceptsTest.java",
+  "primary_revision": "023e5ec36e8c3c6a682911d787deeea75fb867ad"
+}
