@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "a1a2610c6df870560baaed88c968450dc9f583238db7d2aeea8445a454784563",
   "appraisal_source_sha256": "0dec1be8157001fcc64412868898747539394fd0f73de5ea3c7df034716e9f29",
-  "repository_source_sha256": "176a469b449ee16c2b1c84a2bc9473542d954c1311c1c04595685fa38b67b661",
+  "repository_source_sha256": "3e6da4f3c43018e9cdff6c3484588370b5e63ede755f94b26adb189582dcd56c",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18074,6 +18074,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "linking-revision-requests-to-version-checked-paragraph-edits",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1123",
+      "repository": "brightbeamai/chap",
+      "url": "https://github.com/brightbeamai/chap",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "reviewer-override-pending-artifact",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [

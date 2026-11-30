@@ -50918,6 +50918,40 @@
       "license_status": "CC BY-NC 4.0. Attribution: https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/LICENSE. Commercial reuse permissions and maintenance cadence unverified.",
       "aliases": [],
       "readme_content_sha256": "aee6d09ba4a2da3d28dff81fb49bf1e7713e8e33e53a35b3bd973b0db3f15fda"
+    },
+    {
+      "id": "R-1123",
+      "repository": "brightbeamai/chap",
+      "url": "https://github.com/brightbeamai/chap",
+      "snapshot_commit": "9c426e1efe2a90738074891f085ae531c50d4363",
+      "upstream_revision": "9c426e1efe2a90738074891f085ae531c50d4363",
+      "snapshot_date": "2026-11-28",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "reviewer-override-pending-artifact",
+      "category": "human-review-workflow",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/brightbeamai/chap/blob/9c426e1efe2a90738074891f085ae531c50d4363/packages/coordinator-py/chap_coordinator/coordinator.py#L3011-L3053",
+      "evidence_note": "An authorized reviewer can patch the pending artifact. The coordinator records the original artifact, patch, result and rationale. A regression checks that a caller-supplied before-state is ignored. The audit module excludes some refusal classes. Completeness against an independently retained chain head and effects on people remain unverified.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "P",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "U",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "Root implementation license is Apache 2.0. The specification text is CC BY 4.0. Maintenance cadence unverified.",
+      "aliases": [],
+      "readme_content_sha256": "0680750bfaa4749ef299ed7118e1667bfec00303f9fdf98d9853e372273097b5"
     }
   ],
   "unresolved_identities": [],
@@ -50944,9 +50978,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 302,
+    "detailed_appraisal_count": 303,
     "portable_only_count": 105,
-    "total_repository_count": 1111,
+    "total_repository_count": 1112,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -51752,6 +51786,7 @@
     "R-1117",
     "R-1118",
     "R-1119",
-    "R-1121"
+    "R-1121",
+    "R-1123"
   ]
 }
