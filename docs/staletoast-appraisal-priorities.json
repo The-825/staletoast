@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "a1a2610c6df870560baaed88c968450dc9f583238db7d2aeea8445a454784563",
   "appraisal_source_sha256": "0dec1be8157001fcc64412868898747539394fd0f73de5ea3c7df034716e9f29",
-  "repository_source_sha256": "d7033651a76e298656b570f81f502e306a12f17f090fa5e272049beaaf73166c",
+  "repository_source_sha256": "06e0180ef874533fae69779d43cf5883ba253b986c58461694ab73cb358da710",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18110,6 +18110,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "reviewed-diff-at-completion",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1125",
+      "repository": "openagentemail/openagentemail",
+      "url": "https://github.com/openagentemail/openagentemail",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "participant-bound-terminal-task-updates",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
