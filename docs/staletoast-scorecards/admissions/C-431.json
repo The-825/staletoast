@@ -1,0 +1,31 @@
+{
+  "id": "C-431",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "024a74b89df879cb4c2a2d7f8805d1deb3f590ce79b91ce32dd176e5639a202a",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L230",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "LAI-EMAIL-DRAFTING-PREFERENCES",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 1,
+      "basis": "The pinned catalog appraisal reports: Paired email scenarios elicit which drafting work users would delegate. These are stated preferences about hypothetical work. Participants stated preferences across hypothetical tasks. The study did not trace human redirection during a changing task."
+    },
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: Fifty participants chose between hypothetical professional email scenarios in 750 paired comparisons. Compositional effort had the strongest measured association with preference for drafting help. The study compares two predictors of stated choices. Agreement with those choices measures a bounded prediction outcome."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: The study compares stated cue rankings with choices between email scenarios. Compositional effort had a scenario-level correlation of 0.597. The behavior-weighted rule agreed with 61.3% of observed choices and the stated-weight rule with 57.7%. This is descriptive agreement on the observed comparisons. On matched held-out comparisons the behavior-derived rule reached 60.1% versus 57.7% for stated weights (p = 0.23) and 60.5% for Random Forest (p = 0.83 for the latter comparison). The McNemar tests did not account for repeated decisions within participants. Cross-validation held out comparisons and cannot estimate performance on unseen people. The forced choices measured relative priority between scenarios. Absolute demand for help and eventual draft quality remain unknown. The authors validated the binary scenario factors without participant manipulation checks. A native check would evaluate an effort-only rule and a multicue rule on held-out users, then measure opt-ins, retained edits and interruption burden separately. No such check was run. The PDF credits ACL with copyright. Specific reuse terms are unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2026.emnlp-main.1622/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "R-1062",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "ac588a9dc9f68cb5ab40fc3b9e3d5e9cae9cff266cb64a6b67a4b70b77a99025",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49150",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:marvinjbb/agent-mcp-workflow-platform",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The reviewer authorizes a specific proposed action through an action hash."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: A deterministic planner gathers incident observations and asks a person to authorize a proposed ticket. The service binds approval to a hash of the proposed action, writes a ticket idempotently and verifies the stored result. The selected tests cover altered payloads and resumption after a write succeeds but the first verification fails. This adds a readback and recovery case beyond duplicate suppression in a simulated ledger. The code and fixtures concern local ticket persistence. Operator identity assurance, external incident systems, production reliability and human decision quality remain unverified. A native check could interrupt a synthetic ticket after persistence, resume twice, and count distinct tickets and verified outcomes. No upstream execution."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/marvinjbb/agent-mcp-workflow-platform/blob/35c74a2df5422ea84dd3212a86d46749b597edb3/tests/test_workflow.py",
+  "primary_revision": "35c74a2df5422ea84dd3212a86d46749b597edb3",
+  "rights_and_maintenance": "Root LICENSE is MIT at the pin. Dependency rights and continuing maintenance unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

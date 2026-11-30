@@ -1,0 +1,29 @@
+{
+  "id": "R-1096",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "36f6585ef6d05e9754ace7037f773534afdac8c2461e147f365f8c0b963f00d9",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50170",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:datadrivenalex/llm-annotation-workbench",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: In annotation/main.py the /agreement SQL joins the two named annotators on case ID, which excludes unpaired cases. The test with three paired cases expects observed agreement of 0.6667 and Cohen kappa of 0.4. Without paired labels it expects null kappa. The test does not cover partial overlap. Adjudication can replace the prior decision and removes a case from the disagreements queue. Unlike R-1090, the specific evidence here is how the paired denominator and missing overlap affect agreement reporting. A synthetic check could vary overlap while holding matched labels constant and report the paired count alongside kappa. No native check or upstream test was run. The observable agreement cannot establish that either label is correct. Reviewer authentication and production use were not verified."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The paired-case calculation gives annotators a specific way to inspect agreement before adjudication."
+    }
+  },
+  "primary_source": "https://github.com/DatadrivenAlex/llm-annotation-workbench/blob/fc7ebe227e981b66370f22514a02040a6ba01a4e/tests/test_api.py",
+  "primary_revision": "fc7ebe227e981b66370f22514a02040a6ba01a4e",
+  "rights_and_maintenance": "No root license file in the pinned archive. Reuse rights and ongoing maintenance remain unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

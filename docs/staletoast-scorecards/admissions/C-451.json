@@ -1,0 +1,29 @@
+{
+  "id": "C-451",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "fcd14768037841decc61781b855762e965bd93e5cf82a8256688ee4b6cb4ae52",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L634",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "YE-PROCLARE-PRODUCTAGENT",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: A simulated shopper responds to questions grounded in retrieved products. The ablation tests the contribution of candidate statistics."
+    },
+    "execution": null,
+    "outcomes": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: On PROCLARE, generating questions from statistics of BM25-retrieved products yielded higher target-item retrieval scores than omitting statistics. The recorded comparison measures a bounded outcome. It does not establish a disaggregated quality and effort comparison."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: The simulated shopper responds based on a known target. Table 4 reports HIT@10 of 47.00 and MRR@10 of 38.51 for BM25 candidate statistics, versus 15.60 and 10.69 without statistics. Question similarity increases across turns. C-446 ranks existing questions using passages. C-406 evaluates when and what to ask. ProductAgent tests which candidate statistics inform the next question. A synthetic comparison could hold retrieval and turn count fixed, vary the question policy, and measure target rank and repeated questions. No native test or human outcome verified. Dataset redistribution rights unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2025.emnlp-industry.25/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

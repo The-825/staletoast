@@ -1,0 +1,31 @@
+{
+  "id": "C-435",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "195e2a20606af54b6d4b728d0f1fd91927cd27b9405d85638b9128fa6a18368c",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L234",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "TESTONI-CODRAW",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: The drawing assistant asks a size question at an uncertainty threshold. The evaluation includes a random-question alternative."
+    },
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: QDrawer asks a template question when uncertainty about object size crosses a threshold. In the controlled CoDraw evaluation the authors report better size accuracy than random questioning at comparable question rates."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: C-434 studies how to clarify an ambiguous text question. QDrawer chooses when to ask about clipart size in a drawing task. Raising the entropy threshold from 0.3 to 1.1 reduced the share of test dialogues with at least one question from 96.6% to 57.1%. The mean number of questions among those dialogues fell from 3.63 to 1.84. These conditional means exclude dialogues with zero questions. The authors used template questions and supplied correct answers from annotations. More varied tasks and unreliable replies may change the accuracy benefit. A synthetic native check would compare entropy-triggered and random questions at matched counts with both reliable and mistaken replies, measuring size accuracy and interruptions. No native check was run. The PDF credits the Association for Computational Linguistics as copyright holder. Dataset redistribution rights are unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2024.eacl-long.16/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

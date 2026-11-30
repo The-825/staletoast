@@ -1,0 +1,29 @@
+{
+  "id": "R-1059",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "51c65fb02b5ac23294c1d3510eca7fa6b8226b77dda5b1da0b491db0b1c85766",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49048",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:manyu-lnmiit/agent-checkpoint-runtime",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The second workflow object recovers a completed step using its run ID and step name."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The README describes resuming an agent workflow across an approval pause. In core.py, a completed step is looked up by run ID and step name before the function is called. In test_core.py a second Workflow object shares an in-memory store, supplies a different function under the same name, and receives the first result. A separate test requires an external gate decision before the run can finish. Compared with a version-bound approval, this illustrates a different handoff risk: changed work can reuse an older result under stable keys. Completion is recorded after the function returns, leaving a possible gap between an external effect and its checkpoint. On synthetic inputs, vary the function or input while keeping the key and count stale results and duplicate effects after an interrupted commit. These are proposed checks. Static inspection does not establish crash durability, authenticated approval or human outcomes. The catalog depth records README coverage; source and test inspection are additional."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/manyu-lnmiit/agent-checkpoint-runtime/blob/0b32ae971c8f3a62964f78a389abca9a339345c3/agentflow/core.py",
+  "primary_revision": "0b32ae971c8f3a62964f78a389abca9a339345c3",
+  "rights_and_maintenance": "MIT License at the pinned revision. Continuing maintenance and dependency rights unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

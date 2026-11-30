@@ -6,13 +6,14 @@ from __future__ import annotations
 
 import argparse
 import collaboration_rubric as rubric
+import admission_scorecards
 import copy
 import hashlib
 import json
 import re
 from datetime import date
 from pathlib import Path
-from urllib.parse import urlparse
+from collaboration_rubric import public_url
 from ledger_markdown import source_link
 from intake_state import IntakeState
 
@@ -58,13 +59,6 @@ def digest(path):
     return hashlib.sha256(path.read_text(encoding="utf-8").encode("utf-8")).hexdigest()
 
 
-def public_url(value):
-    parsed = urlparse(value)
-    if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
-        raise ValueError("a public HTTPS source URL is required")
-    return value
-
-
 def editions(history=None):
     history = history or HISTORY
     result = []
@@ -108,14 +102,12 @@ def make_edition(edition_date, priorities, landscape, prior_editions, held_repos
         result["scorecards_sha256"] = hashlib.sha256(json.dumps(cards, sort_keys=True).encode()).hexdigest()
     used_cards = set()
     for kind in ("research", "repositories"):
-        eligible = [row for row in priorities[kind]
-                    if (kind == "research" and not row.get("automated_screen", False) and row.get("appraisal_state") != "automated-screen") or
-                       (kind == "repositories" and row["review_depth"] == "readme-screened" and row.get("appraisal_state") != "automated-screen")]
+        eligible = [row for row in priorities[kind] if admission_scorecards.eligible(row, kind)]
         # Tied priority groups remain visible; position is a display order, not a score.
         eligible.sort(key=lambda row: (row["priority_key"], row["id"]))
         if cards is not None:
             used_cards.update(row["id"] for row in eligible if row["id"] in cards)
-            eligible, provisional = rubric.prepare(eligible, cards)
+            eligible, provisional = rubric.prepare(eligible, cards, repositories_by_id=repositories if kind == "repositories" else None)
         last = {row["id"]: row for row in prior_editions[-1]["charts"][kind]["entries"]} if prior_editions else {}
         entries = []
         for position, row in enumerate(eligible[:100], 1):
@@ -150,6 +142,10 @@ def make_edition(edition_date, priorities, landscape, prior_editions, held_repos
             chart["complete_scorecards"] = len(eligible)
             chart["eligible_count"] += len(provisional)
             chart["provisional"] = provisional
+    baseline = next((edition for edition in prior_editions
+                     if edition["edition_date"] == admission_scorecards.BASELINE), None)
+    if cards is not None and baseline and edition_date > admission_scorecards.BASELINE:
+        admission_scorecards.check_edition(result, baseline)
     if cards is not None and set(cards) != used_cards:
         raise ValueError("scorecard ID outside current chart eligibility")
     return result
@@ -193,7 +189,7 @@ def main():
         if any(priorities.get(field) != value for field, value in state.source_hashes().items()):
             raise ValueError("appraisal priorities have stale intake or held-source hashes")
         edition = make_edition(args.edition_date, priorities, read(DOCS / "collaborative-intelligence-repository-landscape.json"), earlier,
-                               state.held_ids('repository'), cards=rubric.load_cards(DOCS, args.edition_date)
+                               state.held_ids('repository'), cards=admission_scorecards.cards_for_edition(DOCS, args.edition_date, priorities)
                                if args.edition_date >= rubric.FIRST_EDITION else None)
         edition["source_hashes"] = {field: priorities[field] for field in sources}
         path = HISTORY / f"{args.edition_date}.json"

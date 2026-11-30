@@ -1,0 +1,26 @@
+{
+  "id": "C-445",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "72aa835232cddf16c24475264a38c52e8e3daa842cadaa614c870fa76b985532",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L628",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "GAO-BANDIT-FEEDBACK",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The policy learns whom to ask from logged actions and rewards under limited feedback."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: C-440 models a queue for delayed human feedback. Gao et al. instead learn who should act using rewards observed for logged decisions. Their account assumes ignorability and excludes extra expert information unavailable to the algorithm. In the Focus sentiment dataset, five crowd workers independently labeled each example. The authors use a 30 percent test set. At zero referral cost, Table 3 reports test reward of 270.4 for joint personalized routing, 250.3 for human decisions and 231.2 for the algorithm alone. At cost 0.3 the personalized value is 229.8 versus 231.2 for the algorithm alone. These are descriptive comparisons of reported rewards. In the separate MLC dataset, workers labeled different subsets, so the authors grouped 18 workers instead of evaluating personalized routing there. A synthetic accounting check would keep four outcomes and two referrals fixed. If the algorithm alone earns two correct decisions and the routed team earns three, its net reward is 3 minus twice the referral cost. Against the algorithm-only reward of 2, the difference should be positive at 0.3, zero at 0.5 and negative at 0.6. This checks cost accounting, not policy learning. No native check was run. Publisher attribution is available. Reuse rights for the article, worker annotations and datasets remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://doi.org/10.24963/ijcai.2021/237",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

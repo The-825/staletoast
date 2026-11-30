@@ -1,0 +1,29 @@
+{
+  "id": "R-1092",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "14e3057f1b19a9ddf36272859ed398b50e764469ba6e30a2c4383ddf0e77040c",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50034",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:masonlee39/orchvia",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The engine fixture treats runtime permission and later task acceptance as distinct decisions."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: In the selected engine test a fake adapter requests permission to read a file during a task configured for human acceptance. The test checks that the pending runtime permission targets the active dispatch. For approval and denial it submits the same decision twice with the same expected revision and idempotency key and compares decision IDs. After approval, denial or expiry the test expects a separate pending task acceptance request with a different ID. Across the tested modes, a later approval submitted against the original revision must fail with STALE_TARGET. R-1091 covers conflicting registration of a pending question. Here an approval for one tool operation leaves final acceptance to a separate decision. Static inspection only. The test was not run and does not demonstrate real provider enforcement or mailbox persistence across a restart. A synthetic native check would attempt completion before deciding the final acceptance request and count any tasks completed prematurely. This check has not been run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/masonlee39/orchvia/blob/060d0abb6d9ed18760ac3c6ce101c7129038070c/tests/engine/runtime-approval.test.ts",
+  "primary_revision": "060d0abb6d9ed18760ac3c6ce101c7129038070c",
+  "rights_and_maintenance": "Root LICENSE contains the MIT License. Dependency rights and continuing maintenance are unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

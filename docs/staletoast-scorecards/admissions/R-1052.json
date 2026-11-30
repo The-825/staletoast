@@ -1,0 +1,29 @@
+{
+  "id": "R-1052",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "d552103cca77135e8c55ccb422decb18e1d3dbffc6693caeff93edfb53210cc7",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L48810",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:shafaypro/decisionos",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The question route hands retrieved sources back to the caller even when synthesis fails."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The question route applies a session visibility filter before ranking up to 500 decision records and selecting up to six source cards. When synthesis fails it returns the retrieved sources with a null answer. The retrieval smoke tests use fictional decisions. Selected source and tests were inspected without execution. A source card or parsed citation does not establish that an answer follows from the record. On matched synthetic questions, compare source-only lookup with synthesis for correct record selection, unsupported answers and disclosures outside the fixture role. End-to-end access isolation, answer accuracy and human benefit remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/shafaypro/DecisionOS/blob/af288e9f1e6c6c097e3eccd30f3b97a85ac22a69/src/app/api/decisions/ask/route.ts",
+  "primary_revision": "af288e9f1e6c6c097e3eccd30f3b97a85ac22a69",
+  "rights_and_maintenance": "MIT license at the pinned revision. Dependency rights and ongoing maintenance were not assessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

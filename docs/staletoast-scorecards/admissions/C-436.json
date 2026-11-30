@@ -1,0 +1,26 @@
+{
+  "id": "C-436",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "b367f13126e0b12290f2d17322ad5dc3dfe221284e392d02e943f563357d9786",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L235",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "LI-CODECLARQA",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: Code generation is compared with and without constructed clarification pairs across four runs. The recorded comparison measures a bounded outcome. It does not establish a disaggregated quality and effort comparison."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: C-434 benchmarks ambiguity in open-domain answers. CodeClarQA uses code and API documentation to construct questions about operations missing from natural-language descriptions. Table 7 compares code generation with and without the created question-answer pairs. CodeT5-base improved on exact match, but the two CodeParrot settings dropped from 0.10% to zero on that metric. Oracle questions contain target API names, leaking part of the reference solution, and the benchmark contains only positive answers. In Table 8 the best PLBART pipeline obtained 7.92% exact match versus 12.00% without clarification, even with answers supplied by the dataset. Supplying a created clarification does not establish that an assistant will choose a useful question or that a live human will supply that answer. The scope is API-heavy Python and operation-level intent. An omitted argument can still be wrong. A synthetic native check would alternate direct generation and one clarification on tasks with and without a missing operation, then score executable acceptance cases and unnecessary questions separately. No native check was run. ACL is credited as copyright holder in the paper. Dataset redistribution rights remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2023.acl-long.799/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

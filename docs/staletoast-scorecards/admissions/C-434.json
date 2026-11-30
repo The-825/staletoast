@@ -1,0 +1,26 @@
+{
+  "id": "C-434",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "ba8a35af3138e68b6812124b8a771c5a790ebc9885cc697583a6d6baf951b5eb",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L233",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "LEE-CAMBIGNQ",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: Model-drafted clarification questions were revised by people to build the ambiguity dataset."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: C-409 examines when to spend limited human attention on a clarification. The paper defines a pipeline that separates detecting ambiguity, generating a clarifying question and answering after clarification. The authors describe both reference overlap and downstream QA as imperfect proxies. A different wording can isolate the same interpretation, and the downstream model can fail even after an effective clarification. The QA input pairs the ambiguous question with a category and option. Only listed options count as valid replies. Recovery from free-form replies or unlisted interpretations was not tested. In the separate preference study, three annotators rated each of 100 ambiguous questions. A majority preferred clarification for 59 questions and showing disambiguated questions for eight. The other 33 had no majority. These hypothetical preferences do not measure task success. For a native check, mix questions with one known interpretation and questions with two. Compare answering directly with asking for clarification. Score intent matches, unnecessary turns on unambiguous questions and unresolved ambiguous cases separately. No native check was run. The paper credits the Association for Computational Linguistics as copyright holder. Dataset redistribution rights remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2023.findings-emnlp.772/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

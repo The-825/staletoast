@@ -1,0 +1,29 @@
+{
+  "id": "R-1064",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "03b6e714aecb457bc029476b986c41f05d17f020e1a94fe7b03c5d75ba59b527",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49218",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:therajtiwari/durable-agents",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The recovery fixture repeats a run after interruption and expects one refund row."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: A failure-injection test interrupts a synthetic refund workflow after the tool executes but before completion is recorded. It starts the scenario again with the same run ID and expects a completed state, one refund row and a recovery marker. The demo recipient records attempts separately and uses a PostgreSQL conflict check on the idempotency key when inserting a refund. Earlier local ticket-recovery fixtures cover failure of a verification read. This fixture makes the recipient-side requirement explicit across process interruption. External recipients, payment services, and operator approval quality are unverified. A native synthetic check could interrupt two identical workflows at the same point, enable deduplication on only one recipient and compare attempts, unique effects and recovered completions. No upstream execution."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/therajtiwari/durable-agents/blob/02e0515d19bbefc000f44df1df72e43890d8df7c/tests/chaos/test_chaos.py",
+  "primary_revision": "02e0515d19bbefc000f44df1df72e43890d8df7c",
+  "rights_and_maintenance": "Root LICENSE is MIT at the pin. Dependency rights and continuing maintenance unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

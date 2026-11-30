@@ -1,0 +1,29 @@
+{
+  "id": "R-1101",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "92d028aa4e2f655e941ab62dd753601de8c83d85fc9ebb1220e1032e77380765",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50306",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:ygccoder/routebr",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The handoff path retains the primary action identity when runtime policy returns a bounded terminal."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: R-1097 tests editing an action under approval. RouteBR tests whether the controller retains the primary action identity when routing a request to a human. Controller.route evaluates the proposed primary action against runtime policy. With state enforcement on, a non-ALLOW boundary returns the original action ID and a bounded terminal. A replay test expects HANDOFF and A1_ADVISORY as the returned action ID. The proposed alternative remains in the recorded top-k trace. Its escalation rule applies to all actions. Despite the test name, this fixture cannot show that the secondary action was independently allowed. Disabling state enforcement in the ablation test permits dispatch. These assertions cover the routing result. They do not establish delivery to a human. A synthetic check would separately verify an advisory-only handoff rule and an allowed alternative, then inspect the returned action and terminal. No upstream code or native check was executed."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/ygccoder/routebr/blob/c6c59e48784e6d4e0a368c46e706ce6dc0136bce/tests/test_controller.py",
+  "primary_revision": "c6c59e48784e6d4e0a368c46e706ce6dc0136bce",
+  "rights_and_maintenance": "The root LICENSE is MIT. Dependency rights and current maintenance remain unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

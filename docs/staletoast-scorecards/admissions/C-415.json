@@ -1,0 +1,31 @@
+{
+  "id": "C-415",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "cadba57fb0df5168943c7eb10d96d33ee210ff56bfeaf538865835d3b9f2c16c",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L214",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "PANEL-CHAIR-CONFIGURATION",
+  "patterns": [
+    "agent-to-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: The study changes the agent selecting the final verdict while holding the panel's deliberation fixed."
+    },
+    "execution": null,
+    "outcomes": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: On the same deliberations, changing which agent supplied the final verdict changed approval rates. For Grok, apparent sex-based parity under the progressive chair coincided with widespread approvals and worse reclassification relative to majority vote. The recorded comparison measures a bounded outcome. It does not establish a disaggregated quality and effort comparison."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: Table 3 compares chair decisions with majority vote across three models and two speaking orders. The balanced chair closely tracks majority vote. The large Grok shift differs from the smaller shifts in the other models. Section 7 notes dated Adult records, possible training overlap and limited domain scope. No field validation or evidence of better personnel decisions. Copyright ACL 2026."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2026.emnlp-main.2531/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

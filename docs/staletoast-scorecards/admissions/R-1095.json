@@ -1,0 +1,29 @@
+{
+  "id": "R-1095",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "6bfd8c402aa6066529c22d52e685b5beeed2eb0daf785f2a90390e32dab6fde9",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50136",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:ason5861/tahu",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The receiver receipt gives the reopened gateway evidence to reconcile a delivery after a lost acknowledgement."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: A local mail test uses a callback that executes a queued delivery against a guarded receiver and then raises an error to simulate a lost acknowledgement. The gateway reports UNKNOWN. The test reopens the mailbox with its SQLite receipt file and creates another gateway object using the existing gateway path. After a stop call, the gateway reconciles the delivery automatically using the receiver receipt. Both reconciliation and a subsequent execution request must return SUCCEEDED, with just one receiver message. A separate fixture marks a pending execution EXECUTING. With no receipt, a wrong delivery ID with an invalid hash, or a matching ID with an invalid hash, both reconciliation and execution must report UNKNOWN and the sink stays empty. R-1061 tests binding approval to a simulated effect. This test concerns automatic recovery of delivery state without resending. No human decision is exercised. Both fixtures were inspected statically. They do not establish production crash recovery or third-party receipt trust. A synthetic native check would interrupt the gateway after receiver acceptance, restart it in another process and compare duplicate effects across matching and mismatched receipts. No native check was run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/ason5861/tahu/blob/cf4c008392d73c3422d9737b87f3c16861b1c3e1/tests/test_execution.py",
+  "primary_revision": "cf4c008392d73c3422d9737b87f3c16861b1c3e1",
+  "rights_and_maintenance": "Root LICENSE contains the Apache License, Version 2.0. Dependency rights and continuing maintenance are unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

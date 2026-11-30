@@ -1,0 +1,29 @@
+{
+  "id": "R-1113",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "f56ff3436d401baa9ecfcc623b97606066256657e568b4528b401da5f440cd26",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50651",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:withgraphite/dismiss-stale-approvals",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The action compares old and new changes before deciding whether to request dismissal of a prior approval."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: R-1093 describes review gates at policy-design time. This action asks whether an earlier human approval still applies after a contributor changes a PR. It compares the prior and current commit series using git range-diff. If every parsed comparison indicates equality, the dismissal step is skipped. With missing previous SHAs or a detected change, the action requests dismissal through a separate action on a moving main branch. Its dry-run setting is forwarded to that dependency. The fetch-depth setting bounds retrieved history; the source does not count branch commits against an explicit length threshold. The inspected CI workflow checks shell syntax. A proposed synthetic check compares a rebase with unchanged patches, an edited patch and a missing prior SHA, observing whether the dismissal step is selected. No command, dismissal or agent interaction was tested. This is a deterministic approval-expiry pattern for human-directed automation. Effects on review quality are unknown."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/withgraphite/dismiss-stale-approvals/blob/23da77dd04e4549404329f3078a3d978e4db13c2/action.yml",
+  "primary_revision": "23da77dd04e4549404329f3078a3d978e4db13c2",
+  "rights_and_maintenance": "No root license file in the pinned archive. GitHub reported no license, an unarchived repository and a last push on 2026-10-07. Reuse permission and ongoing maintenance are unknown.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

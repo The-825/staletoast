@@ -1,0 +1,29 @@
+{
+  "id": "R-1061",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "23ee3c875f5aa5a37db10d5f75b2031e483f92be947a5bc0f1f9771ffe03b024",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49116",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:ducpahm03/ai-business-workflow-agent",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: A simulated executor checks the ticket and approval request, expiry and any supplied expected digest."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: This single-agent prototype simulates effects. The executor checks the decision against the ticket ID and approval request ID, checks expiry, and rejects a digest mismatch when the request supplies a nonempty expected digest. A unit test submits five concurrent calls to the local simulated-effect ledger and expects one recorded effect and four replays. This tests the ledger directly. End-to-end concurrent approval handling and production side effects remain unverified. Compared with caching a completed task, this mechanism also checks which approved request is being resumed. A synthetic native check could vary ticket, approval ID and payload digest on resume, then count unauthorized and duplicate effects."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/ducpahm03/ai-business-workflow-agent/blob/7d053ebcab71e1fde5f04df4abec774b7f06c36f/tests/unit/test_checkpoint_and_resumption.py",
+  "primary_revision": "7d053ebcab71e1fde5f04df4abec774b7f06c36f",
+  "rights_and_maintenance": "No root license file or pyproject license declaration located at the pin. Reuse rights, dependency rights and continuing maintenance are unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

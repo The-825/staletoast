@@ -1,0 +1,26 @@
+{
+  "id": "C-448",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "3a4597ebac95b6c3a4d7eea2089800cde71a0b5c96075c476564c30e446f5901",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L631",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "LOTZE-MIMICS-ENGAGEMENT",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The ablation compares retrieval metrics with and without predicted engagement. Its relevance target partly incorporates engagement. The recorded comparison measures a bounded outcome. It does not establish a disaggregated quality and effort comparison."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: The ranker uses a predicted engagement feature. Among positive samples, maximum predicted engagement also determines which receive relevance label 2. The offline ablation therefore tests alignment with a partly constructed target. It does not establish that people resolve their intent more often. The search results page is absent. A user could already have the answer or reformulate without clicking. C-446 concerns retrieval and C-447 compares human judgments of whole dialogues. A proposed check would compare the same panes on an engagement-based target and an independently labeled task-resolution target, including successful no-click searches. Measure the difference in NDCG under both targets. No replication or live user outcome verified. Paper and dataset redistribution rights unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://arxiv.org/abs/2103.06192v3",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

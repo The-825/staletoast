@@ -26,6 +26,10 @@ INTAKE_RANK = len(GAPS) + 1
 INTAKE_KEY = (INTAKE_RANK, 0, 0)
 
 
+def ledger_section(text):
+    return text.split("## Source ledger", 1)[1].split("### Entry metadata", 1)[0]
+
+
 def identified_rows(text, widths):
     rows = {}
     for line in text.splitlines():
@@ -68,7 +72,7 @@ def build(docs, as_of):
     texts = {field: (docs / name).read_text(encoding='utf-8') for field, name in SOURCES.items()}
     ledger = texts['research_source_sha256']
     # Metadata repeats IDs and is not a second source record.
-    ledger = ledger.split('## Source ledger', 1)[1].split('### Entry metadata', 1)[0]
+    ledger = ledger_section(ledger)
     sources = identified_rows(ledger, {6, 7})
     appraisals = identified_rows(texts['appraisal_source_sha256'], {7, 8})
     if set(sources) != set(appraisals):
@@ -169,6 +173,9 @@ def main():
     payload = build(DOCS, as_of)
     view = DOCS / 'staletoast-appraisal-priorities.md'
     markdown = render(payload)
+    if args.check:
+        from admission_scorecards import check_admissions
+        check_admissions(DOCS, payload)
     if args.check and payload != previous:
         raise ValueError('appraisal projection is stale; rebuild and review it')
     if args.check and (not view.exists() or view.read_text(encoding='utf-8') != markdown):

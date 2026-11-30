@@ -1,0 +1,29 @@
+{
+  "id": "R-1080",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "659f0f273c844130e27c6c9f8f53a5d8d7b34e3fd913a845df88b126ec16f307",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49626",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:kandada/fastmind",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: Resume queues input against an interrupted session. The tests distinguish confirming and cancelling."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: In core/engine.py, _save_checkpoint writes the state snapshot, current node and pending events to self._checkpoint. resume_session looks up the session ID in self._sessions and queues the input only for a session in the interrupted state. In tests/test_api.py, test_interrupt_and_resume_confirm asserts a change from before_interrupt to after_resume. test_interrupt_and_resume_cancel asserts the cancelled result. Both tests run within a single application instance and use timed waits. These selected paths leave cross-process recovery, respondent identity and duplicate delivery unverified. A synthetic document-editing workflow could compare confirm and cancel within one live session and after a process restart, recording the recovered node, final document state and duplicate writes. Selected source and test text only."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/Kandada/fastmind/blob/ea7b493be7ae7703073c0b927afc8dcda7a52512/core/engine.py",
+  "primary_revision": "ea7b493be7ae7703073c0b927afc8dcda7a52512",
+  "rights_and_maintenance": "The root LICENSE contains GNU General Public License version 3. Third-party rights and maintenance beyond the snapshot are unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

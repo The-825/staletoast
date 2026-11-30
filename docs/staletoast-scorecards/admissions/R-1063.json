@@ -1,0 +1,29 @@
+{
+  "id": "R-1063",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "777d2c293ec14895bdf4fbc563c17ad9a3c9cd90c46ce177ab34f7c26c078722",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49184",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:murillo-consulting/langgraph-resilient-agent",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: In a fixture the same principal under a different tenant cannot read the original run or its audit."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: A deterministic reference agent pauses change requests for human approval. The API fixture starts a pending request and submits a decision to resume it. A separate test keeps the principal fixed, changes the tenant, and expects both run and audit reads to return 404. The identity dependency checks the format of caller-supplied headers. Establishing the identity behind those headers requires a trusted upstream boundary. This adds a tenant-isolation question to the prior ticket recovery case. The cited tests leave cross-tenant decision submission, process restart during approval, and production identity enforcement unverified. A synthetic native check could submit the same decision across tenant boundaries and after restart, measuring accepted decisions and duplicate effects. No upstream execution."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/murillo-consulting/langgraph-resilient-agent/blob/0dfc29c8c8f6a6ea02812a69ae9a63b8bd7b43f5/tests/test_api.py",
+  "primary_revision": "0dfc29c8c8f6a6ea02812a69ae9a63b8bd7b43f5",
+  "rights_and_maintenance": "Root LICENSE is MIT at the pin. Dependency rights and continuing maintenance unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

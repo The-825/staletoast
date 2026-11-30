@@ -1,0 +1,31 @@
+{
+  "id": "R-1115",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "863a51511956fc2aacb5c535c1376fbf8b118132264da160d15b53374b69d33d",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50719",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:anil-matcha/open-agent-email",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The selected tests expect one successful outbound approval and four conflicts across five concurrent approvals."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: An agent mailbox can hold outbound mail for a reviewer. HitlService.resolve_review changes a pending review only once, records the reviewer, and adds an outbound job on approval. A rejected review adds no job. The review tests specify that five concurrent approvals for a held message produce one success, four conflicts and one queued job. That job count does not establish exactly-once delivery. If a dispatch lease expires while processing, the worker can mark the job uncertain and the in-flight recipient delivery_unknown. This distinction adds a delivery boundary to a generic human approval gate. A synthetic native check would race five approval requests, inspect the job count, then simulate expiry during dispatch and check for an uncertain job rather than automatic redelivery. No upstream test, message transmission or native check was run. Effects on reviewer workload and production delivery remain unknown."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/Anil-matcha/open-agent-email/blob/ec7bdc095029790444613abb3f5bd8fdc9731dfe/server/app/services/hitl_service.py",
+  "primary_revision": "ec7bdc095029790444613abb3f5bd8fdc9731dfe",
+  "rights_and_maintenance": "Apache License 2.0 in the pinned archive. Current maintenance cadence and deployment history unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

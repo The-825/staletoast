@@ -1,0 +1,31 @@
+{
+  "id": "R-1086",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "4a8dd5ff1aec5dff7c370a9f3aa5e96bf3bb5bf9142ad9173819b3fc24dbf192",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49830",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:synergycodes/workflowbuilder",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The refund review fixture passes a human-corrected amount to a later mock model request."
+    },
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The README describes a user-drawn workflow editor and durable execution. R-1085 checks which of several pending calls may resume. Here a browser test for the Refund Review template changes a proposed refund amount before approval and checks that a later mock model request contains the corrected value. The test also checks completed backend status for the original execution ID. These assertions were inspected and not run. They do not demonstrate a real payment, a human outcome or what happens if the workflow definition changes mid-run. A synthetic native check would compare the proposed, approved and downstream values by execution ID while editing the workflow definition between draft and approval. Count mismatches and repeated sends. This check has not been run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/synergycodes/workflowbuilder/blob/9b6e3b01066967b94346aa66db0cd4b75dc78d05/apps/e2e/tests/approve-refund.spec.ts",
+  "primary_revision": "9b6e3b01066967b94346aa66db0cd4b75dc78d05",
+  "rights_and_maintenance": "Root LICENSE contains Apache License 2.0. Vendored rights and ongoing maintenance remain unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

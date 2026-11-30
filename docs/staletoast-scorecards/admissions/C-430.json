@@ -1,0 +1,26 @@
+{
+  "id": "C-430",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "c5b2161d0d6424664a5638398ab0b0fb43a571ee9dcf955f90c8a31430147ca0",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L229",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "CAO-ASYMMETRIC-SOFTMAX",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "The pinned appraisal compares system error and model coverage. Coverage determines the fraction referred to experts. Under one budget symmetric softmax remained competitive. Referral share measures workload allocation. Expert time was unmeasured."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: C-427 evaluates post-hoc routing, whereas Cao et al. change the training loss. They distinguish symmetric losses from softmax parametrization when estimating expert correctness. They compare asymmetric and symmetric methods with synthetic CIFAR100 experts and expert predictions generated using auxiliary expert information on the other benchmarks. Table 2 reports HateSpeech error of 8.06 percent and coverage of 81.98 percent for asymmetric softmax versus 8.65 and 70.19 percent for symmetric softmax. The authors also report budgeted errors, so matching referral counts alone would repeat an existing comparison. A synthetic native check would hold the trained router and referral budget fixed, change the expert error distribution at evaluation, and measure calibration error and combined decision error. This check has not been run. Human effort, deployment outcomes and paper-specific reuse terms remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/791d3337291b2c574545aeecfa75484c-Abstract-Conference.html",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

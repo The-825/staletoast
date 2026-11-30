@@ -1,0 +1,31 @@
+{
+  "id": "C-419",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "e064903a966c8132b9c5b135337ba9275086b90158eff2bf7680b91d67c82495",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L218",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "HUMAN-FEEDBACK-TRACE-EDITING",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: Experts edited shared reasoning traces or gave dialogue feedback across three rounds on 14 claims."
+    },
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: Two professional fact-checkers and three NLP researchers compared editing a shared reasoning trace with multi-turn dialogue. The study used 14 claims and three rounds of feedback. Participants generally preferred trace editing and rated practical usefulness of collaboration at 3.3 out of 5."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: Section 7 and Figure 3 compare feedback protocols. A participant reported that a misunderstood edit could derail subsequent reasoning and be hard to undo. Participants reported that when the evidence was insufficient, the model often treated it as sufficient. Proxy-oracle evaluations use a separate setup. C-418 examines decisions to accept advice or investigate, while this study examines expert feedback on intermediate reasoning. The v1 and v2 methods both describe the same five-person evaluation. These versions count as one evidence family. arXiv lists CC BY 4.0 for v2."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://arxiv.org/abs/2604.13706v2",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

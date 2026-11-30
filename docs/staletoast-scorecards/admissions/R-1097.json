@@ -1,0 +1,31 @@
+{
+  "id": "R-1097",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "36126d4f760e6107a6d70b545434de69c6901001e3bdae8fb66894d2237ad9c0",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50204",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:tuvl-io/tuvl",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: Editing a proposed refund changes the recorded amount in the scripted approval fixture."
+    },
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: In test_approval_mid_loop a scripted model requests a refund of 900. The test expects a pending approval and an empty ledger. After the lead decides, a different worker drives the run. Approval records 900, an edit records 450 and rejection leaves the ledger empty. Only the edit case expects approver_changed_arguments in the next tool observation. In test_edited_args_are_validated_again a nonnumeric edit produces an invalid arguments observation and the run escalates with an empty ledger. R-1086 checks that a later mock model request contains a corrected refund amount. R-1097 adds an explicit edit marker, separate effect assertions for all three decisions and revalidation of an invalid edit after resumption. These are assertions inspected in source. The worker handoff occurs in the test harness and does not establish crash recovery, behavior after a workflow-definition change or actual payment behavior. A synthetic native check would compare the post-resume observation and recorded effect for unchanged, edited, rejected and invalid decisions. No native check or upstream test was run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/tuvl-io/tuvl/blob/b60532f1536848509c87ccb31b72a9a7f1312b20/tests/runtime/test_loop_engine.py",
+  "primary_revision": "b60532f1536848509c87ccb31b72a9a7f1312b20",
+  "rights_and_maintenance": "Root LICENSE contains Apache License 2.0. Component and dependency rights and continuing maintenance were not independently assessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

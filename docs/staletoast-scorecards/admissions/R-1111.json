@@ -1,0 +1,29 @@
+{
+  "id": "R-1111",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "b7e56e068e5609481cad92c7d4702b1b609fd002cb8e109878656d7cd1985d60",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50583",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:znxzsy/alignledger",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The export applies the second reviewer's correction to a copy and withholds a group with an unresolved discrepancy."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: R-032 describes human labeling, model-assisted review and exports. AlignLedger makes a narrower decision observable. Its exporter copies the original slot judgment and applies a second reviewer’s final label to that copy when the recheck marks the first judgment inaccurate. An unresolved inaccuracy excludes the group from the complete five-slot export. Other eligible slots can still produce preference candidates. The selected correction tests expect the stored first-pass verdict to survive and check both exclusion and recovery in exported groups. Proposed native check: compare two otherwise identical five-slot fixtures with one disputed label. Supply a valid final correction in only one. Expect the unresolved group to be absent from complete groups, the resolved group to contain the correction, and both first-pass rows to retain their original values. The fixtures do not establish reviewer independence, label correctness or downstream training benefit. No upstream code or native fixture was run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/znxzsy/AlignLedger/blob/b04062bba6dfe35a567ca0e3c620935b77e46305/annotation_platform/exporter.py",
+  "primary_revision": "b04062bba6dfe35a567ca0e3c620935b77e46305",
+  "rights_and_maintenance": "Pinned root LICENSE states MIT, copyright 2026 znxzsy. Rights to underlying annotated material and ongoing maintenance are unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "R-1058",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "33b3cd34baf25b1e76555578b9495559430c554c8dc8bc4c23bf22f03c7ddb3b",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49014",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:hkwuks/taskflow",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The closure hook compares the approved task version with the current version and rejects ambiguous approval fields."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The README describes explicit approvals in local Markdown. Static inspection of hooks/approval-check shows two decisions. Closure requires an approved status, a named non-pending approver and an approved version equal to the current task version. The stale-only write check permits an initial draft but blocks a mismatched approved version. Both reject ambiguous duplicate approval fields. This adds a version mismatch check to decision gates that only track an approval or deadline. The recorded name is a text field; identity authentication and changes that leave the version unchanged are outside this evidence. A synthetic native check can compare draft writes and closure across pending, matching, stale and duplicate-field fixtures and count false permits. No upstream execution or observed human outcome. The category records README coverage, supplemented by static inspection."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/hkwuks/TaskFlow/blob/0d464f036f1a3cc59905dc58e637a60361afa8ae/hooks/approval-check",
+  "primary_revision": "0d464f036f1a3cc59905dc58e637a60361afa8ae",
+  "rights_and_maintenance": "GNU Affero General Public License version 3 at the pinned revision. Continuing maintenance and dependency rights unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

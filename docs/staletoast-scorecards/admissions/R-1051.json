@@ -1,0 +1,29 @@
+{
+  "id": "R-1051",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "629a7c5519911eb58a456b15c5ebf12a34fc8182c79763132835d3cd53ce731b",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L48776",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:ankohr/decision-ledger",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The synthetic-only ledger links a later outcome to an earlier decision. The scorecard keeps the overall band unassessed until an outcome exists. Tests cover rejected unknown outcomes, a pending outcome and edits to recorded history. A self-reported checklist and one outcome cannot establish decision quality or calibration. Read and append are separate steps. A native check would compare an unlinked log with linked decision and outcome records on matched fictional cases, counting false completions and incorrect associations, including two concurrent writers. Selected code and tests inspected without execution."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: Linking an outcome to an earlier decision lets a reviewer distinguish a pending judgment from an assessed one."
+    }
+  },
+  "primary_source": "https://github.com/ankohr/decision-ledger/blob/7e8dd7da21c79491de41ef69670e1b5a4880ee75/decision_ledger/core.py",
+  "primary_revision": "7e8dd7da21c79491de41ef69670e1b5a4880ee75",
+  "rights_and_maintenance": "No license file or README license statement identified at the pinned revision. Reuse rights and continued maintenance unknown.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

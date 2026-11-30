@@ -1,0 +1,29 @@
+{
+  "id": "R-1070",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "78dda66bf09d8e6c2710fe45a1bd8677ae810a8ae240e6e8099f89a42314a08d",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49388",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:truespar/scriptor",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 1,
+      "basis": "The pinned catalog appraisal supports this interpretation: The insertion and deletion fixture retains a supplied author label. This does not authenticate the contributor. The fixture preserves an author label. That alone does not demonstrate a resolved handoff or coordinated state transition."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: Scriptor describes collaborative Word editing by people and agents. In the selected Rust test, a single supplied author label is retained when listing an insertion and deletion. A separate header test checks that exported XML contains an insertion wrapper and original text. It does not assert the exported author or distinguish authenticated actors. Separate fixtures do not establish authorship preservation across concurrent edits. A synthetic check could apply overlapping edits under two distinct author labels, then compare the operation, author and resolution before and after a DOCX round trip. No upstream execution."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/truespar/scriptor/blob/7d67ae99cfaf1cd342fb4949889fd681ee713c30/crates/scriptor-crdt/src/tests/tracked.rs",
+  "primary_revision": "7d67ae99cfaf1cd342fb4949889fd681ee713c30",
+  "rights_and_maintenance": "The pinned root LICENSE offers MIT or Apache-2.0. Dependency rights and ongoing maintenance are unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

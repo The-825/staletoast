@@ -1,0 +1,26 @@
+{
+  "id": "C-444",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "477ccdd1ce756c29ffcc7e7d1bd2ccf2b9cefe88e959d05465689a9300bc3983",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L627",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "BARY-CONFORMAL-DEFERRAL",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: For ambiguous prediction sets the proposed router uses expert assessment examples to choose a recipient."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: C-440 considers congestion and the cost of waiting for review. Bary et al. address a different choice: which available expert best distinguishes the labels still in contention. Their approach requires labeled assessment examples for each expert. For CIFAR10-H the test annotations come from human participants and the authors sampled training annotations for baseline models. The HAM10000 experts are synthetic. Neither experiment establishes the effect of rerouting work in a live team. A synthetic fixture uses assessment counts with true labels A, B, C as rows and expert predictions A, B, C as columns. Give expert 1 rows (4,0,4), (0,4,0), (8,0,0) and expert 2 rows (6,2,0), (1,3,0), (0,0,8). Keeping both experts available, the expected selection flips from expert 1 on {A,B} (8/8 versus 9/12) to expert 2 on {A,B,C} (8/20 versus 17/20). Filtering only on true labels gives 8/12 versus 9/12 on {A,B}. Filtering only on predicted labels gives 8/16 versus 9/12. Both incorrect rules select expert 2, as does overall accuracy. No native check was run. The arXiv distribution license and third-party dataset reuse terms remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://arxiv.org/abs/2509.12573v3",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

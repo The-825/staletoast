@@ -1,0 +1,31 @@
+{
+  "id": "C-422",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "551c06d71f04553efc7ec922d5d5c81dd2d27deb23cdcb3ecaf08fb89bff3267",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L221",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "COWCORPUS",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: PlowPilot prompts for intervention using a learned predictor. Its exploratory comparison includes returning and new participants."
+    },
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: The authors collected 400 trajectories with over 4,200 interleaved actions. PlowPilot prompted when its model predicted intervention. The authors pooled its seven-point questionnaire ratings from four returning and twelve new participants and reported higher ratings than the earlier CowPilot baseline."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: Section 4 reports intervention F1 of 0.302 for fine-tuned Gemma. The shared training data and 251-step test set excluded the hands-off cluster. The general prediction results therefore do not cover those users. Always predicting intervention had 0.147 step accuracy in Table 2. The style-specific models used cluster validation sets. The takeover cluster had only 11 intervention steps. Gemma’s step accuracy of 0.853 matches always predicting no intervention. The label records whether users intervened, not whether intervention was necessary. Section 5 pools four returning and twelve new PlowPilot users. A Mann-Whitney comparison of groups of four and twelve has little power to establish similarity. For two dimensions the authors report only p > 0.01, which does not rule out p < 0.05. Pooling is therefore uncertain. The earlier baseline, elapsed time for returners and mixed samples preclude attributing the higher ratings solely to adaptive prompting. The text lists six questionnaire dimensions while Figure 6 displays eight statements. The reported percentage improvement cannot be derived directly from the displayed means. Cold start and transfer remain open. CowPilot is prior infrastructure. The data and model are part of this study. Compare fixed and adaptive prompts on matched synthetic tasks using missed necessary interventions, unnecessary prompts, observed completion and reviewer time. The ACL lists the 2026 paper under CC BY 4.0. Dataset rights are unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://aclanthology.org/2026.findings-emnlp.2029/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

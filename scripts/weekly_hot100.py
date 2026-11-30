@@ -6,6 +6,7 @@ The optional rubric comparison is read-only. The command never pushes.
 """
 from __future__ import annotations
 
+from collections import Counter
 import argparse
 import json
 import os
@@ -19,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "site"))
 
 import collaboration_rubric as rubric
+import admission_scorecards
 import build_discovery as discovery  # noqa: E402
 import build_priorities as priorities  # noqa: E402
 from intake_state import AUTOMATED, IntakeState  # noqa: E402
@@ -201,7 +203,7 @@ def plan(root, review_date):
     payload = priorities.build(docs, review_date)
     landscape = discovery.read(docs / "collaborative-intelligence-repository-landscape.json")
     edition = discovery.make_edition(review_date, payload, landscape, earlier,
-                                     IntakeState(docs).held_ids('repository'), cards=rubric.load_cards(docs, review_date)
+                                     IntakeState(docs).held_ids('repository'), cards=admission_scorecards.cards_for_edition(docs, review_date, payload)
                                      if review_date >= rubric.FIRST_EDITION else None)
     edition["source_hashes"] = {field: payload[field] for field in priorities.SOURCES}
     edition_path, edition_text = history / f"{review_date}.json", dump(edition)
@@ -301,7 +303,9 @@ def main(argv=None, root=ROOT):
     if proposal["receipt"]["current_edition"]["method_version"] == rubric.METHOD:
         edition = json.loads(proposal["changes"][0][1])
         for name, chart in edition["charts"].items():
-            print(f"{name}: {chart['complete_scorecards']} complete, {len(chart['provisional'])} provisional")
+            statuses = Counter(row["status"] for row in chart["provisional"])
+            details = ", ".join(f"{key}={value}" for key, value in sorted(statuses.items()))
+            print(f"{name}: {chart['complete_scorecards']} complete, {len(chart['provisional'])} provisional ({details})")
     mode = "written" if args.write else "dry-run, nothing written"
     print(f"weekly-hot100 {proposal['review_date']} ({mode})")
     for path, _, action in proposal["changes"]:

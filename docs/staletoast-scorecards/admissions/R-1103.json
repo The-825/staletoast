@@ -1,0 +1,29 @@
+{
+  "id": "R-1103",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "0f489e2c2f34f215065a331ddd98717e5c942b1b27a1f85f1a13f225f0af83e4",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50374",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:jkkummerfeld/slate",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: Comparing span and label tuples across annotation files supplies disagreements for adjudication."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: Slate compares annotation files for the same document. R-1096 measures agreement on shared items. In Slate, Datum counts occurrences of each hashed span and label tuple across comparison files, then subtracts the count from the number of comparison files. The interface uses these counts and span locations for adjudication. The loader appends one item per line. With two comparison files, two identical lines in one file and none in the other yield a stored difference count of zero. A synthetic check would compare that result with one matching line in each file and record whether the interface distinguishes them. This source inspection provides no measured effect on annotator time or accuracy. No upstream code or native check was run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/jkkummerfeld/slate/blob/40f76338799b7fbfd067f8b1d95c4d60446d56fd/slate/data.py",
+  "primary_revision": "40f76338799b7fbfd067f8b1d95c4d60446d56fd",
+  "rights_and_maintenance": "LICENSE.txt grants use, copying, modification and distribution subject to retaining the notices. Current maintenance and rights to external annotation data are unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

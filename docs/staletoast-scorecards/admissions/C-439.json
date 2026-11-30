@@ -1,0 +1,29 @@
+{
+  "id": "C-439",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "82efdef72c173f89e49e30f623b119268f92fd685de9c95376afe2e273c34231",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L237",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "DVIJOTHAM-CODOC",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: The evaluated routing method uses predictive confidence to assign a case to the classifier or a clinician."
+    },
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: CoDoC learns from predictive confidence, clinician decisions and reference labels. It uses predictive confidence to route a new case."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: C-437 examines which labels a person sees. CoDoC examines which cases reach a person. Confidence scores, clinician opinions and reference labels supply training examples. A separate validation set supports model selection. At inference, the routing rule takes the predictive model confidence as input. The authors estimate the effects of replacing a double-reader workflow with selective single reading separately from augmenting double reading. Their estimate depends partly on an assumed number of extra reads for disagreements. Reads per case do not measure elapsed staff time. A native check would use synthetic nonclinical cases to compare a learned deferral policy to a fixed threshold on a held-out split at matched sensitivity (the fraction of positive cases detected). Record classification error, deferrals to human reviewers and measured reviewer time separately. A deferral for a human reading is distinct from a subsequent recall to assessment. No native check was run. The supplementary PDF copyright holder and dataset redistribution rights are unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://doi.org/10.1038/s41591-023-02437-x",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

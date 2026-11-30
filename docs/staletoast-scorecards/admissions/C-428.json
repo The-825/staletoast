@@ -1,0 +1,26 @@
+{
+  "id": "C-428",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "1f9b6e8c4960c35618e8b92b220dcadf956760b3d590ad142ff76368ae75eea3",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L227",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "FANCONI-CASCADED-DECISION",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: The evaluated cascade assigns a cost to answering, escalating or abstaining on multiple-choice questions."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: C-427 evaluates referrals to classifier specialists. Here the base tier can answer, escalate to a larger language model or abstain, and the larger tier can answer or abstain. The objective charges for generation and verification plus a separate abstention penalty. Table 1 shows verifier gains depend on the dataset and verifier. The online experiment used simulated expert feedback and a weighted risk objective. With the selected weights, the cascade improved cumulative regret on four datasets, while the MedQA advantage was unclear. Different compute and abstention penalties can favor always using one model. A synthetic native check would compare a single model with referral against the cascade on identical held-out questions at the same referral count, reporting wrong automated answers and compute per question. This fixed-referral comparison has not been run locally. Handling time and quality of actual human decisions remain unknown. Paper-specific reuse terms remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/10e0c427408ccc6e073d9464e2280f89-Abstract-Conference.html",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

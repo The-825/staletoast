@@ -1,0 +1,29 @@
+{
+  "id": "R-1114",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "1efc8c15a4167880f254b260c66ddd221ff0c866f68d455822188306d8f13714",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50685",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "arxiv:2603.11482",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: Park and Li describe training a speech-style ranker from human A/B preferences. The repository adds an inspectable evaluation detail to that paper's evidence family (arXiv:2603.11482). validate_pairwise_primary compares the sign of each score difference with the supplied preference sign. It reports the arithmetic mean of per-batch accuracies, giving a short final batch as much weight as a full one. A synthetic check would use three unambiguous pairs batched two then one. If the first two comparisons are correct and the last is wrong, the reported batch mean should be 0.5 versus 2/3 for pooled pair accuracy. This concerns aggregation only. It neither reproduces the authors' headline result nor establishes that weighting changed it. The mapping from raw human choices to loader values and any effect on people using the scorer remain unverified. No upstream model, audio or evaluation code was run."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The preference metric weights a short final batch like a full one, an inspectable constraint on interpreting agreement."
+    }
+  },
+  "primary_source": "https://github.com/sizigi/animescore/blob/3e80a3c723b06b4e238c67af2411b5656866a57a/model/eval_ranknet_ckpt_v2.py",
+  "primary_revision": "3e80a3c723b06b4e238c67af2411b5656866a57a",
+  "rights_and_maintenance": "The pinned root README labels code MIT and assigns audio rights to the source corpus licensors. Independent license-file verification, label reuse rights and ongoing maintenance are unknown.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

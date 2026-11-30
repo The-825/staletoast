@@ -1,0 +1,29 @@
+{
+  "id": "R-1106",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "48371b9df92d2c4eb50df9472e4c9ca0f2e85eae39454cc3668864d0bbb9d8b5",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L50442",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:imnmv/clauder",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: Session binding checks can stop a message from being sent through an ambiguous or mismatched coordination log."
+    },
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: R-1095 tests recovery after a lost delivery acknowledgment. ClaudeR addresses an earlier step: selecting a live coordination log before send_message posts. With no existing target and exactly one discovered session, get_r_addin_url sets the target session name. A bound name with zero or multiple matches raises SessionBindingError. The _coord_target helper checks for binding errors and empty discovery, and reports a change from a previously recorded coordination name. Selected tests substitute session discovery and inspect the helper result. They do not verify delivery or acknowledgment. A synthetic check would supply a missing bound name, call send_message and count post attempts (expected zero), then start unbound with one live session and an older coordination name and inspect the reported old and new names. No native check or upstream code was run."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/IMNMV/ClaudeR/blob/4bd96b261cd1c82cce90b0b31b0fd0a7ee4a0ce5/clauder-mcp/src/clauder_mcp/server.py",
+  "primary_revision": "4bd96b261cd1c82cce90b0b31b0fd0a7ee4a0ce5",
+  "rights_and_maintenance": "The root LICENSE.md contains the MIT license, copyright 2025 I M NV. The separate root LICENSE lists the year and holder. Rights to user session data and current maintenance are unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

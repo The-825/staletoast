@@ -1,0 +1,29 @@
+{
+  "id": "R-1074",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "b9853161072fbf819c6fafa46d1ab10b8a3f9622f289e596ff7ca6e1a9712523",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49490",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:goldentrii/agentrecall-x",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The fixture distinguishes an agent proposing a correction from an operator confirming it."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: A scoped agent proposes a correction to a pending ledger. In packages/core/src/tools-logic/check.ts, confirmPendingCorrection declines confirmation inside the staged agent context. The named fixture compares pending and active records across staged and operator contexts. Unflagged callers can still activate corrections directly for compatibility. This in-process fixture does not establish operator authentication or hosted isolation. A native check would compare the active correction text with the reviewed proposal before and after operator confirmation using synthetic records. Selected source and test inspection only."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/goldentrii/agentrecall-x/blob/bc03054aa12e1e766bac0780ef4a80e9a4dfb841/packages/core/test/correction-owner-gate.test.mjs",
+  "primary_revision": "bc03054aa12e1e766bac0780ef4a80e9a4dfb841",
+  "rights_and_maintenance": "Root MIT license, copyright Tongwu. Dependency rights and ongoing maintenance unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

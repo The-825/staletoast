@@ -1,0 +1,28 @@
+{
+  "id": "C-443",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "4a50cc2ea9ad3ed1cbebe33984f5798f2a342091d507c22c4911c0bb4b831cdb",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L240",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "SENONER-INSPECTION",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 2,
+      "basis": "The pinned appraisal reports randomized score-only versus score-plus-heatmap comparisons of accuracy in two expert samples. Decision time and override frequency are proposed local measures. The appraisal reports no observed effort comparison."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: Record 009 examines cognitive forcing. Senoner et al. instead changed what experts saw alongside the same AI score. The final samples comprised 48 factory workers and 113 radiologists. The authors report performance differences favoring heatmaps of 7.7 percentage points in manufacturing (95% CI 3.3 to 12.0) and 4.7 in the chest-image task (1.1 to 8.3). In manufacturing the mean balanced accuracies were 88.6% with the score alone and 96.3% with the heatmap, versus 95.6% for standalone AI at cutoff 90. These are descriptive comparisons with AI. The reviewed results do not test whether the heatmap team beats standalone AI, and neither experiment used an unaided expert arm. A local measurement check would replay two scripted sets of synthetic inspector decisions on identical synthetic boards with synthetic labels, scores and errors. Treat defect as the positive class. Classify scores below 90 as defective and scores of 90 or above as faultless. Compare balanced accuracy for each scripted inspector and AI. Stratify decision time and override frequency by whether AI was correct. This checks metric calculation only. No native check was run. Human benefit remains untested locally. The article is CC BY 4.0 subject to third-party credit lines. The authors make data available on reasonable request and link public code. Copyright ownership, redistribution rights for Siemens images and CheXpert data, and the code license remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://doi.org/10.1038/s41598-024-82501-9",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

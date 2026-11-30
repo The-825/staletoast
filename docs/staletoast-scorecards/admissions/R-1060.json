@@ -1,0 +1,29 @@
+{
+  "id": "R-1060",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "9508b56247ca77cf10cb86d9f91caad2fcbdfc50700f62c5c64e649d6faff76f",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-repository-landscape.json#L49082",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "github:awaithumans/awaithumans-human-in-the-loop-ai-agents",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal supports this interpretation: The Slack fixtures distinguish the first claimant from a second claimant or an unknown user."
+    },
+    "coordination": null,
+    "execution": null,
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The README describes asking a human to resolve an agent task. The selected Slack interaction tests use an in-memory database and a fake Slack client. They check assignment and opening a modal for the first claimant, and a private error for a second claimant, an unknown user or a terminal task. This addresses which person owns a broadcast request before a decision is made. Sequential fixture interactions leave simultaneous claims, actual Slack delivery and human response quality unverified. On a synthetic broadcast, compare sequential and simultaneous requests and count assignments, conflicting winners and notifications to the wrong person. The catalog depth records README coverage with additional static test inspection. No upstream execution."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://github.com/awaithumans/awaithumans-human-in-the-loop-ai-agents/blob/bc05b8e7121be50f59cadf18a86b9e626e79c6b3/packages/python/tests/slack/test_claim_broadcast_e2e.py",
+  "primary_revision": "bc05b8e7121be50f59cadf18a86b9e626e79c6b3",
+  "rights_and_maintenance": "Root LICENSE is Apache License 2.0 at the pin. Dependency rights and continuing maintenance unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}

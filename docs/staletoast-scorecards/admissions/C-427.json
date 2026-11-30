@@ -1,0 +1,26 @@
+{
+  "id": "C-427",
+  "effective_from": "2026-11-30",
+  "appraisal_sha256": "05f1f6ed997be33d33106d530e025b39be8f38ab97c8970fa683f1e0cde1ccbd",
+  "source": "https://github.com/The-825/staletoast/blob/3f750430504ebf50e726f3ec77a9a50f14ce6719/docs/collaborative-intelligence-source-appraisals.md#L226",
+  "source_revision": "3f750430504ebf50e726f3ec77a9a50f14ce6719",
+  "evidence_family": "NARASIMHAN-POST-HOC-DEFERRAL",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": null,
+    "outcomes": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: Deferral estimators are compared with confidence thresholds and joint losses at multiple operating points."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: C-425 also routes decisions for an existing predictor. This paper compares a corrected threshold and a trained deferral function against confidence thresholding and joint losses under explicit referral costs. Figure 5 uses specialists trained on subsets of image labels and reports system accuracy against fraction deferred. Figure 6 uses full-label experts on CIFAR-100 and ImageNet and reports accuracy against FLOPs. In that setting the simple Chow baseline is competitive, limiting any claim of general routing superiority. These are classifier experts. Human burden and everyday team outcomes are unknown. A synthetic native check would hold the base outputs, specialist outputs and referral count fixed and compare confidence-only routing with specialist-aware routing as errors become more correlated. Measure joint accuracy, referral concentration and cases both models miss. Paper-specific reuse terms remain unverified."
+    },
+    "contribution": null
+  },
+  "primary_source": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/bc8f76d9caadd48f77025b1c889d2e2d-Abstract-Conference.html",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
+}
