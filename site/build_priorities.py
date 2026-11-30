@@ -169,6 +169,9 @@ def main():
     payload = build(DOCS, as_of)
     view = DOCS / 'staletoast-appraisal-priorities.md'
     markdown = render(payload)
+    if args.check:
+        from admission_scorecards import check_admissions
+        check_admissions(DOCS, payload)
     if args.check and payload != previous:
         raise ValueError('appraisal projection is stale; rebuild and review it')
     if args.check and (not view.exists() or view.read_text(encoding='utf-8') != markdown):

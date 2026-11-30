@@ -1,0 +1,54 @@
+import json
+from pathlib import Path
+import tempfile
+import unittest
+
+import admission_scorecards as admissions
+from collaboration_rubric import WEIGHTS, prepare
+
+
+class AdmissionCoverageTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.docs = Path(tmp.name)
+        self.folder = self.docs / "staletoast-scorecards" / "admissions"
+        self.folder.mkdir(parents=True)
+        history = self.docs / "staletoast-chart-history"
+        history.mkdir()
+        empty = {"entries": [], "off_chart_ids": []}
+        (history / "2026-11-23.json").write_text(json.dumps({"charts": {"research": empty, "repositories": empty}}))
+        self.ledger = self.docs / "collaborative-intelligence-research-ledger.md"
+        self.ledger.write_text("| C-101 | reviewed source |\n")
+        (self.docs / "collaborative-intelligence-source-appraisals.md").write_text("| C-101 | appraisal |\n")
+        (self.docs / "collaborative-intelligence-repository-landscape.json").write_text('{"repositories":[]}')
+        self.rows = {"research": [{"id": "C-101"}, {"id": "C-102", "automated_screen": True}], "repositories": []}
+        self.card = dict(id="C-101", effective_from="2026-11-30", patterns=[], source="https://example.org/study",
+                         source_revision="a" * 40, evidence_family="study", ratings=dict.fromkeys(WEIGHTS),
+                         appraisal_sha256=admissions.evidence_digests(self.docs)["C-101"])
+        self.card["ratings"]["authority"] = {"rating": 0, "basis": "Participant approval was excluded by design."}
+
+    def put(self):
+        (self.folder / "C-101.json").write_text(json.dumps(self.card))
+
+    def test_missing_partial_zero_and_carry_forward(self):
+        with self.assertRaisesRegex(ValueError, "C-101"):
+            admissions.check_admissions(self.docs, self.rows)
+        self.put()
+        admissions.check_admissions(self.docs, self.rows)
+        self.assertFalse(admissions.admission_cards(self.docs, "2026-11-23", self.rows))
+        cards = admissions.cards_for_edition(self.docs, "2026-12-07", self.rows)
+        ranked, pending = prepare(self.rows["research"][:1], cards)
+        self.assertEqual(ranked, [])
+        self.assertEqual((pending[0]["established"], pending[0]["unresolved"]), (0, 85))
+        self.assertEqual(pending[0]["status"], "partial-scorecard")
+        self.assertEqual(prepare(self.rows["research"][:1], {})[1][0]["status"], "missing-scorecard")
+
+    def test_changed_evidence_and_empty_cards_fail(self):
+        self.card["ratings"]["authority"] = None
+        self.put()
+        with self.assertRaisesRegex(ValueError, "source-bound dimension"):
+            admissions.check_admissions(self.docs, self.rows)
+        self.ledger.write_text("| C-101 | revised source |\n")
+        with self.assertRaisesRegex(ValueError, "appraisal changed"):
+            admissions.check_admissions(self.docs, self.rows)

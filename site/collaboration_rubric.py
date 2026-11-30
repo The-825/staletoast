@@ -50,13 +50,13 @@ def prepare(rows, cards):
     for row in rows:
         card = cards.get(row["id"])
         if card is None:
-            provisional.append(dict(id=row["id"], established=0, unresolved=100))
+            provisional.append(dict(id=row["id"], established=0, unresolved=100, status="missing-scorecard"))
             continue
         score = assess(card)
         if not isinstance(card["source"], str) or not card["source"].strip():
             raise ValueError("scorecard requires a pinned evidence reference")
         if score["unresolved"] or not score["evidence_bound"]:
-            provisional.append(dict(id=row["id"], **score))
+            provisional.append(dict(id=row["id"], status="partial-scorecard" if score["evidence_bound"] else "unbound-source", **score))
             continue
         key = (-score["established"], *(-score["ratings"][k]["rating"]
                                        for k in ("evidence", "outcomes", "contribution")))
