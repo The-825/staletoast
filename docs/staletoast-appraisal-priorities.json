@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "0c4984da7ffd9d32aa396ff146810a1867c6f782c4344c933c58346fadbd6a85",
-  "appraisal_source_sha256": "88ed76ac2cd2be7ae5f6a17e72e9ed0963df616a0061abc9619366719cd62d05",
+  "research_source_sha256": "3101bf9be0633b09ce55a015c8b685ea9b95b7c894f55a6f805294f191795fd1",
+  "appraisal_source_sha256": "b319ebce0b08cd8ce300cde9aa22885526e3e048b7ff7f4854db2721aeae00e4",
   "repository_source_sha256": "356e74147094b261a2ede0d2304e061a7e3836b3550297c93f64480b50e97440",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -1726,6 +1726,28 @@
       ],
       "directness": "D2 adjacent",
       "family": "BABBAR-PREDICTION-SETS",
+      "horizon": "technical",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 20,
+      "priority_key": [
+        4,
+        1,
+        3
+      ],
+      "priority_claim": "CI-004"
+    },
+    {
+      "id": "C-438",
+      "title": "WhoSaidIt: Human-LLM Collaborative Annotation for Text-Based Multilingual Speaker-Attribute Classification",
+      "url": "https://arxiv.org/abs/2605.26070v1",
+      "claims": [
+        "CI-004"
+      ],
+      "directness": "D2 adjacent",
+      "family": "WHOSAIDIT",
       "horizon": "technical",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",

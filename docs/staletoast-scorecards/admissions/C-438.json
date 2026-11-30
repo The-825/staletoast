@@ -1,0 +1,40 @@
+{
+  "id": "C-438",
+  "effective_from": "2026-11-30",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://arxiv.org/pdf/2605.26070v1",
+  "source_revision": "sha256:b12cec0a2ad16a72708fbba2b007ffed0a63d3d6d86fdff78ef69cd3d3930519",
+  "evidence_family": "WHOSAIDIT",
+  "patterns": [],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "Experts revised the labeling rationales used as guidelines by annotators and as prompt specifications by models. This is a worked change to the task constraints."
+    },
+    "authority": {
+      "rating": 2,
+      "basis": "Model disagreements flagged cases for human review. A primary annotator relabeled cases and the senior expert made final determinations under the adjudication guidelines."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "A model disagreement changed which cases reached annotators. Senior review combined targeted cases with random audits."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The paper documents a worked re-annotation process in which disagreement selects cases, annotators relabel them and a senior expert audits the results. The authors separately report deploying revised prompts."
+    },
+    "outcomes": {
+      "rating": 1,
+      "basis": "The authors estimate that prompt deployment reduced labeling effort. The paper supplies no matched workload, timing protocol or corresponding quality check for that estimate."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned preprint describes case selection, annotator roles and audits. Oversampling disagreements limits generalization."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Annotation leads can use disagreement to select cases for a second look. Evaluating improvements against those revised labels can favor the selected subset."
+    }
+  },
+  "appraisal_sha256": "8a015d47ff09b2a90c4d5498509074c3ea3bc486b6de5d853d5e065128f11e4e"
+}
