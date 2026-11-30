@@ -51025,6 +51025,40 @@
       "license_status": "Apache License 2.0, verified at the pinned root LICENSE. Static inspection only.",
       "aliases": [],
       "readme_content_sha256": "06a2ca2a29c4077e374298101df2d2dd3ab9d093fb89dc43ceec704a0f05e016"
+    },
+    {
+      "id": "R-1079",
+      "repository": "lostbean/jido_composer",
+      "url": "https://github.com/lostbean/jido_composer",
+      "snapshot_commit": "96d4e53b705b50492e5586200213864865451eac",
+      "upstream_revision": "96d4e53b705b50492e5586200213864865451eac",
+      "snapshot_date": "2026-11-24",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "matching-a-human-response-to-a-pending-request",
+      "category": "workflow-runtime",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/lostbean/jido_composer/blob/96d4e53b705b50492e5586200213864865451eac/lib/jido/composer/hitl/approval_response.ex",
+      "evidence_note": "ApprovalResponse.validate compares the response request ID and allowed decision with the request. Pinned unit tests expect rejection of a mismatched ID or a decision outside the allowed set. The workflow and orchestrator source show how response data is assembled for validation. These fixtures exercise the validator only. They establish no respondent authentication, end-to-end routing, or duplicate delivery behavior. A native document-review check could submit an allowed and a disallowed response against two pending requests and record which document advances. Static source and fixture inspection only.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "P",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "P",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "The pinned root LICENSE contains the MIT license. Third-party rights and maintenance beyond this snapshot are unassessed.",
+      "aliases": [],
+      "readme_content_sha256": "e7b3b5df26011a5e700c718ac161593cc9456397877dc33c9350b5e676728a27"
     }
   ],
   "unresolved_identities": [],
@@ -51051,9 +51085,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 305,
+    "detailed_appraisal_count": 306,
     "portable_only_count": 105,
-    "total_repository_count": 1114,
+    "total_repository_count": 1115,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -51862,6 +51896,7 @@
     "R-1121",
     "R-1123",
     "R-1124",
-    "R-1125"
+    "R-1125",
+    "R-1079"
   ]
 }
