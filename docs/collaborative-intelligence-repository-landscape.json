@@ -50952,6 +50952,45 @@
       "license_status": "Root implementation license is Apache 2.0. The specification text is CC BY 4.0. Maintenance cadence unverified.",
       "aliases": [],
       "readme_content_sha256": "0680750bfaa4749ef299ed7118e1667bfec00303f9fdf98d9853e372273097b5"
+    },
+    {
+      "id": "R-1124",
+      "repository": "kronos3610/agent-kanban-pm",
+      "url": "https://github.com/kronos3610/agent-kanban-pm",
+      "snapshot_commit": "e29d288e4f454254c4f276a4cc25b64581b1ddf5",
+      "upstream_revision": "e29d288e4f454254c4f276a4cc25b64581b1ddf5",
+      "snapshot_date": "2026-11-28",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "reviewed-diff-at-completion",
+      "category": "human-review-workflow",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/kronos3610/agent-kanban-pm/blob/e29d288e4f454254c4f276a4cc25b64581b1ddf5/src/agent_kanban_pm/runtime/review_gate.py",
+      "evidence_note": "Under the applicable review policy, completion_blocker returns a reason when the approved diff cannot be verified or its digest differs. A separate recovery test expects an interrupted launch claim to fail visibly without replay. The test does not demonstrate restoration of a pending human review. Runtime outcomes and effects on reviewer workload remain unknown.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "P",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "U",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "Pinned root MIT license, copyright 2024-2026 Agent Kanban PM contributors. Maintenance cadence unverified.",
+      "aliases": [
+        {
+          "key": "raman369ai/agent-kanban-pm",
+          "evidence": "https://api.github.com/repos/Raman369AI/agent-kanban-pm"
+        }
+      ],
+      "readme_content_sha256": "5d955a4781aed550ff8cb78fdce483c22f972214cd2da1fee569c38843f59645"
     }
   ],
   "unresolved_identities": [],
@@ -50978,9 +51017,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 303,
+    "detailed_appraisal_count": 304,
     "portable_only_count": 105,
-    "total_repository_count": 1112,
+    "total_repository_count": 1113,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -51787,6 +51826,7 @@
     "R-1118",
     "R-1119",
     "R-1121",
-    "R-1123"
+    "R-1123",
+    "R-1124"
   ]
 }
