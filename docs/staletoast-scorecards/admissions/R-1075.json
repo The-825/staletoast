@@ -1,0 +1,36 @@
+{
+  "id": "R-1075",
+  "effective_from": "2026-11-30",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/jingni-wu/agentic-annotation-pipeline/blob/b9b34bc6272214789d90be33e11e063c48b70029/annotation_agent/routing.py",
+  "source_revision": "b9b34bc6272214789d90be33e11e063c48b70029",
+  "evidence_family": "github:jingni-wu/agentic-annotation-pipeline",
+  "patterns": [
+    "one-human-many-agents"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 1,
+      "basis": "The review step lets a person request changes to labeling guidelines. The appraisal did not observe a person redirecting a running task."
+    },
+    "authority": {
+      "rating": 1,
+      "basis": "The graph reserves guideline approval for a human reviewer. The source inspection does not establish reviewer identity or revocation."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "Two annotation outputs feed an agreement check. Its branch sends low agreement back for guideline revision or, at the round limit, on to adjudication."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The pinned graph implements the annotation and guideline-revision prototype. Its behavior was inspected statically."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned routing and graph files expose the decision branches. The test module imports a missing top-level pipeline module, and no tests were executed."
+    },
+    "contribution": null
+  },
+  "appraisal_sha256": "df415817aff99b8eb1c8198c4395f4155c4590a530a1195c1bf1205687531060"
+}
