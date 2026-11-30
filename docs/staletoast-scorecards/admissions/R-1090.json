@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "With two annotations present, Studio.adjudicate rejects a supplied reviewer string matching an annotator string. It requires a nonblank reason, sets the current final label and inserts a decision row. Studio.tasks returns decisions; Studio.export includes only tasks with a final label and projects the ID, text and final label. A synthetic test expects an annotator acting as reviewer to be rejected and expects two stored decisions after a second adjudication. These functions and the test were inspected statically. No upstream test was run. Distinct strings do not establish authenticated independent humans or judgment quality. A synthetic native check would export one unresolved and one twice-adjudicated item, then compare exported labels and stored decision counts against expected values. This check has not been run."
+      "basis": "The pinned catalog appraisal reports: With two annotations present, Studio.adjudicate rejects a supplied reviewer string matching an annotator string. It requires a nonblank reason, sets the current final label and inserts a decision row. Studio.tasks returns decisions; Studio.export includes only tasks with a final label and projects the ID, text and final label. A synthetic test expects an annotator acting as reviewer to be rejected and expects two stored decisions after a second adjudication. These functions and the test were inspected statically. No upstream test was run. Distinct strings do not establish authenticated independent humans or judgment quality. A synthetic native check would export one unresolved and one twice-adjudicated item, then compare exported labels and stored decision counts against expected values. This check has not been run."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/danielpdev/annotation-review-studio/blob/b328c09efed73ba8e248cc6f759a7115724e5fb2/app/core.py",
-  "primary_revision": "b328c09efed73ba8e248cc6f759a7115724e5fb2"
+  "primary_revision": "b328c09efed73ba8e248cc6f759a7115724e5fb2",
+  "rights_and_maintenance": "Root LICENSE contains the MIT License. Dependency rights and maintenance remain unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

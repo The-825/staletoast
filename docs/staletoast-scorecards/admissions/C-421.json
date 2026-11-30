@@ -11,13 +11,13 @@
     "authority": null,
     "coordination": {
       "rating": 2,
-      "basis": "Two readings of a numerical claim produce different mathematical checks across tools in a worked example."
+      "basis": "The pinned catalog appraisal reports: Two readings of a numerical claim produce different mathematical checks across tools in a worked example."
     },
     "execution": null,
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "Table 5 distinguishes full from partial agreement across tools. Section 9 identifies shared interpretation errors that all tools can miss and limits empirical testing to mathematics. A passing formal check alone does not establish fidelity to the original wording. Only Stage 1 ran. The example includes no human decision at H2, fidelity audit or dialog report. The same AI prepared the formulations, back-translations and audit design, so tools may share a misreading. C-420 measures later unaided human performance. This paper illustrates a checking procedure without evaluating human detection rates or time saved. arXiv lists CC BY 4.0 for v1."
+      "basis": "The pinned catalog appraisal reports: Table 5 distinguishes full from partial agreement across tools. Section 9 identifies shared interpretation errors that all tools can miss and limits empirical testing to mathematics. A passing formal check alone does not establish fidelity to the original wording. Only Stage 1 ran. The example includes no human decision at H2, fidelity audit or dialog report. The same AI prepared the formulations, back-translations and audit design, so tools may share a misreading. C-420 measures later unaided human performance. This paper illustrates a checking procedure without evaluating human detection rates or time saved. arXiv lists CC BY 4.0 for v1."
     },
     "contribution": null
   },

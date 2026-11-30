@@ -13,11 +13,11 @@
     "execution": null,
     "outcomes": {
       "rating": 3,
-      "basis": "Match-Only and Ask+Match separate a correct guess from a clarification followed by the correct action."
+      "basis": "The pinned catalog appraisal reports: Match-Only and Ask+Match separate a correct guess from a clarification followed by the correct action."
     },
     "evidence": {
       "rating": 3,
-      "basis": "On 300 Hard steps, Qwen3-VL-4B baseline scored .107 Match-Only and .000 Ask+Match. With the logit-gated cascade, the same model scored .447 and .423. Match-Only credits the correct action whether or not the agent asked. Ask+Match requires both asking and taking the correct action. Clear accuracy can decline: UI-TARS-1.5-7B scored .419 at baseline and .393 with SGC. C-406 evaluates when and what to ask. This benchmark additionally checks the resulting GUI action. A synthetic test could swap the reply between two plausible buttons, check the selected target and count unnecessary questions on a clear control. No native execution or observed human burden. Screenshot and trajectory redistribution rights unverified."
+      "basis": "The pinned catalog appraisal reports: On 300 Hard steps, Qwen3-VL-4B baseline scored .107 Match-Only and .000 Ask+Match. With the logit-gated cascade, the same model scored .447 and .423. Match-Only credits the correct action whether or not the agent asked. Ask+Match requires both asking and taking the correct action. Clear accuracy can decline: UI-TARS-1.5-7B scored .419 at baseline and .393 with SGC. C-406 evaluates when and what to ask. This benchmark additionally checks the resulting GUI action. A synthetic test could swap the reply between two plausible buttons, check the selected target and count unnecessary questions on a clear control. No native execution or observed human burden. Screenshot and trajectory redistribution rights unverified."
     },
     "contribution": null
   },

@@ -14,7 +14,7 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The annotation interface starts with a title and link. The annotator can toggle an AI-generated summary and reveal article text. The saved record includes revealed_summary, viewed_article_text, opened_url and time_spent_seconds. In annotate/annotate.py the summary flag is toggled on each summary keypress and its current value is copied into the record. Showing and then hiding the summary can therefore leave the same final flag as never showing it. The separate keypress log may provide additional evidence of interaction. R-1096 compares agreement on overlapping labels. This tool raises a different evaluation question: did the annotators whose labels are compared have access to equivalent evidence? Recorded interface state cannot show what the annotator read. A synthetic check would compare records for never showing a summary, showing it once, and showing then hiding it before saving. Static inspection only. No upstream code or native check was run."
+      "basis": "The pinned catalog appraisal reports: The annotation interface starts with a title and link. The annotator can toggle an AI-generated summary and reveal article text. The saved record includes revealed_summary, viewed_article_text, opened_url and time_spent_seconds. In annotate/annotate.py the summary flag is toggled on each summary keypress and its current value is copied into the record. Showing and then hiding the summary can therefore leave the same final flag as never showing it. The separate keypress log may provide additional evidence of interaction. R-1096 compares agreement on overlapping labels. This tool raises a different evaluation question: did the annotators whose labels are compared have access to equivalent evidence? Recorded interface state cannot show what the annotator read. A synthetic check would compare records for never showing a summary, showing it once, and showing then hiding it before saving. Static inspection only. No upstream code or native check was run."
     },
     "contribution": {
       "rating": 2,
@@ -22,5 +22,7 @@
     }
   },
   "primary_source": "https://github.com/jcambrac/ei-bench/blob/1ebd9d9745a3b224c1f77aff934ad60f8e1b9f3f/annotate/annotate.py",
-  "primary_revision": "1ebd9d9745a3b224c1f77aff934ad60f8e1b9f3f"
+  "primary_revision": "1ebd9d9745a3b224c1f77aff934ad60f8e1b9f3f",
+  "rights_and_maintenance": "The pinned archive has no root license file. Reuse rights and ongoing maintenance are unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

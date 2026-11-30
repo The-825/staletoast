@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The README describes shared agents with tool approvals. R-1078 covers resuming a graph after a node decision. This fixture instead checks multiple pending tool calls in one session. A first resume expects only call A to execute while call C remains unresolved. A later resume expects C to execute and the accumulated executions to be A and C. A second test covers a decision arriving while a resume settles. These selected tests were inspected and were not run. Cross-workspace isolation, human usability and production reliability remain unverified. A synthetic native check would vary approval and rejection order for three concurrent calls and count duplicate executions, unresolved calls and repeated prompts. This check has not been run."
+      "basis": "The pinned catalog appraisal reports: The README describes shared agents with tool approvals. R-1078 covers resuming a graph after a node decision. This fixture instead checks multiple pending tool calls in one session. A first resume expects only call A to execute while call C remains unresolved. A later resume expects C to execute and the accumulated executions to be A and C. A second test covers a decision arriving while a resume settles. These selected tests were inspected and were not run. Cross-workspace isolation, human usability and production reliability remain unverified. A synthetic native check would vary approval and rejection order for three concurrent calls and count duplicate executions, unresolved calls and repeated prompts. This check has not been run."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/cloudgeni-ai/opengeni/blob/969cb9b6b75096c1e6b6babfbcb56c404c139937/apps/worker/test/parallel-approval-resume.test.ts",
-  "primary_revision": "969cb9b6b75096c1e6b6babfbcb56c404c139937"
+  "primary_revision": "969cb9b6b75096c1e6b6babfbcb56c404c139937",
+  "rights_and_maintenance": "Root LICENSE contains Apache License 2.0. Vendored rights and ongoing maintenance remain unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

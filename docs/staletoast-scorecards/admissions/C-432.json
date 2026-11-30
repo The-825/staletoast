@@ -11,16 +11,16 @@
     "authority": null,
     "coordination": {
       "rating": 3,
-      "basis": "Paired workers' figure layouts provide an observable measure of how shared understanding changes during dialogue."
+      "basis": "The pinned catalog appraisal reports: The layouts measure how agreement between the workers' arrangements changes during dialogue."
     },
     "execution": null,
     "outcomes": {
       "rating": 3,
-      "basis": "In 984 dialogues the authors tracked two workers arranging figures. Differences between their relative figure positions provided an observable measure of layout agreement as the conversation progressed."
+      "basis": "The pinned catalog appraisal reports: In 984 dialogues the authors tracked two workers arranging figures. Differences between their relative figure positions provided an observable measure of layout agreement as the conversation progressed."
     },
     "evidence": {
       "rating": 3,
-      "basis": "Each worker arranges figures. The authors sum distances between corresponding pairs of displacement vectors across the two layouts, so translating an entire layout preserves the measure. The authors derived seven categories from 50 sampled final pairs. One worker outside the author team classified the final arrangements. Section 4.1 reports 25 percent success (19 percent perfect and 6 percent shifted), while Table 3 lists 19 and 7 percent respectively. The exact combined proportion is uncertain. Some layouts differed even though most workers considered the task complete. This operational definition measures relative layout agreement, while beliefs or intentions could still differ. The authors leave generalization beyond this task and integration into a dialogue agent to future work. A synthetic native check would track the layout measure over a scripted handoff with a conflicting verbal instruction, then independently score whether each party understood that instruction. No such check was run. The paper states CC BY-NC 4.0. Dataset reuse terms were not assessed."
+      "basis": "The pinned catalog appraisal reports: Each worker arranges figures. The authors sum distances between corresponding pairs of displacement vectors across the two layouts, so translating an entire layout preserves the measure. The authors derived seven categories from 50 sampled final pairs. One worker outside the author team classified the final arrangements. Section 4.1 reports 25 percent success (19 percent perfect and 6 percent shifted), while Table 3 lists 19 and 7 percent respectively. The exact combined proportion is uncertain. Some layouts differed even though most workers considered the task complete. This operational definition measures relative layout agreement, while beliefs or intentions could still differ. The authors leave generalization beyond this task and integration into a dialogue agent to future work. A synthetic native check would track the layout measure over a scripted handoff with a conflicting verbal instruction, then independently score whether each party understood that instruction. No such check was run. The paper states CC BY-NC 4.0. Dataset reuse terms were not assessed."
     },
     "contribution": null
   },

@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "CoBOS schedules tasks between simulated human and robot agents. In OverlapSchedule.refresh_variables, tasks already started or completed can have their assignment constrained to the recorded agent. A seeded test compares common job descriptions across four methods in seven cases and asserts job validity and full progress. It does not assert a shorter makespan or measure human workload. A synthetic check would delay one task with the workload and seeds held fixed, then compare assignment stability, feasible completion and makespan with a fixed schedule. Selected source and test inspection only. The linked paper and implementation share an evidence family."
+      "basis": "The pinned catalog appraisal reports: CoBOS schedules tasks between simulated human and robot agents. In OverlapSchedule.refresh_variables, tasks already started or completed can have their assignment constrained to the recorded agent. A seeded test compares common job descriptions across four methods in seven cases and asserts job validity and full progress. It does not assert a shorter makespan or measure human workload. A synthetic check would delay one task with the workload and seeds held fixed, then compare assignment stability, feasible completion and makespan with a fixed schedule. Selected source and test inspection only. The linked paper and implementation share an evidence family."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/jkbehrens/cobos/blob/09f83e38db58978dc49c5205ecb0d8f3be6d5d4e/tests/test_control_logic.py",
-  "primary_revision": "09f83e38db58978dc49c5205ecb0d8f3be6d5d4e"
+  "primary_revision": "09f83e38db58978dc49c5205ecb0d8f3be6d5d4e",
+  "rights_and_maintenance": "Pinned pyproject.toml declares MIT. The inspected archive contains no separately named license or copying file. Dependency rights and ongoing maintenance are unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

@@ -14,7 +14,7 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The README proposes carrying context across sessions. In evals/recall/run.py, the synthetic recall evaluator compares retrieval pipelines including raw full-text search and prompt-oriented retrieval. _evaluate_query scores the first relevant source by reciprocal rank. Its P@5 divides relevant hits by the number of results actually returned up to five, with a minimum denominator of one. One relevant result returned alone can therefore score 1.0. The fixtures favor easy entity lookups. These measures leave downstream handoff accuracy, user consent and real-world retrieval quality open. A proposed synthetic comparison would hold queries and expected source IDs fixed, report returned-list length and expected-source coverage alongside both metrics, and separately score whether a receiving agent finishes the task using the correct context. Selected evaluator and fixture text only."
+      "basis": "The pinned catalog appraisal reports: The README proposes carrying context across sessions. In evals/recall/run.py, the synthetic recall evaluator compares retrieval pipelines including raw full-text search and prompt-oriented retrieval. _evaluate_query scores the first relevant source by reciprocal rank. Its P@5 divides relevant hits by the number of results actually returned up to five, with a minimum denominator of one. One relevant result returned alone can therefore score 1.0. The fixtures favor easy entity lookups. These measures leave downstream handoff accuracy, user consent and real-world retrieval quality open. A proposed synthetic comparison would hold queries and expected source IDs fixed, report returned-list length and expected-source coverage alongside both metrics, and separately score whether a receiving agent finishes the task using the correct context. Selected evaluator and fixture text only."
     },
     "contribution": {
       "rating": 2,
@@ -22,5 +22,7 @@
     }
   },
   "primary_source": "https://github.com/TencentCloud/octop-memory/blob/396e9c9184a4faa7765dd35125f7c5fb0aadbacd/evals/recall/run.py",
-  "primary_revision": "396e9c9184a4faa7765dd35125f7c5fb0aadbacd"
+  "primary_revision": "396e9c9184a4faa7765dd35125f7c5fb0aadbacd",
+  "rights_and_maintenance": "Root LICENSE contains the MIT license, copyright 2026 orcakit. Third-party rights and maintenance beyond the snapshot are unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

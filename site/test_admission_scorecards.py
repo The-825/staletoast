@@ -19,8 +19,8 @@ class AdmissionCoverageTests(unittest.TestCase):
         empty = {"entries": [], "off_chart_ids": []}
         (history / "2026-11-23.json").write_text(json.dumps({"charts": {"research": empty, "repositories": empty}}))
         self.ledger = self.docs / "collaborative-intelligence-research-ledger.md"
-        self.ledger.write_text("| C-101 | reviewed source |\n")
-        (self.docs / "collaborative-intelligence-source-appraisals.md").write_text("| C-101 | appraisal |\n")
+        self.ledger.write_text("## Source ledger\n|C-101| reviewed source | b | c | d | e |\n")
+        (self.docs / "collaborative-intelligence-source-appraisals.md").write_text("|C-101| appraisal | b | c | d | e | f |\n")
         (self.docs / "collaborative-intelligence-repository-landscape.json").write_text('{"repositories":[]}')
         self.rows = {"research": [{"id": "C-101"}, {"id": "C-102", "automated_screen": True}], "repositories": []}
         self.card = dict(id="C-101", effective_from="2026-11-30", patterns=[], source="https://example.org/study",
@@ -49,6 +49,17 @@ class AdmissionCoverageTests(unittest.TestCase):
         self.put()
         with self.assertRaisesRegex(ValueError, "source-bound dimension"):
             admissions.check_admissions(self.docs, self.rows)
-        self.ledger.write_text("| C-101 | revised source |\n")
+        self.ledger.write_text("## Source ledger\n|C-101| revised source | b | c | d | e |\n")
         with self.assertRaisesRegex(ValueError, "appraisal changed"):
             admissions.check_admissions(self.docs, self.rows)
+
+    def test_source_credentials_and_late_card(self):
+        self.card["source"] = "https://user@example.org/paper"
+        self.put()
+        with self.assertRaisesRegex(ValueError, "public HTTPS"):
+            admissions.check_admissions(self.docs, self.rows)
+        chart = {"entries": [{"id": str(i)} for i in range(100)], "provisional": [
+            {"id": "C-101", "status": "missing-scorecard"}]}
+        old = {"entries": [], "off_chart_ids": []}
+        with self.assertRaisesRegex(ValueError, "C-101"):
+            admissions.check_edition({"charts": {"research": chart}}, {"charts": {"research": old}})

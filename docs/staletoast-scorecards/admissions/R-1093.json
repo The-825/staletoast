@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The policy validator tests describe a proposed approval graph before activation. A path consisting solely of an approved terminal produces no-approval-before-terminal, yet the test expects isActivatable to return true. A dangling edge produces an error and the test expects activation eligibility to be false. Another fixture with the same reviewer on sequential gates expects a segregation-of-duties warning. These checks expose choices a human can make when designing a workflow. R-1092 examines permission and acceptance on a running task. This entry concerns design-time graph checks. Static inspection only. The tests were not run. The fixtures establish neither identity verification nor production activation behavior. A synthetic native check would compare warnings and activation eligibility for a terminal-only graph, a broken link and a two-reviewer graph before accepting a proposed policy edit. This check has not been run."
+      "basis": "The pinned catalog appraisal reports: The policy validator tests describe a proposed approval graph before activation. A path consisting solely of an approved terminal produces no-approval-before-terminal, yet the test expects isActivatable to return true. A dangling edge produces an error and the test expects activation eligibility to be false. Another fixture with the same reviewer on sequential gates expects a segregation-of-duties warning. These checks expose choices a human can make when designing a workflow. R-1092 examines permission and acceptance on a running task. This entry concerns design-time graph checks. Static inspection only. The tests were not run. The fixtures establish neither identity verification nor production activation behavior. A synthetic native check would compare warnings and activation eligibility for a terminal-only graph, a broken link and a two-reviewer graph before accepting a proposed policy edit. This check has not been run."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/dylanmerigaud/approvals-ui/blob/5e1ce2fda8c16d4cbff94a4d55767d6dcfef6f37/lib/approvals-ui/validate.test.ts",
-  "primary_revision": "5e1ce2fda8c16d4cbff94a4d55767d6dcfef6f37"
+  "primary_revision": "5e1ce2fda8c16d4cbff94a4d55767d6dcfef6f37",
+  "rights_and_maintenance": "Root LICENSE contains the MIT License. Dependency rights and continuing maintenance are unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

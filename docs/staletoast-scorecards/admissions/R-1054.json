@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "RGDS distinguishes a conditional decision to proceed from a deferral pending required evidence. The validator rejects a conditional go without conditions and requires a human review record when AI assistance is declared. The validation tests remove follow-up actions from a required-evidence deferral and expect rejection. This adds a check on what must happen after deferral. The same publisher also maintains trust-autonomy-evidence; the two projects are related evidence. Fields can be complete while the named reviewer lacks authority or a cited item is wrong. On matched synthetic decisions, remove a condition or follow-up action and count missing obligations detected separately from unsupported claims accepted. Selected validator and tests inspected without execution. Operational outcomes remain unknown."
+      "basis": "The pinned catalog appraisal reports: RGDS distinguishes a conditional decision to proceed from a deferral pending required evidence. The validator rejects a conditional go without conditions and requires a human review record when AI assistance is declared. The validation tests remove follow-up actions from a required-evidence deferral and expect rejection. This adds a check on what must happen after deferral. The same publisher also maintains trust-autonomy-evidence; the two projects are related evidence. Fields can be complete while the named reviewer lacks authority or a cited item is wrong. On matched synthetic decisions, remove a condition or follow-up action and count missing obligations detected separately from unsupported claims accepted. Selected validator and tests inspected without execution. Operational outcomes remain unknown."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/node-and-norm/rgds/blob/6d29766868038bf23529b2f9cd380ca0e397396c/scripts/validate_decision_log.py",
-  "primary_revision": "6d29766868038bf23529b2f9cd380ca0e397396c"
+  "primary_revision": "6d29766868038bf23529b2f9cd380ca0e397396c",
+  "rights_and_maintenance": "Apache License 2.0 at the pinned revision. Continuing maintenance and dependency rights unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

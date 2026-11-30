@@ -11,13 +11,13 @@
     "authority": null,
     "coordination": {
       "rating": 2,
-      "basis": "Simulated queues link routing and service decisions to when the system receives human feedback."
+      "basis": "The pinned catalog appraisal reports: Simulated queues link routing and service decisions to when the system receives human feedback."
     },
     "execution": null,
     "outcomes": null,
     "evidence": {
       "rating": 3,
-      "basis": "C-425 addresses routing after training a predictor. Here admission and scheduling decisions also determine when new labels become available. The numerical experiment uses previously labeled Wikipedia comments offline and Civil Comments as the arriving stream. The authors fix the simulated service rate at 0.005, vary reviewer counts and average over 50 runs. They compare a static threshold with upper-confidence-bound exploration, offline learning with congestion awareness, and COLBACID. In the stationary setting the online learner improves on the static-threshold comparator, but can underperform the offline learner at review ratios below one percent when few labels arrive. The experiment replays a dataset stream offline. It does not establish a live handoff or measured waiting times for human reviewers. A synthetic check would replay identical arrivals and reviewer availability under two policies, holding capacity fixed and measuring queue delay and final classification errors separately. No native check was run. The paper license, copyright holder and dataset redistribution rights remain unverified."
+      "basis": "The pinned catalog appraisal reports: C-425 addresses routing after training a predictor. Here admission and scheduling decisions also determine when new labels become available. The numerical experiment uses previously labeled Wikipedia comments offline and Civil Comments as the arriving stream. The authors fix the simulated service rate at 0.005, vary reviewer counts and average over 50 runs. They compare a static threshold with upper-confidence-bound exploration, offline learning with congestion awareness, and COLBACID. In the stationary setting the online learner improves on the static-threshold comparator, but can underperform the offline learner at review ratios below one percent when few labels arrive. The experiment replays a dataset stream offline. It does not establish a live handoff or measured waiting times for human reviewers. A synthetic check would replay identical arrivals and reviewer availability under two policies, holding capacity fixed and measuring queue delay and final classification errors separately. No native check was run. The paper license, copyright holder and dataset redistribution rights remain unverified."
     },
     "contribution": null
   },

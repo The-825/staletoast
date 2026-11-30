@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "A scheduled agent retry can become obsolete while waiting after a failure. The lifecycle driver distinguishes superseded work. The selected harness cancels a queue item during retry backoff and expects only the first callback and an empty queue. Another case replaces work under the same ID. The driver checks whether the queue still owns the claim before retrying. The fixture does not establish who authorized cancellation, live eviction behavior or effects in external services. A native check could cancel or replace a synthetic failed job during backoff, then compare callback payloads and the surviving schedule. No upstream execution."
+      "basis": "The pinned catalog appraisal reports: A scheduled agent retry can become obsolete while waiting after a failure. The lifecycle driver distinguishes superseded work. The selected harness cancels a queue item during retry backoff and expects only the first callback and an empty queue. Another case replaces work under the same ID. The driver checks whether the queue still owns the claim before retrying. The fixture does not establish who authorized cancellation, live eviction behavior or effects in external services. A native check could cancel or replace a synthetic failed job during backoff, then compare callback payloads and the surviving schedule. No upstream execution."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/cloudflare/agents/blob/dfac7db03d2c745e5be7fe02cd5d8eb3cf89494f/packages/agents/src/tests/lifecycle/job-retry-superseded.test.ts",
-  "primary_revision": "dfac7db03d2c745e5be7fe02cd5d8eb3cf89494f"
+  "primary_revision": "dfac7db03d2c745e5be7fe02cd5d8eb3cf89494f",
+  "rights_and_maintenance": "Root LICENSE is MIT at the pin. Dependency rights and continuing maintenance unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

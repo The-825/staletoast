@@ -13,16 +13,16 @@
     "authority": null,
     "coordination": {
       "rating": 3,
-      "basis": "Experts edited shared reasoning traces or gave dialogue feedback across three rounds on 14 claims."
+      "basis": "The pinned catalog appraisal reports: Experts edited shared reasoning traces or gave dialogue feedback across three rounds on 14 claims."
     },
     "execution": null,
     "outcomes": {
       "rating": 3,
-      "basis": "Two professional fact-checkers and three NLP researchers compared editing a shared reasoning trace with multi-turn dialogue. The study used 14 claims and three rounds of feedback. Participants generally preferred trace editing and rated practical usefulness of collaboration at 3.3 out of 5."
+      "basis": "The pinned catalog appraisal reports: Two professional fact-checkers and three NLP researchers compared editing a shared reasoning trace with multi-turn dialogue. The study used 14 claims and three rounds of feedback. Participants generally preferred trace editing and rated practical usefulness of collaboration at 3.3 out of 5."
     },
     "evidence": {
       "rating": 3,
-      "basis": "Section 7 and Figure 3 compare feedback protocols. A participant reported that a misunderstood edit could derail subsequent reasoning and be hard to undo. Participants reported that when the evidence was insufficient, the model often treated it as sufficient. Proxy-oracle evaluations use a separate setup. C-418 examines decisions to accept advice or investigate, while this study examines expert feedback on intermediate reasoning. The v1 and v2 methods both describe the same five-person evaluation. These versions count as one evidence family. arXiv lists CC BY 4.0 for v2."
+      "basis": "The pinned catalog appraisal reports: Section 7 and Figure 3 compare feedback protocols. A participant reported that a misunderstood edit could derail subsequent reasoning and be hard to undo. Participants reported that when the evidence was insufficient, the model often treated it as sufficient. Proxy-oracle evaluations use a separate setup. C-418 examines decisions to accept advice or investigate, while this study examines expert feedback on intermediate reasoning. The v1 and v2 methods both describe the same five-person evaluation. These versions count as one evidence family. arXiv lists CC BY 4.0 for v2."
     },
     "contribution": null
   },

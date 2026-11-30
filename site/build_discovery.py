@@ -13,7 +13,7 @@ import json
 import re
 from datetime import date
 from pathlib import Path
-from urllib.parse import urlparse
+from collaboration_rubric import public_url
 from ledger_markdown import source_link
 from intake_state import IntakeState
 
@@ -57,13 +57,6 @@ def read(path):
 
 def digest(path):
     return hashlib.sha256(path.read_text(encoding="utf-8").encode("utf-8")).hexdigest()
-
-
-def public_url(value):
-    parsed = urlparse(value)
-    if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
-        raise ValueError("a public HTTPS source URL is required")
-    return value
 
 
 def editions(history=None):
@@ -149,6 +142,10 @@ def make_edition(edition_date, priorities, landscape, prior_editions, held_repos
             chart["complete_scorecards"] = len(eligible)
             chart["eligible_count"] += len(provisional)
             chart["provisional"] = provisional
+    baseline = next((edition for edition in prior_editions
+                     if edition["edition_date"] == admission_scorecards.BASELINE), None)
+    if cards is not None and baseline and edition_date > admission_scorecards.BASELINE:
+        admission_scorecards.check_edition(result, baseline)
     if cards is not None and set(cards) != used_cards:
         raise ValueError("scorecard ID outside current chart eligibility")
     return result

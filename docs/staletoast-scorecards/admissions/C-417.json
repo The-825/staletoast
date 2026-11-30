@@ -13,11 +13,11 @@
     "execution": null,
     "outcomes": {
       "rating": 3,
-      "basis": "The persona and no-persona conditions give a bounded comparison of veracity discernment by models."
+      "basis": "The pinned catalog appraisal reports: The persona and no-persona conditions give a bounded comparison of veracity discernment by models."
     },
     "evidence": {
       "rating": 3,
-      "basis": "Sections 3 and 4 compare headline ratings and interpretation of numeric tables. The latter include a neutral skin-cream context and a politically framed context. Repeated model samples are dependent. A GPT-4o judge extracts final answers from open-source model responses in the numeric task. The two tested prompt mitigations did not systematically remove the effects. Section 6 limits generalization to other personas, models and tasks. This measures model behavior. Human responses to advice and team outcomes remain unmeasured. Copyright ACL 2026."
+      "basis": "The pinned catalog appraisal reports: Sections 3 and 4 compare headline ratings and interpretation of numeric tables. The latter include a neutral skin-cream context and a politically framed context. Repeated model samples are dependent. A GPT-4o judge extracts final answers from open-source model responses in the numeric task. The two tested prompt mitigations did not systematically remove the effects. Section 6 limits generalization to other personas, models and tasks. This measures model behavior. Human responses to advice and team outcomes remain unmeasured. Copyright ACL 2026."
     },
     "contribution": null
   },

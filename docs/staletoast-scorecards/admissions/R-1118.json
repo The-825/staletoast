@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "R-1117 updates one personal model from a click. prefGNEP fits surrogate costs for players with coupled strategies. In oracle_preference it holds the other players fixed, substitutes two candidate strategies for one player and labels the lower cost using that player's own objective. Ties select the first candidate. augment_dataset_AL appends per-player labels to one joint sample. The Picheny example supplies synthetic objectives and compares its estimated solution with best responses. This is a simulation of interacting preferences. Human agreement, real-user participation and convergence outside the examples remain unverified. A proposed check holds player B fixed and compares A at 0 versus 1: with cost equal to A the label should be 1, with cost equal to minus A it should be 0, and with equal costs it should be 1. Verify B was unchanged in all evaluations. Source inspected without execution."
+      "basis": "The pinned catalog appraisal reports: R-1117 updates one personal model from a click. prefGNEP fits surrogate costs for players with coupled strategies. In oracle_preference it holds the other players fixed, substitutes two candidate strategies for one player and labels the lower cost using that player's own objective. Ties select the first candidate. augment_dataset_AL appends per-player labels to one joint sample. The Picheny example supplies synthetic objectives and compares its estimated solution with best responses. This is a simulation of interacting preferences. Human agreement, real-user participation and convergence outside the examples remain unverified. A proposed check holds player B fixed and compares A at 0 versus 1: with cost equal to A the label should be 1, with cost equal to minus A it should be 0, and with equal costs it should be 1. Verify B was unchanged in all evaluations. Source inspected without execution."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/pablokrupa/prefGNEP/blob/b3b6b5c654058090b5f9b757bd02abf2ba6dc23d/src/pref_gnep.py",
-  "primary_revision": "b3b6b5c654058090b5f9b757bd02abf2ba6dc23d"
+  "primary_revision": "b3b6b5c654058090b5f9b757bd02abf2ba6dc23d",
+  "rights_and_maintenance": "Apache-2.0 root license. Dependency licenses and maintenance cadence unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

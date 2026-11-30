@@ -20,13 +20,14 @@ def eligible(row, category):
 
 def evidence_digests(docs):
     """Hash canonical rows, independent of checkout line endings and JSON layout."""
-    evidence = {}
-    for filename in ("collaborative-intelligence-research-ledger.md",
-                     "collaborative-intelligence-source-appraisals.md"):
-        for line in (docs / filename).read_text(encoding="utf-8").splitlines():
-            match = re.match(r"^\| (C-\d+|\d+) \|", line)
-            if match:
-                evidence.setdefault(match[1], []).append(line)
+    from build_priorities import SOURCES, identified_rows, ledger_section
+    ledger = ledger_section((docs / SOURCES["research_source_sha256"]).read_text(encoding="utf-8"))
+    appraisal = (docs / SOURCES["appraisal_source_sha256"]).read_text(encoding="utf-8")
+    sources = identified_rows(ledger, {6, 7}, raw=True)
+    reviews = identified_rows(appraisal, {7, 8}, raw=True)
+    if sources.keys() != reviews.keys():
+        raise ValueError("research and appraisal IDs do not match")
+    evidence = {identity: [row, reviews[identity]] for identity, row in sources.items()}
     landscape = json.loads((docs / "collaborative-intelligence-repository-landscape.json").read_text(encoding="utf-8"))
     for row in landscape["repositories"]:
         # Popularity and its observation date do not support collaboration ratings.
@@ -55,8 +56,16 @@ def admission_cards(docs, edition_date, priorities):
             raise ValueError(f"{identity}: invalid first edition")
         if first.isoformat() > edition_date or identity not in active:
             continue
-        if card["appraisal_sha256"] != digests.get(identity):
+        if identity not in digests or card["appraisal_sha256"] != digests[identity]:
             raise ValueError(f"{identity}: appraisal changed; reassess its scorecard")
+        if "carry_from_edition" in card:
+            origin = date.fromisoformat(card["carry_from_edition"])
+            if origin >= first:
+                raise ValueError(f"{identity}: invalid scorecard carry date")
+            carried = load_cards(docs, origin.isoformat()).get(identity)
+            if carried is None:
+                raise ValueError(f"{identity}: missing original dated scorecard")
+            card = {**carried, **card}
         result = assess(card)
         if not result["evidence_bound"] or result["unresolved"] == 100:
             raise ValueError(f"{identity}: record at least one source-bound dimension rating")
@@ -71,6 +80,9 @@ def check_admissions(docs, priorities):
     latest = max(date.fromisoformat(path.stem) for path in history.glob("????-??-??.json"))
     upcoming = (latest + timedelta(days=7)).isoformat()
     cards = admission_cards(docs, upcoming, priorities)
+    for path in history.glob("????-??-??.json"):
+        if path.stem > BASELINE:
+            check_edition(json.loads(path.read_text(encoding="utf-8")), baseline)
     missing = set()
     for category, chart in baseline["charts"].items():
         grandfathered = set(chart["off_chart_ids"]) | {row["id"] for row in chart["entries"]}
@@ -86,3 +98,13 @@ def cards_for_edition(docs, edition_date, priorities):
     cards = admission_cards(docs, edition_date, priorities)
     cards.update(load_cards(docs, edition_date))
     return cards
+
+
+def check_edition(edition, baseline):
+    for category, chart in edition["charts"].items():
+        old = baseline["charts"][category]
+        previous = set(old["off_chart_ids"]) | {row["id"] for row in old["entries"]}
+        missing = [row["id"] for row in chart.get("provisional", [])
+                   if row["id"] not in previous and row.get("status") != "partial-scorecard"]
+        if missing:
+            raise ValueError("missing admission scorecard for edition: " + ", ".join(sorted(missing)))

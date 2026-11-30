@@ -13,13 +13,14 @@
     "execution": null,
     "outcomes": {
       "rating": 3,
-      "basis": "DELTA measures disagreement about whether a policy permits a concrete case. Across policies in the human comparison, simulated rater disagreement tracked observed disagreement more closely than direct model ratings of ambiguity."
+      "basis": "The pinned catalog appraisal reports: DELTA measures disagreement about whether a policy permits a concrete case. Across policies in the human comparison, simulated rater disagreement tracked observed disagreement more closely than direct model ratings of ambiguity."
     },
     "evidence": {
       "rating": 3,
-      "basis": "selected-full-text: Sections 3.3, 4.3 and 5.1 compare fixed-pool stability and agreement with human judgments. Each policy in the human study had 30 raters. Bootstrap intervals resample raters within political strata. Stable rankings within the sampled pool do not establish transfer to new cases or demographic validity. No production or clarification intervention was tested. PDF revision 2, November 10, 2026. Linked code and data belong to the same evidence family. Reuse rights are unverified."
+      "basis": "The pinned catalog appraisal reports: selected-full-text: Sections 3.3, 4.3 and 5.1 compare fixed-pool stability and agreement with human judgments. Each policy in the human study had 30 raters. Bootstrap intervals resample raters within political strata. Stable rankings within the sampled pool do not establish transfer to new cases or demographic validity. No production or clarification intervention was tested. PDF revision 2, November 10, 2026. Linked code and data belong to the same evidence family. Reuse rights are unverified."
     },
     "contribution": null
   },
-  "primary_source": "https://aclanthology.org/2026.emnlp-main.2483/"
+  "primary_source": "https://aclanthology.org/2026.emnlp-main.2483.pdf",
+  "primary_revision": "sha256:97e9f82bf64742cabd7eb380d569b7f960aeb282d6850103f55a18471dfed903"
 }

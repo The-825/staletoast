@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "R-1115 examines the transition from an outbound message approval to a queued job. Cordum checks whether a stored approval still applies to the action presented for execution. The backend looks up the approval reference for the tenant, then compares its action hash with the canonical hash of the proposed action. The validator rejects expired or consumed approvals, tenant mismatches and a nonempty resolver ID equal to the requesting principal. A missing approval reference requests human review. Lookup failure denies the action. Separate edge route tests specify replay of a cached response for an identical approval request. That replay does not demonstrate exactly-once downstream execution. A proposed synthetic check would keep the approval and principal fixed, vary the action hash, then repeat with an expired approval. Observe the decision and reason for each case. Static inspection only. Neither the native check nor a production approval was executed."
+      "basis": "The pinned catalog appraisal reports: R-1115 examines the transition from an outbound message approval to a queued job. Cordum checks whether a stored approval still applies to the action presented for execution. The backend looks up the approval reference for the tenant, then compares its action hash with the canonical hash of the proposed action. The validator rejects expired or consumed approvals, tenant mismatches and a nonempty resolver ID equal to the requesting principal. A missing approval reference requests human review. Lookup failure denies the action. Separate edge route tests specify replay of a cached response for an identical approval request. That replay does not demonstrate exactly-once downstream execution. A proposed synthetic check would keep the approval and principal fixed, vary the action hash, then repeat with an expired approval. Observe the decision and reason for each case. Static inspection only. Neither the native check nor a production approval was executed."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/cordum-io/cordum/blob/b0718be8419e9ff69042eb3ab7ec2117f626b4d2/core/policy/actiongates/approval_binding.go",
-  "primary_revision": "b0718be8419e9ff69042eb3ab7ec2117f626b4d2"
+  "primary_revision": "b0718be8419e9ff69042eb3ab7ec2117f626b4d2",
+  "rights_and_maintenance": "Root Business Source License 1.1. The additional use grant excludes a competitive offering. The named change date is January 1, 2029, with Apache License 2.0 as the change license. Current maintenance cadence unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

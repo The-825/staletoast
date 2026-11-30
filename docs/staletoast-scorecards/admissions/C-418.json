@@ -12,17 +12,17 @@
     "direction": null,
     "authority": {
       "rating": 3,
-      "basis": "Participants could accept advice or research further. Their decisions differed with advice correctness."
+      "basis": "The pinned catalog appraisal reports: Participants could accept advice or research further. Their decisions differed with advice correctness."
     },
     "coordination": null,
     "execution": null,
     "outcomes": {
       "rating": 3,
-      "basis": "Of 208 participants, 64% opened both evidence documents for every claim they assessed. Across conditions, participants chose to use AI advice on 73.44% of trials with correct advice and 35.70% with incorrect advice."
+      "basis": "The pinned catalog appraisal reports: Of 208 participants, 64% opened both evidence documents for every claim they assessed. Across conditions, participants chose to use AI advice on 73.44% of trials with correct advice and 35.70% with incorrect advice."
     },
     "evidence": {
       "rating": 3,
-      "basis": "Table 2 defines the choice as using the prediction or doing more research. Table 4 separates correct from incorrect advice. Section 4 and Table 5 distinguish observed opens from self-reported evidence use. Source identities were omitted, and the task did not measure professional practice or completed downstream investigations. This differs from C-417, which evaluates prompted models without human decision makers. arXiv lists CC BY 4.0 for this version."
+      "basis": "The pinned catalog appraisal reports: Table 2 defines the choice as using the prediction or doing more research. Table 4 separates correct from incorrect advice. Section 4 and Table 5 distinguish observed opens from self-reported evidence use. Source identities were omitted, and the task did not measure professional practice or completed downstream investigations. This differs from C-417, which evaluates prompted models without human decision makers. arXiv lists CC BY 4.0 for this version."
     },
     "contribution": null
   },

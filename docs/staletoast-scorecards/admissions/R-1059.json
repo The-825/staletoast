@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The README describes resuming an agent workflow across an approval pause. In core.py, a completed step is looked up by run ID and step name before the function is called. In test_core.py a second Workflow object shares an in-memory store, supplies a different function under the same name, and receives the first result. A separate test requires an external gate decision before the run can finish. Compared with a version-bound approval, this illustrates a different handoff risk: changed work can reuse an older result under stable keys. Completion is recorded after the function returns, leaving a possible gap between an external effect and its checkpoint. On synthetic inputs, vary the function or input while keeping the key and count stale results and duplicate effects after an interrupted commit. These are proposed checks. Static inspection does not establish crash durability, authenticated approval or human outcomes. The catalog depth records README coverage; source and test inspection are additional."
+      "basis": "The pinned catalog appraisal reports: The README describes resuming an agent workflow across an approval pause. In core.py, a completed step is looked up by run ID and step name before the function is called. In test_core.py a second Workflow object shares an in-memory store, supplies a different function under the same name, and receives the first result. A separate test requires an external gate decision before the run can finish. Compared with a version-bound approval, this illustrates a different handoff risk: changed work can reuse an older result under stable keys. Completion is recorded after the function returns, leaving a possible gap between an external effect and its checkpoint. On synthetic inputs, vary the function or input while keeping the key and count stale results and duplicate effects after an interrupted commit. These are proposed checks. Static inspection does not establish crash durability, authenticated approval or human outcomes. The catalog depth records README coverage; source and test inspection are additional."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/manyu-lnmiit/agent-checkpoint-runtime/blob/0b32ae971c8f3a62964f78a389abca9a339345c3/agentflow/core.py",
-  "primary_revision": "0b32ae971c8f3a62964f78a389abca9a339345c3"
+  "primary_revision": "0b32ae971c8f3a62964f78a389abca9a339345c3",
+  "rights_and_maintenance": "MIT License at the pinned revision. Continuing maintenance and dependency rights unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

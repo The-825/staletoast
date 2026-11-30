@@ -19,10 +19,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "Papilot is an AI-assisted LaTeX editor. The selected fixture records rejection while an agent is still editing. Its assertions keep the working file intact until queued decisions apply, remove the rejected text and preserve an unrelated later edit. If the agent revises the rejected unit before application, the fixture expects the queued rejection to be skipped, the newer text to survive and the decision to return to pending. Another case undoes a queued rejection before application. These tests specify local state transitions. They establish neither durability across a crash nor improved writing quality. A synthetic check could compare the predicted and final manuscript bytes and count lost unrelated edits, overwritten conflicting edits and incorrect pending decisions after reject, undo and intervening edits. No upstream execution."
+      "basis": "The pinned catalog appraisal reports: Papilot is an AI-assisted LaTeX editor. The selected fixture records rejection while an agent is still editing. Its assertions keep the working file intact until queued decisions apply, remove the rejected text and preserve an unrelated later edit. If the agent revises the rejected unit before application, the fixture expects the queued rejection to be skipped, the newer text to survive and the decision to return to pending. Another case undoes a queued rejection before application. These tests specify local state transitions. They establish neither durability across a crash nor improved writing quality. A synthetic check could compare the predicted and final manuscript bytes and count lost unrelated edits, overwritten conflicting edits and incorrect pending decisions after reject, undo and intervening edits. No upstream execution."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/papilotai/papilot/blob/a1d4dfffd5284e1bbbd3d36649ff82a5de897b31/engine/tests/ts/queued-reject.test.ts",
-  "primary_revision": "a1d4dfffd5284e1bbbd3d36649ff82a5de897b31"
+  "primary_revision": "a1d4dfffd5284e1bbbd3d36649ff82a5de897b31",
+  "rights_and_maintenance": "The pinned root LICENSE is MIT, copyright 2026 Cui Chen. Dependency rights and ongoing maintenance are unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

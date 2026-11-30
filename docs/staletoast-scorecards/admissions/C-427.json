@@ -13,11 +13,11 @@
     "execution": null,
     "outcomes": {
       "rating": 3,
-      "basis": "Deferral estimators are compared with confidence thresholds and joint losses at multiple operating points."
+      "basis": "The pinned catalog appraisal reports: Deferral estimators are compared with confidence thresholds and joint losses at multiple operating points."
     },
     "evidence": {
       "rating": 3,
-      "basis": "C-425 also routes decisions for an existing predictor. This paper compares a corrected threshold and a trained deferral function against confidence thresholding and joint losses under explicit referral costs. Figure 5 uses specialists trained on subsets of image labels and reports system accuracy against fraction deferred. Figure 6 uses full-label experts on CIFAR-100 and ImageNet and reports accuracy against FLOPs. In that setting the simple Chow baseline is competitive, limiting any claim of general routing superiority. These are classifier experts. Human burden and everyday team outcomes are unknown. A synthetic native check would hold the base outputs, specialist outputs and referral count fixed and compare confidence-only routing with specialist-aware routing as errors become more correlated. Measure joint accuracy, referral concentration and cases both models miss. Paper-specific reuse terms remain unverified."
+      "basis": "The pinned catalog appraisal reports: C-425 also routes decisions for an existing predictor. This paper compares a corrected threshold and a trained deferral function against confidence thresholding and joint losses under explicit referral costs. Figure 5 uses specialists trained on subsets of image labels and reports system accuracy against fraction deferred. Figure 6 uses full-label experts on CIFAR-100 and ImageNet and reports accuracy against FLOPs. In that setting the simple Chow baseline is competitive, limiting any claim of general routing superiority. These are classifier experts. Human burden and everyday team outcomes are unknown. A synthetic native check would hold the base outputs, specialist outputs and referral count fixed and compare confidence-only routing with specialist-aware routing as errors become more correlated. Measure joint accuracy, referral concentration and cases both models miss. Paper-specific reuse terms remain unverified."
     },
     "contribution": null
   },

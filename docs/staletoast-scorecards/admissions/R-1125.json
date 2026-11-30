@@ -20,7 +20,7 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "R-1115 covers human review before outbound delivery. OpenAgentEmail checks who may update a shared task after handoff. updateTaskUnlocked loads the task, rejects approval tasks, checks the sender against the participants and rejects further updates to a terminal task. The test assertions cover sender attribution at creation, rejection of an outsider at the route, preservation of a terminal result during replay, and one transition from submitted to working. A synthetic check would send an outsider update followed by a participant completion and replay an older event, then compare final sender, state and result. The lease emitter is disabled at this pin. Tests and worker activation were not run. Maintenance cadence and production outcomes are unknown."
+      "basis": "The pinned catalog appraisal reports: R-1115 covers human review before outbound delivery. OpenAgentEmail checks who may update a shared task after handoff. updateTaskUnlocked loads the task, rejects approval tasks, checks the sender against the participants and rejects further updates to a terminal task. The test assertions cover sender attribution at creation, rejection of an outsider at the route, preservation of a terminal result during replay, and one transition from submitted to working. A synthetic check would send an outsider update followed by a participant completion and replay an older event, then compare final sender, state and result. The lease emitter is disabled at this pin. Tests and worker activation were not run. Maintenance cadence and production outcomes are unknown."
     },
     "contribution": {
       "rating": 2,
@@ -28,5 +28,7 @@
     }
   },
   "primary_source": "https://github.com/openagentemail/openagentemail/blob/ae38fc36bce343f097a2c35b7868ffd69afa8c3a/packages/api/src/lib/tasks-internal.ts#L2998-L3003",
-  "primary_revision": "ae38fc36bce343f097a2c35b7868ffd69afa8c3a"
+  "primary_revision": "ae38fc36bce343f097a2c35b7868ffd69afa8c3a",
+  "rights_and_maintenance": "Apache License 2.0, verified at the pinned root LICENSE. Static inspection only.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

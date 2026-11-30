@@ -6,6 +6,7 @@ The optional rubric comparison is read-only. The command never pushes.
 """
 from __future__ import annotations
 
+from collections import Counter
 import argparse
 import json
 import os
@@ -302,7 +303,9 @@ def main(argv=None, root=ROOT):
     if proposal["receipt"]["current_edition"]["method_version"] == rubric.METHOD:
         edition = json.loads(proposal["changes"][0][1])
         for name, chart in edition["charts"].items():
-            print(f"{name}: {chart['complete_scorecards']} complete, {len(chart['provisional'])} provisional")
+            statuses = Counter(row["status"] for row in chart["provisional"])
+            details = ", ".join(f"{key}={value}" for key, value in sorted(statuses.items()))
+            print(f"{name}: {chart['complete_scorecards']} complete, {len(chart['provisional'])} provisional ({details})")
     mode = "written" if args.write else "dry-run, nothing written"
     print(f"weekly-hot100 {proposal['review_date']} ({mode})")
     for path, _, action in proposal["changes"]:

@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The README describes selecting team namespaces and private SkyPilot contexts. The workbench namespace CLI forwards an explicit source context and output directory to write_namespace_context. In test_private_context_preserves_identity_and_source the Kubernetes command is mocked. The generated kubeconfig is expected to keep the fixture user, cluster and user credentials while selecting the requested namespace. The synthetic token is absent from the returned summary but the copied user entry retains it in the file. This test does not prove that a real source config remains unchanged. The selected tests were inspected and not run. No server decision or second actor is exercised. An observable synthetic check would compare two distinct identities with different server permissions, record each out-of-namespace request and verify the server decision separately from the selected client context. That check remains unrun."
+      "basis": "The pinned catalog appraisal reports: The README describes selecting team namespaces and private SkyPilot contexts. The workbench namespace CLI forwards an explicit source context and output directory to write_namespace_context. In test_private_context_preserves_identity_and_source the Kubernetes command is mocked. The generated kubeconfig is expected to keep the fixture user, cluster and user credentials while selecting the requested namespace. The synthetic token is absent from the returned summary but the copied user entry retains it in the file. This test does not prove that a real source config remains unchanged. The selected tests were inspected and not run. No server decision or second actor is exercised. An observable synthetic check would compare two distinct identities with different server permissions, record each out-of-namespace request and verify the server decision separately from the selected client context. That check remains unrun."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/nebius/nebius-physical-ai/blob/7fef01772c951120de7345e7c86558148e57db01/npa/tests/workbench/test_namespaces.py",
-  "primary_revision": "7fef01772c951120de7345e7c86558148e57db01"
+  "primary_revision": "7fef01772c951120de7345e7c86558148e57db01",
+  "rights_and_maintenance": "Root LICENSE contains Apache License 2.0. Vendored rights and maintenance beyond the pinned revision remain unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

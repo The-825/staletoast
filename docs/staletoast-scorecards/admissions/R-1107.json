@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "R-136 serializes work in a FIFO queue. This project instead offers advisory leases for named resources. The selected test gives the first owner resource A, renews it under the same task, and has a second owner request B then A. It expects RESOURCE_LOCKED, exit code 2 and one active lease after the conflict. In cmd_acquire the conflict path attempts to remove slots newly created by that request. The test uses sequential CLI calls and a temporary lock directory. It does not test simultaneous writers or establish that other applications respect the leases. A synthetic check would repeat the two-owner sequence, inspect the remaining lease identity and owner, and verify a third owner can acquire B while A stays reserved. No upstream commands or native checks were run."
+      "basis": "The pinned catalog appraisal reports: R-136 serializes work in a FIFO queue. This project instead offers advisory leases for named resources. The selected test gives the first owner resource A, renews it under the same task, and has a second owner request B then A. It expects RESOURCE_LOCKED, exit code 2 and one active lease after the conflict. In cmd_acquire the conflict path attempts to remove slots newly created by that request. The test uses sequential CLI calls and a temporary lock directory. It does not test simultaneous writers or establish that other applications respect the leases. A synthetic check would repeat the two-owner sequence, inspect the remaining lease identity and owner, and verify a third owner can acquire B while A stays reserved. No upstream commands or native checks were run."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/StochasticResult/cto-agent-team/blob/1fcb84a453463680ea78a896179dd61b3546695a/tests/test_agent_guard.py",
-  "primary_revision": "1fcb84a453463680ea78a896179dd61b3546695a"
+  "primary_revision": "1fcb84a453463680ea78a896179dd61b3546695a",
+  "rights_and_maintenance": "Root LICENSE at the selected revision states MIT, copyright 2026 StochasticResult. Continued maintenance is unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

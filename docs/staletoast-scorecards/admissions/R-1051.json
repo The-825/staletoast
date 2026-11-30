@@ -14,7 +14,7 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The synthetic-only ledger links a later outcome to an earlier decision. The scorecard keeps the overall band unassessed until an outcome exists. Tests cover rejected unknown outcomes, a pending outcome and edits to recorded history. A self-reported checklist and one outcome cannot establish decision quality or calibration. Read and append are separate steps. A native check would compare an unlinked log with linked decision and outcome records on matched fictional cases, counting false completions and incorrect associations, including two concurrent writers. Selected code and tests inspected without execution."
+      "basis": "The pinned catalog appraisal reports: The synthetic-only ledger links a later outcome to an earlier decision. The scorecard keeps the overall band unassessed until an outcome exists. Tests cover rejected unknown outcomes, a pending outcome and edits to recorded history. A self-reported checklist and one outcome cannot establish decision quality or calibration. Read and append are separate steps. A native check would compare an unlinked log with linked decision and outcome records on matched fictional cases, counting false completions and incorrect associations, including two concurrent writers. Selected code and tests inspected without execution."
     },
     "contribution": {
       "rating": 2,
@@ -22,5 +22,7 @@
     }
   },
   "primary_source": "https://github.com/ankohr/decision-ledger/blob/7e8dd7da21c79491de41ef69670e1b5a4880ee75/decision_ledger/core.py",
-  "primary_revision": "7e8dd7da21c79491de41ef69670e1b5a4880ee75"
+  "primary_revision": "7e8dd7da21c79491de41ef69670e1b5a4880ee75",
+  "rights_and_maintenance": "No license file or README license statement identified at the pinned revision. Reuse rights and continued maintenance unknown.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

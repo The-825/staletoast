@@ -11,16 +11,16 @@
     "authority": null,
     "coordination": {
       "rating": 3,
-      "basis": "Removing the critic changes benchmark performance in the authors' internal deliberation ablation."
+      "basis": "The pinned catalog appraisal reports: Removing the critic changes benchmark performance in the authors' internal deliberation ablation."
     },
     "execution": null,
     "outcomes": {
       "rating": 3,
-      "basis": "On Qwen3-8B the authors report average benchmark accuracy of 82.4 with the full tuned system and 69.4 without the critic."
+      "basis": "The pinned catalog appraisal reports: On Qwen3-8B the authors report average benchmark accuracy of 82.4 with the full tuned system and 69.4 without the critic."
     },
     "evidence": {
       "rating": 3,
-      "basis": "Table 4 reports 71.7 without debate and 78.7 without adjudication against 82.4 with the full system. Appendix B compares average output lengths, without establishing equal end-to-end compute. Human annotators scored clarity, which does not establish factual accuracy. The authors report single runs. The Qwen3-8B ablation has no uncertainty interval. Record 088 studies multi-agent disagreement on other tasks. Here a model plays several roles within one deliberation. The study does not measure handoffs between independent people or production adoption. Copyright ACL 2026."
+      "basis": "The pinned catalog appraisal reports: Table 4 reports 71.7 without debate and 78.7 without adjudication against 82.4 with the full system. Appendix B compares average output lengths, without establishing equal end-to-end compute. Human annotators scored clarity, which does not establish factual accuracy. The authors report single runs. The Qwen3-8B ablation has no uncertainty interval. Record 088 studies multi-agent disagreement on other tasks. Here a model plays several roles within one deliberation. The study does not measure handoffs between independent people or production adoption. Copyright ACL 2026."
     },
     "contribution": null
   },

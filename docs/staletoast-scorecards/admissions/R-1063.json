@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "A deterministic reference agent pauses change requests for human approval. The API fixture starts a pending request and submits a decision to resume it. A separate test keeps the principal fixed, changes the tenant, and expects both run and audit reads to return 404. The identity dependency checks the format of caller-supplied headers. Establishing the identity behind those headers requires a trusted upstream boundary. This adds a tenant-isolation question to the prior ticket recovery case. The cited tests leave cross-tenant decision submission, process restart during approval, and production identity enforcement unverified. A synthetic native check could submit the same decision across tenant boundaries and after restart, measuring accepted decisions and duplicate effects. No upstream execution."
+      "basis": "The pinned catalog appraisal reports: A deterministic reference agent pauses change requests for human approval. The API fixture starts a pending request and submits a decision to resume it. A separate test keeps the principal fixed, changes the tenant, and expects both run and audit reads to return 404. The identity dependency checks the format of caller-supplied headers. Establishing the identity behind those headers requires a trusted upstream boundary. This adds a tenant-isolation question to the prior ticket recovery case. The cited tests leave cross-tenant decision submission, process restart during approval, and production identity enforcement unverified. A synthetic native check could submit the same decision across tenant boundaries and after restart, measuring accepted decisions and duplicate effects. No upstream execution."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/murillo-consulting/langgraph-resilient-agent/blob/0dfc29c8c8f6a6ea02812a69ae9a63b8bd7b43f5/tests/test_api.py",
-  "primary_revision": "0dfc29c8c8f6a6ea02812a69ae9a63b8bd7b43f5"
+  "primary_revision": "0dfc29c8c8f6a6ea02812a69ae9a63b8bd7b43f5",
+  "rights_and_maintenance": "Root LICENSE is MIT at the pin. Dependency rights and continuing maintenance unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

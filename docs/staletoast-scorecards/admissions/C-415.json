@@ -13,16 +13,16 @@
     "authority": null,
     "coordination": {
       "rating": 3,
-      "basis": "The study changes the agent selecting the final verdict while holding the panel's deliberation fixed."
+      "basis": "The pinned catalog appraisal reports: The study changes the agent selecting the final verdict while holding the panel's deliberation fixed."
     },
     "execution": null,
     "outcomes": {
       "rating": 3,
-      "basis": "On the same deliberations, changing which agent supplied the final verdict changed approval rates. For Grok, apparent sex-based parity under the progressive chair coincided with widespread approvals and worse reclassification relative to majority vote."
+      "basis": "The pinned catalog appraisal reports: On the same deliberations, changing which agent supplied the final verdict changed approval rates. For Grok, apparent sex-based parity under the progressive chair coincided with widespread approvals and worse reclassification relative to majority vote."
     },
     "evidence": {
       "rating": 3,
-      "basis": "Table 3 compares chair decisions with majority vote across three models and two speaking orders. The balanced chair closely tracks majority vote. The large Grok shift differs from the smaller shifts in the other models. Section 7 notes dated Adult records, possible training overlap and limited domain scope. No field validation or evidence of better personnel decisions. Copyright ACL 2026."
+      "basis": "The pinned catalog appraisal reports: Table 3 compares chair decisions with majority vote across three models and two speaking orders. The balanced chair closely tracks majority vote. The large Grok shift differs from the smaller shifts in the other models. Section 7 notes dated Adult records, possible training overlap and limited domain scope. No field validation or evidence of better personnel decisions. Copyright ACL 2026."
     },
     "contribution": null
   },

@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The Go test uses separate processes and a shared file-backed checkpoint. Its accept phase exits with code 86 after saving an approved snapshot and before the node runs. The test expects no effect file after that exit. Recovery expects state 13 from the accepted input, then a completed state of 26. Replay expects state 26 again. Unlike the same-process workflow reconstruction in R-1088, this test targets a specific process-exit boundary. The source was inspected statically. The test was not run. It does not establish behavior after a real external effect succeeds but its completion has yet to be checkpointed. A synthetic native check would interrupt on both sides of effect persistence, then count accepted inputs and attempted effects across fresh processes. This check has not been run."
+      "basis": "The pinned catalog appraisal reports: The Go test uses separate processes and a shared file-backed checkpoint. Its accept phase exits with code 86 after saving an approved snapshot and before the node runs. The test expects no effect file after that exit. Recovery expects state 13 from the accepted input, then a completed state of 26. Replay expects state 26 again. Unlike the same-process workflow reconstruction in R-1088, this test targets a specific process-exit boundary. The source was inspected statically. The test was not run. It does not establish behavior after a real external effect succeeds but its completion has yet to be checkpointed. A synthetic native check would interrupt on both sides of effect persistence, then count accepted inputs and attempted effects across fresh processes. This check has not been run."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/kart-io/goagent/blob/c7e1edbf03d393f36ae0b4fbd35632165bb62a51/workflow/resume_process_test.go",
-  "primary_revision": "c7e1edbf03d393f36ae0b4fbd35632165bb62a51"
+  "primary_revision": "c7e1edbf03d393f36ae0b4fbd35632165bb62a51",
+  "rights_and_maintenance": "Root LICENSE contains Apache License 2.0. Dependency rights and continued maintenance are unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

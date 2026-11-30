@@ -11,13 +11,13 @@
     "authority": null,
     "coordination": {
       "rating": 3,
-      "basis": "The evaluated cascade assigns a cost to answering, escalating or abstaining on multiple-choice questions."
+      "basis": "The pinned catalog appraisal reports: The evaluated cascade assigns a cost to answering, escalating or abstaining on multiple-choice questions."
     },
     "execution": null,
     "outcomes": null,
     "evidence": {
       "rating": 3,
-      "basis": "C-427 evaluates referrals to classifier specialists. Here the base tier can answer, escalate to a larger language model or abstain, and the larger tier can answer or abstain. The objective charges for generation and verification plus a separate abstention penalty. Table 1 shows verifier gains depend on the dataset and verifier. The online experiment used simulated expert feedback and a weighted risk objective. With the selected weights, the cascade improved cumulative regret on four datasets, while the MedQA advantage was unclear. Different compute and abstention penalties can favor always using one model. A synthetic native check would compare a single model with referral against the cascade on identical held-out questions at the same referral count, reporting wrong automated answers and compute per question. This fixed-referral comparison has not been run locally. Handling time and quality of actual human decisions remain unknown. Paper-specific reuse terms remain unverified."
+      "basis": "The pinned catalog appraisal reports: C-427 evaluates referrals to classifier specialists. Here the base tier can answer, escalate to a larger language model or abstain, and the larger tier can answer or abstain. The objective charges for generation and verification plus a separate abstention penalty. Table 1 shows verifier gains depend on the dataset and verifier. The online experiment used simulated expert feedback and a weighted risk objective. With the selected weights, the cascade improved cumulative regret on four datasets, while the MedQA advantage was unclear. Different compute and abstention penalties can favor always using one model. A synthetic native check would compare a single model with referral against the cascade on identical held-out questions at the same referral count, reporting wrong automated answers and compute per question. This fixed-referral comparison has not been run locally. Handling time and quality of actual human decisions remain unknown. Paper-specific reuse terms remain unverified."
     },
     "contribution": null
   },

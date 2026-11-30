@@ -11,13 +11,13 @@
     "authority": null,
     "coordination": {
       "rating": 2,
-      "basis": "The retrieval pipeline uses conversational context and retrieved passages to select a follow-up question."
+      "basis": "The pinned catalog appraisal reports: The pipeline ranks existing follow-up questions using conversation context and retrieved passages."
     },
     "execution": null,
     "outcomes": null,
     "evidence": {
       "rating": 3,
-      "basis": "C-341 records a separate paper on generating clarification questions. Mass et al. rank existing questions. On the ClariQ development set, Table 2 reports recall at 30 of 0.791 for fused scores and 0.770 for the conversation-only model. On internal Support logs the respective figures are 0.551 and 0.538, but recall at five favors conversation alone (0.358 versus 0.294). Support labels come from filtered human support dialogue. The training method assumes passages from a relevant document are relevant. Neither a better top-30 list nor the official ClariQ test result measures what happens when a person sees just one question. A proposed check fixes the candidate pool and human relevance labels and compares recall at one, five and thirty across both rankers. Native execution and independent replication remain pending. ACL publishes the article. Rights to redistribute the internal support logs remain unverified."
+      "basis": "The pinned catalog appraisal reports: C-341 records a separate paper on generating clarification questions. Mass et al. rank existing questions. On the ClariQ development set, Table 2 reports recall at 30 of 0.791 for fused scores and 0.770 for the conversation-only model. On internal Support logs the respective figures are 0.551 and 0.538, but recall at five favors conversation alone (0.358 versus 0.294). Support labels come from filtered human support dialogue. The training method assumes passages from a relevant document are relevant. Neither a better top-30 list nor the official ClariQ test result measures what happens when a person sees just one question. A proposed check fixes the candidate pool and human relevance labels and compares recall at one, five and thirty across both rankers. Native execution and independent replication remain pending. ACL publishes the article. Rights to redistribute the internal support logs remain unverified."
     },
     "contribution": null
   },

@@ -19,10 +19,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The README describes two approval modes. In test_approve_plan_pauses_then_executes_all_agents, a synthetic target stays unchanged and FakeLLM receives zero calls until a matching plan decision. After approval the test expects three calls, completed steps and a changed target. A separate change-rejection test expects cancellation and an unchanged file. This distinguishes authority over the whole plan from authority over one proposed edit. For a native check, count model calls and file changes before approval, after approval and after rejection on a synthetic workflow. The catalog category records README coverage. The additional evidence is static inspection of test code. Runtime behavior, restart durability, stale-decision handling and human outcomes remain unverified."
+      "basis": "The pinned catalog appraisal reports: The README describes two approval modes. In test_approve_plan_pauses_then_executes_all_agents, a synthetic target stays unchanged and FakeLLM receives zero calls until a matching plan decision. After approval the test expects three calls, completed steps and a changed target. A separate change-rejection test expects cancellation and an unchanged file. This distinguishes authority over the whole plan from authority over one proposed edit. For a native check, count model calls and file changes before approval, after approval and after rejection on a synthetic workflow. The catalog category records README coverage. The additional evidence is static inspection of test code. Runtime behavior, restart durability, stale-decision handling and human outcomes remain unverified."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/plainjane20/taskloom/blob/4387e8fd4337f08699f9504a361498ef351809fa/tests/test_engine.py",
-  "primary_revision": "4387e8fd4337f08699f9504a361498ef351809fa"
+  "primary_revision": "4387e8fd4337f08699f9504a361498ef351809fa",
+  "rights_and_maintenance": "MIT License at the pinned revision. Continuing maintenance and dependency rights unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

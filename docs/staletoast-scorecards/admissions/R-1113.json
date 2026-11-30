@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "R-1093 describes review gates at policy-design time. This action asks whether an earlier human approval still applies after a contributor changes a PR. It compares the prior and current commit series using git range-diff. If every parsed comparison indicates equality, the dismissal step is skipped. With missing previous SHAs or a detected change, the action requests dismissal through a separate action on a moving main branch. Its dry-run setting is forwarded to that dependency. The fetch-depth setting bounds retrieved history; the source does not count branch commits against an explicit length threshold. The inspected CI workflow checks shell syntax. A proposed synthetic check compares a rebase with unchanged patches, an edited patch and a missing prior SHA, observing whether the dismissal step is selected. No command, dismissal or agent interaction was tested. This is a deterministic approval-expiry pattern for human-directed automation. Effects on review quality are unknown."
+      "basis": "The pinned catalog appraisal reports: R-1093 describes review gates at policy-design time. This action asks whether an earlier human approval still applies after a contributor changes a PR. It compares the prior and current commit series using git range-diff. If every parsed comparison indicates equality, the dismissal step is skipped. With missing previous SHAs or a detected change, the action requests dismissal through a separate action on a moving main branch. Its dry-run setting is forwarded to that dependency. The fetch-depth setting bounds retrieved history; the source does not count branch commits against an explicit length threshold. The inspected CI workflow checks shell syntax. A proposed synthetic check compares a rebase with unchanged patches, an edited patch and a missing prior SHA, observing whether the dismissal step is selected. No command, dismissal or agent interaction was tested. This is a deterministic approval-expiry pattern for human-directed automation. Effects on review quality are unknown."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/withgraphite/dismiss-stale-approvals/blob/23da77dd04e4549404329f3078a3d978e4db13c2/action.yml",
-  "primary_revision": "23da77dd04e4549404329f3078a3d978e4db13c2"
+  "primary_revision": "23da77dd04e4549404329f3078a3d978e4db13c2",
+  "rights_and_maintenance": "No root license file in the pinned archive. GitHub reported no license, an unarchived repository and a last push on 2026-10-07. Reuse permission and ongoing maintenance are unknown.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

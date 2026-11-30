@@ -12,17 +12,17 @@
     "direction": null,
     "authority": {
       "rating": 3,
-      "basis": "Human instructors could replace a learner's actions during simulated driving training. The evaluation reports how often this happened."
+      "basis": "The pinned catalog appraisal reports: Human instructors could replace a learner's actions during simulated driving training. The evaluation reports how often this happened."
     },
     "coordination": null,
     "execution": null,
     "outcomes": {
       "rating": 3,
-      "basis": "HACO learns from actions a human overrides and the replacements the human supplies. Table 1 reports a test success rate of 0.83 (SD 0.04) after 30,000 training steps, with human overrides on an average of 8,316 steps. The human demonstrations in training environments achieved 0.98 success. A matched human result on the held-out scenes is unknown."
+      "basis": "The pinned catalog appraisal reports: HACO learns from actions a human overrides and the replacements the human supplies. Table 1 reports a test success rate of 0.83 (SD 0.04) after 30,000 training steps, with human overrides on an average of 8,316 steps. The human demonstrations in training environments achieved 0.98 success. A matched human result on the held-out scenes is unknown."
     },
     "evidence": {
       "rating": 3,
-      "basis": "An expert can replace the learner’s action during training. The action pair provides a preference signal and the learner also incurs an intervention cost. Table 1 counts overridden steps, which can span a continuous takeover. The roughly 50 minutes cover the whole training session. Appendix C describes a 30,000-transition warm start and 20,000 further transitions for the interactive baselines. HACO’s simulated test success exceeded IWR’s single-run 0.64 on a different training budget. The human 0.98 result describes demonstrations in training environments. The authors observed conservative behavior, including frequent yielding. On matched synthetic tasks with a fixed supervisor time budget, measure completion, violations, takeover episodes, steps under takeover and time spent monitoring separately. The arXiv record lists CC BY 4.0 for v1."
+      "basis": "The pinned catalog appraisal reports: An expert can replace the learner’s action during training. The action pair provides a preference signal and the learner also incurs an intervention cost. Table 1 counts overridden steps, which can span a continuous takeover. The roughly 50 minutes cover the whole training session. Appendix C describes a 30,000-transition warm start and 20,000 further transitions for the interactive baselines. HACO’s simulated test success exceeded IWR’s single-run 0.64 on a different training budget. The human 0.98 result describes demonstrations in training environments. The authors observed conservative behavior, including frequent yielding. On matched synthetic tasks with a fixed supervisor time budget, measure completion, violations, takeover episodes, steps under takeover and time spent monitoring separately. The arXiv record lists CC BY 4.0 for v1."
     },
     "contribution": null
   },

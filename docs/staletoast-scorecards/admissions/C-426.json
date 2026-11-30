@@ -11,13 +11,13 @@
     "authority": null,
     "coordination": {
       "rating": 2,
-      "basis": "The policy selects among two actions and expert deferral using estimated bounds in a simulation."
+      "basis": "The pinned catalog appraisal reports: The policy selects among two actions and expert deferral using estimated bounds in a simulation."
     },
     "execution": null,
     "outcomes": null,
     "evidence": {
       "rating": 3,
-      "basis": "Unlike C-425, which studies routing for an existing predictor, this study treats historical expert decisions as observational data subject to hidden confounding. Algorithm 1 uses estimated outcome bounds to derive action and deferral costs. The coherence guarantee requires valid bounds for the individual case. The fitted B-learner does not ensure pointwise validity. The modified IHDP exercise hides a covariate and defines a semi-synthetic expert who acts like the oracle for one subgroup. The oracle subgroup occurs with probability 0.59, so a peak near 0.6 deferral reflects the constructed setting. The paper already varies the assumed confounding bound. It leaves human response to deployment and transfer to another expert unmeasured. A synthetic native check would vary actual hidden bias below and above the assumed bound and compare human-only, model-only and deferral policies on identical cases. Record policy value, referral rate and human workload separately. The proposed check has not been run. Paper-specific reuse terms are unverified."
+      "basis": "The pinned catalog appraisal reports: Unlike C-425, which studies routing for an existing predictor, this study treats historical expert decisions as observational data subject to hidden confounding. Algorithm 1 uses estimated outcome bounds to derive action and deferral costs. The coherence guarantee requires valid bounds for the individual case. The fitted B-learner does not ensure pointwise validity. The modified IHDP exercise hides a covariate and defines a semi-synthetic expert who acts like the oracle for one subgroup. The oracle subgroup occurs with probability 0.59, so a peak near 0.6 deferral reflects the constructed setting. The paper already varies the assumed confounding bound. It leaves human response to deployment and transfer to another expert unmeasured. A synthetic native check would vary actual hidden bias below and above the assumed bound and compare human-only, model-only and deferral policies on identical cases. Record policy value, referral rate and human workload separately. The proposed check has not been run. Paper-specific reuse terms are unverified."
     },
     "contribution": null
   },

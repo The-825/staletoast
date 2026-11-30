@@ -14,7 +14,7 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "Park and Li describe training a speech-style ranker from human A/B preferences. The repository adds an inspectable evaluation detail to that paper's evidence family (arXiv:2603.11482). validate_pairwise_primary compares the sign of each score difference with the supplied preference sign. It reports the arithmetic mean of per-batch accuracies, giving a short final batch as much weight as a full one. A synthetic check would use three unambiguous pairs batched two then one. If the first two comparisons are correct and the last is wrong, the reported batch mean should be 0.5 versus 2/3 for pooled pair accuracy. This concerns aggregation only. It neither reproduces the authors' headline result nor establishes that weighting changed it. The mapping from raw human choices to loader values and any effect on people using the scorer remain unverified. No upstream model, audio or evaluation code was run."
+      "basis": "The pinned catalog appraisal reports: Park and Li describe training a speech-style ranker from human A/B preferences. The repository adds an inspectable evaluation detail to that paper's evidence family (arXiv:2603.11482). validate_pairwise_primary compares the sign of each score difference with the supplied preference sign. It reports the arithmetic mean of per-batch accuracies, giving a short final batch as much weight as a full one. A synthetic check would use three unambiguous pairs batched two then one. If the first two comparisons are correct and the last is wrong, the reported batch mean should be 0.5 versus 2/3 for pooled pair accuracy. This concerns aggregation only. It neither reproduces the authors' headline result nor establishes that weighting changed it. The mapping from raw human choices to loader values and any effect on people using the scorer remain unverified. No upstream model, audio or evaluation code was run."
     },
     "contribution": {
       "rating": 2,
@@ -22,5 +22,7 @@
     }
   },
   "primary_source": "https://github.com/sizigi/animescore/blob/3e80a3c723b06b4e238c67af2411b5656866a57a/model/eval_ranknet_ckpt_v2.py",
-  "primary_revision": "3e80a3c723b06b4e238c67af2411b5656866a57a"
+  "primary_revision": "3e80a3c723b06b4e238c67af2411b5656866a57a",
+  "rights_and_maintenance": "The pinned root README labels code MIT and assigns audio rights to the source corpus licensors. Independent license-file verification, label reuse rights and ongoing maintenance are unknown.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

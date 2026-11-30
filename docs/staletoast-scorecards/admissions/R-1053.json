@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "Scrutable organizes review questions for people and coding agents into a dependency graph. Its validator checks that referenced question IDs resolve and that dependencies are acyclic. A sample application includes versioned answers. These checks concern structure: a well-formed answer can still cite inadequate evidence. Compare a flat checklist and a dependency-aware review on synthetic handoffs with a missing prerequisite, a cycle and a plausible unsupported answer. Count defects flagged and unsupported answers accepted separately. Selected validator, workflow and sample records inspected without execution. Effects on reviewer workload and decision quality remain unknown."
+      "basis": "The pinned catalog appraisal reports: Scrutable organizes review questions for people and coding agents into a dependency graph. Its validator checks that referenced question IDs resolve and that dependencies are acyclic. A sample application includes versioned answers. These checks concern structure: a well-formed answer can still cite inadequate evidence. Compare a flat checklist and a dependency-aware review on synthetic handoffs with a missing prerequisite, a cycle and a plausible unsupported answer. Count defects flagged and unsupported answers accepted separately. Selected validator, workflow and sample records inspected without execution. Effects on reviewer workload and decision quality remain unknown."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/mskazemi/scrutable/blob/7b0c3d632fd47f91c4384e2ec7e20d871cac969d/tools/validate.py",
-  "primary_revision": "7b0c3d632fd47f91c4384e2ec7e20d871cac969d"
+  "primary_revision": "7b0c3d632fd47f91c4384e2ec7e20d871cac969d",
+  "rights_and_maintenance": "Apache License 2.0 at the pinned revision. Continuing maintenance and dependency rights unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

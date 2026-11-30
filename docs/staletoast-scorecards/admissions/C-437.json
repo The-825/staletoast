@@ -15,11 +15,11 @@
     "execution": null,
     "outcomes": {
       "rating": 3,
-      "basis": "The experiment distinguishes higher perceived usefulness of prediction sets from a team accuracy difference it could not detect."
+      "basis": "The pinned catalog appraisal reports: The experiment distinguishes higher perceived usefulness of prediction sets from a team accuracy difference it could not detect."
     },
     "evidence": {
       "rating": 3,
-      "basis": "C-425 studies when to defer to an expert. This paper also examines what information a person sees when making the decision. The first study assigned 30 Prolific participants to two equal groups. Both groups saw the same 18 CIFAR-100 images. One saw the most probable label, the other a RAPS prediction set. The section 3 analysis reports higher trust and perceived usefulness for sets, with no significant difference in team accuracy. This comparison is separate from the later deferral experiment. The authors chose six images per difficulty group. For two of the six per group, the most probable label was wrong and the RAPS set contained the correct label. The displayed sets were small enough to be useful. These choices and the small image task limit transfer to routine decisions or large label sets. A synthetic check would compare single labels and sets on identical items under random assignment, with accuracy, completion time and perceived usefulness recorded separately. No native check was run. The proceedings page credits IJCAI copyright. Dataset redistribution rights remain unverified."
+      "basis": "The pinned catalog appraisal reports: C-425 studies when to defer to an expert. This paper also examines what information a person sees when making the decision. The first study assigned 30 Prolific participants to two equal groups. Both groups saw the same 18 CIFAR-100 images. One saw the most probable label, the other a RAPS prediction set. The section 3 analysis reports higher trust and perceived usefulness for sets, with no significant difference in team accuracy. This comparison is separate from the later deferral experiment. The authors chose six images per difficulty group. For two of the six per group, the most probable label was wrong and the RAPS set contained the correct label. The displayed sets were small enough to be useful. These choices and the small image task limit transfer to routine decisions or large label sets. A synthetic check would compare single labels and sets on identical items under random assignment, with accuracy, completion time and perceived usefulness recorded separately. No native check was run. The proceedings page credits IJCAI copyright. Dataset redistribution rights remain unverified."
     },
     "contribution": null
   },

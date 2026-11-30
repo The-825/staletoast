@@ -26,7 +26,11 @@ INTAKE_RANK = len(GAPS) + 1
 INTAKE_KEY = (INTAKE_RANK, 0, 0)
 
 
-def identified_rows(text, widths):
+def ledger_section(text):
+    return text.split("## Source ledger", 1)[1].split("### Entry metadata", 1)[0]
+
+
+def identified_rows(text, widths, *, raw=False):
     rows = {}
     for line in text.splitlines():
         if not line.startswith("|"):
@@ -38,7 +42,7 @@ def identified_rows(text, widths):
             raise ValueError(f"{row[0]}: malformed source row")
         if row[0] in rows:
             raise ValueError(f"{row[0]}: duplicate source ID")
-        rows[row[0]] = row
+        rows[row[0]] = line if raw else row
     return rows
 
 
@@ -68,7 +72,7 @@ def build(docs, as_of):
     texts = {field: (docs / name).read_text(encoding='utf-8') for field, name in SOURCES.items()}
     ledger = texts['research_source_sha256']
     # Metadata repeats IDs and is not a second source record.
-    ledger = ledger.split('## Source ledger', 1)[1].split('### Entry metadata', 1)[0]
+    ledger = ledger_section(ledger)
     sources = identified_rows(ledger, {6, 7})
     appraisals = identified_rows(texts['appraisal_source_sha256'], {7, 8})
     if set(sources) != set(appraisals):

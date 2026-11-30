@@ -13,6 +13,13 @@ PATTERNS = {"one-human-one-agent", "one-human-many-agents", "many-humans-one-age
             "agent-to-agent", "many-humans-many-agents"}
 
 
+def public_url(value):
+    parsed = urlsplit(value)
+    if parsed.scheme != "https" or not parsed.hostname or parsed.username is not None or parsed.password is not None:
+        raise ValueError("a public HTTPS source URL is required")
+    return value
+
+
 def assess(card):
     ratings = card["ratings"]
     if set(ratings) != set(WEIGHTS):
@@ -39,6 +46,8 @@ def assess(card):
     bound = isinstance(revision, str) and re.fullmatch(r"(?:[0-9a-f]{40}|sha256:[0-9a-f]{64})", revision)
     source = urlsplit(card["source"])
     cited = source.scheme == "https" and bool(source.hostname)
+    if cited:
+        public_url(card["source"])
     attributed = isinstance(family, str) and bool(family.strip())
     return dict(evidence_bound=bool(cited and bound and attributed), evidence_family=family,
                 source_revision=revision, established=points, unresolved=unresolved, strongest=strongest,

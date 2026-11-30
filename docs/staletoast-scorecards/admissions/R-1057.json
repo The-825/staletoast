@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The README describes parking a workflow for a human response. Static inspection of Interrupter.php shows a conditional state transition inside a database transaction. AwaitHumanTimeoutTest.php defines a pre-deadline sweep, a gate without a deadline, and a timed-out gate with a configured rejection response. That last workflow can continue after an automatic response. Completion alone does not establish human consent. Compared with pre-execution plan approval, these cases expose what happens when nobody responds. On a synthetic clock, count early transitions, duplicate timeout actions and automatic responses incorrectly recorded as human decisions. No upstream code ran. Production concurrency and human outcomes remain unknown. The legacy depth records README coverage; selected source and tests were additionally inspected."
+      "basis": "The pinned catalog appraisal reports: The README describes parking a workflow for a human response. Static inspection of Interrupter.php shows a conditional state transition inside a database transaction. AwaitHumanTimeoutTest.php defines a pre-deadline sweep, a gate without a deadline, and a timed-out gate with a configured rejection response. That last workflow can continue after an automatic response. Completion alone does not establish human consent. Compared with pre-execution plan approval, these cases expose what happens when nobody responds. On a synthetic clock, count early transitions, duplicate timeout actions and automatic responses incorrectly recorded as human decisions. No upstream code ran. Production concurrency and human outcomes remain unknown. The legacy depth records README coverage; selected source and tests were additionally inspected."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/timmcleod/agent-workflows/blob/50a4c79b73a98753c63c37b748e07ac4860f60cf/tests/Feature/AwaitHumanTimeoutTest.php",
-  "primary_revision": "50a4c79b73a98753c63c37b748e07ac4860f60cf"
+  "primary_revision": "50a4c79b73a98753c63c37b748e07ac4860f60cf",
+  "rights_and_maintenance": "MIT License at the pinned revision. Continuing maintenance and dependency rights unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

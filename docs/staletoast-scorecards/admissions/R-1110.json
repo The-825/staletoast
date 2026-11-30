@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "R-1093's inspected policy-design fixture expects a warning for the same reviewer on sequential gates. ALCHEMY instead checks who is recorded as verifying a rework criterion. In the paired medium-risk amendment fixtures, independent review is off. The case with a bystander expects REVIEW_NOT_INDEPENDENT and FAIL. The named-reviewer variant expects PASS. For a reviewed amendment the inspected branch can add the named reviewer to the eligible verify-package owners when independence is off, risk is below high and the name differs from the package owner. This is a check on recorded identities. It does not authenticate agents or establish independent reasoning. A synthetic check would hold the plan and criterion fixed, give neither agent a verify package, and change only the recorded verifier from bystander to named non-owner. Compare the error code and overall verdict. Then turn independent review on: the named reviewer alone should no longer qualify. No native check or upstream code was run."
+      "basis": "The pinned catalog appraisal reports: R-1093's inspected policy-design fixture expects a warning for the same reviewer on sequential gates. ALCHEMY instead checks who is recorded as verifying a rework criterion. In the paired medium-risk amendment fixtures, independent review is off. The case with a bystander expects REVIEW_NOT_INDEPENDENT and FAIL. The named-reviewer variant expects PASS. For a reviewed amendment the inspected branch can add the named reviewer to the eligible verify-package owners when independence is off, risk is below high and the name differs from the package owner. This is a check on recorded identities. It does not authenticate agents or establish independent reasoning. A synthetic check would hold the plan and criterion fixed, give neither agent a verify package, and change only the recorded verifier from bystander to named non-owner. Compare the error code and overall verdict. Then turn independent review on: the named reviewer alone should no longer qualify. No native check or upstream code was run."
     },
     "contribution": null
   },
   "primary_source": "https://raw.githubusercontent.com/l-gevity/l-gevity-skills/5d5cbc523c835a6e2fb2795a914c9fa27c7e3c64/.agents/skills/alchemy-orchestrate/scripts/check_orchestration.py",
-  "primary_revision": "5d5cbc523c835a6e2fb2795a914c9fa27c7e3c64"
+  "primary_revision": "5d5cbc523c835a6e2fb2795a914c9fa27c7e3c64",
+  "rights_and_maintenance": "The pinned package.json declares MIT. The root LICENSE is listed but its terms and third-party rights were not inspected. Current maintenance is unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

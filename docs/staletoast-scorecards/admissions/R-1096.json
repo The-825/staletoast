@@ -14,7 +14,7 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "In annotation/main.py the /agreement SQL joins the two named annotators on case ID, which excludes unpaired cases. The test with three paired cases expects observed agreement of 0.6667 and Cohen kappa of 0.4. Without paired labels it expects null kappa. The test does not cover partial overlap. Adjudication can replace the prior decision and removes a case from the disagreements queue. Unlike R-1090, the specific evidence here is how the paired denominator and missing overlap affect agreement reporting. A synthetic check could vary overlap while holding matched labels constant and report the paired count alongside kappa. No native check or upstream test was run. The observable agreement cannot establish that either label is correct. Reviewer authentication and production use were not verified."
+      "basis": "The pinned catalog appraisal reports: In annotation/main.py the /agreement SQL joins the two named annotators on case ID, which excludes unpaired cases. The test with three paired cases expects observed agreement of 0.6667 and Cohen kappa of 0.4. Without paired labels it expects null kappa. The test does not cover partial overlap. Adjudication can replace the prior decision and removes a case from the disagreements queue. Unlike R-1090, the specific evidence here is how the paired denominator and missing overlap affect agreement reporting. A synthetic check could vary overlap while holding matched labels constant and report the paired count alongside kappa. No native check or upstream test was run. The observable agreement cannot establish that either label is correct. Reviewer authentication and production use were not verified."
     },
     "contribution": {
       "rating": 2,
@@ -22,5 +22,7 @@
     }
   },
   "primary_source": "https://github.com/DatadrivenAlex/llm-annotation-workbench/blob/fc7ebe227e981b66370f22514a02040a6ba01a4e/tests/test_api.py",
-  "primary_revision": "fc7ebe227e981b66370f22514a02040a6ba01a4e"
+  "primary_revision": "fc7ebe227e981b66370f22514a02040a6ba01a4e",
+  "rights_and_maintenance": "No root license file in the pinned archive. Reuse rights and ongoing maintenance remain unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

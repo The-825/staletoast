@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "In core/engine.py, _save_checkpoint writes the state snapshot, current node and pending events to self._checkpoint. resume_session looks up the session ID in self._sessions and queues the input only for a session in the interrupted state. In tests/test_api.py, test_interrupt_and_resume_confirm asserts a change from before_interrupt to after_resume. test_interrupt_and_resume_cancel asserts the cancelled result. Both tests run within a single application instance and use timed waits. These selected paths leave cross-process recovery, respondent identity and duplicate delivery unverified. A synthetic document-editing workflow could compare confirm and cancel within one live session and after a process restart, recording the recovered node, final document state and duplicate writes. Selected source and test text only."
+      "basis": "The pinned catalog appraisal reports: In core/engine.py, _save_checkpoint writes the state snapshot, current node and pending events to self._checkpoint. resume_session looks up the session ID in self._sessions and queues the input only for a session in the interrupted state. In tests/test_api.py, test_interrupt_and_resume_confirm asserts a change from before_interrupt to after_resume. test_interrupt_and_resume_cancel asserts the cancelled result. Both tests run within a single application instance and use timed waits. These selected paths leave cross-process recovery, respondent identity and duplicate delivery unverified. A synthetic document-editing workflow could compare confirm and cancel within one live session and after a process restart, recording the recovered node, final document state and duplicate writes. Selected source and test text only."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/Kandada/fastmind/blob/ea7b493be7ae7703073c0b927afc8dcda7a52512/core/engine.py",
-  "primary_revision": "ea7b493be7ae7703073c0b927afc8dcda7a52512"
+  "primary_revision": "ea7b493be7ae7703073c0b927afc8dcda7a52512",
+  "rights_and_maintenance": "The root LICENSE contains GNU General Public License version 3. Third-party rights and maintenance beyond the snapshot are unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

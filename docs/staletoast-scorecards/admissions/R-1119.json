@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "Potato distinguishes machine raters from people when building a disagreement queue. Machine annotations are excluded by default. When included, the queue can require a minimum number of human annotations. Unit fixtures cover excluding all-machine items when a human is required and retaining a mixed item. Tests also check origin information on the serialized item. A proposed synthetic check enables machine inclusion and requires one human annotation: compare an otherwise eligible all-machine disagreement with a mixed human-machine disagreement. Check which enters the queue and whether the machine origin survives serialization. Source and test assertions inspected only. Declared origin is not independent proof of authorship. The separate server span-submission test allows HTTP 500 and cannot establish successful persistence. No live annotations, quality improvement or runtime behavior verified."
+      "basis": "The pinned catalog appraisal reports: Potato distinguishes machine raters from people when building a disagreement queue. Machine annotations are excluded by default. When included, the queue can require a minimum number of human annotations. Unit fixtures cover excluding all-machine items when a human is required and retaining a mixed item. Tests also check origin information on the serialized item. A proposed synthetic check enables machine inclusion and requires one human annotation: compare an otherwise eligible all-machine disagreement with a mixed human-machine disagreement. Check which enters the queue and whether the machine origin survives serialization. Source and test assertions inspected only. Declared origin is not independent proof of authorship. The separate server span-submission test allows HTTP 500 and cannot establish successful persistence. No live annotations, quality improvement or runtime behavior verified."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/davidjurgens/potato/blob/307924fb68d623655419ce920f7c2166c3650f96/potato/adjudication.py",
-  "primary_revision": "307924fb68d623655419ce920f7c2166c3650f96"
+  "primary_revision": "307924fb68d623655419ce920f7c2166c3650f96",
+  "rights_and_maintenance": "Rights and maintenance cadence unverified. Link to upstream only.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

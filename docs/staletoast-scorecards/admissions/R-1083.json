@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "merge_hybrid_predictions keeps all rule findings and includes model findings only for issue types assigned to the model. It lists exclusions and counts repeated string ID and issue type pairs. The combined list retains repeated findings. The separate evaluate_detections function groups predictions by detection key and scores unique keys against reference annotations. Its diagnostics distinguish raw and unique prediction counts, as checked by tests/test_hybrid.py. The README reports synthetic held-out precision 0.5859, recall 0.8788 and F1 0.7030 on 60 samples with 66 reference detections. These author-reported results were not reproduced. A proposed extension would measure false alarms and repeated alerts per reviewed string and time spent resolving them under rule-only and hybrid triage. Human review burden, production accuracy and adoption remain unknown."
+      "basis": "The pinned catalog appraisal reports: merge_hybrid_predictions keeps all rule findings and includes model findings only for issue types assigned to the model. It lists exclusions and counts repeated string ID and issue type pairs. The combined list retains repeated findings. The separate evaluate_detections function groups predictions by detection key and scores unique keys against reference annotations. Its diagnostics distinguish raw and unique prediction counts, as checked by tests/test_hybrid.py. The README reports synthetic held-out precision 0.5859, recall 0.8788 and F1 0.7030 on 60 samples with 66 reference detections. These author-reported results were not reproduced. A proposed extension would measure false alarms and repeated alerts per reviewed string and time spent resolving them under rule-only and hybrid triage. Human review burden, production accuracy and adoption remain unknown."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/liguozheng-ac/J-gamelqa/blob/89a53c597ed07aafab548cc8de76b7021b906f6b/src/j_gamelqa/hybrid.py",
-  "primary_revision": "89a53c597ed07aafab548cc8de76b7021b906f6b"
+  "primary_revision": "89a53c597ed07aafab548cc8de76b7021b906f6b",
+  "rights_and_maintenance": "Root MIT license attributes Guozheng Li. Third-party rights and continuing maintenance have not been established.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

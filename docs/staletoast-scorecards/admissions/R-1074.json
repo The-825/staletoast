@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "A scoped agent proposes a correction to a pending ledger. In packages/core/src/tools-logic/check.ts, confirmPendingCorrection declines confirmation inside the staged agent context. The named fixture compares pending and active records across staged and operator contexts. Unflagged callers can still activate corrections directly for compatibility. This in-process fixture does not establish operator authentication or hosted isolation. A native check would compare the active correction text with the reviewed proposal before and after operator confirmation using synthetic records. Selected source and test inspection only."
+      "basis": "The pinned catalog appraisal reports: A scoped agent proposes a correction to a pending ledger. In packages/core/src/tools-logic/check.ts, confirmPendingCorrection declines confirmation inside the staged agent context. The named fixture compares pending and active records across staged and operator contexts. Unflagged callers can still activate corrections directly for compatibility. This in-process fixture does not establish operator authentication or hosted isolation. A native check would compare the active correction text with the reviewed proposal before and after operator confirmation using synthetic records. Selected source and test inspection only."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/goldentrii/agentrecall-x/blob/bc03054aa12e1e766bac0780ef4a80e9a4dfb841/packages/core/test/correction-owner-gate.test.mjs",
-  "primary_revision": "bc03054aa12e1e766bac0780ef4a80e9a4dfb841"
+  "primary_revision": "bc03054aa12e1e766bac0780ef4a80e9a4dfb841",
+  "rights_and_maintenance": "Root MIT license, copyright Tongwu. Dependency rights and ongoing maintenance unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

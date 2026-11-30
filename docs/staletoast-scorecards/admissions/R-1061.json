@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "This single-agent prototype simulates effects. The executor checks the decision against the ticket ID and approval request ID, checks expiry, and rejects a digest mismatch when the request supplies a nonempty expected digest. A unit test submits five concurrent calls to the local simulated-effect ledger and expects one recorded effect and four replays. This tests the ledger directly. End-to-end concurrent approval handling and production side effects remain unverified. Compared with caching a completed task, this mechanism also checks which approved request is being resumed. A synthetic native check could vary ticket, approval ID and payload digest on resume, then count unauthorized and duplicate effects."
+      "basis": "The pinned catalog appraisal reports: This single-agent prototype simulates effects. The executor checks the decision against the ticket ID and approval request ID, checks expiry, and rejects a digest mismatch when the request supplies a nonempty expected digest. A unit test submits five concurrent calls to the local simulated-effect ledger and expects one recorded effect and four replays. This tests the ledger directly. End-to-end concurrent approval handling and production side effects remain unverified. Compared with caching a completed task, this mechanism also checks which approved request is being resumed. A synthetic native check could vary ticket, approval ID and payload digest on resume, then count unauthorized and duplicate effects."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/ducpahm03/ai-business-workflow-agent/blob/7d053ebcab71e1fde5f04df4abec774b7f06c36f/tests/unit/test_checkpoint_and_resumption.py",
-  "primary_revision": "7d053ebcab71e1fde5f04df4abec774b7f06c36f"
+  "primary_revision": "7d053ebcab71e1fde5f04df4abec774b7f06c36f",
+  "rights_and_maintenance": "No root license file or pyproject license declaration located at the pin. Reuse rights, dependency rights and continuing maintenance are unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

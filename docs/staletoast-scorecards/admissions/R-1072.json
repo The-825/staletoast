@@ -19,10 +19,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "Proof SDK provides a shared Markdown editor and agent edit bridge. The selected regression test simulates a human edit in a live document. It expects a legacy agent request to return 409, then submits a block insertion against a fresh snapshot revision. It checks for both text markers in server state and the connected document. The fixture uses an owner credential and tests one edit sequence. It does not establish independent author authentication, human approval, or preservation of arbitrary overlapping replacements. A synthetic check would compare outcomes under fresh and stale revisions and verify both clients retain the human edit. Selected source and test inspection only."
+      "basis": "The pinned catalog appraisal reports: Proof SDK provides a shared Markdown editor and agent edit bridge. The selected regression test simulates a human edit in a live document. It expects a legacy agent request to return 409, then submits a block insertion against a fresh snapshot revision. It checks for both text markers in server state and the connected document. The fixture uses an owner credential and tests one edit sequence. It does not establish independent author authentication, human approval, or preservation of arbitrary overlapping replacements. A synthetic check would compare outcomes under fresh and stale revisions and verify both clients retain the human edit. Selected source and test inspection only."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/everyinc/proof-sdk/blob/fb2578758f1c62776301209131181643c5f4a19a/src/tests/agent-edit-live-human-race-regression.test.ts",
-  "primary_revision": "fb2578758f1c62776301209131181643c5f4a19a"
+  "primary_revision": "fb2578758f1c62776301209131181643c5f4a19a",
+  "rights_and_maintenance": "Pinned root MIT license. Dependency rights and ongoing maintenance are unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

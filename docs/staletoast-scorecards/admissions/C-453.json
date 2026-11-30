@@ -11,7 +11,7 @@
   "ratings": {
     "direction": {
       "rating": 1,
-      "basis": "The synthesis proposes paragraph-sized writing cycles in which the writer can reconsider their intent."
+      "basis": "The authors propose short, inspectable text chunks so the writer can reconsider intent before more text is produced."
     },
     "authority": {
       "rating": 1,

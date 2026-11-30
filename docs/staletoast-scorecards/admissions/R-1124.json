@@ -20,7 +20,7 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "Under the applicable review policy, completion_blocker returns a reason when the approved diff cannot be verified or its digest differs. A separate recovery test expects an interrupted launch claim to fail visibly without replay. The test does not demonstrate restoration of a pending human review. Runtime outcomes and effects on reviewer workload remain unknown."
+      "basis": "The pinned catalog appraisal reports: Under the applicable review policy, completion_blocker returns a reason when the approved diff cannot be verified or its digest differs. A separate recovery test expects an interrupted launch claim to fail visibly without replay. The test does not demonstrate restoration of a pending human review. Runtime outcomes and effects on reviewer workload remain unknown."
     },
     "contribution": {
       "rating": 2,
@@ -28,5 +28,7 @@
     }
   },
   "primary_source": "https://github.com/kronos3610/agent-kanban-pm/blob/e29d288e4f454254c4f276a4cc25b64581b1ddf5/src/agent_kanban_pm/runtime/review_gate.py",
-  "primary_revision": "e29d288e4f454254c4f276a4cc25b64581b1ddf5"
+  "primary_revision": "e29d288e4f454254c4f276a4cc25b64581b1ddf5",
+  "rights_and_maintenance": "Pinned root MIT license, copyright 2024-2026 Agent Kanban PM contributors. Maintenance cadence unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

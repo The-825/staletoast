@@ -14,7 +14,7 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "Commsfail compares two annotations of a shared agent run. R-1096 measures agreement on overlapping annotation items. Here the matching step must first decide which incidents refer to the same event. In match(), equal anchors or post-set Jaccard overlap of at least 0.5 create candidate pairs. The function takes the highest scoring available pairs greedily, using each incident ID at most once per side. In compare(), incident F1 credits matched pairs only when their classes agree. The upstream test expects F1 of 0.5 with one match and one unmatched incident on each side. A synthetic check would reverse two equal-score candidates with different classes and compare the resulting pair IDs and F1. Agreement between annotations does not establish which incident actually occurred. Static source inspection only."
+      "basis": "The pinned catalog appraisal reports: Commsfail compares two annotations of a shared agent run. R-1096 measures agreement on overlapping annotation items. Here the matching step must first decide which incidents refer to the same event. In match(), equal anchors or post-set Jaccard overlap of at least 0.5 create candidate pairs. The function takes the highest scoring available pairs greedily, using each incident ID at most once per side. In compare(), incident F1 credits matched pairs only when their classes agree. The upstream test expects F1 of 0.5 with one match and one unmatched incident on each side. A synthetic check would reverse two equal-score candidates with different classes and compare the resulting pair IDs and F1. Agreement between annotations does not establish which incident actually occurred. Static source inspection only."
     },
     "contribution": {
       "rating": 2,
@@ -22,5 +22,7 @@
     }
   },
   "primary_source": "https://github.com/xisen-w/commsfail/blob/4b4680b3cca378ec7b394d2aab8adb1a3d0331ef/commsfail/annotators/standard/agree.py",
-  "primary_revision": "4b4680b3cca378ec7b394d2aab8adb1a3d0331ef"
+  "primary_revision": "4b4680b3cca378ec7b394d2aab8adb1a3d0331ef",
+  "rights_and_maintenance": "Root LICENSE is MIT, copyright 2026 Xisen Wang. Rights to third-party traces and current maintenance are unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

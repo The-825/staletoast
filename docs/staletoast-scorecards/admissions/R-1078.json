@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "ApprovalGate.requireFor checks a named node and recognizes a node-name approval marker in context. AgentGraphApprovalGateTests uses an in-memory checkpoint store. Its assertions cover interruption before the guarded call, a saved checkpoint and execution after resuming with an approved node. This evidence leaves approver authentication, binding to exact task parameters and behavior across process restarts open. A synthetic check could pause a document-generation task, resume with and without the named approval, and compare invocation counts and output references. Selected source and tests inspected as text."
+      "basis": "The pinned catalog appraisal reports: ApprovalGate.requireFor checks a named node and recognizes a node-name approval marker in context. AgentGraphApprovalGateTests uses an in-memory checkpoint store. Its assertions cover interruption before the guarded call, a saved checkpoint and execution after resuming with an approved node. This evidence leaves approver authentication, binding to exact task parameters and behavior across process restarts open. A synthetic check could pause a document-generation task, resume with and without the named approval, and compare invocation counts and output references. Selected source and tests inspected as text."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/DataLLMHub/agentflow4j/blob/06b34df9625e8a95e4fb76bc134193bd6a058b86/agentflow4j-graph/src/main/java/io/github/datallmhub/agentflow4j/graph/ApprovalGate.java",
-  "primary_revision": "06b34df9625e8a95e4fb76bc134193bd6a058b86"
+  "primary_revision": "06b34df9625e8a95e4fb76bc134193bd6a058b86",
+  "rights_and_maintenance": "The root LICENSE contains Apache License 2.0. Third-party rights and maintenance beyond the snapshot are unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

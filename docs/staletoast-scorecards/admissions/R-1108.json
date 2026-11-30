@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "Static inspection of R-1092's fake-adapter engine test distinguished tool permission from a later task-acceptance request. AAMAD checks a written Operator Decision against the validation phase. The review fixture accepts a pending decision. For an existing project in brownfield Define, the rejected-status fixture supplies a requirements document and expects validation to fail. The corresponding approved fixture expects success. The validator parses status text. These checks do not authenticate the author or demonstrate that a deployment is blocked. A synthetic check would keep all required artifacts fixed and vary only the status between pending, rejected and approved. Compare the Operator Decision errors in review and brownfield Define. No upstream code or native check was run."
+      "basis": "The pinned catalog appraisal reports: Static inspection of R-1092's fake-adapter engine test distinguished tool permission from a later task-acceptance request. AAMAD checks a written Operator Decision against the validation phase. The review fixture accepts a pending decision. For an existing project in brownfield Define, the rejected-status fixture supplies a requirements document and expects validation to fail. The corresponding approved fixture expects success. The validator parses status text. These checks do not authenticate the author or demonstrate that a deployment is blocked. A synthetic check would keep all required artifacts fixed and vary only the status between pending, rejected and approved. Compare the Operator Decision errors in review and brownfield Define. No upstream code or native check was run."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/synaptic-ai-consulting/AAMAD/blob/af3f29faa7de5f0a241209b3a25a5c67d70b3082/tests/test_validator.py",
-  "primary_revision": "af3f29faa7de5f0a241209b3a25a5c67d70b3082"
+  "primary_revision": "af3f29faa7de5f0a241209b3a25a5c67d70b3082",
+  "rights_and_maintenance": "Software license, third-party rights and current maintenance remain unverified in the selected evidence.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

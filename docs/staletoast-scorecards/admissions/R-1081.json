@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "In frontend/src/hooks/useAutoSendBrief.ts, buildPromptFromBrief constructs the initial message from job metadata and returns null for the topic Resumed session. On a job ID change the hook treats any existing job event as a reason to skip sending. With a running job, a prompt and a clear local flag, it sets that flag before calling sendMessage. This shows a client-side handoff rule. It leaves delivery acknowledgement, concurrent clients and recovery after a failed send open. The documented human review of plans is outside this code path. A synthetic check could record attempted sends and acknowledged deliveries for new, resumed and already-active jobs, including a failed send and two open clients. Selected source inspection only."
+      "basis": "The pinned catalog appraisal reports: In frontend/src/hooks/useAutoSendBrief.ts, buildPromptFromBrief constructs the initial message from job metadata and returns null for the topic Resumed session. On a job ID change the hook treats any existing job event as a reason to skip sending. With a running job, a prompt and a clear local flag, it sets that flag before calling sendMessage. This shows a client-side handoff rule. It leaves delivery acknowledgement, concurrent clients and recovery after a failed send open. The documented human review of plans is outside this code path. A synthetic check could record attempted sends and acknowledged deliveries for new, resumed and already-active jobs, including a failed send and two open clients. Selected source inspection only."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/olivomarco/vbd-copilot/blob/c7fb855680f6bb72c8c6e885d0e8e1ff095dbb56/frontend/src/hooks/useAutoSendBrief.ts",
-  "primary_revision": "c7fb855680f6bb72c8c6e885d0e8e1ff095dbb56"
+  "primary_revision": "c7fb855680f6bb72c8c6e885d0e8e1ff095dbb56",
+  "rights_and_maintenance": "The root package.json declares ISC. No root license text was identified in this archive. Rights for bundled components and maintenance beyond the snapshot remain unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

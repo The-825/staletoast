@@ -13,16 +13,16 @@
     "authority": null,
     "coordination": {
       "rating": 3,
-      "basis": "People answer information-seeking questions during the image game. Target identification and the number of questions are both reported."
+      "basis": "The pinned catalog appraisal reports: People answer information-seeking questions during the image game. Target identification and the number of questions are both reported."
     },
     "execution": null,
     "outcomes": {
       "rating": 3,
-      "basis": "In the 25-image game with an initial description and human answers, target selection rose from 58.5 percent before questioning to 75.0 percent afterward, with 7.24 questions on average."
+      "basis": "The pinned catalog appraisal reports: In the 25-image game with an initial description and human answers, target selection rose from 58.5 percent before questioning to 75.0 percent afterward, with 7.24 questions on average."
     },
     "evidence": {
       "rating": 3,
-      "basis": "A questioner uses expected information gain to distinguish candidate images. Forty participants across two experiments played ten games each, answering yes, no or N/A. Table 4 reports a before/after comparison for the 25-image task with an initial description. Table 3 concerns a different, ten-image task. Table 2 uses synthetic answerers and supplies no independent human result. C-449 separates ambiguity detection from answering in knowledge-base benchmarks. Section 3 describes how the model updates its beliefs about candidate images after each answer. The before/after design does not isolate the advantage of information-gain selection over another questioning policy. A proposed check would replay the same synthetic candidate sets under information-gain and random questioning with identical answer and stopping rules. Compare correct target selection at a fixed question budget and turns consumed. Live user workload, replication and dataset redistribution rights remain unverified."
+      "basis": "The pinned catalog appraisal reports: A questioner uses expected information gain to distinguish candidate images. Forty participants across two experiments played ten games each, answering yes, no or N/A. Table 4 reports a before/after comparison for the 25-image task with an initial description. Table 3 concerns a different, ten-image task. Table 2 uses synthetic answerers and supplies no independent human result. C-449 separates ambiguity detection from answering in knowledge-base benchmarks. Section 3 describes how the model updates its beliefs about candidate images after each answer. The before/after design does not isolate the advantage of information-gain selection over another questioning policy. A proposed check would replay the same synthetic candidate sets under information-gain and random questioning with identical answer and stopping rules. Compare correct target selection at a fixed question budget and turns consumed. Live user workload, replication and dataset redistribution rights remain unverified."
     },
     "contribution": null
   },

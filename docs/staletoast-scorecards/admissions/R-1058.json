@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The README describes explicit approvals in local Markdown. Static inspection of hooks/approval-check shows two decisions. Closure requires an approved status, a named non-pending approver and an approved version equal to the current task version. The stale-only write check permits an initial draft but blocks a mismatched approved version. Both reject ambiguous duplicate approval fields. This adds a version mismatch check to decision gates that only track an approval or deadline. The recorded name is a text field; identity authentication and changes that leave the version unchanged are outside this evidence. A synthetic native check can compare draft writes and closure across pending, matching, stale and duplicate-field fixtures and count false permits. No upstream execution or observed human outcome. The category records README coverage, supplemented by static inspection."
+      "basis": "The pinned catalog appraisal reports: The README describes explicit approvals in local Markdown. Static inspection of hooks/approval-check shows two decisions. Closure requires an approved status, a named non-pending approver and an approved version equal to the current task version. The stale-only write check permits an initial draft but blocks a mismatched approved version. Both reject ambiguous duplicate approval fields. This adds a version mismatch check to decision gates that only track an approval or deadline. The recorded name is a text field; identity authentication and changes that leave the version unchanged are outside this evidence. A synthetic native check can compare draft writes and closure across pending, matching, stale and duplicate-field fixtures and count false permits. No upstream execution or observed human outcome. The category records README coverage, supplemented by static inspection."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/hkwuks/TaskFlow/blob/0d464f036f1a3cc59905dc58e637a60361afa8ae/hooks/approval-check",
-  "primary_revision": "0d464f036f1a3cc59905dc58e637a60361afa8ae"
+  "primary_revision": "0d464f036f1a3cc59905dc58e637a60361afa8ae",
+  "rights_and_maintenance": "GNU Affero General Public License version 3 at the pinned revision. Continuing maintenance and dependency rights unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

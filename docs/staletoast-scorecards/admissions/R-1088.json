@@ -19,10 +19,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The README describes a listing draft that pauses for human review. R-1086 follows an approved edit into a downstream mock request. Here the rejection test edits the title while rejecting a run and expects the revised title to remain in the returned listing, the run to be rejected and the delivery mode to be skipped. Another test closes one workflow object and creates another with the same settings, then approves the saved run ID and checks for completed status and a resumed event. These tests were inspected and not run. They do not verify an operating-system process restart, binding to a particular policy revision, or an external delivery. A synthetic native check would edit a draft, reject it, restart the process and compare the stored title, decision and number of delivery attempts with the pre-restart values. This check has not been run."
+      "basis": "The pinned catalog appraisal reports: The README describes a listing draft that pauses for human review. R-1086 follows an approved edit into a downstream mock request. Here the rejection test edits the title while rejecting a run and expects the revised title to remain in the returned listing, the run to be rejected and the delivery mode to be skipped. Another test closes one workflow object and creates another with the same settings, then approves the saved run ID and checks for completed status and a resumed event. These tests were inspected and not run. They do not verify an operating-system process restart, binding to a particular policy revision, or an external delivery. A synthetic native check would edit a draft, reject it, restart the process and compare the stored title, decision and number of delivery attempts with the pre-restart values. This check has not been run."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/jack81st/launchguard-ai/blob/e02d0ffd4a3afa016b4945032165d6d7bb95a379/tests/test_workflow.py",
-  "primary_revision": "e02d0ffd4a3afa016b4945032165d6d7bb95a379"
+  "primary_revision": "e02d0ffd4a3afa016b4945032165d6d7bb95a379",
+  "rights_and_maintenance": "Root LICENSE contains the MIT License. Vendored rights and ongoing maintenance remain unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

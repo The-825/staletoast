@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "A failure-injection test interrupts a synthetic refund workflow after the tool executes but before completion is recorded. It starts the scenario again with the same run ID and expects a completed state, one refund row and a recovery marker. The demo recipient records attempts separately and uses a PostgreSQL conflict check on the idempotency key when inserting a refund. Earlier local ticket-recovery fixtures cover failure of a verification read. This fixture makes the recipient-side requirement explicit across process interruption. External recipients, payment services, and operator approval quality are unverified. A native synthetic check could interrupt two identical workflows at the same point, enable deduplication on only one recipient and compare attempts, unique effects and recovered completions. No upstream execution."
+      "basis": "The pinned catalog appraisal reports: A failure-injection test interrupts a synthetic refund workflow after the tool executes but before completion is recorded. It starts the scenario again with the same run ID and expects a completed state, one refund row and a recovery marker. The demo recipient records attempts separately and uses a PostgreSQL conflict check on the idempotency key when inserting a refund. Earlier local ticket-recovery fixtures cover failure of a verification read. This fixture makes the recipient-side requirement explicit across process interruption. External recipients, payment services, and operator approval quality are unverified. A native synthetic check could interrupt two identical workflows at the same point, enable deduplication on only one recipient and compare attempts, unique effects and recovered completions. No upstream execution."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/therajtiwari/durable-agents/blob/02e0515d19bbefc000f44df1df72e43890d8df7c/tests/chaos/test_chaos.py",
-  "primary_revision": "02e0515d19bbefc000f44df1df72e43890d8df7c"
+  "primary_revision": "02e0515d19bbefc000f44df1df72e43890d8df7c",
+  "rights_and_maintenance": "Root LICENSE is MIT at the pin. Dependency rights and continuing maintenance unassessed.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

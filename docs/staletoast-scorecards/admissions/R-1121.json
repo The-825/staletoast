@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "The patch applier checks the normalized target block hash before replacement and records revision-roadmap item IDs alongside applied edits. Its replacement test expects one block to change and seven to remain byte-identical. The authors separately report claim-strength or hedge drift in 7 of 16 unguarded and 1 of 16 guarded item-replicates under a prompt comparison. Those counts do not measure the shipped patch pipeline or guarantee factual fidelity inside an edited block. Static inspection only. Replacement test: https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/scripts/test_ars_apply_revision_patch.py#L297. Reported prompt comparison: https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/evals/heldout/revision_claim_drift/measurement-2026-08-07.json"
+      "basis": "The pinned catalog appraisal reports: The patch applier checks the normalized target block hash before replacement and records revision-roadmap item IDs alongside applied edits. Its replacement test expects one block to change and seven to remain byte-identical. The authors separately report claim-strength or hedge drift in 7 of 16 unguarded and 1 of 16 guarded item-replicates under a prompt comparison. Those counts do not measure the shipped patch pipeline or guarantee factual fidelity inside an edited block. Static inspection only. Replacement test: https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/scripts/test_ars_apply_revision_patch.py#L297. Reported prompt comparison: https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/evals/heldout/revision_claim_drift/measurement-2026-08-07.json"
     },
     "contribution": null
   },
   "primary_source": "https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/scripts/ars_apply_revision_patch.py",
-  "primary_revision": "1d42587c373890394edf0d0f9976069e13804b34"
+  "primary_revision": "1d42587c373890394edf0d0f9976069e13804b34",
+  "rights_and_maintenance": "CC BY-NC 4.0. Attribution: https://github.com/Imbad0202/academic-research-skills/blob/1d42587c373890394edf0d0f9976069e13804b34/LICENSE. Commercial reuse permissions and maintenance cadence unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }

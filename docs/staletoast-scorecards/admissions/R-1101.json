@@ -17,10 +17,12 @@
     "outcomes": null,
     "evidence": {
       "rating": 2,
-      "basis": "R-1097 tests editing an action under approval. RouteBR tests whether the controller retains the primary action identity when routing a request to a human. Controller.route evaluates the proposed primary action against runtime policy. With state enforcement on, a non-ALLOW boundary returns the original action ID and a bounded terminal. A replay test expects HANDOFF and A1_ADVISORY as the returned action ID. The proposed alternative remains in the recorded top-k trace. Its escalation rule applies to all actions. Despite the test name, this fixture cannot show that the secondary action was independently allowed. Disabling state enforcement in the ablation test permits dispatch. These assertions cover the routing result. They do not establish delivery to a human. A synthetic check would separately verify an advisory-only handoff rule and an allowed alternative, then inspect the returned action and terminal. No upstream code or native check was executed."
+      "basis": "The pinned catalog appraisal reports: R-1097 tests editing an action under approval. RouteBR tests whether the controller retains the primary action identity when routing a request to a human. Controller.route evaluates the proposed primary action against runtime policy. With state enforcement on, a non-ALLOW boundary returns the original action ID and a bounded terminal. A replay test expects HANDOFF and A1_ADVISORY as the returned action ID. The proposed alternative remains in the recorded top-k trace. Its escalation rule applies to all actions. Despite the test name, this fixture cannot show that the secondary action was independently allowed. Disabling state enforcement in the ablation test permits dispatch. These assertions cover the routing result. They do not establish delivery to a human. A synthetic check would separately verify an advisory-only handoff rule and an allowed alternative, then inspect the returned action and terminal. No upstream code or native check was executed."
     },
     "contribution": null
   },
   "primary_source": "https://github.com/ygccoder/routebr/blob/c6c59e48784e6d4e0a368c46e706ce6dc0136bce/tests/test_controller.py",
-  "primary_revision": "c6c59e48784e6d4e0a368c46e706ce6dc0136bce"
+  "primary_revision": "c6c59e48784e6d4e0a368c46e706ce6dc0136bce",
+  "rights_and_maintenance": "The root LICENSE is MIT. Dependency rights and current maintenance remain unverified.",
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
 }
