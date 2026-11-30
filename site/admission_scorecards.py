@@ -23,11 +23,16 @@ def evidence_digests(docs):
     from build_priorities import SOURCES, identified_rows, ledger_section
     ledger = ledger_section((docs / SOURCES["research_source_sha256"]).read_text(encoding="utf-8"))
     appraisal = (docs / SOURCES["appraisal_source_sha256"]).read_text(encoding="utf-8")
-    sources = identified_rows(ledger, {6, 7}, raw=True)
-    reviews = identified_rows(appraisal, {7, 8}, raw=True)
+    sources = identified_rows(ledger, {6, 7})
+    reviews = identified_rows(appraisal, {7, 8})
     if sources.keys() != reviews.keys():
         raise ValueError("research and appraisal IDs do not match")
-    evidence = {identity: [row, reviews[identity]] for identity, row in sources.items()}
+    # Use canonical table spacing to preserve the existing fingerprints.
+    def normalized(row):
+        return "| " + " | ".join(row) + " |"
+
+    evidence = {identity: [normalized(row), normalized(reviews[identity])]
+                for identity, row in sources.items()}
     landscape = json.loads((docs / "collaborative-intelligence-repository-landscape.json").read_text(encoding="utf-8"))
     for row in landscape["repositories"]:
         # Popularity and its observation date do not support collaboration ratings.
@@ -96,6 +101,16 @@ def check_admissions(docs, priorities):
 
 def cards_for_edition(docs, edition_date, priorities):
     cards = admission_cards(docs, edition_date, priorities)
+    if edition_date > BASELINE:
+        history = docs / "staletoast-chart-history" / (BASELINE + ".json")
+        if history.exists():
+            baseline = json.loads(history.read_text(encoding="utf-8"))
+            for category, chart in baseline["charts"].items():
+                old = set(chart["off_chart_ids"]) | {row["id"] for row in chart["entries"]}
+                missing = [row["id"] for row in priorities[category] if eligible(row, category)
+                           and row["id"] not in old and row["id"] not in cards]
+                if missing:
+                    raise ValueError("missing admission scorecard for edition: " + ", ".join(sorted(missing)))
     cards.update(load_cards(docs, edition_date))
     return cards
 

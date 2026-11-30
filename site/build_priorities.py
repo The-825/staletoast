@@ -30,7 +30,7 @@ def ledger_section(text):
     return text.split("## Source ledger", 1)[1].split("### Entry metadata", 1)[0]
 
 
-def identified_rows(text, widths, *, raw=False):
+def identified_rows(text, widths):
     rows = {}
     for line in text.splitlines():
         if not line.startswith("|"):
@@ -42,7 +42,7 @@ def identified_rows(text, widths, *, raw=False):
             raise ValueError(f"{row[0]}: malformed source row")
         if row[0] in rows:
             raise ValueError(f"{row[0]}: duplicate source ID")
-        rows[row[0]] = line if raw else row
+        rows[row[0]] = row
     return rows
 
 

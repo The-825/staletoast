@@ -45,6 +45,8 @@ def assess(card):
     revision = card.get("source_revision")
     bound = isinstance(revision, str) and re.fullmatch(r"(?:[0-9a-f]{40}|sha256:[0-9a-f]{64})", revision)
     source = urlsplit(card["source"])
+    if source.username is not None or source.password is not None:
+        raise ValueError("a public HTTPS source URL is required")
     cited = source.scheme == "https" and bool(source.hostname)
     if cited:
         public_url(card["source"])

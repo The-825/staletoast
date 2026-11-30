@@ -63,3 +63,19 @@ class AdmissionCoverageTests(unittest.TestCase):
         old = {"entries": [], "off_chart_ids": []}
         with self.assertRaisesRegex(ValueError, "C-101"):
             admissions.check_edition({"charts": {"research": chart}}, {"charts": {"research": old}})
+
+    def test_padding_and_dated_override(self):
+        self.put()
+        self.ledger.write_text(self.ledger.read_text().replace("|C-101|", "| C-101 |"))
+        admissions.check_admissions(self.docs, self.rows)
+        self.card["effective_from"] = "2026-12-07"
+        self.put()
+        from collaboration_rubric import METHOD
+        override = {"method": METHOD, "edition_date": "2026-11-30", "cards": [self.card]}
+        (self.folder.parent / "2026-11-30.json").write_text(json.dumps(override))
+        with self.assertRaisesRegex(ValueError, "missing admission scorecard"):
+            admissions.cards_for_edition(self.docs, "2026-11-30", self.rows)
+        self.card["source"] = "http://user@example.org"
+        self.put()
+        with self.assertRaisesRegex(ValueError, "HTTPS"):
+            admissions.admission_cards(self.docs, "2026-12-07", self.rows)
