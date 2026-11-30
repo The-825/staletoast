@@ -158,13 +158,12 @@ def assess(card, *, expected_commit=None):
     family = card.get("evidence_family")
     revision = card.get("source_revision")
     bound = bool(isinstance(revision, str) and re.fullmatch(r"(?:[0-9a-f]{40}|sha256:[0-9a-f]{64})", revision))
-    revision_stale = bool(
-        bound
-        and expected_commit
-        and ("primary_revision" in card or re.fullmatch(r"[0-9a-f]{40}", revision))
-        and card.get("primary_revision", revision) != expected_commit
-    )
     source = urlsplit(card["source"])
+    embedded = re.search(r"/(?:blob|tree|commit)/([0-9a-f]{40})(?:/|$)", source.path)
+    upstream = card.get("primary_revision", revision)
+    revision_stale = bool(embedded and embedded[1] != revision)
+    if expected_commit is not None:
+        revision_stale |= not bool(re.fullmatch(r"[0-9a-f]{40}", expected_commit)) or upstream != expected_commit
     if source.username is not None or source.password is not None:
         raise ValueError("a public HTTPS source URL is required")
     cited = source.scheme == "https" and bool(source.hostname)
@@ -188,6 +187,18 @@ def assess(card, *, expected_commit=None):
     return result
 
 
+def assess_repository(card, repository):
+    commit = repository.get("snapshot_commit")
+    if not isinstance(commit, str) or not re.fullmatch(r"[0-9a-f]{40}", commit):
+        raise ValueError("repository scorecard requires a pinned catalog snapshot")
+    if "primary_revision" not in card:
+        # Historical cards use the upstream artifact itself as their appraisal.
+        base = repository.get("url", "").rstrip("/")
+        if not base or not card["source"].startswith(base + "/blob/" + commit + "/"):
+            raise ValueError("repository appraisal needs its explicit upstream revision")
+    return assess(card, expected_commit=commit)
+
+
 def prepare(rows, cards, *, repositories_by_id=None):
     scored, provisional = [], []
     for row in rows:
@@ -195,8 +206,8 @@ def prepare(rows, cards, *, repositories_by_id=None):
         if card is None:
             provisional.append(dict(id=row["id"], established=0, unresolved=100, status="missing-scorecard"))
             continue
-        repository = (repositories_by_id or {}).get(row["id"], {})
-        score = assess(card, expected_commit=repository.get("snapshot_commit"))
+        score = (assess_repository(card, repositories_by_id[row["id"]])
+                 if repositories_by_id is not None else assess(card))
         if not isinstance(card["source"], str) or not card["source"].strip():
             raise ValueError("scorecard requires a pinned evidence reference")
         if score["unresolved"] or not score["evidence_bound"]:

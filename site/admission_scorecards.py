@@ -5,7 +5,7 @@ import hashlib
 import json
 import re
 
-from collaboration_rubric import ANCHOR_REVISION, assess, load_cards
+from collaboration_rubric import ANCHOR_REVISION, assess, assess_repository, load_cards
 
 BASELINE = "2026-11-23"
 
@@ -43,6 +43,18 @@ def evidence_digests(docs):
             for key, value in evidence.items()}
 
 
+def repository_rows(docs):
+    path = docs / "collaborative-intelligence-repository-landscape.json"
+    return {row["id"]: row for row in json.loads(path.read_text(encoding="utf-8"))["repositories"]}
+
+
+def check_bound(card, repositories):
+    identity = card["id"]
+    result = assess_repository(card, repositories[identity]) if identity in repositories else assess(card)
+    if not result["evidence_bound"] or result["unresolved"] == 100:
+        raise ValueError(f"{identity}: record at least one source-bound dimension rating")
+
+
 def admission_cards(docs, edition_date, priorities):
     if edition_date <= BASELINE:
         return {}
@@ -50,6 +62,7 @@ def admission_cards(docs, edition_date, priorities):
               for row in priorities[category] if eligible(row, category)}
     cards = {}
     digests = evidence_digests(docs)
+    repositories = repository_rows(docs)
     folder = docs / "staletoast-scorecards" / "admissions"
     for path in sorted(folder.glob("*.json")):
         card = json.loads(path.read_text(encoding="utf-8"))
@@ -66,6 +79,8 @@ def admission_cards(docs, edition_date, priorities):
         if "carry_from_edition" not in card and card.get("anchor_revision") != ANCHOR_REVISION:
             raise ValueError(f"{identity}: review each rating against the current rubric anchors")
         if "carry_from_edition" in card:
+            if set(card) != {"id", "effective_from", "carry_from_edition", "appraisal_sha256"}:
+                raise ValueError(f"{identity}: a carry record may contain only provenance metadata")
             origin = date.fromisoformat(card["carry_from_edition"])
             if origin >= first:
                 raise ValueError(f"{identity}: invalid scorecard carry date")
@@ -73,9 +88,7 @@ def admission_cards(docs, edition_date, priorities):
             if carried is None:
                 raise ValueError(f"{identity}: missing original dated scorecard")
             card = {**carried, **card}
-        result = assess(card)
-        if not result["evidence_bound"] or result["unresolved"] == 100:
-            raise ValueError(f"{identity}: record at least one source-bound dimension rating")
+        check_bound(card, repositories)
         cards[identity] = card
     return cards
 
@@ -113,7 +126,17 @@ def cards_for_edition(docs, edition_date, priorities):
                            and row["id"] not in old and row["id"] not in cards]
                 if missing:
                     raise ValueError("missing admission scorecard for edition: " + ", ".join(sorted(missing)))
-    cards.update(load_cards(docs, edition_date))
+    overrides = load_cards(docs, edition_date)
+    overlap = cards.keys() & overrides.keys()
+    if overlap:
+        repositories = repository_rows(docs)
+        for identity in overlap:
+            override = overrides[identity]
+            if (override.get("anchor_revision") != ANCHOR_REVISION
+                    or override.get("appraisal_sha256") != cards[identity]["appraisal_sha256"]):
+                raise ValueError(f"{identity}: dated override needs current anchors and appraisal fingerprint")
+            check_bound(override, repositories)
+    cards.update(overrides)
     return cards
 
 

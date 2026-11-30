@@ -94,3 +94,55 @@ class AdmissionCoverageTests(unittest.TestCase):
         self.card["source_revision"] = "sha256:" + "a" * 64
         self.assertFalse(assess(self.card, expected_commit="c" * 40)["evidence_bound"])
         self.assertTrue(assess(self.card, expected_commit="b" * 40)["evidence_bound"])
+
+    def test_repository_pins_at_intake_and_preview(self):
+        from collaboration_rubric import assess_repository
+        commit = "c" * 40
+        repo = {"id": "R-101", "url": "https://github.com/example/project", "snapshot_commit": commit}
+        path = self.docs / "collaborative-intelligence-repository-landscape.json"
+        path.write_text(json.dumps({"repositories": [repo]}))
+        self.rows["research"] = []
+        self.rows["repositories"] = [{"id": repo["id"], "review_depth": "readme-screened"}]
+        card = dict(self.card, id=repo["id"], primary_revision=commit,
+                    appraisal_sha256=admissions.evidence_digests(self.docs)[repo["id"]])
+        card_path = self.folder / "R-101.json"
+        for revision in ("a" * 40, "sha256:" + "a" * 64):
+            for wrong in (None, "b" * 40):
+                bad = dict(card, source_revision=revision, primary_revision=wrong)
+                if wrong is None:
+                    del bad["primary_revision"]
+                card_path.write_text(json.dumps(bad))
+                with self.assertRaises(ValueError):
+                    admissions.check_admissions(self.docs, self.rows)
+                with self.assertRaises(ValueError):
+                    admissions.cards_for_edition(self.docs, "2026-11-30", self.rows)
+            card_path.write_text(json.dumps(dict(card, source_revision=revision)))
+            admissions.check_admissions(self.docs, self.rows)
+        for wrong in (None, "abc"):
+            with self.assertRaises(ValueError):
+                assess_repository(card, dict(repo, snapshot_commit=wrong))
+        card["source"] = repo["url"] + "/blob/" + "e" * 40 + "/README.md"
+        self.assertFalse(assess_repository(card, repo)["evidence_bound"])
+
+    def test_carry_preserves_original_and_override_requires_binding(self):
+        from collaboration_rubric import METHOD
+        history = self.folder.parent
+        def dated(day, card):
+            (history / (day + ".json")).write_text(json.dumps(
+                {"method": METHOD, "edition_date": day, "cards": [card]}))
+        dated("2026-11-23", self.card)
+        carry = {k: self.card[k] for k in ("id", "effective_from", "appraisal_sha256")}
+        carry["carry_from_edition"] = "2026-11-23"
+        path = self.folder / "C-101.json"
+        path.write_text(json.dumps(carry))
+        admissions.check_admissions(self.docs, self.rows)
+        path.write_text(json.dumps(dict(carry, ratings=self.card["ratings"])))
+        with self.assertRaisesRegex(ValueError, "only provenance"):
+            admissions.check_admissions(self.docs, self.rows)
+        self.put()
+        for field in ("anchor_revision", "appraisal_sha256"):
+            bad = dict(self.card)
+            bad.pop(field)
+            dated("2026-11-30", bad)
+            with self.assertRaisesRegex(ValueError, "dated override"):
+                admissions.cards_for_edition(self.docs, "2026-11-30", self.rows)
