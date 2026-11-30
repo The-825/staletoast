@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-23",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "a1a2610c6df870560baaed88c968450dc9f583238db7d2aeea8445a454784563",
-  "appraisal_source_sha256": "0dec1be8157001fcc64412868898747539394fd0f73de5ea3c7df034716e9f29",
+  "research_source_sha256": "6f158e4d30e7ae78f424978d611b0d40e1831a44d9acfeb84bc023e41938eb54",
+  "appraisal_source_sha256": "8f811be1859db3b7e506c74afc58ec52596378573770bf75e44ce2ad5c69b4e8",
   "repository_source_sha256": "532fab7557fd04dc29e3a48049a05bc7d61f85822e07a655540753f5101740dd",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -2359,6 +2359,28 @@
       ],
       "directness": "D2 adjacent",
       "family": "CHO-MIDBENCH-GUI",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 28,
+      "priority_key": [
+        6,
+        1,
+        2
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-455",
+      "title": "Designing Behavior-Aware AI to Improve the Human-AI Team Performance in AI-Assisted Decision Making",
+      "url": "https://doi.org/10.24963/ijcai.2024/344",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D2 adjacent",
+      "family": "MAHMOOD-BEHAVIOR-AWARE-TRAINING",
       "horizon": "single",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",
