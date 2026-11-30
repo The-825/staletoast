@@ -62,6 +62,46 @@
       "canonical_url": "https://aclanthology.org/2021.emnlp-main.44/",
       "verified_date": "2026-11-29",
       "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-451",
+      "verified_first_author": "Jingheng Ye",
+      "verified_title": "ProductAgent: Benchmarking Conversational Product Search Agent with Asking Clarification Questions",
+      "venue_or_record_type": "EMNLP Industry Track",
+      "year": 2025,
+      "canonical_url": "https://aclanthology.org/2025.emnlp-industry.25/",
+      "verified_date": "2026-11-30",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-452",
+      "verified_first_author": "Yeongjae Cho",
+      "verified_title": "Why Act Without Asking? Evaluating Mobile GUI Agents under Ambiguous Instructions",
+      "venue_or_record_type": "EMNLP",
+      "year": 2026,
+      "canonical_url": "https://aclanthology.org/2026.emnlp-main.1236/",
+      "verified_date": "2026-11-30",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-453",
+      "verified_first_author": "Daisuke Yukita",
+      "verified_title": "Human-AI Writing as Distributed Cognition: Reassessing Collaborative Writing Theories in the Age of LLMs",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2025,
+      "canonical_url": "https://arxiv.org/abs/2505.16254v4",
+      "verified_date": "2026-11-30",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-455",
+      "verified_first_author": "Syed Hasan Amin Mahmood",
+      "verified_title": "Designing Behavior-Aware AI to Improve the Human-AI Team Performance in AI-Assisted Decision Making",
+      "venue_or_record_type": "IJCAI",
+      "year": 2024,
+      "canonical_url": "https://doi.org/10.24963/ijcai.2024/344",
+      "verified_date": "2026-11-30",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
     }
   ]
 }

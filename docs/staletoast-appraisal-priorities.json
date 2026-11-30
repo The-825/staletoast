@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-23",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "6f158e4d30e7ae78f424978d611b0d40e1831a44d9acfeb84bc023e41938eb54",
+  "research_source_sha256": "65a010048efb1c625734f73e450f796b3df6af8103c5f44095ab733829be7522",
   "appraisal_source_sha256": "8f811be1859db3b7e506c74afc58ec52596378573770bf75e44ce2ad5c69b4e8",
   "repository_source_sha256": "532fab7557fd04dc29e3a48049a05bc7d61f85822e07a655540753f5101740dd",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
