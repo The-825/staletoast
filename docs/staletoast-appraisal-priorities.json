@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "3101bf9be0633b09ce55a015c8b685ea9b95b7c894f55a6f805294f191795fd1",
-  "appraisal_source_sha256": "b319ebce0b08cd8ce300cde9aa22885526e3e048b7ff7f4854db2721aeae00e4",
+  "research_source_sha256": "3a85d5807f4cd4c26b00cea94977cc59fac1204e508eff64b6f56746e69d155d",
+  "appraisal_source_sha256": "71e8946c036cd9dd3e03100d77854c06c2c9bc53e0d0c36c9c570a2ecc122f32",
   "repository_source_sha256": "46ef8661a8d7e2cd34a1356c33358ea74d677b37b4124d6d113b6e3bf523774d",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -2164,6 +2164,28 @@
       "horizon": "single",
       "review_depth": "screened-structural",
       "record_state": "reviewed-catalog",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 28,
+      "priority_key": [
+        6,
+        1,
+        2
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-442",
+      "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+      "url": "https://doi.org/10.1145/3579605",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D2 adjacent",
+      "family": "VASCONCELOS-MAZE",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
       "appraisal_state": "source-screened",
       "automated_screen": false,
       "appraisal_priority_rank": 28,
