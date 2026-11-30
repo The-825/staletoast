@@ -51059,6 +51059,40 @@
       "license_status": "The pinned root LICENSE contains the MIT license. Third-party rights and maintenance beyond this snapshot are unassessed.",
       "aliases": [],
       "readme_content_sha256": "e7b3b5df26011a5e700c718ac161593cc9456397877dc33c9350b5e676728a27"
+    },
+    {
+      "id": "R-1109",
+      "repository": "jugugug/AgentHandoff",
+      "url": "https://github.com/jugugug/AgentHandoff",
+      "snapshot_commit": "2906cb8a9ceee9eca8e086619c1951b5e8f98b12",
+      "upstream_revision": "2906cb8a9ceee9eca8e086619c1951b5e8f98b12",
+      "snapshot_date": "2026-11-27",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "source-anchored-requirement-handoff",
+      "category": "coding-tools",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/jugugug/AgentHandoff/blob/2906cb8a9ceee9eca8e086619c1951b5e8f98b12/agent-handoff/scripts/prd_format.py",
+      "evidence_note": "The requirements renderer checks a quoted byte range against a source turn and its recorded role. A confirmed requirement needs acceptance criteria and a user span marked as a request, confirmation or revision. The invalid-extraction fixture relabels an assistant suggestion as confirmation and expects rejection. These checks do not authenticate the speaker or establish that the quotation entails the proposed requirement. A synthetic handoff could compare identical wording under user and assistant roles and count incorrectly accepted requirements. Static source and fixture inspection only.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "P",
+        "evaluation_surface": "U",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "The pinned root LICENSE states MIT. Rights to redistribute conversations and ongoing maintenance are unassessed.",
+      "aliases": [],
+      "readme_content_sha256": "692527c64d87810be80fcb16a0dc74afd00bd084ae84c0bc2eebf42d2c6d2724"
     }
   ],
   "unresolved_identities": [],
@@ -51085,9 +51119,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 306,
+    "detailed_appraisal_count": 307,
     "portable_only_count": 105,
-    "total_repository_count": 1115,
+    "total_repository_count": 1116,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -51897,6 +51931,7 @@
     "R-1123",
     "R-1124",
     "R-1125",
-    "R-1079"
+    "R-1079",
+    "R-1109"
   ]
 }

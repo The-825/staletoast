@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "a1a2610c6df870560baaed88c968450dc9f583238db7d2aeea8445a454784563",
   "appraisal_source_sha256": "0dec1be8157001fcc64412868898747539394fd0f73de5ea3c7df034716e9f29",
-  "repository_source_sha256": "49644aaff6d67923c31999df214a79edbf2184ceae35c3201d2f2c502ceaffd2",
+  "repository_source_sha256": "f3b548d72e5660777db9cb0a9141f8b49cbace59ce1a33b668dc1b92f706a262",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -17894,6 +17894,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "phase-specific-operator-decision",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1109",
+      "repository": "jugugug/AgentHandoff",
+      "url": "https://github.com/jugugug/AgentHandoff",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "source-anchored-requirement-handoff",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
