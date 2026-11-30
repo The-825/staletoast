@@ -1,0 +1,28 @@
+{
+  "id": "R-1109",
+  "effective_from": "2026-11-30",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/jugugug/AgentHandoff/blob/2906cb8a9ceee9eca8e086619c1951b5e8f98b12/agent-handoff/scripts/prd_format.py",
+  "source_revision": "2906cb8a9ceee9eca8e086619c1951b5e8f98b12",
+  "evidence_family": "github:jugugug/agenthandoff",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The invalid-extraction fixture distinguishes an assistant suggestion from recorded user confirmation. The renderer also requires acceptance criteria for confirmed requirements."
+    },
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "The worked fixture changes the relation on an assistant suggestion and expects rejection when producing the document. This is static evidence of a prototype scenario."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The renderer and invalid-extraction fixture are pinned to the same revision. No upstream execution was observed."
+    },
+    "contribution": null
+  },
+  "appraisal_sha256": "9fbfd8984a62bad3964b3cc31c420847aaba0f35583a0a20d9aaacb19d6969b0"
+}
