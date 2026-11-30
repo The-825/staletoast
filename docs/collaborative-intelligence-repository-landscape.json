@@ -51093,6 +51093,40 @@
       "license_status": "The pinned root LICENSE states MIT. Rights to redistribute conversations and ongoing maintenance are unassessed.",
       "aliases": [],
       "readme_content_sha256": "692527c64d87810be80fcb16a0dc74afd00bd084ae84c0bc2eebf42d2c6d2724"
+    },
+    {
+      "id": "R-1075",
+      "repository": "jingni-wu/agentic-annotation-pipeline",
+      "url": "https://github.com/jingni-wu/agentic-annotation-pipeline",
+      "snapshot_commit": "b9b34bc6272214789d90be33e11e063c48b70029",
+      "upstream_revision": "b9b34bc6272214789d90be33e11e063c48b70029",
+      "snapshot_date": "2026-11-24",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "human-approval-of-revised-annotation-guidelines",
+      "category": "annotation-curation",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/jingni-wu/agentic-annotation-pipeline/blob/b9b34bc6272214789d90be33e11e063c48b70029/annotation_agent/routing.py",
+      "evidence_note": "The annotation graph sends revised guidelines back to a human before the two annotators label another round. Below the agreement threshold, route_after_analysis sends work to revision until the round cap permits adjudication despite low agreement. Agreement between annotators does not establish label accuracy. The pinned test imports pipeline, but the archive has no top-level pipeline module. Selected code and test text inspected without execution. A synthetic check would reject revised instructions, verify annotation stays paused until approval and compare adjudicated labels against held-out answers. If the judge call raises, adjudication still reads output.reason, which may be unset or come from the previous item.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "P",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "P",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "No named license file in the pinned archive and no license grant identified in the README. Code reuse rights unverified. The README describes an MVP. Current maintenance unassessed.",
+      "aliases": [],
+      "readme_content_sha256": "b02e10459f8e84051905d21eaf8dcc6e0fcccc3131748c4f0b64a94e5b95a3c0"
     }
   ],
   "unresolved_identities": [],
@@ -51119,9 +51153,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 307,
+    "detailed_appraisal_count": 308,
     "portable_only_count": 105,
-    "total_repository_count": 1116,
+    "total_repository_count": 1117,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -51932,6 +51966,7 @@
     "R-1124",
     "R-1125",
     "R-1079",
-    "R-1109"
+    "R-1109",
+    "R-1075"
   ]
 }
