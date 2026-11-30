@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/therajtiwari/durable-agents/blob/02e0515d19bbefc000f44df1df72e43890d8df7c/tests/chaos/test_chaos.py",
   "primary_revision": "02e0515d19bbefc000f44df1df72e43890d8df7c",
   "rights_and_maintenance": "Root LICENSE is MIT at the pin. Dependency rights and continuing maintenance unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

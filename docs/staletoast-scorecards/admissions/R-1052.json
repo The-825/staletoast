@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/shafaypro/DecisionOS/blob/af288e9f1e6c6c097e3eccd30f3b97a85ac22a69/src/app/api/decisions/ask/route.ts",
   "primary_revision": "af288e9f1e6c6c097e3eccd30f3b97a85ac22a69",
   "rights_and_maintenance": "MIT license at the pinned revision. Dependency rights and ongoing maintenance were not assessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

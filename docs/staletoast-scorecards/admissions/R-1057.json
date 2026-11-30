@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/timmcleod/agent-workflows/blob/50a4c79b73a98753c63c37b748e07ac4860f60cf/tests/Feature/AwaitHumanTimeoutTest.php",
   "primary_revision": "50a4c79b73a98753c63c37b748e07ac4860f60cf",
   "rights_and_maintenance": "MIT License at the pinned revision. Continuing maintenance and dependency rights unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

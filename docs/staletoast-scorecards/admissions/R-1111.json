@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/znxzsy/AlignLedger/blob/b04062bba6dfe35a567ca0e3c620935b77e46305/annotation_platform/exporter.py",
   "primary_revision": "b04062bba6dfe35a567ca0e3c620935b77e46305",
   "rights_and_maintenance": "Pinned root LICENSE states MIT, copyright 2026 znxzsy. Rights to underlying annotated material and ongoing maintenance are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

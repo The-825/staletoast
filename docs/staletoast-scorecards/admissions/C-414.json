@@ -12,8 +12,8 @@
     "coordination": null,
     "execution": null,
     "outcomes": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: DELTA measures disagreement about whether a policy permits a concrete case. Across policies in the human comparison, simulated rater disagreement tracked observed disagreement more closely than direct model ratings of ambiguity."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: DELTA measures disagreement about whether a policy permits a concrete case. Across policies in the human comparison, simulated rater disagreement tracked observed disagreement more closely than direct model ratings of ambiguity. The recorded comparison measures a bounded outcome. It does not establish a disaggregated quality and effort comparison."
     },
     "evidence": {
       "rating": 3,
@@ -22,5 +22,6 @@
     "contribution": null
   },
   "primary_source": "https://aclanthology.org/2026.emnlp-main.2483.pdf",
-  "primary_revision": "sha256:97e9f82bf64742cabd7eb380d569b7f960aeb282d6850103f55a18471dfed903"
+  "primary_revision": "sha256:97e9f82bf64742cabd7eb380d569b7f960aeb282d6850103f55a18471dfed903",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

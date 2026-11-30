@@ -14,8 +14,8 @@
     "coordination": null,
     "execution": null,
     "outcomes": {
-      "rating": 4,
-      "basis": "The pinned catalog appraisal reports: A delayed unaided follow-up separates an immediate assisted accuracy gain from a learning effect that the experiment did not detect."
+      "rating": 3,
+      "basis": "The pinned catalog appraisal reports: A delayed unaided follow-up separates an immediate assisted accuracy gain from a learning effect that the experiment did not detect. The controlled comparison distinguishes outcomes across conditions. The recorded evidence does not establish a matched best-baseline comparison covering burden as well as gains and losses."
     },
     "evidence": {
       "rating": 3,
@@ -23,5 +23,6 @@
     },
     "contribution": null
   },
-  "primary_source": "https://arxiv.org/abs/2602.11161v3"
+  "primary_source": "https://arxiv.org/abs/2602.11161v3",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

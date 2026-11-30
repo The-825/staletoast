@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/kart-io/goagent/blob/c7e1edbf03d393f36ae0b4fbd35632165bb62a51/workflow/resume_process_test.go",
   "primary_revision": "c7e1edbf03d393f36ae0b4fbd35632165bb62a51",
   "rights_and_maintenance": "Root LICENSE contains Apache License 2.0. Dependency rights and continued maintenance are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/jkkummerfeld/slate/blob/40f76338799b7fbfd067f8b1d95c4d60446d56fd/slate/data.py",
   "primary_revision": "40f76338799b7fbfd067f8b1d95c4d60446d56fd",
   "rights_and_maintenance": "LICENSE.txt grants use, copying, modification and distribution subject to retaining the notices. Current maintenance and rights to external annotation data are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

@@ -26,5 +26,6 @@
   "primary_source": "https://github.com/synergycodes/workflowbuilder/blob/9b6e3b01066967b94346aa66db0cd4b75dc78d05/apps/e2e/tests/approve-refund.spec.ts",
   "primary_revision": "9b6e3b01066967b94346aa66db0cd4b75dc78d05",
   "rights_and_maintenance": "Root LICENSE contains Apache License 2.0. Vendored rights and ongoing maintenance remain unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

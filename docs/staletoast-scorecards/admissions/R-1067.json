@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/openwop/openwop/blob/e0adbca837ff364768f371149bfcd06204ef22a4/conformance/src/scenarios/subrun-approval-fail-closed.test.ts",
   "primary_revision": "e0adbca837ff364768f371149bfcd06204ef22a4",
   "rights_and_maintenance": "Root code and conformance harness code are Apache-2.0. LICENSE-DOCS covers root and spec Markdown, schemas, API contracts and conformance fixture JSON under CC BY 4.0. Dependency rights and continuing maintenance are unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

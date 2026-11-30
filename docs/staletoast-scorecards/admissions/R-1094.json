@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/steward-grc/steward-workflow/blob/810e0181829ffe2b814c327885a62707d4bb5d22/internal/grpcsvc/seats_test.go",
   "primary_revision": "810e0181829ffe2b814c327885a62707d4bb5d22",
   "rights_and_maintenance": "Root LICENSE contains the Apache License, Version 2.0. Dependency rights and continuing maintenance are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

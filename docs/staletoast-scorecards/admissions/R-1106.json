@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/IMNMV/ClaudeR/blob/4bd96b261cd1c82cce90b0b31b0fd0a7ee4a0ce5/clauder-mcp/src/clauder_mcp/server.py",
   "primary_revision": "4bd96b261cd1c82cce90b0b31b0fd0a7ee4a0ce5",
   "rights_and_maintenance": "The root LICENSE.md contains the MIT license, copyright 2025 I M NV. The separate root LICENSE lists the year and holder. Rights to user session data and current maintenance are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

@@ -107,7 +107,7 @@ def make_edition(edition_date, priorities, landscape, prior_editions, held_repos
         eligible.sort(key=lambda row: (row["priority_key"], row["id"]))
         if cards is not None:
             used_cards.update(row["id"] for row in eligible if row["id"] in cards)
-            eligible, provisional = rubric.prepare(eligible, cards)
+            eligible, provisional = rubric.prepare(eligible, cards, repositories_by_id=repositories if kind == "repositories" else None)
         last = {row["id"]: row for row in prior_editions[-1]["charts"][kind]["entries"]} if prior_editions else {}
         entries = []
         for position, row in enumerate(eligible[:100], 1):

@@ -24,5 +24,6 @@
   "primary_source": "https://raw.githubusercontent.com/l-gevity/l-gevity-skills/5d5cbc523c835a6e2fb2795a914c9fa27c7e3c64/.agents/skills/alchemy-orchestrate/scripts/check_orchestration.py",
   "primary_revision": "5d5cbc523c835a6e2fb2795a914c9fa27c7e3c64",
   "rights_and_maintenance": "The pinned package.json declares MIT. The root LICENSE is listed but its terms and third-party rights were not inspected. Current maintenance is unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

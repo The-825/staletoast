@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/hkwuks/TaskFlow/blob/0d464f036f1a3cc59905dc58e637a60361afa8ae/hooks/approval-check",
   "primary_revision": "0d464f036f1a3cc59905dc58e637a60361afa8ae",
   "rights_and_maintenance": "GNU Affero General Public License version 3 at the pinned revision. Continuing maintenance and dependency rights unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

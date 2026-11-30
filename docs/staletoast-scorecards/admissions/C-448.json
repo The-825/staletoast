@@ -12,8 +12,8 @@
     "coordination": null,
     "execution": null,
     "outcomes": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: The ablation compares retrieval metrics with and without predicted engagement. Its relevance target partly incorporates engagement."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The ablation compares retrieval metrics with and without predicted engagement. Its relevance target partly incorporates engagement. The recorded comparison measures a bounded outcome. It does not establish a disaggregated quality and effort comparison."
     },
     "evidence": {
       "rating": 3,
@@ -21,5 +21,6 @@
     },
     "contribution": null
   },
-  "primary_source": "https://arxiv.org/abs/2103.06192v3"
+  "primary_source": "https://arxiv.org/abs/2103.06192v3",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

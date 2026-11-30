@@ -17,8 +17,8 @@
     },
     "execution": null,
     "outcomes": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: On the same deliberations, changing which agent supplied the final verdict changed approval rates. For Grok, apparent sex-based parity under the progressive chair coincided with widespread approvals and worse reclassification relative to majority vote."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: On the same deliberations, changing which agent supplied the final verdict changed approval rates. For Grok, apparent sex-based parity under the progressive chair coincided with widespread approvals and worse reclassification relative to majority vote. The recorded comparison measures a bounded outcome. It does not establish a disaggregated quality and effort comparison."
     },
     "evidence": {
       "rating": 3,
@@ -26,5 +26,6 @@
     },
     "contribution": null
   },
-  "primary_source": "https://aclanthology.org/2026.emnlp-main.2531/"
+  "primary_source": "https://aclanthology.org/2026.emnlp-main.2531/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

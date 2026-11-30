@@ -26,5 +26,6 @@
   "primary_source": "https://github.com/everyinc/proof-sdk/blob/fb2578758f1c62776301209131181643c5f4a19a/src/tests/agent-edit-live-human-race-regression.test.ts",
   "primary_revision": "fb2578758f1c62776301209131181643c5f4a19a",
   "rights_and_maintenance": "Pinned root MIT license. Dependency rights and ongoing maintenance are unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

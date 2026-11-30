@@ -10,8 +10,8 @@
     "direction": null,
     "authority": null,
     "coordination": {
-      "rating": 2,
-      "basis": "The pinned catalog appraisal supports this interpretation: The insertion and deletion fixture retains a supplied author label. This does not authenticate the contributor."
+      "rating": 1,
+      "basis": "The pinned catalog appraisal supports this interpretation: The insertion and deletion fixture retains a supplied author label. This does not authenticate the contributor. The fixture preserves an author label. That alone does not demonstrate a resolved handoff or coordinated state transition."
     },
     "execution": null,
     "outcomes": null,
@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/truespar/scriptor/blob/7d67ae99cfaf1cd342fb4949889fd681ee713c30/crates/scriptor-crdt/src/tests/tracked.rs",
   "primary_revision": "7d67ae99cfaf1cd342fb4949889fd681ee713c30",
   "rights_and_maintenance": "The pinned root LICENSE offers MIT or Apache-2.0. Dependency rights and ongoing maintenance are unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

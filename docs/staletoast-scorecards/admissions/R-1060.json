@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/awaithumans/awaithumans-human-in-the-loop-ai-agents/blob/bc05b8e7121be50f59cadf18a86b9e626e79c6b3/packages/python/tests/slack/test_claim_broadcast_e2e.py",
   "primary_revision": "bc05b8e7121be50f59cadf18a86b9e626e79c6b3",
   "rights_and_maintenance": "Root LICENSE is Apache License 2.0 at the pin. Dependency rights and continuing maintenance unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

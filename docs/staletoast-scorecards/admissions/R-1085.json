@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/cloudgeni-ai/opengeni/blob/969cb9b6b75096c1e6b6babfbcb56c404c139937/apps/worker/test/parallel-approval-resume.test.ts",
   "primary_revision": "969cb9b6b75096c1e6b6babfbcb56c404c139937",
   "rights_and_maintenance": "Root LICENSE contains Apache License 2.0. Vendored rights and ongoing maintenance remain unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

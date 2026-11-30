@@ -26,5 +26,6 @@
     },
     "contribution": null
   },
-  "primary_source": "https://aclanthology.org/2021.emnlp-main.44/"
+  "primary_source": "https://aclanthology.org/2021.emnlp-main.44/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/jkbehrens/cobos/blob/09f83e38db58978dc49c5205ecb0d8f3be6d5d4e/tests/test_control_logic.py",
   "primary_revision": "09f83e38db58978dc49c5205ecb0d8f3be6d5d4e",
   "rights_and_maintenance": "Pinned pyproject.toml declares MIT. The inspected archive contains no separately named license or copying file. Dependency rights and ongoing maintenance are unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

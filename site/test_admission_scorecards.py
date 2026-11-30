@@ -23,7 +23,7 @@ class AdmissionCoverageTests(unittest.TestCase):
         (self.docs / "collaborative-intelligence-source-appraisals.md").write_text("|C-101| appraisal | b | c | d | e | f |\n")
         (self.docs / "collaborative-intelligence-repository-landscape.json").write_text('{"repositories":[]}')
         self.rows = {"research": [{"id": "C-101"}, {"id": "C-102", "automated_screen": True}], "repositories": []}
-        self.card = dict(id="C-101", effective_from="2026-11-30", patterns=[], source="https://example.org/study",
+        self.card = dict(anchor_revision=admissions.ANCHOR_REVISION, id="C-101", effective_from="2026-11-30", patterns=[], source="https://example.org/study",
                          source_revision="a" * 40, evidence_family="study", ratings=dict.fromkeys(WEIGHTS),
                          appraisal_sha256=admissions.evidence_digests(self.docs)["C-101"])
         self.card["ratings"]["authority"] = {"rating": 0, "basis": "Participant approval was excluded by design."}
@@ -79,3 +79,15 @@ class AdmissionCoverageTests(unittest.TestCase):
         self.put()
         with self.assertRaisesRegex(ValueError, "HTTPS"):
             admissions.admission_cards(self.docs, "2026-12-07", self.rows)
+
+    def test_anchor_revision_required(self):
+        self.card.pop("anchor_revision")
+        self.put()
+        with self.assertRaisesRegex(ValueError, "rubric anchors"):
+            admissions.check_admissions(self.docs, self.rows)
+
+    def test_distinct_appraisal_and_upstream_revisions(self):
+        from collaboration_rubric import assess
+        self.card["primary_revision"] = "b" * 40
+        self.assertTrue(assess(self.card, expected_commit="b" * 40)["evidence_bound"])
+        self.assertFalse(assess(self.card, expected_commit="c" * 40)["evidence_bound"])

@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/restatedev/agent/blob/40802576f4d29ec94fb6640322419b14cb036091/packages/libs/core/test/approvals.test.mjs",
   "primary_revision": "40802576f4d29ec94fb6640322419b14cb036091",
   "rights_and_maintenance": "No license-named file was found in the inspected archive. Neither root nor core package manifest declares a license. Reuse rights and ongoing maintenance are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

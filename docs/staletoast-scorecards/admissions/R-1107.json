@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/StochasticResult/cto-agent-team/blob/1fcb84a453463680ea78a896179dd61b3546695a/tests/test_agent_guard.py",
   "primary_revision": "1fcb84a453463680ea78a896179dd61b3546695a",
   "rights_and_maintenance": "Root LICENSE at the selected revision states MIT, copyright 2026 StochasticResult. Continued maintenance is unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

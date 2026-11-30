@@ -12,14 +12,15 @@
     "coordination": null,
     "execution": null,
     "outcomes": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: The study relates measured overlap between team members' answers to in-game results. The association does not isolate a causal effect."
+      "rating": 1,
+      "basis": "The pinned catalog appraisal reports: The study relates measured overlap between team members' answers to in-game results. The association does not isolate a causal effect. The recorded association is an observational outcome without a matched intervention baseline."
     },
     "evidence": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: C-432 measured agreement between spatial layouts. The researchers automatically mapped answers to two open-ended questions using deletion and thesaurus lists and a window of eight concepts. Proximity can produce accidental links. Longer answers could also inflate raw overlap counts, a possible measurement issue inferred here. The study counts concepts and statements appearing in at least two of three individual cognitive maps. The reported regression associates constructive conflict with more shared content. Co-construction showed near-zero bivariate correlations with the shared measures and negative coefficients after adjustment for the other learning behaviors. An information-sharing item moved to constructive conflict after factor analysis. Co-construction correlated 0.77 with construction, so overlapping scales may contribute to its negative adjusted coefficient. This observational pattern does not establish that encouraging or discouraging either behavior changes understanding. The small student-team sample, self-reports and simulation limit transfer to working teams with agents. A synthetic native check would score overlap in independently written causal maps and separately score correctness against a known task model before and after a structured disagreement discussion. No such check was run. The paper specifies Creative Commons Attribution Noncommercial terms."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: C-432 measured agreement between spatial layouts. The researchers automatically mapped answers to two open-ended questions using deletion and thesaurus lists and a window of eight concepts. Proximity can produce accidental links. Longer answers could also inflate raw overlap counts, a possible measurement issue inferred here. The study counts concepts and statements appearing in at least two of three individual cognitive maps. The reported regression associates constructive conflict with more shared content. Co-construction showed near-zero bivariate correlations with the shared measures and negative coefficients after adjustment for the other learning behaviors. An information-sharing item moved to constructive conflict after factor analysis. Co-construction correlated 0.77 with construction, so overlapping scales may contribute to its negative adjusted coefficient. This observational pattern does not establish that encouraging or discouraging either behavior changes understanding. The small student-team sample, self-reports and simulation limit transfer to working teams with agents. A synthetic native check would score overlap in independently written causal maps and separately score correctness against a known task model before and after a structured disagreement discussion. No such check was run. The paper specifies Creative Commons Attribution Noncommercial terms. The recorded study observes existing interactions and reports an association, with visible measurement limits."
     },
     "contribution": null
   },
-  "primary_source": "https://doi.org/10.1007/s11251-010-9128-3"
+  "primary_source": "https://doi.org/10.1007/s11251-010-9128-3",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

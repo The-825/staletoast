@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/ragsaniarumal/personalized-meme-recommendation-from-pairwise-feedback/blob/47f1e660b0c01c57f5252b4e1dd31c6c6fc82b47/src/humordna/active.py",
   "primary_revision": "47f1e660b0c01c57f5252b4e1dd31c6c6fc82b47",
   "rights_and_maintenance": "Root source license MIT. Dataset and image rights require separate verification. Maintenance cadence unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

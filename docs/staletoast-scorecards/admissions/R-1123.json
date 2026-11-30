@@ -33,5 +33,6 @@
   "primary_source": "https://github.com/brightbeamai/chap/blob/9c426e1efe2a90738074891f085ae531c50d4363/packages/coordinator-py/chap_coordinator/coordinator.py#L3011-L3053",
   "primary_revision": "9c426e1efe2a90738074891f085ae531c50d4363",
   "rights_and_maintenance": "Root implementation license is Apache 2.0. The specification text is CC BY 4.0. Maintenance cadence unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

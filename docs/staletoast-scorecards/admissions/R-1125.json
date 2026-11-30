@@ -30,5 +30,6 @@
   "primary_source": "https://github.com/openagentemail/openagentemail/blob/ae38fc36bce343f097a2c35b7868ffd69afa8c3a/packages/api/src/lib/tasks-internal.ts#L2998-L3003",
   "primary_revision": "ae38fc36bce343f097a2c35b7868ffd69afa8c3a",
   "rights_and_maintenance": "Apache License 2.0, verified at the pinned root LICENSE. Static inspection only.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

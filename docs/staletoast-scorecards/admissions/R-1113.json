@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/withgraphite/dismiss-stale-approvals/blob/23da77dd04e4549404329f3078a3d978e4db13c2/action.yml",
   "primary_revision": "23da77dd04e4549404329f3078a3d978e4db13c2",
   "rights_and_maintenance": "No root license file in the pinned archive. GitHub reported no license, an unarchived repository and a last push on 2026-10-07. Reuse permission and ongoing maintenance are unknown.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/goldentrii/agentrecall-x/blob/bc03054aa12e1e766bac0780ef4a80e9a4dfb841/packages/core/test/correction-owner-gate.test.mjs",
   "primary_revision": "bc03054aa12e1e766bac0780ef4a80e9a4dfb841",
   "rights_and_maintenance": "Root MIT license, copyright Tongwu. Dependency rights and ongoing maintenance unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

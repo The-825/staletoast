@@ -10,19 +10,20 @@
     "direction": null,
     "authority": null,
     "coordination": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: The layouts measure how agreement between the workers' arrangements changes during dialogue."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The layouts measure how agreement between the workers' arrangements changes during dialogue. Linked dialogue and layouts provide a worked shared-state trace. The measure does not isolate coordination gain or show recovery."
     },
     "execution": null,
     "outcomes": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: In 984 dialogues the authors tracked two workers arranging figures. Differences between their relative figure positions provided an observable measure of layout agreement as the conversation progressed."
+      "rating": 1,
+      "basis": "The pinned catalog appraisal reports: In 984 dialogues the authors tracked two workers arranging figures. Differences between their relative figure positions provided an observable measure of layout agreement as the conversation progressed. The recorded association is an observational outcome without a matched intervention baseline."
     },
     "evidence": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: Each worker arranges figures. The authors sum distances between corresponding pairs of displacement vectors across the two layouts, so translating an entire layout preserves the measure. The authors derived seven categories from 50 sampled final pairs. One worker outside the author team classified the final arrangements. Section 4.1 reports 25 percent success (19 percent perfect and 6 percent shifted), while Table 3 lists 19 and 7 percent respectively. The exact combined proportion is uncertain. Some layouts differed even though most workers considered the task complete. This operational definition measures relative layout agreement, while beliefs or intentions could still differ. The authors leave generalization beyond this task and integration into a dialogue agent to future work. A synthetic native check would track the layout measure over a scripted handoff with a conflicting verbal instruction, then independently score whether each party understood that instruction. No such check was run. The paper states CC BY-NC 4.0. Dataset reuse terms were not assessed."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: Each worker arranges figures. The authors sum distances between corresponding pairs of displacement vectors across the two layouts, so translating an entire layout preserves the measure. The authors derived seven categories from 50 sampled final pairs. One worker outside the author team classified the final arrangements. Section 4.1 reports 25 percent success (19 percent perfect and 6 percent shifted), while Table 3 lists 19 and 7 percent respectively. The exact combined proportion is uncertain. Some layouts differed even though most workers considered the task complete. This operational definition measures relative layout agreement, while beliefs or intentions could still differ. The authors leave generalization beyond this task and integration into a dialogue agent to future work. A synthetic native check would track the layout measure over a scripted handoff with a conflicting verbal instruction, then independently score whether each party understood that instruction. No such check was run. The paper states CC BY-NC 4.0. Dataset reuse terms were not assessed. The recorded study observes existing interactions and reports an association, with visible measurement limits."
     },
     "contribution": null
   },
-  "primary_source": "https://aclanthology.org/2022.lrec-1.618/"
+  "primary_source": "https://aclanthology.org/2022.lrec-1.618/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

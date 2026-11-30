@@ -26,5 +26,6 @@
   "primary_source": "https://github.com/jack81st/launchguard-ai/blob/e02d0ffd4a3afa016b4945032165d6d7bb95a379/tests/test_workflow.py",
   "primary_revision": "e02d0ffd4a3afa016b4945032165d6d7bb95a379",
   "rights_and_maintenance": "Root LICENSE contains the MIT License. Vendored rights and ongoing maintenance remain unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

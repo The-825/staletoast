@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/dylanmerigaud/approvals-ui/blob/5e1ce2fda8c16d4cbff94a4d55767d6dcfef6f37/lib/approvals-ui/validate.test.ts",
   "primary_revision": "5e1ce2fda8c16d4cbff94a4d55767d6dcfef6f37",
   "rights_and_maintenance": "Root LICENSE contains the MIT License. Dependency rights and continuing maintenance are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

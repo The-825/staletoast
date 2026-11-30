@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/1va7/skill2loop/blob/1b21514ce383e4415d9d988c82a840042cb20b13/skill2loop/review.py",
   "primary_revision": "1b21514ce383e4415d9d988c82a840042cb20b13",
   "rights_and_maintenance": "The inspected archive has no license-named file, and neither the README nor pyproject.toml declares a reuse license. Code reuse rights and ongoing maintenance are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

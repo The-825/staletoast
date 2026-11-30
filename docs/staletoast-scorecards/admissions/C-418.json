@@ -11,8 +11,8 @@
   "ratings": {
     "direction": null,
     "authority": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: Participants could accept advice or research further. Their decisions differed with advice correctness."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: Participants could accept advice or research further. Their decisions differed with advice correctness. Participants could use a prediction or investigate further. This is a worked decision boundary without a demonstrated scoped revocation mechanism."
     },
     "coordination": null,
     "execution": null,
@@ -26,5 +26,6 @@
     },
     "contribution": null
   },
-  "primary_source": "https://arxiv.org/abs/2601.11387v1"
+  "primary_source": "https://arxiv.org/abs/2601.11387v1",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

@@ -10,15 +10,15 @@
   ],
   "ratings": {
     "direction": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: Paired email scenarios elicit which drafting work users would delegate. These are stated preferences about hypothetical work."
+      "rating": 1,
+      "basis": "The pinned catalog appraisal reports: Paired email scenarios elicit which drafting work users would delegate. These are stated preferences about hypothetical work. Participants stated preferences across hypothetical tasks. The study did not trace human redirection during a changing task."
     },
     "authority": null,
     "coordination": null,
     "execution": null,
     "outcomes": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: Fifty participants chose between hypothetical professional email scenarios in 750 paired comparisons. Compositional effort had the strongest measured association with preference for drafting help."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: Fifty participants chose between hypothetical professional email scenarios in 750 paired comparisons. Compositional effort had the strongest measured association with preference for drafting help. The study compares two predictors of stated choices. Agreement with those choices measures a bounded prediction outcome."
     },
     "evidence": {
       "rating": 3,
@@ -26,5 +26,6 @@
     },
     "contribution": null
   },
-  "primary_source": "https://aclanthology.org/2026.emnlp-main.1622/"
+  "primary_source": "https://aclanthology.org/2026.emnlp-main.1622/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

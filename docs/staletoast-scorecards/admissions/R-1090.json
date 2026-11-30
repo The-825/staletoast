@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/danielpdev/annotation-review-studio/blob/b328c09efed73ba8e248cc6f759a7115724e5fb2/app/core.py",
   "primary_revision": "b328c09efed73ba8e248cc6f759a7115724e5fb2",
   "rights_and_maintenance": "Root LICENSE contains the MIT License. Dependency rights and maintenance remain unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

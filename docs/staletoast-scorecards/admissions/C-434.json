@@ -21,5 +21,6 @@
     },
     "contribution": null
   },
-  "primary_source": "https://aclanthology.org/2023.findings-emnlp.772/"
+  "primary_source": "https://aclanthology.org/2023.findings-emnlp.772/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

@@ -15,8 +15,8 @@
     },
     "execution": null,
     "outcomes": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: On Qwen3-8B the authors report average benchmark accuracy of 82.4 with the full tuned system and 69.4 without the critic."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: On Qwen3-8B the authors report average benchmark accuracy of 82.4 with the full tuned system and 69.4 without the critic. The ablation measures benchmark accuracy. The appraisal says the output-length comparison does not establish equal end-to-end compute."
     },
     "evidence": {
       "rating": 3,
@@ -24,5 +24,6 @@
     },
     "contribution": null
   },
-  "primary_source": "https://aclanthology.org/2026.acl-long.1651/"
+  "primary_source": "https://aclanthology.org/2026.acl-long.1651/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

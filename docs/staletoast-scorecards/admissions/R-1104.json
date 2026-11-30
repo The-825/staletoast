@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/xisen-w/commsfail/blob/4b4680b3cca378ec7b394d2aab8adb1a3d0331ef/commsfail/annotators/standard/agree.py",
   "primary_revision": "4b4680b3cca378ec7b394d2aab8adb1a3d0331ef",
   "rights_and_maintenance": "Root LICENSE is MIT, copyright 2026 Xisen Wang. Rights to third-party traces and current maintenance are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/human-again/orbit/blob/91ba52cea2013473a9072db16cf0caa022743813/orchestrator.py",
   "primary_revision": "91ba52cea2013473a9072db16cf0caa022743813",
   "rights_and_maintenance": "Pinned root LICENSE states MIT, copyright 2026 human-again. Maintenance and rights in third-party inputs are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/TencentCloud/octop-memory/blob/396e9c9184a4faa7765dd35125f7c5fb0aadbacd/evals/recall/run.py",
   "primary_revision": "396e9c9184a4faa7765dd35125f7c5fb0aadbacd",
   "rights_and_maintenance": "Root LICENSE contains the MIT license, copyright 2026 orcakit. Third-party rights and maintenance beyond the snapshot are unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

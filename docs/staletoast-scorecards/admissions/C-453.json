@@ -22,8 +22,8 @@
       "basis": "The proposed small drafting cycles give the writer another opportunity to redirect the agent."
     },
     "execution": {
-      "rating": 0,
-      "basis": "The authors explicitly identify the proposed interfaces as untested sketches. In this study they stop before real use of these designs."
+      "rating": 1,
+      "basis": "The authors explicitly identify the proposed interfaces as untested sketches. In this study they stop before real use of these designs. The untested writing interface is an explicit conceptual proposal, which meets the revised level-one execution anchor."
     },
     "outcomes": {
       "rating": 0,
@@ -34,9 +34,11 @@
       "basis": "Structured synthesis of collaborative writing theories using Web of Science and ACM Digital Library. Two authors independently screened the same 15 entries, with kappa 0.81. The first author handled the remaining screening, full text and extraction with coauthor conflict resolution. C-411 treats delegation across tasks. This study asks where a writer can revise a goal within one delegated writing task. Compare one full draft against paragraph-sized drafts on the same synthetic brief. Record the first point at which the writer catches an intentionally conflicting requirement, unresolved errors at signoff, and review time. No local trial performed. Public arXiv version 4 displays the arXiv perpetual non-exclusive license. Cite the original. Broader reuse rights unverified."
     },
     "contribution": {
-      "rating": 1,
-      "basis": "The authors identify where a writer can revise a goal within a single delegated writing task."
+      "rating": 2,
+      "basis": "The authors identify where a writer can revise a goal within a single delegated writing task. The study identifies a concrete intervention point for writers who want to redirect delegated drafting."
     }
   },
-  "primary_source": "https://arxiv.org/abs/2505.16254v4"
+  "primary_source": "https://arxiv.org/abs/2505.16254v4",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "finding_direction": "design-only"
 }

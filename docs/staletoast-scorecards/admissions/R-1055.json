@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/logicoflife/decision-trace/blob/e00d8fd8deab1fb486f14ccab25d373c12c08571/sdk/java/decision-trace-core/src/main/java/io/decisiontrace/core/DecisionScope.java",
   "primary_revision": "e00d8fd8deab1fb486f14ccab25d373c12c08571",
   "rights_and_maintenance": "Apache License 2.0 at the pinned revision. Continuing maintenance and dependency rights unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

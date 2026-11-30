@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/Kandada/fastmind/blob/ea7b493be7ae7703073c0b927afc8dcda7a52512/core/engine.py",
   "primary_revision": "ea7b493be7ae7703073c0b927afc8dcda7a52512",
   "rights_and_maintenance": "The root LICENSE contains GNU General Public License version 3. Third-party rights and maintenance beyond the snapshot are unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

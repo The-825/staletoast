@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/eclipse-inception/inception/blob/023e5ec36e8c3c6a682911d787deeea75fb867ad/inception/inception-ui-curation/src/test/java/de/tudarmstadt/ukp/inception/ui/curation/sidebar/render/CurationSidebarRendererAcceptsTest.java",
   "primary_revision": "023e5ec36e8c3c6a682911d787deeea75fb867ad",
   "rights_and_maintenance": "The selected test carries an Apache-2.0 header attributed to Technische Universitaet Darmstadt. Repository-wide rights, dependency licenses and maintenance cadence are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

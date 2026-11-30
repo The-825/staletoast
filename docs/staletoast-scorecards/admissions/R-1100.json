@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/everyinc/tend/blob/73b5e724a8a7465741de69bb7b7fbc7b2cf593c4/test/domain.test.ts",
   "primary_revision": "73b5e724a8a7465741de69bb7b7fbc7b2cf593c4",
   "rights_and_maintenance": "The root LICENSE grants the MIT License and credits Every, Inc. in 2026. Dependency rights and ongoing maintenance are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

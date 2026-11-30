@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/cacheplane/threadplane/blob/e914b9220f3e751c3e961f6fa8255fb4e3c5c3c6/libs/langgraph/src/runtime/resume.spec.ts",
   "primary_revision": "e914b9220f3e751c3e961f6fa8255fb4e3c5c3c6",
   "rights_and_maintenance": "Root LICENSE contains the MIT License. Vendored rights and ongoing maintenance remain unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

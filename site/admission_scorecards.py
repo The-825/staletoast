@@ -5,7 +5,7 @@ import hashlib
 import json
 import re
 
-from collaboration_rubric import assess, load_cards
+from collaboration_rubric import ANCHOR_REVISION, assess, load_cards
 
 BASELINE = "2026-11-23"
 
@@ -63,6 +63,8 @@ def admission_cards(docs, edition_date, priorities):
             continue
         if identity not in digests or card["appraisal_sha256"] != digests[identity]:
             raise ValueError(f"{identity}: appraisal changed; reassess its scorecard")
+        if "carry_from_edition" not in card and card.get("anchor_revision") != ANCHOR_REVISION:
+            raise ValueError(f"{identity}: review each rating against the current rubric anchors")
         if "carry_from_edition" in card:
             origin = date.fromisoformat(card["carry_from_edition"])
             if origin >= first:

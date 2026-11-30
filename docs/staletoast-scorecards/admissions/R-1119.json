@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/davidjurgens/potato/blob/307924fb68d623655419ce920f7c2166c3650f96/potato/adjudication.py",
   "primary_revision": "307924fb68d623655419ce920f7c2166c3650f96",
   "rights_and_maintenance": "Rights and maintenance cadence unverified. Link to upstream only.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

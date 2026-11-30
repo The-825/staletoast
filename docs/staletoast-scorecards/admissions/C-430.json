@@ -12,8 +12,8 @@
     "coordination": null,
     "execution": null,
     "outcomes": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: The authors compare error and coverage for symmetric and asymmetric softmax in their deferral evaluation."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The authors compare error and coverage for symmetric and asymmetric softmax in their deferral evaluation. The recorded comparison measures a bounded outcome. It does not establish a disaggregated quality and effort comparison."
     },
     "evidence": {
       "rating": 3,
@@ -21,5 +21,6 @@
     },
     "contribution": null
   },
-  "primary_source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/791d3337291b2c574545aeecfa75484c-Abstract-Conference.html"
+  "primary_source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/791d3337291b2c574545aeecfa75484c-Abstract-Conference.html",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

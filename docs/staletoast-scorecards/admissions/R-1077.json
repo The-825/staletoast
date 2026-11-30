@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/liza-mas/liza/blob/9e0ae7f3b58e2a0776d73deabcd8ff4acc8d8ced/internal/ops/merge_preconditions.go",
   "primary_revision": "9e0ae7f3b58e2a0776d73deabcd8ff4acc8d8ced",
   "rights_and_maintenance": "The root LICENSE contains Apache License 2.0. Third-party rights and maintenance beyond the snapshot are unassessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

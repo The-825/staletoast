@@ -12,8 +12,8 @@
     "coordination": null,
     "execution": null,
     "outcomes": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: The persona and no-persona conditions give a bounded comparison of veracity discernment by models."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The persona and no-persona conditions give a bounded comparison of veracity discernment by models. The recorded comparison measures a bounded outcome. It does not establish a disaggregated quality and effort comparison."
     },
     "evidence": {
       "rating": 3,
@@ -21,5 +21,6 @@
     },
     "contribution": null
   },
-  "primary_source": "https://aclanthology.org/2026.findings-acl.585/"
+  "primary_source": "https://aclanthology.org/2026.findings-acl.585/",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

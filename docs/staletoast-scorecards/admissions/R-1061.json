@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/ducpahm03/ai-business-workflow-agent/blob/7d053ebcab71e1fde5f04df4abec774b7f06c36f/tests/unit/test_checkpoint_and_resumption.py",
   "primary_revision": "7d053ebcab71e1fde5f04df4abec774b7f06c36f",
   "rights_and_maintenance": "No root license file or pyproject license declaration located at the pin. Reuse rights, dependency rights and continuing maintenance are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

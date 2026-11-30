@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/liguozheng-ac/J-gamelqa/blob/89a53c597ed07aafab548cc8de76b7021b906f6b/src/j_gamelqa/hybrid.py",
   "primary_revision": "89a53c597ed07aafab548cc8de76b7021b906f6b",
   "rights_and_maintenance": "Root MIT license attributes Guozheng Li. Third-party rights and continuing maintenance have not been established.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

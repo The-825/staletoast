@@ -15,8 +15,8 @@
     },
     "execution": null,
     "outcomes": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: A separately trained router can retain the base prediction or defer to one of several expert models. In Table 4, CIFAR-10 accuracy with three experts was 77.68% without an added base cost and 72.42% with expert-specific base costs. The base predictor scored 70.56%."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: A separately trained router can retain the base prediction or defer to one of several expert models. In Table 4, CIFAR-10 accuracy with three experts was 77.68% without an added base cost and 72.42% with expert-specific base costs. The base predictor scored 70.56%. The recorded comparison measures a bounded outcome. It does not establish a disaggregated quality and effort comparison."
     },
     "evidence": {
       "rating": 3,
@@ -24,5 +24,6 @@
     },
     "contribution": null
   },
-  "primary_source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/0b17d256cf1fe1cc084922a8c6b565b7-Abstract-Conference.html"
+  "primary_source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/0b17d256cf1fe1cc084922a8c6b565b7-Abstract-Conference.html",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

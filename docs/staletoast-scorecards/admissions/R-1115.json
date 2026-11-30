@@ -26,5 +26,6 @@
   "primary_source": "https://github.com/Anil-matcha/open-agent-email/blob/ec7bdc095029790444613abb3f5bd8fdc9731dfe/server/app/services/hitl_service.py",
   "primary_revision": "ec7bdc095029790444613abb3f5bd8fdc9731dfe",
   "rights_and_maintenance": "Apache License 2.0 in the pinned archive. Current maintenance cadence and deployment history unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

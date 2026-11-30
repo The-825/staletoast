@@ -26,5 +26,6 @@
   "primary_source": "https://github.com/tuvl-io/tuvl/blob/b60532f1536848509c87ccb31b72a9a7f1312b20/tests/runtime/test_loop_engine.py",
   "primary_revision": "b60532f1536848509c87ccb31b72a9a7f1312b20",
   "rights_and_maintenance": "Root LICENSE contains Apache License 2.0. Component and dependency rights and continuing maintenance were not independently assessed.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

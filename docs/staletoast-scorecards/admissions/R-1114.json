@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/sizigi/animescore/blob/3e80a3c723b06b4e238c67af2411b5656866a57a/model/eval_ranknet_ckpt_v2.py",
   "primary_revision": "3e80a3c723b06b4e238c67af2411b5656866a57a",
   "rights_and_maintenance": "The pinned root README labels code MIT and assigns audio rights to the source corpus licensors. Independent license-file verification, label reuse rights and ongoing maintenance are unknown.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

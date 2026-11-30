@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/synaptic-ai-consulting/AAMAD/blob/af3f29faa7de5f0a241209b3a25a5c67d70b3082/tests/test_validator.py",
   "primary_revision": "af3f29faa7de5f0a241209b3a25a5c67d70b3082",
   "rights_and_maintenance": "Software license, third-party rights and current maintenance remain unverified in the selected evidence.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/ason5861/tahu/blob/cf4c008392d73c3422d9737b87f3c16861b1c3e1/tests/test_execution.py",
   "primary_revision": "cf4c008392d73c3422d9737b87f3c16861b1c3e1",
   "rights_and_maintenance": "Root LICENSE contains the Apache License, Version 2.0. Dependency rights and continuing maintenance are unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

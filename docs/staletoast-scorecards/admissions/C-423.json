@@ -15,14 +15,15 @@
     "execution": null,
     "outcomes": null,
     "evidence": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: In a lab, pathologists first assessed one case themselves, then saw model prediction overlays. The researchers selected a disputed case that also illustrated common model behavior. Five researchers developed initial codes, two refined them against transcripts, and the five agreed on themes. Recruitment from a contractor pool with prior data-collection experience may have narrowed the needs participants expressed. Routine practice and other cases could reveal different needs. Transfer and retention remain open. Proposed synthetic check: give two groups the same nonclinical tasks and predictions, adding a model overview for one group. Seed known failure cases and record missed deferrals, unnecessary deferrals, final accuracy and later recall. The Google-hosted manuscript shows author-held copyright and no open license. It allows personal or classroom copying without commercial advantage if copies carry the notice and full citation on the first page. Third-party rights apply. Other uses require contacting the rights holder."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: In a lab, pathologists first assessed one case themselves, then saw model prediction overlays. The researchers selected a disputed case that also illustrated common model behavior. Five researchers developed initial codes, two refined them against transcripts, and the five agreed on themes. Recruitment from a contractor pool with prior data-collection experience may have narrowed the needs participants expressed. Routine practice and other cases could reveal different needs. Transfer and retention remain open. Proposed synthetic check: give two groups the same nonclinical tasks and predictions, adding a model overview for one group. Seed known failure cases and record missed deferrals, unnecessary deferrals, final accuracy and later recall. The Google-hosted manuscript shows author-held copyright and no open license. It allows personal or classroom copying without commercial advantage if copies carry the notice and full citation on the first page. Third-party rights apply. Other uses require contacting the rights holder. Interview coding and observed use of an overlay provide a bounded observational study."
     },
     "contribution": {
-      "rating": 3,
-      "basis": "The pinned catalog appraisal reports: The interviews identify what pathologists need to understand about a diagnostic assistant after inspecting a disputed case."
+      "rating": 2,
+      "basis": "The pinned catalog appraisal reports: The interviews identify what pathologists need to understand about a diagnostic assistant after inspecting a disputed case. The interviews identify specific onboarding needs for pathologists. They do not validate a new decision rule."
     }
   },
   "primary_source": "https://storage.googleapis.com/gweb-research2023-media/pubtools/6551.pdf",
-  "primary_revision": "sha256:d8a305b4946a0336afb5e2ed197eca2052d4254d3ad0a5c8e22ec68b6c0ec31f"
+  "primary_revision": "sha256:d8a305b4946a0336afb5e2ed197eca2052d4254d3ad0a5c8e22ec68b6c0ec31f",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }

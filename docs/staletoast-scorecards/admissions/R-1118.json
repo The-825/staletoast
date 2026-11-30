@@ -24,5 +24,6 @@
   "primary_source": "https://github.com/pablokrupa/prefGNEP/blob/b3b6b5c654058090b5f9b757bd02abf2ba6dc23d/src/pref_gnep.py",
   "primary_revision": "b3b6b5c654058090b5f9b757bd02abf2ba6dc23d",
   "rights_and_maintenance": "Apache-2.0 root license. Dependency licenses and maintenance cadence unverified.",
-  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests."
+  "verification_scope": "Interpretation of the pinned catalog appraisal. This scoring pass did not execute upstream code or tests.",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302"
 }
