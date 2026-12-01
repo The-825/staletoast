@@ -4,7 +4,7 @@ StaleToast is a public research repository. It holds no accounts, customer data 
 
 ## Reporting a problem
 
-Use GitHub's private vulnerability reporting: Security tab, then "Report a vulnerability". If that is unavailable, email outreach@the825.co with the subject "StaleToast security".
+Email outreach@the825.co with the subject "StaleToast security".
 
 Please include what you found, where, and how to reproduce it. Do not post secrets or private data in a public issue.
 
