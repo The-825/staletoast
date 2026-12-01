@@ -1,0 +1,2 @@
+# False positive: "key" here is a source record name (METR-2026-11-05-AECI), not a credential.
+2e5c0a908aa1b7a4abdbe7a48036865b3f57fd0f:docs/staletoast-appraisal-resolution-2026-11-07.json:generic-api-key:8
