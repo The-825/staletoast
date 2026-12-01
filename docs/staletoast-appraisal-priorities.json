@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "f7e77fdfa5f1ca889bdb13717439b6837e2b72cac12949bd322d7f1fa49a56e8",
   "appraisal_source_sha256": "65a621044f74bdc0a89b3eb66b2c74ad0f66eafd525b38f561bf30864b22b2aa",
-  "repository_source_sha256": "f316e1ed3f03411de529409728f3d6e6c101e87310d829cf811ab2bea45dee1b",
+  "repository_source_sha256": "0693f821f434f8ec97fe5023b3649cc959d15df35f8a85e72cf811ed197a2c9d",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18364,6 +18364,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "confirmation-scope-normalization",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1129",
+      "repository": "openmao/openmao",
+      "url": "https://github.com/openmao/openmao",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "acknowledged-versus-applied-change",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
