@@ -1,0 +1,34 @@
+{
+  "id": "R-1129",
+  "effective_from": "2026-11-30",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/openmao/openmao/blob/6333832b8b57b8c4de0f3e3d275505206e1b487c/ts/tests/org_apply.test.ts",
+  "source_revision": "6333832b8b57b8c4de0f3e3d275505206e1b487c",
+  "evidence_family": "github:openmao/openmao",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The fixtures distinguish approval from applying a change and refuse application by the proposer."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The fixture passes a detector-generated proposal through approval, calls OrgChangeService.markApplied, then checks target status and the recorded application."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The pinned cleanup and policy fixtures specify different final states for approved changes. No upstream tests were run."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned change service and TS fixtures can be inspected. Production behavior was not observed."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A workflow operator can count actual target changes separately from acknowledged policy requests."
+    }
+  },
+  "appraisal_sha256": "797be1c1880c1380a7ef9a9e481a9129ef8bbb002328bc4c0d930c6f51e6bbc6"
+}

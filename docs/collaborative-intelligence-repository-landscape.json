@@ -51263,6 +51263,40 @@
       "license_status": "Pinned root LICENSE contains Apache License 2.0. Third-party reuse rights and maintenance status were not independently established.",
       "aliases": [],
       "readme_content_sha256": "2929cfb78388f0a1ca6962d420d0c35f2f32ff823ab0b4aed9f4b3ef926ad965"
+    },
+    {
+      "id": "R-1129",
+      "repository": "openmao/openmao",
+      "url": "https://github.com/openmao/openmao",
+      "snapshot_commit": "6333832b8b57b8c4de0f3e3d275505206e1b487c",
+      "upstream_revision": "6333832b8b57b8c4de0f3e3d275505206e1b487c",
+      "snapshot_date": "2026-11-30",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "acknowledged-versus-applied-change",
+      "category": "workflow-runtime",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/openmao/openmao/blob/6333832b8b57b8c4de0f3e3d275505206e1b487c/ts/tests/org_apply.test.ts",
+      "evidence_note": "The pinned organization-change fixtures distinguish a memory cleanup with a target-state change and an application row from a policy change with an acknowledgement only. Repeating an acknowledgement is expected to leave it acknowledged. R-1127 examines which graph a human decision resumes. Here the question for workflow operators is whether an approved change reached its target. Compare a synthetic stale memory cleanup with an approved policy type lacking an applier. Count target changes and application rows separately for each and repeat both calls. Static inspection only. Identity enforcement, deployment, maintenance and comparative human outcomes remain unverified.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "P",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "Pinned root LICENSE contains Apache License 2.0. Third-party reuse rights and maintenance status were not independently established.",
+      "aliases": [],
+      "readme_content_sha256": "950e4756988e2b23a95320102e5eee517d87300543f929b62e89ab486722adfc"
     }
   ],
   "unresolved_identities": [],
@@ -51289,9 +51323,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 312,
+    "detailed_appraisal_count": 313,
     "portable_only_count": 105,
-    "total_repository_count": 1121,
+    "total_repository_count": 1122,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52107,6 +52141,7 @@
     "R-1098",
     "R-1105",
     "R-1127",
-    "R-1128"
+    "R-1128",
+    "R-1129"
   ]
 }
