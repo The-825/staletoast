@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "authority": "bibliographic-identity-only; does not verify scientific claims, study quality, or adoption fitness",
+  "baseline": {
+    "promoted_max_id": "123",
+    "candidate_max_id": "C-449",
+    "historical_year_exempt_ids": [
+      "C-409",
+      "C-411",
+      "C-441",
+      "C-443",
+      "C-444"
+    ]
+  },
+  "verifications": [
+    {
+      "id": "051",
+      "verified_first_author": "Prateek Chhikara",
+      "verified_title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2025,
+      "canonical_url": "https://arxiv.org/abs/2504.19413",
+      "verified_date": "2026-11-27",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-447",
+      "verified_first_author": "Mohammad Aliannejadi",
+      "verified_title": "Building and Evaluating Open-Domain Dialogue Corpora with Clarifying Questions",
+      "venue_or_record_type": "EMNLP",
+      "year": 2021,
+      "canonical_url": "https://aclanthology.org/2021.emnlp-main.367/",
+      "verified_date": "2026-11-27",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-448",
+      "verified_first_author": "Tom Lotze",
+      "verified_title": "Ranking Clarifying Questions Based on Predicted User Engagement",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2021,
+      "canonical_url": "https://arxiv.org/abs/2103.06192v3",
+      "verified_date": "2026-11-27",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-449",
+      "verified_first_author": "Jingjing Xu",
+      "verified_title": "Asking Clarification Questions in Knowledge-Based Question Answering",
+      "venue_or_record_type": "EMNLP-IJCNLP",
+      "year": 2019,
+      "canonical_url": "https://aclanthology.org/D19-1172/",
+      "verified_date": "2026-11-27",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-450",
+      "verified_first_author": "Julia White",
+      "verified_title": "Open-domain clarification question generation without question examples",
+      "venue_or_record_type": "EMNLP",
+      "year": 2021,
+      "canonical_url": "https://aclanthology.org/2021.emnlp-main.44/",
+      "verified_date": "2026-11-29",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-451",
+      "verified_first_author": "Jingheng Ye",
+      "verified_title": "ProductAgent: Benchmarking Conversational Product Search Agent with Asking Clarification Questions",
+      "venue_or_record_type": "EMNLP Industry Track",
+      "year": 2025,
+      "canonical_url": "https://aclanthology.org/2025.emnlp-industry.25/",
+      "verified_date": "2026-11-30",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-452",
+      "verified_first_author": "Yeongjae Cho",
+      "verified_title": "Why Act Without Asking? Evaluating Mobile GUI Agents under Ambiguous Instructions",
+      "venue_or_record_type": "EMNLP",
+      "year": 2026,
+      "canonical_url": "https://aclanthology.org/2026.emnlp-main.1236/",
+      "verified_date": "2026-11-30",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-453",
+      "verified_first_author": "Daisuke Yukita",
+      "verified_title": "Human-AI Writing as Distributed Cognition: Reassessing Collaborative Writing Theories in the Age of LLMs",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2025,
+      "canonical_url": "https://arxiv.org/abs/2505.16254v4",
+      "verified_date": "2026-11-30",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-455",
+      "verified_first_author": "Syed Hasan Amin Mahmood",
+      "verified_title": "Designing Behavior-Aware AI to Improve the Human-AI Team Performance in AI-Assisted Decision Making",
+      "venue_or_record_type": "IJCAI",
+      "year": 2024,
+      "canonical_url": "https://doi.org/10.24963/ijcai.2024/344",
+      "verified_date": "2026-11-30",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-456",
+      "verified_first_author": "Minhui Zhang",
+      "verified_title": "TriHAI: A Combination Enhanced Tri-Mode Deferral for Human-AI Team",
+      "year": 2026,
+      "venue_or_record_type": "IJCAI",
+      "canonical_url": "https://doi.org/10.24963/ijcai.2026/417",
+      "verified_date": "2026-11-30",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-438",
+      "verified_first_author": "Lingyu Gao",
+      "verified_title": "WhoSaidIt: Human-LLM Collaborative Annotation for Text-Based Multilingual Speaker-Attribute Classification",
+      "year": 2026,
+      "venue_or_record_type": "arXiv v1, May 25, 2026",
+      "canonical_url": "https://arxiv.org/abs/2605.26070v1",
+      "verified_date": "2026-11-30",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-442",
+      "verified_first_author": "Helena Vasconcelos",
+      "verified_title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+      "year": 2023,
+      "venue_or_record_type": "Proceedings of the ACM on Human-Computer Interaction",
+      "canonical_url": "https://doi.org/10.1145/3579605",
+      "verified_date": "2026-11-30",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-457",
+      "verified_first_author": "Joshua Strong",
+      "verified_title": "RACER: Role-Aligned Competence Estimation for Human-AI Routing",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint v1",
+      "canonical_url": "https://arxiv.org/abs/2609.21953v1",
+      "verified_date": "2026-11-30",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-458",
+      "verified_first_author": "Xiang Hu",
+      "verified_title": "Interactive Question Clarification in Dialogue via Reinforcement Learning",
+      "year": 2020,
+      "venue_or_record_type": "Proceedings of the 28th International Conference on Computational Linguistics: Industry Track",
+      "canonical_url": "https://aclanthology.org/2020.coling-industry.8/",
+      "verified_date": "2026-11-30",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-459",
+      "verified_first_author": "Yuya Nakano",
+      "verified_title": "Pseudo Ambiguous and Clarifying Questions Based on Sentence Structures Toward Clarifying Question Answering System",
+      "year": 2022,
+      "venue_or_record_type": "Proceedings of the Second DialDoc Workshop on Document-grounded Dialogue and Conversational Question Answering",
+      "canonical_url": "https://aclanthology.org/2022.dialdoc-1.4/",
+      "verified_date": "2026-11-30",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    }
+  ]
+}

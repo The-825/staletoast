@@ -1,0 +1,34 @@
+{
+  "id": "C-456",
+  "effective_from": "2026-11-30",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://www.ijcai.org/proceedings/2026/0417.pdf",
+  "source_revision": "sha256:9ca916994b4d6c35a694288e0835c1903b6b93332567137f855dca12774aaea8",
+  "evidence_family": "ZHANG-TRIHAI-TRIMODE",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The combined route uses both a human label and a model prediction. The benchmark compares that route with assigning the case to just one source."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "Three image datasets provide a bounded benchmark for the routing method. No prospective human workflow was observed."
+    },
+    "outcomes": {
+      "rating": 2,
+      "basis": "Figure 3 compares decision accuracy against deferral baselines at different coverage levels. It does not measure participant effort."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "The published protocol identifies label sources, comparators and subset selection. These data do not demonstrate prospective human use or replication."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A decision-support designer can compare a combined prediction with binary deferral at matched coverage and count cases where fusion changes the final error."
+    }
+  },
+  "appraisal_sha256": "fc4fbb448565440b6a133f74a72e5458fd216bd54a4a3a3a781cec51f5b62260"
+}

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "2e6685e609e6fed4ae56d9b917b3eed5764a1218cccb591d95c0a9cb2769e742",
-  "appraisal_source_sha256": "81d22ceca015d7b9663ef369c731cfafb00ed8d95ef45e339c1bd417b89489d4",
-  "repository_source_sha256": "176a469b449ee16c2b1c84a2bc9473542d954c1311c1c04595685fa38b67b661",
+  "research_source_sha256": "bae9584a2e2045c0374127a80eec88cd7e2ce1f29938019e58100fe38e032838",
+  "appraisal_source_sha256": "f57923680be2e6c74a81d68311c36cc7e6ea5ce217d82bf6c2baf65d15d4f906",
+  "repository_source_sha256": "7c5e8839f31c6a79a3d18c3bde126c6f109bc04713f3e552865f785c3ee4c2c4",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -1740,6 +1740,28 @@
       "priority_claim": "CI-004"
     },
     {
+      "id": "C-438",
+      "title": "WhoSaidIt: Human-LLM Collaborative Annotation for Text-Based Multilingual Speaker-Attribute Classification",
+      "url": "https://arxiv.org/abs/2605.26070v1",
+      "claims": [
+        "CI-004"
+      ],
+      "directness": "D2 adjacent",
+      "family": "WHOSAIDIT",
+      "horizon": "technical",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 20,
+      "priority_key": [
+        4,
+        1,
+        3
+      ],
+      "priority_claim": "CI-004"
+    },
+    {
       "id": "C-440",
       "title": "Learning to Defer in Congested Systems: The AI-Human Interplay",
       "url": "https://arxiv.org/abs/2402.12237v4",
@@ -2036,6 +2058,28 @@
       "priority_claim": "CI-001"
     },
     {
+      "id": "C-458",
+      "title": "Interactive Question Clarification in Dialogue via Reinforcement Learning",
+      "url": "https://aclanthology.org/2020.coling-industry.8/",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D3 target-like",
+      "family": "HU-INTENT-LABEL-CLARIFICATION",
+      "horizon": "repeated",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 25,
+      "priority_key": [
+        6,
+        0,
+        1
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
       "id": "017",
       "title": "Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance",
       "url": "https://arxiv.org/abs/2503.18238",
@@ -2142,6 +2186,28 @@
       "horizon": "single",
       "review_depth": "screened-structural",
       "record_state": "reviewed-catalog",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 28,
+      "priority_key": [
+        6,
+        1,
+        2
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-442",
+      "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+      "url": "https://doi.org/10.1145/3579605",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D2 adjacent",
+      "family": "VASCONCELOS-MAZE",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
       "appraisal_state": "source-screened",
       "automated_screen": false,
       "appraisal_priority_rank": 28,
@@ -2373,6 +2439,72 @@
       "priority_claim": "CI-001"
     },
     {
+      "id": "C-455",
+      "title": "Designing Behavior-Aware AI to Improve the Human-AI Team Performance in AI-Assisted Decision Making",
+      "url": "https://doi.org/10.24963/ijcai.2024/344",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D2 adjacent",
+      "family": "MAHMOOD-BEHAVIOR-AWARE-TRAINING",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 28,
+      "priority_key": [
+        6,
+        1,
+        2
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-457",
+      "title": "RACER: Role-Aligned Competence Estimation for Human-AI Routing",
+      "url": "https://arxiv.org/abs/2609.21953v1",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D2 adjacent",
+      "family": "RACER-EXPERT-ROUTING",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 28,
+      "priority_key": [
+        6,
+        1,
+        2
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-459",
+      "title": "Pseudo Ambiguous and Clarifying Questions Based on Sentence Structures Toward Clarifying Question Answering System",
+      "url": "https://aclanthology.org/2022.dialdoc-1.4/",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D2 adjacent",
+      "family": "NAKANO-PSEUDO-AMBIGUITY",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 28,
+      "priority_key": [
+        6,
+        1,
+        2
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
       "id": "039",
       "title": "Learning to Complement Humans",
       "url": "https://arxiv.org/abs/2005.00582",
@@ -2386,6 +2518,28 @@
       "horizon": "technical",
       "review_depth": "screened-structural",
       "record_state": "reviewed-catalog",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 29,
+      "priority_key": [
+        6,
+        1,
+        3
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-456",
+      "title": "TriHAI: A Combination Enhanced Tri-Mode Deferral for Human-AI Team",
+      "url": "https://doi.org/10.24963/ijcai.2026/417",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D2 adjacent",
+      "family": "ZHANG-TRIHAI-TRIMODE",
+      "horizon": "technical",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
       "appraisal_state": "source-screened",
       "automated_screen": false,
       "appraisal_priority_rank": 29,
@@ -2474,6 +2628,28 @@
       ],
       "directness": "D0 conceptual",
       "family": "FRAGIADAKIS-HAIC-METRICS",
+      "horizon": "not observed",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 31,
+      "priority_key": [
+        6,
+        3,
+        5
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-453",
+      "title": "Human-AI Writing as Distributed Cognition: Reassessing Collaborative Writing Theories in the Age of LLMs",
+      "url": "https://arxiv.org/abs/2505.16254v4",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D0 conceptual",
+      "family": "YUKITA-DISTRIBUTED-WRITING",
       "horizon": "not observed",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",
@@ -17324,6 +17500,24 @@
       "priority_claim": "unknown"
     },
     {
+      "id": "R-1075",
+      "repository": "jingni-wu/agentic-annotation-pipeline",
+      "url": "https://github.com/jingni-wu/agentic-annotation-pipeline",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "human-approval-of-revised-annotation-guidelines",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
       "id": "R-1076",
       "repository": "1va7/skill2loop",
       "url": "https://github.com/1va7/skill2loop",
@@ -17368,6 +17562,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "resuming-a-graph-after-node-approval",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1079",
+      "repository": "lostbean/jido_composer",
+      "url": "https://github.com/lostbean/jido_composer",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "matching-a-human-response-to-a-pending-request",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
@@ -17702,6 +17914,24 @@
       "priority_claim": "unknown"
     },
     {
+      "id": "R-1098",
+      "repository": "joereis/context_graph_prototype",
+      "url": "https://github.com/joereis/context_graph_prototype",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "routing-requests-using-the-outcomes-of-retrieved-precedents",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
       "id": "R-1099",
       "repository": "jcambrac/ei-bench",
       "url": "https://github.com/jcambrac/ei-bench",
@@ -17810,6 +18040,24 @@
       "priority_claim": "unknown"
     },
     {
+      "id": "R-1105",
+      "repository": "ctoth/research-papers-plugin",
+      "url": "https://github.com/ctoth/research-papers-plugin",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "citation-claim-evidence-binding",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
       "id": "R-1106",
       "repository": "IMNMV/ClaudeR",
       "url": "https://github.com/IMNMV/ClaudeR",
@@ -17854,6 +18102,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "phase-specific-operator-decision",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1109",
+      "repository": "jugugug/AgentHandoff",
+      "url": "https://github.com/jugugug/AgentHandoff",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "source-anchored-requirement-handoff",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
@@ -18052,6 +18318,150 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "linking-revision-requests-to-version-checked-paragraph-edits",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1123",
+      "repository": "brightbeamai/chap",
+      "url": "https://github.com/brightbeamai/chap",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "reviewer-override-pending-artifact",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1124",
+      "repository": "kronos3610/agent-kanban-pm",
+      "url": "https://github.com/kronos3610/agent-kanban-pm",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "reviewed-diff-at-completion",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1125",
+      "repository": "openagentemail/openagentemail",
+      "url": "https://github.com/openagentemail/openagentemail",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "participant-bound-terminal-task-updates",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1127",
+      "repository": "proinsight-io/crewmeld",
+      "url": "https://github.com/proinsight-io/crewmeld",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "workflow-definition-version-at-resume",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1128",
+      "repository": "prapaa-ai/agav",
+      "url": "https://github.com/prapaa-ai/agav",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "confirmation-scope-normalization",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1129",
+      "repository": "openmao/openmao",
+      "url": "https://github.com/openmao/openmao",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "acknowledged-versus-applied-change",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1130",
+      "repository": "bastani-inc/atomic",
+      "url": "https://github.com/bastani-inc/atomic",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "fresh-child-question-handoff",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1131",
+      "repository": "harmeet10000/AgentNexus-LangChain-FastAPI",
+      "url": "https://github.com/harmeet10000/AgentNexus-LangChain-FastAPI",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "version-bound-evidence-reads",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [

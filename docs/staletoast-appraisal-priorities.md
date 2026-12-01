@@ -2,7 +2,7 @@
 
 **Status:** derived routing projection of the existing ledgers, public-source appraisal routing. It is not a second findings ledger, a scientific confidence score or an adoption recommendation. Assumes Method v2.0 and the named recovery/authority/memory/burden question.
 
-Every one of the 545 paper records and 1072 repository records appears once below. The historical 100-source catalog remains distinct from 445 candidate papers; candidate inclusion here does not promote a finding. Repository coverage includes 302 mechanism screens, 665 automated README relevance screens and 105 portable-only identity records. Automated screens have no appraised mechanism or finding and are not Hot100 selections. The 377 automated paper screens and 665 automated repository screens are intake awaiting appraisal: they share one constant priority group after every appraised record, carry no directness, horizon or finding, and are shown as unappraised. Held sources recorded in the dispositions file are excluded from this projection.
+Every one of the 553 paper records and 1085 repository records appears once below. The historical 100-source catalog remains distinct from 453 candidate papers; candidate inclusion here does not promote a finding. Repository coverage includes 315 mechanism screens, 665 automated README relevance screens and 105 portable-only identity records. Automated screens have no appraised mechanism or finding and are not Hot100 selections. The 377 automated paper screens and 665 automated repository screens are intake awaiting appraisal: they share one constant priority group after every appraised record, carry no directness, horizon or finding, and are shown as unappraised. Held sources recorded in the dispositions file are excluded from this projection.
 
 The [machine-readable projection](staletoast-appraisal-priorities.json) binds hashes of its three source files, using UTF-8 with LF line endings to match committed Git blob content. Rebuild it after any source change. Priority groups order the named claim gaps, then paper directness/horizon or repository review depth/lifecycle. Ties share a dense rank; stable IDs order display only. Stars, citation counts, recency and summed mechanism codes do not decide this priority. Potential to change conclusions is still unknown pending validity review, and family independence is not a rank bonus.
 
@@ -86,6 +86,7 @@ The original research evidence-order chart and dated repository popularity order
 | 20 | C-435 | [Asking the Right Question at the Right Time: Human and Model Uncertainty Guidance to Ask Clarification Questions](https://aclanthology.org/2024.eacl-long.16/) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / technical | CI-004 |
 | 20 | C-436 | [Python Code Generation by Asking Clarification Questions](https://aclanthology.org/2023.acl-long.799/) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / technical | CI-004 |
 | 20 | C-437 | [On the Utility of Prediction Sets in Human-AI Teams](https://www.ijcai.org/proceedings/2022/341) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / technical | CI-004 |
+| 20 | C-438 | [WhoSaidIt: Human-LLM Collaborative Annotation for Text-Based Multilingual Speaker-Attribute Classification](https://arxiv.org/abs/2605.26070v1) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / technical | CI-004 |
 | 20 | C-440 | [Learning to Defer in Congested Systems: The AI-Human Interplay](https://arxiv.org/abs/2402.12237v4) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / technical | CI-004 |
 | 21 | C-439 | [Enhancing the reliability and accuracy of AI-enabled diagnosis via complementarity-driven deferral to clinicians](https://doi.org/10.1038/s41591-023-02437-x) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / retrospective | CI-004 |
 | 22 | C-007 | [greCAPTCHA: Assessing Understanding as Evidence of Research Authorship Under Generative AI](https://arxiv.org/abs/2609.20481) | candidate-not-promoted; prior-screened-candidate; source-screened | D2 adjacent / single | CI-017 |
@@ -99,11 +100,13 @@ The original research evidence-order chart and dated repository popularity order
 | 24 | 018 | [Generative AI at Work](https://doi.org/10.1093/qje/qjae044) | reviewed-catalog; screened-structural; source-screened | D3 target-like / longitudinal | CI-001 |
 | 24 | 023 | [The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers](https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/) | reviewed-catalog; screened-structural; source-screened | D3 target-like / longitudinal | CI-001 |
 | 25 | 022 | [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) | reviewed-catalog; screened-structural; source-screened | D3 target-like / repeated | CI-001 |
+| 25 | C-458 | [Interactive Question Clarification in Dialogue via Reinforcement Learning](https://aclanthology.org/2020.coling-industry.8/) | candidate-not-promoted; selected-full-text; source-screened | D3 target-like / repeated | CI-001 |
 | 26 | 017 | [Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance](https://arxiv.org/abs/2503.18238) | reviewed-catalog; screened-structural; source-screened | D3 target-like / single | CI-001 |
 | 26 | 019 | [Experimental evidence on the productivity effects of generative artificial intelligence](https://doi.org/10.1126/science.adh2586) | reviewed-catalog; screened-structural; source-screened | D3 target-like / single | CI-001 |
 | 27 | 010 | [When combinations of humans and AI are useful: A systematic review and meta-analysis](https://doi.org/10.1038/s41562-024-02024-1) | reviewed-catalog; screened-structural; source-screened | D3 target-like / not observed | CI-001 |
 | 28 | 002 | [Roles of Artificial Intelligence in Collaboration with Humans: Automation, Augmentation, and the Future of Work](https://doi.org/10.1287/mnsc.2024.05684) | reviewed-catalog; screened-structural; source-screened | D2 adjacent / single | CI-001 |
 | 28 | 005 | [Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance](https://doi.org/10.1145/3411764.3445717) | reviewed-catalog; screened-structural; source-screened | D2 adjacent / single | CI-001 |
+| 28 | C-442 | [Explanations Can Reduce Overreliance on AI Systems During Decision-Making](https://doi.org/10.1145/3579605) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / single | CI-001 |
 | 28 | C-443 | [Explainable AI improves task performance in human–AI collaboration](https://doi.org/10.1038/s41598-024-82501-9) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / single | CI-001 |
 | 28 | C-444 | [No Need for Learning to Defer? A Training Free Deferral Framework to Multiple Experts through Conformal Prediction](https://arxiv.org/abs/2509.12573v3) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / single | CI-001 |
 | 28 | C-445 | [Human-AI Collaboration with Bandit Feedback](https://doi.org/10.24963/ijcai.2021/237) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / single | CI-001 |
@@ -114,11 +117,16 @@ The original research evidence-order chart and dated repository popularity order
 | 28 | C-450 | [Open-domain clarification question generation without question examples](https://aclanthology.org/2021.emnlp-main.44/) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / single | CI-001 |
 | 28 | C-451 | [ProductAgent: Benchmarking Conversational Product Search Agent with Asking Clarification Questions](https://aclanthology.org/2025.emnlp-industry.25/) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / single | CI-001 |
 | 28 | C-452 | [Why Act Without Asking? Evaluating Mobile GUI Agents under Ambiguous Instructions](https://aclanthology.org/2026.emnlp-main.1236/) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / single | CI-001 |
+| 28 | C-455 | [Designing Behavior-Aware AI to Improve the Human-AI Team Performance in AI-Assisted Decision Making](https://doi.org/10.24963/ijcai.2024/344) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / single | CI-001 |
+| 28 | C-457 | [RACER: Role-Aligned Competence Estimation for Human-AI Routing](https://arxiv.org/abs/2609.21953v1) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / single | CI-001 |
+| 28 | C-459 | [Pseudo Ambiguous and Clarifying Questions Based on Sentence Structures Toward Clarifying Question Answering System](https://aclanthology.org/2022.dialdoc-1.4/) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / single | CI-001 |
 | 29 | 039 | [Learning to Complement Humans](https://arxiv.org/abs/2005.00582) | reviewed-catalog; screened-structural; source-screened | D2 adjacent / technical | CI-001 |
+| 29 | C-456 | [TriHAI: A Combination Enhanced Tri-Mode Deferral for Human-AI Team](https://doi.org/10.24963/ijcai.2026/417) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / technical | CI-001 |
 | 30 | 001 | [Collaborative Intelligence: Humans and AI Are Joining Forces](https://hbr.org/2018/07/collaborative-intelligence-humans-and-ai-are-joining-forces) | reviewed-catalog; screened-structural; source-screened | D1 analog / not observed | CI-001 |
 | 30 | 085 | [Human-Algorithm Collaboration: Achieving Complementarity and Avoiding Unfairness](https://doi.org/10.1145/3531146.3533221) | reviewed-catalog; screened-structural; source-screened | D1 analog / not observed | CI-001 |
 | 31 | 003 | [Artificial Intelligence and the Future of Work: Human-AI Symbiosis in Organizational Decision Making](https://doi.org/10.1016/j.bushor.2018.03.007) | reviewed-catalog; screened-structural; source-screened | D0 conceptual / not observed | CI-001 |
 | 31 | C-441 | [Evaluating Human-AI Collaboration: A Review and Methodological Framework](https://arxiv.org/abs/2407.19098v2) | candidate-not-promoted; selected-full-text; source-screened | D0 conceptual / not observed | CI-001 |
+| 31 | C-453 | [Human-AI Writing as Distributed Cognition: Reassessing Collaborative Writing Theories in the Age of LLMs](https://arxiv.org/abs/2505.16254v4) | candidate-not-promoted; selected-full-text; source-screened | D0 conceptual / not observed | CI-001 |
 | 32 | 013 | [The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork](https://doi.org/10.1287/orsc.2025.20702) | reviewed-catalog; screened-structural; source-screened | D3 target-like / single | CI-002 |
 | 33 | C-420 | [Althea: The Fact-Checking–Metalearning Tradeoff in AI-Assisted Verification](https://arxiv.org/abs/2602.11161v3) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / repeated | CI-002 |
 | 34 | C-418 | [Show me the evidence: Evaluating the role of evidence and natural language explanations in AI-supported fact-checking](https://arxiv.org/abs/2601.11387v1) | candidate-not-promoted; selected-full-text; source-screened | D2 adjacent / single | CI-002 |
@@ -823,9 +831,11 @@ The original research evidence-order chart and dated repository popularity order
 | 18 | R-1072 | [everyinc/proof-sdk](https://github.com/everyinc/proof-sdk) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1073 | [jkbehrens/cobos](https://github.com/jkbehrens/cobos) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1074 | [goldentrii/agentrecall-x](https://github.com/goldentrii/agentrecall-x) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1075 | [jingni-wu/agentic-annotation-pipeline](https://github.com/jingni-wu/agentic-annotation-pipeline) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1076 | [1va7/skill2loop](https://github.com/1va7/skill2loop) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1077 | [liza-mas/liza](https://github.com/liza-mas/liza) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1078 | [DataLLMHub/agentflow4j](https://github.com/DataLLMHub/agentflow4j) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1079 | [lostbean/jido_composer](https://github.com/lostbean/jido_composer) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1080 | [Kandada/fastmind](https://github.com/Kandada/fastmind) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1081 | [olivomarco/vbd-copilot](https://github.com/olivomarco/vbd-copilot) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1082 | [TencentCloud/octop-memory](https://github.com/TencentCloud/octop-memory) | readme-screened; source-screened | unknown | unknown |
@@ -844,15 +854,18 @@ The original research evidence-order chart and dated repository popularity order
 | 18 | R-1095 | [ason5861/tahu](https://github.com/ason5861/tahu) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1096 | [DatadrivenAlex/llm-annotation-workbench](https://github.com/DatadrivenAlex/llm-annotation-workbench) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1097 | [tuvl-io/tuvl](https://github.com/tuvl-io/tuvl) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1098 | [joereis/context_graph_prototype](https://github.com/joereis/context_graph_prototype) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1099 | [jcambrac/ei-bench](https://github.com/jcambrac/ei-bench) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1100 | [everyinc/tend](https://github.com/everyinc/tend) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1101 | [ygccoder/routebr](https://github.com/ygccoder/routebr) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1102 | [rdnfn/icai](https://github.com/rdnfn/icai) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1103 | [jkkummerfeld/slate](https://github.com/jkkummerfeld/slate) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1104 | [xisen-w/commsfail](https://github.com/xisen-w/commsfail) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1105 | [ctoth/research-papers-plugin](https://github.com/ctoth/research-papers-plugin) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1106 | [IMNMV/ClaudeR](https://github.com/IMNMV/ClaudeR) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1107 | [StochasticResult/cto-agent-team](https://github.com/StochasticResult/cto-agent-team) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1108 | [synaptic-ai-consulting/AAMAD](https://github.com/synaptic-ai-consulting/AAMAD) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1109 | [jugugug/AgentHandoff](https://github.com/jugugug/AgentHandoff) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1110 | [l-gevity/l-gevity-skills](https://github.com/l-gevity/l-gevity-skills) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1111 | [znxzsy/AlignLedger](https://github.com/znxzsy/AlignLedger) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1112 | [human-again/orbit](https://github.com/human-again/orbit) | readme-screened; source-screened | unknown | unknown |
@@ -864,6 +877,14 @@ The original research evidence-order chart and dated repository popularity order
 | 18 | R-1118 | [pablokrupa/prefGNEP](https://github.com/pablokrupa/prefGNEP) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1119 | [davidjurgens/potato](https://github.com/davidjurgens/potato) | readme-screened; source-screened | unknown | unknown |
 | 18 | R-1121 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1123 | [brightbeamai/chap](https://github.com/brightbeamai/chap) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1124 | [kronos3610/agent-kanban-pm](https://github.com/kronos3610/agent-kanban-pm) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1125 | [openagentemail/openagentemail](https://github.com/openagentemail/openagentemail) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1127 | [proinsight-io/crewmeld](https://github.com/proinsight-io/crewmeld) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1128 | [prapaa-ai/agav](https://github.com/prapaa-ai/agav) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1129 | [openmao/openmao](https://github.com/openmao/openmao) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1130 | [bastani-inc/atomic](https://github.com/bastani-inc/atomic) | readme-screened; source-screened | unknown | unknown |
+| 18 | R-1131 | [harmeet10000/AgentNexus-LangChain-FastAPI](https://github.com/harmeet10000/AgentNexus-LangChain-FastAPI) | readme-screened; source-screened | unknown | unknown |
 | 19 | R-101 | [1771-technologies/lytenyte](https://github.com/1771-technologies/lytenyte) | source-assessment; source-screened | unknown | unknown |
 | 19 | R-106 | [actions/dependency-review-action](https://github.com/actions/dependency-review-action) | source-assessment; source-screened | unknown | unknown |
 | 19 | R-110 | [agent-rl/recall](https://github.com/agent-rl/recall) | source-assessment; source-screened | unknown | unknown |

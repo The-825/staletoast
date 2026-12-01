@@ -1,0 +1,34 @@
+{
+  "id": "R-1127",
+  "effective_from": "2026-11-30",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/proinsight-io/crewmeld/blob/b91e0205cb43527bb1444de1379d0b6a5a0da5e2/apps/crewmeld/lib/sop/engine.ts#L839-L860",
+  "source_revision": "b91e0205cb43527bb1444de1379d0b6a5a0da5e2",
+  "evidence_family": "github:proinsight-io/crewmeld",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 1,
+      "basis": "The decision route accepts an approval or rejection for a named pause. Authority to approve a later graph revision and revocation remain unverified."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The decision handler hands a decision on a waiting node to the execution engine, which records it in the execution snapshot before evaluating exits."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "Source traces a decision from the route into the running workflow. The two inspected fixtures take their positive path only when a waiting pause exists."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned edit route, resume function and conditional fixtures support a static assessment. No edited-graph experiment ran."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A workflow owner can compare the resumed node when a definition is edited during a wait. R-1091 addresses a separate conflict at request registration."
+    }
+  },
+  "appraisal_sha256": "2b6984cbc60e2d4248757e45d9f4c57822039f0db620ad2dbfb2e4c6e3400dd0"
+}

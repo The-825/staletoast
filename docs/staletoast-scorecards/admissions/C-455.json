@@ -1,0 +1,36 @@
+{
+  "id": "C-455",
+  "effective_from": "2026-11-30",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://www.ijcai.org/proceedings/2024/0344.pdf",
+  "source_revision": "sha256:d5d11789c97ae5977231290b43c15b01cdabc0b1d6481582bc3af05f534cb639",
+  "evidence_family": "MAHMOOD-BEHAVIOR-AWARE-TRAINING",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "Participants received a model prediction while classifying images. The experiment compares the final human decisions under two advice policies."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The human experiment is a bounded image classification benchmark. The study did not establish execution in an operational workflow."
+    },
+    "outcomes": {
+      "rating": 2,
+      "basis": "Table 1 compares team accuracy under confidence-weighted training and standard training. It supplies a task baseline and does not establish effort savings."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The published experiment randomly assigned the advice condition and reported filtered participant counts, model accuracy and team accuracy. This appraisal did not replicate the experiment."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "For a team choosing a decision aid, Table 1 shows that evaluating the model alone can favor the advisor with worse joint accuracy. A local paired policy comparison can test this decision rule."
+    }
+  },
+  "appraisal_sha256": "b4edfdbf359cb54b5f3abc0181afe6943dddb6c3eabfb5a1e14de5891e90bfae"
+}

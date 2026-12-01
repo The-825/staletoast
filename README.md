@@ -51,9 +51,12 @@ python scripts/repository_landscape.py --check
 python scripts/repository_review_promotions.py --check
 python scripts/repository_triage.py --check
 python site/build_scope_map.py --check
+python scripts/verify_bibliographic_metadata.py --check
+python scripts/screen_added_components.py --check
+python scripts/ingest_intake.py --check-corpus
 ```
 
-For a reviewed new intake, rebuild priorities with `--write --date YYYY-MM-DD`,
+For a reviewed new intake, validate and stage coordinated updates across the ledger, appraisals, bibliographic verifications, repository landscape, and priorities with `python scripts/ingest_intake.py --prepare <candidate.json> --date YYYY-MM-DD [--write]` (or rank the unappraised intake backlog with `python scripts/ingest_intake.py --next-batch`),
 then freeze a new chart with `python site/build_discovery.py --edition-date
 YYYY-MM-DD`. For the weekly offline preparation of both steps with a dated
 review receipt, see [weekly Hot100 preparation](docs/weekly-hot100.md).
@@ -64,7 +67,7 @@ guides attention; it does not certify findings or grant adoption authority.
 The daily scout discovers up to 50 metadata leads per category, screens at most
 twenty primary sources per category, and prioritizes four to twelve deeper
 appraisals from the existing pool. Add at most twelve research articles and
-twelve repositories per day only when quality supports it.
+twenty-five repositories per day only when quality supports it.
 Zero additions is valid. Retain unselected leads in the pool. Each month,
 rank the strongest ten eligible records per category and propose the top three
 for consideration. Sources outside the current Hot100 can return to the pool
