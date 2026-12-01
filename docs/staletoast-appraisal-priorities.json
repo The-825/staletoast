@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "bae9584a2e2045c0374127a80eec88cd7e2ce1f29938019e58100fe38e032838",
+  "research_source_sha256": "5d2d4ff80ce3d2c9c176d3655fbcddfcfd2fd2c8c913d2a40543cba12e1c1289",
   "appraisal_source_sha256": "f57923680be2e6c74a81d68311c36cc7e6ea5ce217d82bf6c2baf65d15d4f906",
   "repository_source_sha256": "7c5e8839f31c6a79a3d18c3bde126c6f109bc04713f3e552865f785c3ee4c2c4",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
@@ -1565,7 +1565,7 @@
     },
     {
       "id": "C-411",
-      "title": "Belief Updating and Delegation in Multi-Task Human-AI Interaction",
+      "title": "Belief Updating and Delegation in Multi-Task Human-AI Interaction: Evidence from Controlled Simulations",
       "url": "https://arxiv.org/pdf/2602.01986v1",
       "claims": [
         "CI-004"
