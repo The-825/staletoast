@@ -10,6 +10,9 @@ ROOT = pathlib.Path(__file__).resolve().parents[3]
 WORKFLOWS = (
     ROOT / ".github/workflows/automerge.yml",
 )
+SIGNALS = (
+    ROOT / ".github/workflows/merge-gate-signal.yml",
+)
 
 HARNESS = r"""
 const fs = require('fs');
@@ -102,7 +105,7 @@ async function scenario(ref, draft, labeled, moveHead, mergeErrorStatus = null,
     },
   };
   const context = { repo: { owner: 'The-825', repo: 'breadcrumbs' },
-    eventName: 'pull_request_target', payload: { pull_request: { number: 12 } } };
+    eventName: 'workflow_run', payload: { workflow_run: { pull_requests: [{ number: 12 }] } } };
   const runtimeRequire = name => {
     if (name === 'child_process') return { execFileSync: () => {
       throw new Error('GATED');
@@ -287,9 +290,24 @@ class AutoMergeContractTests(unittest.TestCase):
         for workflow in WORKFLOWS:
             with self.subTest(workflow=workflow):
                 source = workflow.read_text(encoding="utf-8")
-                self.assertIn("  pull_request_target:", source)
+                # GitHub blocks pull_request_target in public repositories from
+                # 2026-12-02; the gate runs only from workflow_run or dispatch.
+                self.assertNotIn("pull_request_target:", source)
                 self.assertNotIn("  pull_request:\n", source)
-                self.assertIn('context.eventName === "pull_request_target"', source)
+                self.assertIn('"Merge gate signal"]', source)
+                self.assertIn('context.eventName === "workflow_run"', source)
+
+    def test_signal_workflow_is_unprivileged(self):
+        for signal in SIGNALS:
+            with self.subTest(signal=signal):
+                source = signal.read_text(encoding="utf-8")
+                self.assertIn("name: Merge gate signal\n", source)
+                self.assertIn("permissions: {}\n", source)
+                self.assertIn("types: [ready_for_review, labeled]", source)
+                for forbidden in ("pull_request_target:", "actions/checkout", "secrets.", "github.token"):
+                    self.assertNotIn(forbidden, source)
+                for label in ("ship-it", "greenlight"):
+                    self.assertIn(f"github.event.label.name == '{label}'", source)
 
     def test_merge_paths_bind_checked_sha(self):
         for workflow in WORKFLOWS:
