@@ -1,0 +1,39 @@
+{
+  "id": "C-458",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "effective_from": "2026-11-30",
+  "source": "https://aclanthology.org/2020.coling-industry.8.pdf",
+  "source_revision": "sha256:fb41c5a6e72169e124ffbb36b94a9b35260605c291bafae13171cb20ccac8244",
+  "evidence_family": "HU-INTENT-LABEL-CLARIFICATION",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "The user can refine an ambiguous goal by selecting a label or decline all six."
+    },
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The system offers six labels and uses the user selection with the original query for intent retrieval."
+    },
+    "execution": {
+      "rating": 3,
+      "basis": "Table 3 reports two weeks of online use in the deployed service."
+    },
+    "outcomes": {
+      "rating": 2,
+      "basis": "Table 3 compares click and transfer rates between two label policies. Successful task completion and user effort were not measured by these rates."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "The proceedings paper defines the online metrics and reports aggregate conditions. Raw click counts are absent from Table 3."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A service designer can measure whether a more diverse label menu yields correct intent recovery or only more selections."
+    }
+  },
+  "appraisal_sha256": "ccc99e072ec3116db92f4ebd80ca56c0ff475b7478dcaa3a66d62355c9090578"
+}
