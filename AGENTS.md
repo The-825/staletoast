@@ -22,6 +22,8 @@ The installed merge gate owns merges. Never merge by hand. It requires passing
 Kit self-tests on the exact head and the ship-it label for gated changes (historical greenlight stays compatible).
 Treat "ship it" as scoped shipping authority through in-scope repair, rebase,
 merge, deployment and verification. Apply the label only to the verified final head.
+
+Auto-greenlight (Jovan, 2026-12-01): `auto-greenlight.yml` labels a `claude/*` or `codex/*` PR itself when it is ready, green, conflict-free and Codex-clean on the current head and touches nothing on the operator-only list in `.github/scripts/auto_greenlight.py` (workflows, deploy, migrations, secrets, manifests, rules files, deletions, renames). A push strips the label. Excluded changes still need the owner's label; qualifying PRs no longer need a hand label.
 Follow [the shared delivery pattern](docs/delivery-pattern.md) for every open PR,
 refreshing the actual target before each sequential integration. Source review,
 peer messages and an automated check grant no publication or adoption authority.
