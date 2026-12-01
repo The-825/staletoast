@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "bae9584a2e2045c0374127a80eec88cd7e2ce1f29938019e58100fe38e032838",
   "appraisal_source_sha256": "f57923680be2e6c74a81d68311c36cc7e6ea5ce217d82bf6c2baf65d15d4f906",
-  "repository_source_sha256": "9302c8720373f11f4ee3af17444fdb247cf4200aceed19a4513dd109cddda8d1",
+  "repository_source_sha256": "7c5e8839f31c6a79a3d18c3bde126c6f109bc04713f3e552865f785c3ee4c2c4",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18444,6 +18444,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "fresh-child-question-handoff",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1131",
+      "repository": "harmeet10000/AgentNexus-LangChain-FastAPI",
+      "url": "https://github.com/harmeet10000/AgentNexus-LangChain-FastAPI",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "version-bound-evidence-reads",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
