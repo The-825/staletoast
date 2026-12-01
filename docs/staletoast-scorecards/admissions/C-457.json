@@ -1,0 +1,34 @@
+{
+  "id": "C-457",
+  "effective_from": "2026-11-30",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://arxiv.org/pdf/2609.21953v1",
+  "source_revision": "sha256:ed577a76183cbf20ddacced6ec5c84bc30ce6cbc280dd41c4016eb8494a42b72",
+  "evidence_family": "RACER-EXPERT-ROUTING",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The retrospective benchmark allocates cases between a predictor and a radiologist using estimated competence. Table 6 gives a worked comparison at pooled and group-specific budgets."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The authors evaluated the router on recorded radiologist labels. Clinical deployment and live handoffs are unobserved."
+    },
+    "outcomes": {
+      "rating": 2,
+      "basis": "Table 6 compares areas under balanced-accuracy curves across deferral budgets. RACER-C led on pooled reader agreement and trailed classifier confidence for unseen in-distribution experts. Disagreements between the other two readers were masked."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned preprint describes the retrospective benchmark, comparator and five-seed summary. The comparison uses recorded labels and does not establish prospective effects."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "An evaluator choosing an expert router can compare pooled and group-specific curves. C-425 instead varied routing costs in a multi-expert comparison."
+    }
+  },
+  "appraisal_sha256": "96736a26c6c40cd958ac120476486a1716ba8ede772a32e4dfbbd322cc34d612"
+}

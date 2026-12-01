@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "3a85d5807f4cd4c26b00cea94977cc59fac1204e508eff64b6f56746e69d155d",
-  "appraisal_source_sha256": "71e8946c036cd9dd3e03100d77854c06c2c9bc53e0d0c36c9c570a2ecc122f32",
+  "research_source_sha256": "f7e77fdfa5f1ca889bdb13717439b6837e2b72cac12949bd322d7f1fa49a56e8",
+  "appraisal_source_sha256": "65a621044f74bdc0a89b3eb66b2c74ad0f66eafd525b38f561bf30864b22b2aa",
   "repository_source_sha256": "0e628649d5e059c70c20ec0f4c1ee5b9d2f2865c68abaa2852095345cbc46be5",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -2425,6 +2425,28 @@
       ],
       "directness": "D2 adjacent",
       "family": "MAHMOOD-BEHAVIOR-AWARE-TRAINING",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 28,
+      "priority_key": [
+        6,
+        1,
+        2
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-457",
+      "title": "RACER: Role-Aligned Competence Estimation for Human-AI Routing",
+      "url": "https://arxiv.org/abs/2609.21953v1",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D2 adjacent",
+      "family": "RACER-EXPERT-ROUTING",
       "horizon": "single",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",
