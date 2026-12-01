@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "f7e77fdfa5f1ca889bdb13717439b6837e2b72cac12949bd322d7f1fa49a56e8",
   "appraisal_source_sha256": "65a621044f74bdc0a89b3eb66b2c74ad0f66eafd525b38f561bf30864b22b2aa",
-  "repository_source_sha256": "0e628649d5e059c70c20ec0f4c1ee5b9d2f2865c68abaa2852095345cbc46be5",
+  "repository_source_sha256": "f316e1ed3f03411de529409728f3d6e6c101e87310d829cf811ab2bea45dee1b",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18346,6 +18346,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "workflow-definition-version-at-resume",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1128",
+      "repository": "prapaa-ai/agav",
+      "url": "https://github.com/prapaa-ai/agav",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "confirmation-scope-normalization",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [

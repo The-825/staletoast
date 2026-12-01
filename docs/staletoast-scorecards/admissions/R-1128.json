@@ -1,0 +1,39 @@
+{
+  "id": "R-1128",
+  "effective_from": "2026-11-30",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/prapaa-ai/agav/blob/0d3d856f6ef5932493ad70a552586a69764716aa/source/agent/confirmation-queue.ts",
+  "source_revision": "0d3d856f6ef5932493ad70a552586a69764716aa",
+  "evidence_family": "github:prapaa-ai/agav",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 1,
+      "basis": "The pinned guide describes denying a tool call with written feedback. The inspected queue fixtures do not trace an agent changing its plan in response."
+    },
+    "authority": {
+      "rating": 2,
+      "basis": "The queue fixtures distinguish one-time permission from session-wide approval. They exercise the ask floor and explicit-only case. They do not identify or authenticate the operator."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "A queued tool request is shown for a decision and its waiter receives the normalized result. The fixture includes two pending items and checks the following prompt."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The fixtures supply Always directly to the queue. For an explicit-only request the queue returns denial. For an ordinary request under the ask floor it returns a one-time approval. The fixtures do not show which options the interface offers for each request. Actual tool use and deployment were not observed."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned source and fixtures support the decision mapping. The upstream tests were not executed."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "An agent workflow designer can test whether a retained blanket choice changes permission for a subsequent explicitly one-shot request. R-1127 concerns graph revisions at resume."
+    }
+  },
+  "appraisal_sha256": "0ffe4af9bbda3e521a51b25e245c235f8e4ec00a11004e03372cdfc3c2acd626"
+}
