@@ -51297,6 +51297,40 @@
       "license_status": "Pinned root LICENSE contains Apache License 2.0. Third-party reuse rights and maintenance status were not independently established.",
       "aliases": [],
       "readme_content_sha256": "950e4756988e2b23a95320102e5eee517d87300543f929b62e89ab486722adfc"
+    },
+    {
+      "id": "R-1130",
+      "repository": "bastani-inc/atomic",
+      "url": "https://github.com/bastani-inc/atomic",
+      "snapshot_commit": "5f5eaa5028550e532e16768d1a1930427650131f",
+      "upstream_revision": "5f5eaa5028550e532e16768d1a1930427650131f",
+      "snapshot_date": "2026-11-30",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "fresh-child-question-handoff",
+      "category": "workflow-runtime",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/bastani-inc/atomic/blob/5f5eaa5028550e532e16768d1a1930427650131f/test/integration/subagents-parent-ask-handoff.test.ts",
+      "evidence_note": "The pinned single-child fixture checks the original task text, a question and two same-named attachments after a child yields. The test harness supplies a supervisor answer in a new task and expects a distinct run ID. The parallel fixture expects the terminal handoff request to be declined. R-1129 distinguishes acknowledgement from target application. Here the question is which task context crosses a child-run boundary. A synthetic check would place distinct constraints in the task and attachments and count missing constraints, ordering errors and reused run IDs after a handoff. Static assertions do not establish that a successor follows these constraints or that a human supplied the answer.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "U",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "P",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "The pinned README labels the project MIT and links LICENSE. The license text, third-party terms and ongoing maintenance were not independently verified.",
+      "aliases": [],
+      "readme_content_sha256": "962769a7f7da7cbce237f920b09261c5b088558d9bb617a0e8923cdb22ae856c"
     }
   ],
   "unresolved_identities": [],
@@ -51323,9 +51357,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 313,
+    "detailed_appraisal_count": 314,
     "portable_only_count": 105,
-    "total_repository_count": 1122,
+    "total_repository_count": 1123,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52142,6 +52176,7 @@
     "R-1105",
     "R-1127",
     "R-1128",
-    "R-1129"
+    "R-1129",
+    "R-1130"
   ]
 }

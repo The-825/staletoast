@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "2421be1a6c33b934c7a5811c3f174ab6bea04a58dcfc0ffd556375d9d0e39453",
   "appraisal_source_sha256": "402009a936259aae5f743a4522a130d9ddba51e84f3c76fd65d5874739d77a7d",
-  "repository_source_sha256": "0693f821f434f8ec97fe5023b3649cc959d15df35f8a85e72cf811ed197a2c9d",
+  "repository_source_sha256": "9302c8720373f11f4ee3af17444fdb247cf4200aceed19a4513dd109cddda8d1",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18404,6 +18404,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "acknowledged-versus-applied-change",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1130",
+      "repository": "bastani-inc/atomic",
+      "url": "https://github.com/bastani-inc/atomic",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "fresh-child-question-handoff",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [

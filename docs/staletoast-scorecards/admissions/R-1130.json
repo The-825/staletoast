@@ -1,0 +1,31 @@
+{
+  "id": "R-1130",
+  "effective_from": "2026-11-30",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/bastani-inc/atomic/blob/5f5eaa5028550e532e16768d1a1930427650131f/test/integration/subagents-parent-ask-handoff.test.ts",
+  "source_revision": "5f5eaa5028550e532e16768d1a1930427650131f",
+  "evidence_family": "github:bastani-inc/atomic",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The single-child fixture checks task text, a yielded question and two attachments, then a fresh run ID."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "A worked fixture specifies the single-child handoff and an exception for parallel execution. No upstream tests were run."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned fixture checks the yielded content and a distinct follow-up run ID. The follow-up output is scripted. Whether the successor follows the instructions remains untested."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Workflow builders can measure whether task constraints and same-named attachments survive handoff."
+    }
+  },
+  "appraisal_sha256": "2e9e1fe0ade7cc8427b3c02a44b29f8e0ffa5a069702c4fe7db5781acc7cd1a4"
+}
