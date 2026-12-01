@@ -21,6 +21,7 @@ jobs:
         with:
           node-version: 24
       - run: python -m unittest discover -s ci-kit/workflows/tests
+      - run: python site/evidence_review.py --check
       - run: python site/build_priorities.py --check
       - run: python site/build_catalogs.py
       - run: python site/build_reader_guide.py
