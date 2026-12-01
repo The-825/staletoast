@@ -51331,6 +51331,40 @@
       "license_status": "The pinned README labels the project MIT and links LICENSE. The license text, third-party terms and ongoing maintenance were not independently verified.",
       "aliases": [],
       "readme_content_sha256": "962769a7f7da7cbce237f920b09261c5b088558d9bb617a0e8923cdb22ae856c"
+    },
+    {
+      "id": "R-1131",
+      "repository": "harmeet10000/AgentNexus-LangChain-FastAPI",
+      "url": "https://github.com/harmeet10000/AgentNexus-LangChain-FastAPI",
+      "snapshot_commit": "692ab49aa47433548bdc9542d3104925fe4e254e",
+      "upstream_revision": "692ab49aa47433548bdc9542d3104925fe4e254e",
+      "snapshot_date": "2026-12-01",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "version-bound-evidence-reads",
+      "category": "research-workflow",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/harmeet10000/AgentNexus-LangChain-FastAPI/blob/692ab49aa47433548bdc9542d3104925fe4e254e/src/app/features/documents/application/evidence/service.py",
+      "evidence_note": "The read service looks up the chunk within the current document scope, then checks document version, contract index and pipeline version. A mismatch returns stale_version before constructing the successful evidence item. A missing row returns unauthorized. Schema accepts review_decision transcript messages. These paths do not show that a reviewer receives the stale result or must repeat approval. No tests executed. Maintenance and dependency terms unassessed. Unlike a citation verdict in R-1105, this is a read-time check on the evidence reference itself. Synthetic check: In a synthetic fixture retain the chunk ID and change each version field independently. Compare status and absence of returned evidence with an unchanged reference.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "U",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "U",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "P",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "Pinned root LICENSE specifies MIT. Dependency terms and ongoing maintenance are unassessed.",
+      "aliases": [],
+      "readme_content_sha256": "29e50425f3269068074edacf6b54787435a22605de94a4d84dbe7c298ca0df46"
     }
   ],
   "unresolved_identities": [],
@@ -51357,9 +51391,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 314,
+    "detailed_appraisal_count": 315,
     "portable_only_count": 105,
-    "total_repository_count": 1123,
+    "total_repository_count": 1124,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52177,6 +52211,7 @@
     "R-1127",
     "R-1128",
     "R-1129",
-    "R-1130"
+    "R-1130",
+    "R-1131"
   ]
 }

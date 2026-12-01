@@ -1,0 +1,28 @@
+{
+  "id": "R-1131",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/harmeet10000/AgentNexus-LangChain-FastAPI/blob/692ab49aa47433548bdc9542d3104925fe4e254e/src/app/features/documents/application/evidence/service.py",
+  "source_revision": "692ab49aa47433548bdc9542d3104925fe4e254e",
+  "evidence_family": "github:harmeet10000/agentnexus-langchain-fastapi",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "The implemented read path returns a distinct stale-version response. Runtime behavior was not exercised."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned service and data model expose the version comparison and early return. The effect on a downstream reviewer is unknown."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A workflow builder can replay an old reference after changing just the pipeline version and check whether the reader returns evidence."
+    }
+  },
+  "appraisal_sha256": "afc771e880d066d3d9ef2f7048e935c77472ce89a5662b7a8703783af4fede66"
+}
