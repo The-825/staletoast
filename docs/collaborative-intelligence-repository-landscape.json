@@ -51195,6 +51195,40 @@
       "license_status": "Software reuse rights and current maintenance are unverified. No license-named file was found in the pinned archive, and no declaration was found in the root README, pyproject, marketplace manifest or plugin manifest. Third-party paper rights require separate verification.",
       "aliases": [],
       "readme_content_sha256": "b1cda486eabcd4c49e122dd995f75e147391628b8de19e6ef5e277cb0262f535"
+    },
+    {
+      "id": "R-1127",
+      "repository": "proinsight-io/crewmeld",
+      "url": "https://github.com/proinsight-io/crewmeld",
+      "snapshot_commit": "b91e0205cb43527bb1444de1379d0b6a5a0da5e2",
+      "snapshot_date": "2026-11-30",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "workflow-definition-version-at-resume",
+      "category": "workflow-runtime",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/proinsight-io/crewmeld/blob/b91e0205cb43527bb1444de1379d0b6a5a0da5e2/apps/crewmeld/lib/sop/engine.ts#L839-L860",
+      "evidence_note": "The decision endpoint passes the decision to resumeSopFromPause. This function updates the saved execution state, then reads the workflow definition by ID and evaluates the paused node against the returned nodes. The definition edit route can replace nodes and increment the version on that same ID. The approval and resume fixtures condition their positive path on finding a waiting pause. They do not demonstrate how a resumed run behaves after a definition edit. R-1091 examines conflicting registration of pending requests. Here the question is which graph a previously requested decision resumes. Create a synthetic SOP with a mandatory waiting node and distinct harmless exit labels A and B. Pause on A, edit the exit to B using the same definition ID, approve once and record the resumed node, or an explicit revision conflict. Require evidence the run actually paused. Static inspection only. No execution, deployment or user outcome was verified.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "U",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "P",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "upstream_revision": "b91e0205cb43527bb1444de1379d0b6a5a0da5e2",
+      "assessment_status": "mechanism-screened",
+      "license_status": "Root LICENSE states modified Apache 2.0 with additional multi-tenant commercial-license and frontend branding conditions. Third-party rights and current maintenance remain unverified.",
+      "aliases": [],
+      "readme_content_sha256": "b2e48df27e80302d8ecc7ba5b25bc1ef28a470d5debc02c0c47f7f3e55c80df1"
     }
   ],
   "unresolved_identities": [],
@@ -51221,9 +51255,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 310,
+    "detailed_appraisal_count": 311,
     "portable_only_count": 105,
-    "total_repository_count": 1119,
+    "total_repository_count": 1120,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52037,6 +52071,7 @@
     "R-1109",
     "R-1075",
     "R-1098",
-    "R-1105"
+    "R-1105",
+    "R-1127"
   ]
 }
