@@ -1,0 +1,39 @@
+{
+  "id": "C-459",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "effective_from": "2026-11-30",
+  "source": "https://aclanthology.org/2022.dialdoc-1.4.pdf",
+  "source_revision": "sha256:6bc1ad6e354a0fcb45e31da4f20f769e6eafeec7bb89c62d8d36ec5825099585",
+  "evidence_family": "NAKANO-PSEUDO-AMBIGUITY",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "Workers respond to a clarification while referring to a supplied intended question. This is a worked example of supplying a missing detail."
+    },
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The model receives the worker reply concatenated with the ambiguous question."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The benchmark collects answers from five crowdworkers per edited question and passes each to a QA model."
+    },
+    "outcomes": {
+      "rating": 2,
+      "basis": "For this selected sample, Table 5 reports exact match after the human reply; the edited input alone failed by selection. The comparison is bounded to constructed ambiguity."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned paper specifies how the sample was selected and separates 850 edited questions from 4,250 responses."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "QA designers can distinguish a clarification that asks for the intended information from an answer that happens to match the reference."
+    }
+  },
+  "appraisal_sha256": "49794254ad626d032fc31193480fa8788e51ec8653b204fc3f91b6f55fafe9a0"
+}
