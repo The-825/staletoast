@@ -1,0 +1,13 @@
+# Everything routes to the repository owner by default.
+*                       @mrjvnsmth
+
+# Rules, gates and anything that can change what merges or publishes.
+/.github/               @mrjvnsmth
+/AGENTS.md              @mrjvnsmth
+/CLAUDE.md              @mrjvnsmth
+/ci-kit/                @mrjvnsmth
+/scripts/               @mrjvnsmth
+
+# Frozen chart history: only the weekly edition PR changes these.
+/catalog-export-pin.json @mrjvnsmth
+/exports/               @mrjvnsmth
