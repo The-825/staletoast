@@ -51365,6 +51365,40 @@
       "license_status": "Pinned root LICENSE specifies MIT. Dependency terms and ongoing maintenance are unassessed.",
       "aliases": [],
       "readme_content_sha256": "29e50425f3269068074edacf6b54787435a22605de94a4d84dbe7c298ca0df46"
+    },
+    {
+      "id": "R-1132",
+      "repository": "vigorlee/eidra-agent",
+      "url": "https://github.com/vigorlee/eidra-agent",
+      "snapshot_commit": "d8e8c5be043f6af9b3a60bbd41b24cb25934b090",
+      "upstream_revision": "d8e8c5be043f6af9b3a60bbd41b24cb25934b090",
+      "snapshot_date": "2026-12-01",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "explicit-memory-selection",
+      "category": "research-workflow",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/vigorlee/eidra-agent/blob/d8e8c5be043f6af9b3a60bbd41b24cb25934b090/src/core.js",
+      "evidence_note": "MemoryStore remembers explicit entries under a supplied user ID. runTurn selects up to five entries by token overlap, passes their contents to the provider and returns the selected IDs. The fixture in test/core.test.js uses a mock provider. Selected IDs identify context supplied to a turn. Whether the answer followed a correction remains unknown. Unlike the document-version check in R-1131, this mechanism identifies selected memories without invalidating superseded entries. Synthetic check: give the same user an old and a corrected instruction with identical query terms, then compare the selected IDs and answer against the correction. No upstream execution. Maintenance and dependency terms unassessed.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "U",
+        "memory_context": "P",
+        "trace_recovery": "U",
+        "evaluation_surface": "U",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "Pinned LICENSE grants MIT terms for the software. Dependency and data terms unassessed.",
+      "aliases": [],
+      "readme_content_sha256": "4bd01d3a7f59bdae6bdae15325f1d59168d1fbe13882660ac397d7143f9bfcce"
     }
   ],
   "unresolved_identities": [],
@@ -51391,9 +51425,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 315,
+    "detailed_appraisal_count": 316,
     "portable_only_count": 105,
-    "total_repository_count": 1124,
+    "total_repository_count": 1125,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52212,6 +52246,7 @@
     "R-1128",
     "R-1129",
     "R-1130",
-    "R-1131"
+    "R-1131",
+    "R-1132"
   ]
 }

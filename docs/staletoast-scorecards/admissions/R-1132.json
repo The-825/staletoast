@@ -1,0 +1,28 @@
+{
+  "id": "R-1132",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/vigorlee/eidra-agent/blob/d8e8c5be043f6af9b3a60bbd41b24cb25934b090/src/core.js",
+  "source_revision": "d8e8c5be043f6af9b3a60bbd41b24cb25934b090",
+  "evidence_family": "github:vigorlee/eidra-agent",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "runTurn implements a bounded prototype with a mock-provider fixture."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned core and test expose the retrieval inputs, selected IDs and mock turn result."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "The returned memory IDs give workflow builders an inspectable way to compare which explicit memories entered a turn before and after a correction."
+    }
+  },
+  "appraisal_sha256": "21734785bb368452024b77954a223156e3b0e64a6dedb9c05072b93e84d3be9f"
+}
