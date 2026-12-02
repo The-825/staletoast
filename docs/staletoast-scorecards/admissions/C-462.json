@@ -1,0 +1,44 @@
+{
+  "id": "C-462",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "effective_from": "2026-12-07",
+  "source": "https://arxiv.org/pdf/2310.00117v4",
+  "primary_source": "https://arxiv.org/abs/2310.00117v4",
+  "source_revision": "sha256:8aee9e0d47e62bf6d282177baf92e1b6f30bb8cc42f070bff59bc757abb88bab",
+  "evidence_family": "REZA-ABSCRIBE",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "finding_direction": "positive",
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "Writers chose wording changes and specified prompts for a selected segment."
+    },
+    "authority": {
+      "rating": 2,
+      "basis": "Writers kept, edited or discarded generated alternatives in the interface."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "Variation fields preserved alternative revisions in shared editor state for later comparison."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "Twelve writers performed bounded revision tasks with the prototype."
+    },
+    "outcomes": {
+      "rating": 2,
+      "basis": "The within-subjects study measured workload against a constructed baseline."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned PDF describes the task, paired analysis and comparator limitations."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Writers could revisit alternatives in place and reuse prompts without reconstructing a chat."
+    }
+  },
+  "appraisal_sha256": "f7b7308dd90f64991ab3855d77c4a132dd4353b8315d691d4e7824acec9f7e28"
+}
