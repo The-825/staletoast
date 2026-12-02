@@ -29,7 +29,7 @@ permissions:
   actions: write
 
 env:
-  APPROVAL_LABEL: "greenlight"   # EDIT ME: your operator approval label
+  APPROVAL_LABEL: "ship-it"   # EDIT ME: your operator approval label
 
 concurrency:
   group: auto-greenlight-${{ github.event.pull_request.number || github.event.issue.number || inputs.pr_number || 'sweep' }}
@@ -41,7 +41,7 @@ jobs:
     # Job-level so unlabeled pushes skip without spending a runner minute.
     if: >
       github.event_name == 'pull_request' &&
-      contains(github.event.pull_request.labels.*.name, 'greenlight')
+      contains(github.event.pull_request.labels.*.name, 'ship-it')
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
