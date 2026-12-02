@@ -1,0 +1,4 @@
+title = "StaleToast secret scan"
+
+[extend]
+useDefault = true
