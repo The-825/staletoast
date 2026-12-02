@@ -1,0 +1,41 @@
+{
+  "id": "C-461",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "effective_from": "2026-12-07",
+  "source": "https://aclanthology.org/2024.findings-emnlp.439.pdf",
+  "primary_source": "https://aclanthology.org/2024.findings-emnlp.439/",
+  "source_revision": "sha256:7150f94d02dcc56485d465e065e825ddb6b5cd6a1bc709467c70bb6c37e57c7e",
+  "evidence_family": "CHALESHTORI-CONTRACTNLI",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "finding_direction": "null-or-negative",
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "Study I participants could reveal the model suggestion and supplied the final contract classification themselves."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The Study I interfaces elicited judgments around optional advice and in selected conditions a reassessment with highlights."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "Participants used the interfaces on timed contract classification tasks."
+    },
+    "outcomes": {
+      "rating": 2,
+      "basis": "Table 3 compares the model alone with the assisted conditions on F1. This does not isolate the effect of highlights."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned proceedings paper gives a protocol, condition-level results and explicit label-noise and generalization limits."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Evaluation designers can independently adjudicate disputed labels for deferred contract claims before judging assisted performance."
+    }
+  },
+  "appraisal_sha256": "0c81a55d6be926d3892481122e77d20694f3aa3db91de2fd6e91066e6b917904"
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "6dbd1781d88a1c212a33aef7b1b74a8d8a2807a09d646372ce7cb100ed9ebe56",
-  "appraisal_source_sha256": "f57923680be2e6c74a81d68311c36cc7e6ea5ce217d82bf6c2baf65d15d4f906",
+  "research_source_sha256": "1737498edd3348eb2910483ac76a8f72a480ee73971722a18c2944ad7f7da7da",
+  "appraisal_source_sha256": "64b62870986587447fc9f9c5ca91a3406ed15b46f44bd231cd468cdeb8a9d921",
   "repository_source_sha256": "cea7df3a40ae16127f97c82790f4309a0c97c0458d21cbc6438ea3c220cf8203",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -2491,6 +2491,28 @@
       ],
       "directness": "D2 adjacent",
       "family": "NAKANO-PSEUDO-AMBIGUITY",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 28,
+      "priority_key": [
+        6,
+        1,
+        2
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-461",
+      "title": "On Evaluating Explanation Utility for Human-AI Decision Making in NLP",
+      "url": "https://aclanthology.org/2024.findings-emnlp.439/",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D2 adjacent",
+      "family": "CHALESHTORI-CONTRACTNLI",
       "horizon": "single",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",

@@ -6106,6 +6106,17 @@
       "verified_date": "2026-12-02",
       "claim_verification_status": "not-verified-by-bibliographic-check",
       "checked_record": "aisel:ecis2026/genai/genai/13"
+    },
+    {
+      "id": "C-461",
+      "verified_first_author": "Fateme Hashemi Chaleshtori",
+      "verified_title": "On Evaluating Explanation Utility for Human-AI Decision Making in NLP",
+      "venue_or_record_type": "Findings of the Association for Computational Linguistics: EMNLP 2024",
+      "year": 2024,
+      "canonical_url": "https://aclanthology.org/2024.findings-emnlp.439/",
+      "verified_date": "2026-12-01",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "acl:2024.findings-emnlp.439"
     }
   ]
 }
