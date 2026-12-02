@@ -5996,6 +5996,116 @@
       "verified_date": "2026-11-30",
       "claim_verification_status": "not-verified-by-bibliographic-check",
       "checked_record": "acl:2022.dialdoc-1.7"
+    },
+    {
+      "id": "001",
+      "verified_first_author": "H. James Wilson",
+      "verified_title": "Collaborative Intelligence: Humans and AI Are Joining Forces",
+      "venue_or_record_type": "Harvard Business Review article",
+      "year": 2018,
+      "canonical_url": "https://hbr.org/2018/07/collaborative-intelligence-humans-and-ai-are-joining-forces",
+      "verified_date": "2026-12-02",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "hbr:2018/07/collaborative-intelligence-humans-and-ai-are-joining-forces"
+    },
+    {
+      "id": "008",
+      "verified_first_author": "Qingyun Wu",
+      "verified_title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+      "venue_or_record_type": "COLM 2024 (Microsoft Research publication record)",
+      "year": 2024,
+      "canonical_url": "https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/",
+      "verified_date": "2026-12-02",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "msr:autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework; openreview:BAakY1hNKS"
+    },
+    {
+      "id": "023",
+      "verified_first_author": "Zheyuan Cui",
+      "verified_title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+      "venue_or_record_type": "Microsoft Research publication page (June 2025)",
+      "year": 2025,
+      "canonical_url": "https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/",
+      "verified_date": "2026-12-02",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "msr:the-effects-of-generative-ai-on-high-skilled-work"
+    },
+    {
+      "id": "028",
+      "verified_first_author": "Mengzhuo Chen",
+      "verified_title": "Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-Based Multi-Agent Systems",
+      "venue_or_record_type": "Proceedings of ACL 2026 (long papers)",
+      "year": 2026,
+      "canonical_url": "https://aclanthology.org/2026.acl-long.912/",
+      "verified_date": "2026-12-02",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "acl:2026.acl-long.912; doi:10.18653/v1/2026.acl-long.912"
+    },
+    {
+      "id": "089",
+      "verified_first_author": "Guohao Li",
+      "verified_title": "CAMEL: Communicative Agents for “Mind” Exploration of Large Language Model Society",
+      "venue_or_record_type": "NeurIPS 2023",
+      "year": 2023,
+      "canonical_url": "https://proceedings.neurips.cc/paper/2023/hash/a3621ee907def47c1b952ade25c67698-Abstract-Conference.html",
+      "verified_date": "2026-12-02",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "neurips:2023:a3621ee907def47c1b952ade25c67698; openreview:3IyL2XWDkG"
+    },
+    {
+      "id": "092",
+      "verified_first_author": "Weize Chen",
+      "verified_title": "AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors",
+      "venue_or_record_type": "ICLR 2024 (poster)",
+      "year": 2024,
+      "canonical_url": "https://arxiv.org/abs/2308.10848",
+      "verified_date": "2026-12-02",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2308.10848; openreview ICLR 2024 poster"
+    },
+    {
+      "id": "097",
+      "verified_first_author": "Akari Asai",
+      "verified_title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "venue_or_record_type": "ICLR 2024 (oral)",
+      "year": 2024,
+      "canonical_url": "https://openreview.net/forum?id=hSyW5go0v8",
+      "verified_date": "2026-12-02",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "openreview:hSyW5go0v8"
+    },
+    {
+      "id": "C-001",
+      "verified_first_author": "Zhengran Ji",
+      "verified_title": "ORCH: Organizational Principles Enable Collective Intelligence in Embodied AI",
+      "venue_or_record_type": "arXiv preprint (ledger title is v1; v2 is retitled Organizational Principles Enable Collective Intelligence in Embodied AI)",
+      "year": 2026,
+      "canonical_url": "https://arxiv.org/abs/2609.11737",
+      "verified_date": "2026-12-02",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2609.11737v1"
+    },
+    {
+      "id": "C-011",
+      "verified_first_author": "Rens van de Schoot",
+      "verified_title": "An open source machine learning framework for efficient and transparent systematic reviews",
+      "venue_or_record_type": "Nature Machine Intelligence",
+      "year": 2021,
+      "canonical_url": "https://doi.org/10.1038/s42256-020-00287-7",
+      "verified_date": "2026-12-02",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "doi:10.1038/s42256-020-00287-7"
+    },
+    {
+      "id": "C-023",
+      "verified_first_author": "Jonas Fränzl",
+      "verified_title": "Designing For Complementary Performance: A Conceptual Model Of Human-AI Collaboration In Strategic Intelligence",
+      "venue_or_record_type": "ECIS 2026 Proceedings",
+      "year": 2026,
+      "canonical_url": "https://aisel.aisnet.org/ecis2026/genai/genai/13/",
+      "verified_date": "2026-12-02",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "aisel:ecis2026/genai/genai/13"
     }
   ]
 }

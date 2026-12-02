@@ -53,7 +53,8 @@ def parse_ledger_entries(ledger_text: str) -> list[dict[str, str]]:
         quote_idx = source_cell.find('["')
         author_prefix = source_cell[:quote_idx].strip().rstrip(",").strip() if quote_idx != -1 else ""
         title, url = source_link(source_cell)
-        close_idx = source_cell.rfind(")")
+        link_end = source_cell.find("](" + url + ")") if url else -1
+        close_idx = link_end + 2 + len(url) if link_end != -1 else source_cell.rfind(")")
         venue_suffix = source_cell[close_idx + 1:].strip().lstrip(",").strip() if close_idx != -1 else ""
         entries.append({
             "id": sid,
