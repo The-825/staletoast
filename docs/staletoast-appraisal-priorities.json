@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "ed8fa3584e163149708d3d685fa54bae3f819af38f9291d679047406a013fd2c",
-  "appraisal_source_sha256": "eeeaaa1e6db9b5553327338480bb366d2dc5e5e08121b0bcb293077012860c98",
+  "research_source_sha256": "2b3f34c2c7345038c2ed7dd9a9df2cc86856ea79139b0b528ff05ef687b40f20",
+  "appraisal_source_sha256": "5073f880c77ac69794273e3c573a7f4339a939b94aced096b7816600633ef9c4",
   "repository_source_sha256": "2b720bb50ba1c83d78902b9bd2363ac905bb4c894002bf855438d4192ea909a0",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -2535,6 +2535,28 @@
       ],
       "directness": "D2 adjacent",
       "family": "REZA-ABSCRIBE",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 28,
+      "priority_key": [
+        6,
+        1,
+        2
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-463",
+      "title": "PosterMate: Audience-driven Collaborative Persona Agents for Poster Design",
+      "url": "https://arxiv.org/abs/2507.18572v1",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D2 adjacent",
+      "family": "SHIN-POSTERMATE",
       "horizon": "single",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",

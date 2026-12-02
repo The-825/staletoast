@@ -1,0 +1,44 @@
+{
+  "id": "C-463",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "effective_from": "2026-12-07",
+  "source": "https://arxiv.org/pdf/2507.18572v1",
+  "primary_source": "https://arxiv.org/abs/2507.18572v1",
+  "source_revision": "sha256:277d1d738f1ffb0c8ceffc7822287f1dc23a019b6d651e4cd858342653b9cdad",
+  "evidence_family": "SHIN-POSTERMATE",
+  "patterns": [
+    "one-human-many-agents"
+  ],
+  "finding_direction": "conditional",
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "A designer narrowed a proposed mood change to one part of an image."
+    },
+    "authority": {
+      "rating": 2,
+      "basis": "The designer can apply the conclusion, ask for another round, or adjust the design manually."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "Audience-persona suggestions feed a moderator conclusion, which the designer can redirect."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "Participants used the prototype to revise posters for assigned briefs."
+    },
+    "outcomes": {
+      "rating": 2,
+      "basis": "The online evaluation compared judgments of discussion conclusions with individual feedback."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned paper documents two bounded evaluations and difficulties applying intermediate suggestions."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Design-tool builders can expose intermediate alternatives when a moderator collapses several suggestions."
+    }
+  },
+  "appraisal_sha256": "99c5b0f3d5d8ba270b89da8b2f30d349c8d76e67629b2c69850e21735170a3aa"
+}

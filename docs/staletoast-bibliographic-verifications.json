@@ -6128,6 +6128,17 @@
       "verified_date": "2026-12-02",
       "claim_verification_status": "not-verified-by-bibliographic-check",
       "checked_record": "arxiv:2310.00117v4"
+    },
+    {
+      "id": "C-463",
+      "verified_first_author": "Donghoon Shin",
+      "verified_title": "PosterMate: Audience-driven Collaborative Persona Agents for Poster Design",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2025,
+      "canonical_url": "https://arxiv.org/abs/2507.18572v1",
+      "verified_date": "2026-12-02",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2507.18572v1"
     }
   ]
 }
