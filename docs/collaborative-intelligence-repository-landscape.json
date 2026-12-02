@@ -51433,6 +51433,40 @@
       "license_status": "Pinned root LICENSE contains Apache License 2.0 terms. Dependency terms unassessed.",
       "aliases": [],
       "readme_content_sha256": "fc11506b9656b98cab6ad2ffda7569531a981e961e9274f8e3898cd5dc471647"
+    },
+    {
+      "id": "R-1135",
+      "repository": "QwenLM/BabelArena",
+      "url": "https://github.com/QwenLM/BabelArena",
+      "snapshot_commit": "36960fbb7ee1aac5082fa7307264abc612a180f4",
+      "upstream_revision": "36960fbb7ee1aac5082fa7307264abc612a180f4",
+      "snapshot_date": "2026-12-02",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "multilingual-grader-dependencies",
+      "category": "evaluation-platform",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/QwenLM/BabelArena/blob/36960fbb7ee1aac5082fa7307264abc612a180f4/scripts/package_claw_data.py",
+      "evidence_note": "When packaging Claw tasks, references() scans Python and YAML for recognized peer-grader and fixture references. closure() follows them and stops on a missing task directory. The packaging entry point rejects dependencies in another split before writing archives. This helps an evaluator retain a translated task's grader dependencies. Unlike R-334's memory benchmarks and shared-history questions, this check addresses what grading material ships with a task. It cannot establish translation equivalence, catch every dynamic dependency or show better human outcomes. Synthetic check: give a language variant a recognized reference to a missing task and compare packaging with the dependency restored in the same split. Static source inspection only. Maintenance and runtime outcomes unassessed.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "U",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "P",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "Root LICENSE lists scripts/package_claw_data.py under Apache-2.0. Claw code and data retain upstream terms. The upstream license text is absent from this tree and its terms were not verified.",
+      "aliases": [],
+      "readme_content_sha256": "43c6391cc6a5f8e8fbb40b49833691cc9cdd71e7df28c9efe00b33c4e714c25e"
     }
   ],
   "unresolved_identities": [],
@@ -51459,9 +51493,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 317,
+    "detailed_appraisal_count": 318,
     "portable_only_count": 105,
-    "total_repository_count": 1126,
+    "total_repository_count": 1127,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52282,6 +52316,7 @@
     "R-1130",
     "R-1131",
     "R-1132",
-    "R-1133"
+    "R-1133",
+    "R-1135"
   ]
 }
