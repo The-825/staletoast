@@ -15,6 +15,7 @@ if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
 import screen_added_components as pool_screen  # noqa: E402
+import validate_corpus_expansion as corpus  # noqa: E402
 import verify_bibliographic_metadata as biblio  # noqa: E402
 
 EM_DASH = chr(0x2014)
@@ -74,6 +75,28 @@ class BibliographicVerificationTests(unittest.TestCase):
         )
         with self.assertRaisesRegex(ValueError, "C-999"):
             biblio.validate_bibliographic_metadata(appended, self.manifest)
+
+
+class HistoricalRowCorrectionTests(unittest.TestCase):
+    ROW = ["028", "Qianzhi Chen et al., [\"T\"](https://example.org/p), *ACL*, 2026", "x"]
+
+    def fix(self, **changes):
+        base = {"id": "028", "cell": 1, "old": "Qianzhi Chen et al.", "new": "Mengzhuo Chen et al."}
+        return [{**base, **changes}]
+
+    def test_correction_changes_only_the_named_text(self):
+        row = corpus.corrected(self.ROW, self.fix())
+        self.assertEqual(row[1], self.ROW[1].replace("Qianzhi", "Mengzhuo"))
+        self.assertEqual([row[0], row[2]], [self.ROW[0], self.ROW[2]])
+
+    def test_correction_rejects_missing_or_ambiguous_text(self):
+        self.assertIsNone(corpus.corrected(self.ROW, self.fix(old="Someone Else")))
+        self.assertIsNone(corpus.corrected(self.ROW, self.fix(cell=9)))
+        doubled = [self.ROW[0], self.ROW[1] + " Qianzhi Chen et al.", self.ROW[2]]
+        self.assertIsNone(corpus.corrected(doubled, self.fix()))
+
+    def test_unlisted_row_is_unchanged(self):
+        self.assertEqual(corpus.corrected(self.ROW, []), self.ROW)
 
 
 class AddedComponentPoolScreenTests(unittest.TestCase):

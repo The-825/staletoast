@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "authority": "owner-approved corrections to original research rows; each names the record it was checked against; bibliographic identity only",
+  "approved_by": "Jovan, 2026-12-01",
+  "corrections": [
+    {
+      "id": "028",
+      "cell": 1,
+      "old": "Qianzhi Chen et al.",
+      "new": "Mengzhuo Chen et al.",
+      "checked_record": "acl:2026.acl-long.912 (doi:10.18653/v1/2026.acl-long.912)",
+      "verified_date": "2026-12-02",
+      "reason": "First author on the ACL Anthology record is Mengzhuo Chen."
+    },
+    {
+      "id": "089",
+      "cell": 1,
+      "old": "Communicative Agents for Mind Exploration of Large Scale Language Model Society",
+      "new": "Communicative Agents for “Mind” Exploration of Large Language Model Society",
+      "checked_record": "neurips:2023:a3621ee907def47c1b952ade25c67698; openreview:3IyL2XWDkG",
+      "verified_date": "2026-12-02",
+      "reason": "The linked NeurIPS 2023 record carries this title; the earlier text was the arXiv title."
+    },
+    {
+      "id": "C-023",
+      "cell": 1,
+      "old": "Jonas Franzl,",
+      "new": "Jonas Fränzl,",
+      "checked_record": "aisel:ecis2026/genai/genai/13",
+      "verified_date": "2026-12-02",
+      "reason": "The AIS eLibrary ECIS 2026 record spells the first author Fränzl."
+    }
+  ]
+}
