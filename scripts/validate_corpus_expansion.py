@@ -1,6 +1,7 @@
 """Check the bounded November 1 intake against its immutable source baseline.
 
-Original 123 research and 335 repository rows are preserved byte-for-byte as a prefix.
+Original 123 research and 335 repository rows are preserved byte-for-byte as a prefix,
+except for owner-approved corrections listed in docs/staletoast-ledger-corrections.json.
 Later growth and retained rejected intake are allowed; targets come from the manifest.
 """
 import difflib
@@ -42,6 +43,28 @@ def valid_date(value, latest=None):
     except ValueError:
         return False
     return latest is None or parsed <= date.fromisoformat(latest)
+
+def load_corrections(docs):
+    """Owner-approved fixes to original research rows, each tied to the record it was checked against."""
+    data = json.loads((docs / 'staletoast-ledger-corrections.json').read_text(encoding='utf-8'))
+    grouped, errors = {}, []
+    for fix in data['corrections']:
+        identity = fix.get('id', '')
+        if not (fix.get('old') and fix.get('new') and fix['old'] != fix['new'] and isinstance(fix.get('cell'), int)):
+            errors.append(identity + ': correction needs cell, old and new text that differ')
+        if not fix.get('checked_record') or not valid_date(fix.get('verified_date')):
+            errors.append(identity + ': correction needs the checked record and a verified date')
+        grouped.setdefault(identity, []).append(fix)
+    return grouped, errors
+
+def corrected(old_row, fixes):
+    row = list(old_row)
+    for fix in fixes:
+        cell = fix['cell']
+        if not 0 <= cell < len(row) or row[cell].count(fix['old']) != 1:
+            return None
+        row[cell] = row[cell].replace(fix['old'], fix['new'])
+    return row
 
 def near_duplicate_titles(titles, threshold=0.9):
     """Advisory pairs for human reconciliation; never a failure."""
@@ -90,7 +113,15 @@ def check():
         errors.append('active collection is below the manifest target')
     if set(papers) != set(apps):
         errors.append('paper and appraisal identities differ')
-    if any(papers.get(key) != value for key, value in old_papers.items()) or any(apps.get(key) != value for key, value in old_apps.items()):
+    corrections, correction_errors = load_corrections(docs)
+    errors += correction_errors
+    for key, value in old_papers.items():
+        expected = corrected(value, corrections.get(key, []))
+        if expected is None or list(papers.get(key) or []) != expected:
+            errors.append(key + ': historical research record changed without an approved correction')
+    for key in set(corrections) - set(old_papers):
+        errors.append(key + ': correction targets a row that is not an original research row')
+    if any(apps.get(key) != value for key, value in old_apps.items()):
         errors.append('historical research record changed')
     if landscape['repositories'][:len(old_landscape['repositories'])] != old_landscape['repositories']:
         errors.append('historical repository record changed')
