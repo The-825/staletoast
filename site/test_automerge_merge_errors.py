@@ -129,6 +129,9 @@ const expectFail = (name, o, status, sleeps) => {
   expectFail('closed unmerged mid-poll', await outcome(405, IN_PROGRESS, [OPEN, closed]), 405, 1);
   expectFail('different head mid-poll', await outcome(405, IN_PROGRESS, [OPEN, prState('sha-other')]), 405, 1);
 
+  expectOk('405 merge conflicts same head', await outcome(405, 'Pull Request has merge conflicts', [OPEN]), 0, 1);
+  expectFail('405 merge conflicts different head', await outcome(405, 'Pull Request has merge conflicts', [prState('sha-other')]), 405, 0);
+  expectFail('405 merge conflicts closed unmerged', await outcome(405, 'Pull Request has merge conflicts', [closed]), 405, 0);
   expectFail('unrelated 405 open', await outcome(405, 'Pull Request is not mergeable', [OPEN]), 405, 0);
   expectFail('405 changed head', await outcome(405, IN_PROGRESS, [prState('sha-other')]), 405, 0);
   expectOk('409 changed head', await outcome(409, 'head changed', undefined, true), 0, 1);

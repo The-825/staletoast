@@ -1,5 +1,7 @@
 import copy
 import importlib.util
+import json
+import re
 import unittest
 from pathlib import Path
 
@@ -9,8 +11,15 @@ SPEC.loader.exec_module(gate)
 
 
 class PagesReleaseTests(unittest.TestCase):
+    def test_publisher_serializes_without_interrupting_active_release(self):
+        root = Path(__file__).resolve().parents[3]
+        workflow = (root / '.github/workflows/pages.yml').read_text(encoding='utf-8')
+        self.assertIn('cancel-in-progress: false', workflow)
+        self.assertNotIn('cancel-in-progress: true', workflow)
+        self.assertLess(workflow.index('pages_release_gate.py --verify-sha'), workflow.index('actions/upload-pages-artifact@'))
+
     def setUp(self):
-        self.repo = 'The-825/breadcrumbs'
+        self.repo = 'The-825/staletoast'
         self.sha = 'a' * 40
         self.parent = dict(name='Auto-merge agent PRs', path='.github/workflows/automerge.yml',
                            head_repository={'full_name': self.repo}, status='completed', conclusion='success',
@@ -61,3 +70,75 @@ class PagesReleaseTests(unittest.TestCase):
             self.assertTrue(gate.select_release(event, 'refs/heads/main', self.repo, self.sha)['publish'])
             self.assertFalse(gate.select_release(event, 'refs/heads/preview', self.repo, self.sha)['publish'])
         self.assertFalse(gate.select_release('pull_request', 'refs/heads/main', self.repo, self.sha)['publish'])
+
+
+class PagesPathAndDedupeTests(unittest.TestCase):
+    def setUp(self):
+        self.repo = 'The-825/staletoast'
+        self.sha = 'a' * 40
+        self.parent = dict(name='Auto-merge agent PRs', path='.github/workflows/automerge.yml',
+                           head_repository={'full_name': self.repo}, status='completed', conclusion='success',
+                           run_started_at='2026-10-13T10:00:00Z', updated_at='2026-10-13T10:00:20Z')
+        self.pulls = [dict(state='closed', merged_at='2026-10-13T10:00:10Z', merge_commit_sha=self.sha,
+                           base={'ref': 'main', 'repo': {'full_name': self.repo}})]
+
+    def select(self, files, allow=(), ignore=()):
+        return gate.select_release('workflow_run', 'refs/heads/main', self.repo, self.sha,
+                                   self.parent, self.pulls, files, allow, ignore)
+
+    def test_allow_list_publishes_only_site_content_merges(self):
+        allow = ('site/**', 'docs/prompt-library.json')
+        self.assertTrue(self.select(['site/app.js', 'README.md'], allow)['publish'])
+        self.assertTrue(self.select(['docs/prompt-library.json'], allow)['publish'])
+        self.assertFalse(self.select(['README.md', 'checklists/a.md'], allow)['publish'])
+        self.assertFalse(self.select(['siteplan.md'], allow)['publish'])
+
+    def test_ignore_list_skips_only_when_every_file_is_ignored(self):
+        ignore = ('.github/**', 'README.md')
+        self.assertFalse(self.select(['.github/workflows/x.yml', 'README.md'], ignore=ignore)['publish'])
+        self.assertTrue(self.select(['.github/workflows/x.yml', 'site/app.js'], ignore=ignore)['publish'])
+
+    def test_unknown_or_empty_file_list_publishes(self):
+        for files in (None, []):
+            self.assertTrue(self.select(files, allow=('site/**',))['publish'])
+
+    def test_manual_and_push_releases_ignore_path_lists(self):
+        for event in ('push', 'workflow_dispatch'):
+            self.assertTrue(gate.select_release(event, 'refs/heads/main', self.repo, self.sha,
+                                                None, (), ['README.md'], ('site/**',), ())['publish'])
+
+    def test_already_published_needs_a_successful_deployment_for_the_same_commit(self):
+        def api_for(deployments, statuses):
+            def api(suffix):
+                if suffix.startswith('deployments?'):
+                    return deployments
+                return statuses
+            return api
+        deployment = [{'id': 1, 'sha': self.sha}]
+        self.assertTrue(gate.already_published(api_for(deployment, [{'state': 'success'}]), self.sha))
+        self.assertFalse(gate.already_published(api_for(deployment, [{'state': 'in_progress'}]), self.sha))
+        self.assertFalse(gate.already_published(api_for(deployment, [{'state': 'failure'}]), self.sha))
+        self.assertFalse(gate.already_published(api_for(deployment, []), self.sha))
+        self.assertFalse(gate.already_published(api_for([{'id': 1, 'sha': 'b' * 40}], [{'state': 'success'}]), self.sha))
+        self.assertFalse(gate.already_published(api_for([], []), self.sha))
+
+    def test_already_published_fails_open(self):
+        def broken(_suffix):
+            raise OSError('network down')
+        self.assertFalse(gate.already_published(broken, self.sha))
+        self.assertFalse(gate.already_published(broken, 'not-a-sha'))
+
+    def test_workflow_ignore_list_never_shadows_a_build_input(self):
+        root = Path(__file__).resolve().parents[3]
+        workflow = (root / '.github/workflows/pages.yml').read_text(encoding='utf-8')
+        block = re.search(r'PAGES_IGNORE_PATHS: \|\n((?:\s{12}\S.*\n)+)', workflow).group(1)
+        ignore = tuple(line.strip() for line in block.splitlines())
+        for path in ['site/app.js', 'site/build_catalogs.py', 'docs/collaborative-intelligence-research-ledger.md',
+                     'catalog-export-pin.json', 'catalog-contract.json', 'exports/catalog-export.json',
+                     'scripts/repository_triage.py', '.github/workflows/pages.yml',
+                     'ci-kit/workflows/pages_release_gate.py']:
+            with self.subTest(path=path):
+                self.assertFalse(gate.path_matches(path, ignore))
+        for path in ['README.md', '.github/workflows/automerge.yml', '.github/scripts/auto_greenlight.py']:
+            with self.subTest(path=path):
+                self.assertTrue(gate.path_matches(path, ignore))
