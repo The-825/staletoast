@@ -1,0 +1,34 @@
+{
+  "id": "R-1133",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/Mohaned178/agent-handoff-protocol/blob/188b45c9202b6658e1780009141d1b7731ab0b6e/src/runtime/approval.ts",
+  "source_revision": "188b45c9202b6658e1780009141d1b7731ab0b6e",
+  "evidence_family": "github:mohaned178/agent-handoff-protocol",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pending-gate fixture asserts that inspectRun returns the verified snapshot diff. A separate approval decision resumes the run. These are worked interface examples in test source; human interaction and runtime effects are unverified."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "A downstream attempt fixture inspects its parent commit, linking the human decision to the next agent step."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The bounded prototype implements the approval view and contains a fixture for the displayed diff."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned approval implementation and test definitions permit static inspection. No test was executed here."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A workflow builder can vary the working copy and compare the displayed diff and downstream parent to the approved commit."
+    }
+  },
+  "appraisal_sha256": "ff91d6cd68c69805d907c4aa5aae4ce8a4d568affe7a12dd8a031e5258791a47"
+}

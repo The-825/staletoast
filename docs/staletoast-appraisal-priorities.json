@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "5d2d4ff80ce3d2c9c176d3655fbcddfcfd2fd2c8c913d2a40543cba12e1c1289",
   "appraisal_source_sha256": "f57923680be2e6c74a81d68311c36cc7e6ea5ce217d82bf6c2baf65d15d4f906",
-  "repository_source_sha256": "490dd1f17d91472e6691711bf6cf5ae6a81cc664c988cc7c0addd964937b24bc",
+  "repository_source_sha256": "cea7df3a40ae16127f97c82790f4309a0c97c0458d21cbc6438ea3c220cf8203",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18480,6 +18480,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "explicit-memory-selection",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1133",
+      "repository": "Mohaned178/agent-handoff-protocol",
+      "url": "https://github.com/Mohaned178/agent-handoff-protocol",
+      "claims": [],
+      "family": "unresolved-lineage",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "verified-snapshot-approval",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [

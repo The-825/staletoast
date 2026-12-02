@@ -51399,6 +51399,40 @@
       "license_status": "Pinned LICENSE grants MIT terms for the software. Dependency and data terms unassessed.",
       "aliases": [],
       "readme_content_sha256": "4bd01d3a7f59bdae6bdae15325f1d59168d1fbe13882660ac397d7143f9bfcce"
+    },
+    {
+      "id": "R-1133",
+      "repository": "Mohaned178/agent-handoff-protocol",
+      "url": "https://github.com/Mohaned178/agent-handoff-protocol",
+      "snapshot_commit": "188b45c9202b6658e1780009141d1b7731ab0b6e",
+      "upstream_revision": "188b45c9202b6658e1780009141d1b7731ab0b6e",
+      "snapshot_date": "2026-12-01",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "verified-snapshot-approval",
+      "category": "agent-framework",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/Mohaned178/agent-handoff-protocol/blob/188b45c9202b6658e1780009141d1b7731ab0b6e/src/runtime/approval.ts",
+      "evidence_note": "The approval view computes the diff between the run base and the commit named by the open approval. The approval fixture expects that diff to match the verified snapshot. Another fixture checks the parent of a downstream attempt. R-1113 considers dismissal after a PR changes. This record instead connects the human-visible diff to the snapshot passed into a later step. The inspected definitions establish prototype behavior only. Actual user decisions, deployed effects, maintenance and comparative performance remain unknown. Synthetic check: while approval for A is pending, change the working copy to B and compare the pending diff to A. Approve A, then compare the downstream attempt parent to A. Fixture source: https://github.com/Mohaned178/agent-handoff-protocol/blob/188b45c9202b6658e1780009141d1b7731ab0b6e/test/approval.test.ts",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "P",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "U",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "assessment_status": "mechanism-screened",
+      "license_status": "Pinned root LICENSE contains Apache License 2.0 terms. Dependency terms unassessed.",
+      "aliases": [],
+      "readme_content_sha256": "fc11506b9656b98cab6ad2ffda7569531a981e961e9274f8e3898cd5dc471647"
     }
   ],
   "unresolved_identities": [],
@@ -51425,9 +51459,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 316,
+    "detailed_appraisal_count": 317,
     "portable_only_count": 105,
-    "total_repository_count": 1125,
+    "total_repository_count": 1126,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52247,6 +52281,7 @@
     "R-1129",
     "R-1130",
     "R-1131",
-    "R-1132"
+    "R-1132",
+    "R-1133"
   ]
 }
