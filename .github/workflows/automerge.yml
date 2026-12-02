@@ -62,7 +62,7 @@ jobs:
       # The gate reads the BASE branch's copy of the tier policy, so a PR
       # editing greenlight_tiers.py cannot loosen the gate on itself.
       - name: Check out base branch (tier policy source)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: main
       - name: Squash-merge eligible non-draft PRs
