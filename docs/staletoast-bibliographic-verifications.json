@@ -6117,6 +6117,17 @@
       "verified_date": "2026-12-01",
       "claim_verification_status": "not-verified-by-bibliographic-check",
       "checked_record": "acl:2024.findings-emnlp.439"
+    },
+    {
+      "id": "C-462",
+      "verified_first_author": "Mohi Reza",
+      "verified_title": "ABScribe: Rapid Exploration & Organization of Multiple Writing Variations in Human-AI Co-Writing Tasks using Large Language Models",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2023,
+      "canonical_url": "https://arxiv.org/abs/2310.00117v4",
+      "verified_date": "2026-12-02",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2310.00117v4"
     }
   ]
 }

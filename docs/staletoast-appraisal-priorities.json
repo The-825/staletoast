@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "1737498edd3348eb2910483ac76a8f72a480ee73971722a18c2944ad7f7da7da",
-  "appraisal_source_sha256": "64b62870986587447fc9f9c5ca91a3406ed15b46f44bd231cd468cdeb8a9d921",
+  "research_source_sha256": "ed8fa3584e163149708d3d685fa54bae3f819af38f9291d679047406a013fd2c",
+  "appraisal_source_sha256": "eeeaaa1e6db9b5553327338480bb366d2dc5e5e08121b0bcb293077012860c98",
   "repository_source_sha256": "2b720bb50ba1c83d78902b9bd2363ac905bb4c894002bf855438d4192ea909a0",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -2513,6 +2513,28 @@
       ],
       "directness": "D2 adjacent",
       "family": "CHALESHTORI-CONTRACTNLI",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 28,
+      "priority_key": [
+        6,
+        1,
+        2
+      ],
+      "priority_claim": "CI-001"
+    },
+    {
+      "id": "C-462",
+      "title": "ABScribe: Rapid Exploration & Organization of Multiple Writing Variations in Human-AI Co-Writing Tasks using Large Language Models",
+      "url": "https://arxiv.org/abs/2310.00117v4",
+      "claims": [
+        "CI-001"
+      ],
+      "directness": "D2 adjacent",
+      "family": "REZA-ABSCRIBE",
       "horizon": "single",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",
