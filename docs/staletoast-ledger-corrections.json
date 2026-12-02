@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "authority": "owner-approved corrections to original research rows; each names the record it was checked against; bibliographic identity only",
-  "approved_by": "Jovan, 2026-12-01",
+  "authority": "owner-approved corrections to original research rows; each names the record it was checked against; bibliographic identity and version pinning only",
+  "approved_by": "Jovan, 2026-12-01 and 2026-12-02",
   "corrections": [
     {
       "id": "028",
@@ -29,6 +29,51 @@
       "checked_record": "aisel:ecis2026/genai/genai/13",
       "verified_date": "2026-12-02",
       "reason": "The AIS eLibrary ECIS 2026 record spells the first author Fränzl."
+    },
+    {
+      "id": "012",
+      "cell": 2,
+      "old": "6-month, cross-industry randomized field experiment with 6,000 knowledge workers",
+      "new": "6-month, cross-industry randomized field experiment with 6,000 knowledge workers (arXiv v1 reading, April 2025; v4, November 2025, reports 7,137 workers across 66 firms)",
+      "checked_record": "arXiv:2504.11436 v1 and v4 abstracts",
+      "verified_date": "2026-12-02",
+      "reason": "Row reads an earlier arXiv version; text now says which version the figures come from."
+    },
+    {
+      "id": "012",
+      "cell": 3,
+      "old": "moderately faster document completion.",
+      "new": "moderately faster document completion (v1 abstract reading; the v4 abstract reports about two fewer email hours a week and does not repeat the document-speed result).",
+      "checked_record": "arXiv:2504.11436 v1 and v4 abstracts",
+      "verified_date": "2026-12-02",
+      "reason": "Row reads an earlier arXiv version; text now says which version the figures come from."
+    },
+    {
+      "id": "017",
+      "cell": 1,
+      "old": "arXiv preprint, 2026",
+      "new": "arXiv preprint, first posted 2025, revised 2026",
+      "checked_record": "arXiv:2503.18238 submission history (v1 23 Mar 2025, v4 15 Oct 2026)",
+      "verified_date": "2026-12-02",
+      "reason": "Row reads an earlier arXiv version; text now says which version the figures come from."
+    },
+    {
+      "id": "017",
+      "cell": 2,
+      "old": "marketing experiment with 2,310 participants, randomized agent traits, and downstream campaign tests",
+      "new": "marketing experiment with 2,310 participants, randomized agent traits, and downstream campaign tests (arXiv v1 reading; v4 reports 2,234 participants and 11,024 ads, and adds an X field experiment)",
+      "checked_record": "arXiv:2503.18238 v1 and v4 abstracts",
+      "verified_date": "2026-12-02",
+      "reason": "Row reads an earlier arXiv version; text now says which version the figures come from."
+    },
+    {
+      "id": "017",
+      "cell": 3,
+      "old": "Trait pairing changed outcomes in both directions.",
+      "new": "Trait pairing changed outcomes in both directions (v1 reading; the v4 abstract does not restate the trait-pairing or similar-overall-results findings).",
+      "checked_record": "arXiv:2503.18238 v1 and v4 abstracts",
+      "verified_date": "2026-12-02",
+      "reason": "Row reads an earlier arXiv version; text now says which version the figures come from."
     }
   ]
 }
