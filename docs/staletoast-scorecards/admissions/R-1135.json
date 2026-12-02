@@ -1,0 +1,28 @@
+{
+  "id": "R-1135",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/QwenLM/BabelArena/blob/36960fbb7ee1aac5082fa7307264abc612a180f4/scripts/package_claw_data.py",
+  "source_revision": "36960fbb7ee1aac5082fa7307264abc612a180f4",
+  "evidence_family": "github:qwenlm/babelarena",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "For references matching the two patterns, the code rejects a missing task directory and rejects a detected reference to another split. It does not verify that every referenced file exists."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned packaging code and directory-specific license terms permit checking the narrow claim. Translation quality and observed outcomes remain unknown."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "An evaluator can compare rejection of one missing referenced task directory with inclusion of that directory in an archive after restoring it in the same split."
+    }
+  },
+  "appraisal_sha256": "98613ebe5a1756944ab6aa5cac1c03b7b98c96b31e80c1988084e15f9ff74d9a"
+}
