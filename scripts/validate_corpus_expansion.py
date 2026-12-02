@@ -1,6 +1,7 @@
 """Check the bounded November 1 intake against its immutable source baseline.
 
 Original 123 research and 335 repository rows are preserved byte-for-byte as a prefix.
+Research rows may differ only by the dated corrections in docs/staletoast-historical-corrections.json.
 Later growth and retained rejected intake are allowed; targets come from the manifest.
 """
 import difflib
@@ -27,6 +28,26 @@ def base_bytes(path):
 
 def source_rows(text):
     return identified_rows(text.split('## Source ledger', 1)[1].split('### Entry metadata', 1)[0], {6, 7})
+
+def apply_corrections(old_papers, corrections):
+    """Return the baseline research rows with each listed text correction applied, or the reasons it cannot be."""
+    rows, errors, seen = {key: list(value) for key, value in old_papers.items()}, [], set()
+    for item in corrections:
+        sid, before, after = item.get('id'), item.get('from'), item.get('to')
+        if sid not in rows:
+            errors.append(f'correction for {sid}: only original research rows can be corrected')
+        elif not before or not isinstance(after, str) or before == after:
+            errors.append(f'correction for {sid}: needs different from and to text')
+        elif (sid, before) in seen:
+            errors.append(f'correction for {sid}: duplicate')
+        elif old_papers[sid][1].count(before) != 1:
+            errors.append(f'correction for {sid}: from text must appear exactly once in the original source cell')
+        elif not item.get('reason') or not str(item.get('evidence_url', '')).startswith('https://') or not valid_date(item.get('corrected_date')):
+            errors.append(f'correction for {sid}: needs a reason, an https evidence_url and a corrected_date')
+        else:
+            seen.add((sid, before))
+            rows[sid][1] = rows[sid][1].replace(before, after, 1)
+    return rows, errors
 
 def paper_key(url):
     return re.sub(r'v\d+$', '', url.casefold().rstrip('/'))
@@ -90,7 +111,11 @@ def check():
         errors.append('active collection is below the manifest target')
     if set(papers) != set(apps):
         errors.append('paper and appraisal identities differ')
-    if any(papers.get(key) != value for key, value in old_papers.items()) or any(apps.get(key) != value for key, value in old_apps.items()):
+    corrections_path = docs / 'staletoast-historical-corrections.json'
+    corrections = json.loads(corrections_path.read_text(encoding='utf-8'))['corrections'] if corrections_path.exists() else []
+    expected_papers, correction_errors = apply_corrections(old_papers, corrections)
+    errors.extend(correction_errors)
+    if any(papers.get(key) != value for key, value in expected_papers.items()) or any(apps.get(key) != value for key, value in old_apps.items()):
         errors.append('historical research record changed')
     if landscape['repositories'][:len(old_landscape['repositories'])] != old_landscape['repositories']:
         errors.append('historical repository record changed')

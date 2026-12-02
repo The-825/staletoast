@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-30",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "5d2d4ff80ce3d2c9c176d3655fbcddfcfd2fd2c8c913d2a40543cba12e1c1289",
+  "research_source_sha256": "54ea93eb9e06c2bd5efb7e38301a90b7eb984e162b1a49e00558a518d9096769",
   "appraisal_source_sha256": "f57923680be2e6c74a81d68311c36cc7e6ea5ce217d82bf6c2baf65d15d4f906",
   "repository_source_sha256": "cea7df3a40ae16127f97c82790f4309a0c97c0458d21cbc6438ea3c220cf8203",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
@@ -2934,7 +2934,7 @@
     },
     {
       "id": "089",
-      "title": "CAMEL: Communicative Agents for Mind Exploration of Large Scale Language Model Society",
+      "title": "CAMEL: Communicative Agents for Mind Exploration of Large Language Model Society",
       "url": "https://proceedings.neurips.cc/paper/2023/hash/a3621ee907def47c1b952ade25c67698-Abstract-Conference.html",
       "claims": [
         "CI-010",
@@ -3181,7 +3181,7 @@
     },
     {
       "id": "C-001",
-      "title": "ORCH: Organizational Principles Enable Collective Intelligence in Embodied AI",
+      "title": "Organizational Principles Enable Collective Intelligence in Embodied AI",
       "url": "https://arxiv.org/abs/2609.11737",
       "claims": [
         "CI-016"

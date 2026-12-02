@@ -5996,6 +5996,95 @@
       "verified_date": "2026-11-30",
       "claim_verification_status": "not-verified-by-bibliographic-check",
       "checked_record": "acl:2022.dialdoc-1.7"
+    },
+    {
+      "id": "028",
+      "verified_first_author": "Mengzhuo Chen",
+      "verified_title": "Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-Based Multi-Agent Systems",
+      "venue_or_record_type": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "year": 2026,
+      "canonical_url": "https://aclanthology.org/2026.acl-long.912/",
+      "verified_date": "2026-12-01",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "acl:2026.acl-long.912"
+    },
+    {
+      "id": "089",
+      "verified_first_author": "Guohao Li",
+      "verified_title": "CAMEL: Communicative Agents for Mind Exploration of Large Language Model Society",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2023,
+      "canonical_url": "https://proceedings.neurips.cc/paper/2023/hash/a3621ee907def47c1b952ade25c67698-Abstract-Conference.html",
+      "verified_date": "2026-12-01",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2303.17760",
+      "title_note": "The published record puts \"Mind\" in quotation marks."
+    },
+    {
+      "id": "C-001",
+      "verified_first_author": "Zhengran Ji",
+      "verified_title": "Organizational Principles Enable Collective Intelligence in Embodied AI",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2026,
+      "canonical_url": "https://arxiv.org/abs/2609.11737",
+      "verified_date": "2026-12-01",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2609.11737v2"
+    },
+    {
+      "id": "C-011",
+      "verified_first_author": "Rens van de Schoot",
+      "verified_title": "An open source machine learning framework for efficient and transparent systematic reviews",
+      "venue_or_record_type": "Nature Machine Intelligence",
+      "year": 2021,
+      "canonical_url": "https://doi.org/10.1038/s42256-020-00287-7",
+      "verified_date": "2026-12-01",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "doi:10.1038/s42256-020-00287-7"
+    },
+    {
+      "id": "008",
+      "verified_first_author": "Qingyun Wu",
+      "verified_title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2023,
+      "canonical_url": "https://www.microsoft.com/en-us/research/publication/autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framework/",
+      "verified_date": "2026-12-01",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2308.08155v2"
+    },
+    {
+      "id": "092",
+      "verified_first_author": "Weize Chen",
+      "verified_title": "AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2023,
+      "canonical_url": "https://arxiv.org/abs/2308.10848",
+      "verified_date": "2026-12-01",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2308.10848v3"
+    },
+    {
+      "id": "097",
+      "verified_first_author": "Akari Asai",
+      "verified_title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2023,
+      "canonical_url": "https://openreview.net/forum?id=hSyW5go0v8",
+      "verified_date": "2026-12-01",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2310.11511v1"
+    },
+    {
+      "id": "023",
+      "verified_first_author": "Zheyuan Cui",
+      "verified_title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+      "venue_or_record_type": "Elsevier BV",
+      "year": 2024,
+      "canonical_url": "https://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/",
+      "verified_date": "2026-12-01",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "doi:10.2139/ssrn.4945566"
     }
   ]
 }
