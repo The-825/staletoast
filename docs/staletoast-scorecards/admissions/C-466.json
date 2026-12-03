@@ -1,0 +1,44 @@
+{
+  "id": "C-466",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "effective_from": "2026-12-07",
+  "source": "https://openaccess-api.cms-conferences.org/articles/download/979-8-950676-14-7_189",
+  "primary_source": "https://doi.org/10.54941/ahfe1008424",
+  "source_revision": "sha256:3e0af84f271a2ce2a80ce9e1859e5c0e5d2e31de3c07fafb971b1c01acbec288",
+  "evidence_family": "TUGARIN-FIRST-CONTACT",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "finding_direction": "conditional",
+  "ratings": {
+    "direction": {
+      "rating": 1,
+      "basis": "Customers supply requirements in dialogue. DP5 recommends editable fields before transmission."
+    },
+    "authority": {
+      "rating": 1,
+      "basis": "DP5 assigns verification to the customer and defines the organization as owner of the field scope."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The case traces customer dialogue into structured extraction and handoff to a consultant."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "Nineteen prospective customers experienced the prototype during a single-session evaluation."
+    },
+    "outcomes": {
+      "rating": 1,
+      "basis": "Participants reported perceptions of trust and suitability without a matched manual-intake comparison."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "The paper describes the questionnaire and interviews and limits its findings to one self-selected sample."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Service designers can compare captured and customer-corrected fields before a handoff. A synthetic intake comparison is proposed."
+    }
+  },
+  "appraisal_sha256": "08effc57ecc3fbbc7c5ff15eac808805651c70b547937ead8e3c3c9143858d50"
+}
