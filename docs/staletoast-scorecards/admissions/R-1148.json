@@ -1,0 +1,28 @@
+{
+  "id": "R-1148",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/SecurityRonin/docx-mcp/blob/591f13dd49a375c0cc1da34d2b4d0feddec591ed/docx_mcp/document/tracks.py",
+  "source_revision": "591f13dd49a375c0cc1da34d2b4d0feddec591ed",
+  "evidence_family": "github:securityronin/docx-mcp",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "Two synthetic DOCX fixture tests specify visible text after accepting an insertion and rejecting a deletion."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned tests and source are inspectable. This appraisal did not execute them."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A document reviewer can check that accepting the proposed insertion preserves its text and rejecting the deletion restores the original word."
+    }
+  },
+  "appraisal_sha256": "aaf4789297788a576580eeda4c81d11e63e4740cc5323821c7763bc76ecff834"
+}
