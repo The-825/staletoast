@@ -37,7 +37,7 @@
         "direction": {
           "current": 15,
           "proposed": 14,
-          "research_share": 0.132,
+          "research_share": 0.1318,
           "top_records": [
             "020",
             "C-002",
@@ -49,7 +49,7 @@
         "authority": {
           "current": 15,
           "proposed": 17,
-          "research_share": 0.2059,
+          "research_share": 0.2056,
           "top_records": [
             "C-422",
             "036",
@@ -61,7 +61,7 @@
         "coordination": {
           "current": 20,
           "proposed": 18,
-          "research_share": 0.1749,
+          "research_share": 0.1746,
           "top_records": [
             "028",
             "030",
@@ -73,7 +73,7 @@
         "execution": {
           "current": 15,
           "proposed": 12,
-          "research_share": 0.0842,
+          "research_share": 0.0841,
           "top_records": [
             "C-418",
             "C-420",
@@ -85,19 +85,19 @@
         "outcomes": {
           "current": 15,
           "proposed": 23,
-          "research_share": 0.3299,
+          "research_share": 0.3308,
           "top_records": [
+            "C-411",
             "011",
             "C-458",
             "010",
-            "C-455",
-            "C-406"
+            "C-455"
           ]
         },
         "evidence": {
           "current": 15,
           "proposed": 11,
-          "research_share": 0.0731,
+          "research_share": 0.073,
           "top_records": [
             "040",
             "049",

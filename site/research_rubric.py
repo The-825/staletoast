@@ -91,6 +91,7 @@ _DIRECTNESS = {"D0": 1, "D1": 2, "D2": 3, "D3": 4}
 _HORIZON = {"not observed": 0, "single": 1, "technical": 1, "short sequence": 2, "retrospective": 2,
             "repeated": 3, "longitudinal": 4}
 _DEPTH = {"abstract-only": 1, "screened-structural": 2, "prior-screened-candidate": 2, "selected-full-text": 4}
+_HUMAN_SIGNAL = re.compile(r"participant|crowdworker|crowd worker|user study|human evaluation|employee|\bworkers\b|\bpeople\b|interview")
 _CORROBORATION_FLOOR = ((18, 4), (8, 3), (3, 2), (1, 1))
 
 
@@ -98,7 +99,7 @@ def design_rating(row):
     text = f"{row.get('design') or ''} {row.get('levelEvidence') or ''}".lower()
     for rating, label, pattern in _DESIGN_TIERS:
         if pattern.search(text):
-            if rating > 2 and row.get("horizon") == "technical":
+            if rating > 2 and row.get("horizon") == "technical" and not _HUMAN_SIGNAL.search(text):
                 # Model-only experiments do not isolate how people and AI worked together.
                 rating, label = 2, "a model-only technical experiment, capped at benchmark level"
             return rating, f"Recorded design '{row['design']}' reads as {label}."

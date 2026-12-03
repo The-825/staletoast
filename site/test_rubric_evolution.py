@@ -46,6 +46,10 @@ class ResearchRubricTests(unittest.TestCase):
         item = row("a", design="Conference dynamic-team benchmark experiments", horizon="technical")
         self.assertEqual(rr.rank([item])[0]["ratings"]["design"]["rating"], 2)
 
+    def test_technical_horizon_keeps_credit_when_people_took_part(self):
+        item = row("a", design="preregistered controlled simulation with 240 participants", horizon="technical")
+        self.assertEqual(rr.rank([item])[0]["ratings"]["design"]["rating"], 4)
+
     def test_pretrial_is_not_a_trial(self):
         self.assertEqual(rr.design_rating(row("a", design="Journal pretrial study"))[0], 2)
 
