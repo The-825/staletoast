@@ -1,0 +1,31 @@
+{
+  "id": "R-1139",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/toreuyar/turbojet/blob/f81140f7c5b888d4f0b3ffabd56ded01ec9e15b1/crates/tj-db/src/lib.rs#L3244-L3273",
+  "source_revision": "f81140f7c5b888d4f0b3ffabd56ded01ec9e15b1",
+  "evidence_family": "github:toreuyar/turbojet",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 1,
+      "basis": "The gate accepts a review decision tied to a specific packet revision and content hash."
+    },
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "The database implementation checks the bound packet before recording a decision. The stale-hash fixture specifies the expected run state."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned implementation and a test fixture specify the expected rejection and empty review records. No execution or field results were observed."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A workflow maintainer can change the submitted packet hash and inspect whether the decision is rejected before any approval is recorded."
+    }
+  },
+  "appraisal_sha256": "a04e4bd3317bbec24d3a05276dd564569d505172ca17c8a46b7aad10a4a4158d"
+}
