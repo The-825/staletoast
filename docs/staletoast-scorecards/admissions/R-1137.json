@@ -1,0 +1,33 @@
+{
+  "id": "R-1137",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/hyf020908/langgraph-agentops-studio/blob/2a12d8095ea19f79c54a5395792f4e8045eb3aec/app/runner.py",
+  "source_revision": "2a12d8095ea19f79c54a5395792f4e8045eb3aec",
+  "evidence_family": "github:hyf020908/langgraph-agentops-studio",
+  "patterns": [
+    "one-human-many-agents"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 1,
+      "basis": "The caller supplies an approval decision, reviewer and rationale to continue an interrupted task. The checked example does not establish who may authorize the action or revoke permission."
+    },
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "The runner implements the interrupt check and constructs the resume command against the task thread. Execution was not observed."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned code identifies the direct continuation path. The governance test asserts that a review is requested but does not exercise continuation."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "An operator can compare a pending interrupt with a completed task to check whether a repeat continuation is refused."
+    }
+  },
+  "appraisal_sha256": "2944d3b95f5843c0c4e5ab5e90532521ceea0f796f32c64b3c7db82a7b83e254"
+}
