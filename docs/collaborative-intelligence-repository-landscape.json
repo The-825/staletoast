@@ -50593,7 +50593,7 @@
       "lifecycle": "unknown",
       "evidence_depth": "readme-screened",
       "evidence_pointer": "https://github.com/znxzsy/AlignLedger/blob/b04062bba6dfe35a567ca0e3c620935b77e46305/annotation_platform/exporter.py",
-      "evidence_note": "R-032 describes human labeling, model-assisted review and exports. AlignLedger makes a narrower decision observable. Its exporter copies the original slot judgment and applies a second reviewer’s final label to that copy when the recheck marks the first judgment inaccurate. An unresolved inaccuracy excludes the group from the complete five-slot export. Other eligible slots can still produce preference candidates. The selected correction tests expect the stored first-pass verdict to survive and check both exclusion and recovery in exported groups. Proposed native check: compare two otherwise identical five-slot fixtures with one disputed label. Supply a valid final correction in only one. Expect the unresolved group to be absent from complete groups, the resolved group to contain the correction, and both first-pass rows to retain their original values. The fixtures do not establish reviewer independence, label correctness or downstream training benefit. No upstream code or native fixture was run.",
+      "evidence_note": "R-032 describes human labeling, model-assisted review and exports. AlignLedger makes a narrower decision observable. Its exporter copies the original slot judgment and applies a second reviewer\u2019s final label to that copy when the recheck marks the first judgment inaccurate. An unresolved inaccuracy excludes the group from the complete five-slot export. Other eligible slots can still produce preference candidates. The selected correction tests expect the stored first-pass verdict to survive and check both exclusion and recovery in exported groups. Proposed native check: compare two otherwise identical five-slot fixtures with one disputed label. Supply a valid final correction in only one. Expect the unresolved group to be absent from complete groups, the resolved group to contain the correction, and both first-pass rows to retain their original values. The fixtures do not establish reviewer independence, label correctness or downstream training benefit. No upstream code or native fixture was run.",
       "claims": [],
       "mechanisms": {
         "collaboration_topology": "U",
@@ -51467,6 +51467,40 @@
       "license_status": "Root LICENSE lists scripts/package_claw_data.py under Apache-2.0. Claw code and data retain upstream terms. The upstream license text is absent from this tree and its terms were not verified.",
       "aliases": [],
       "readme_content_sha256": "43c6391cc6a5f8e8fbb40b49833691cc9cdd71e7df28c9efe00b33c4e714c25e"
+    },
+    {
+      "id": "R-1137",
+      "repository": "hyf020908/langgraph-agentops-studio",
+      "url": "https://github.com/hyf020908/langgraph-agentops-studio",
+      "snapshot_commit": "2a12d8095ea19f79c54a5395792f4e8045eb3aec",
+      "snapshot_date": "2026-12-02",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "checkpointed-review-decisions",
+      "category": "workflow-runtime",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/hyf020908/langgraph-agentops-studio/blob/2a12d8095ea19f79c54a5395792f4e8045eb3aec/app/runner.py",
+      "evidence_note": "In app/runner.py, continue_run claims the task and checks for a pending interrupt. With none, it raises RunConflictError. Otherwise it sends approved, reviewer and rationale to the graph using the task ID as the thread ID. The queued API path in app/api.py records a checkpoint ID when enqueueing. R-005 describes the underlying runtime; this application shows how a review decision is routed into a paused task. The queue worker was not inspected. Whether an approval for an earlier evidence revision is rejected remains unknown. The CLI offers demo auto-approval. Proposed synthetic check: compare continuing an interrupted task with continuing the same task after it has finished. No upstream execution or adoption check was performed.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "P",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "U",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "upstream_revision": "2a12d8095ea19f79c54a5395792f4e8045eb3aec",
+      "assessment_status": "mechanism-screened",
+      "license_status": "Root LICENSE at the pinned revision is MIT. Dependencies were not assessed.",
+      "aliases": [],
+      "evidence_family": "github:hyf020908/langgraph-agentops-studio"
     }
   ],
   "unresolved_identities": [],
@@ -51493,9 +51527,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 318,
+    "detailed_appraisal_count": 319,
     "portable_only_count": 105,
-    "total_repository_count": 1127,
+    "total_repository_count": 1128,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52317,6 +52351,7 @@
     "R-1131",
     "R-1132",
     "R-1133",
-    "R-1135"
+    "R-1135",
+    "R-1137"
   ]
 }

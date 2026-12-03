@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "2b3f34c2c7345038c2ed7dd9a9df2cc86856ea79139b0b528ff05ef687b40f20",
   "appraisal_source_sha256": "5073f880c77ac69794273e3c573a7f4339a939b94aced096b7816600633ef9c4",
-  "repository_source_sha256": "2b720bb50ba1c83d78902b9bd2363ac905bb4c894002bf855438d4192ea909a0",
+  "repository_source_sha256": "7a4d9a5a025e12713fc62c581d672f40526173f7bd7a3e46cd3686fd6fc88512",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18582,6 +18582,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "multilingual-grader-dependencies",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1137",
+      "repository": "hyf020908/langgraph-agentops-studio",
+      "url": "https://github.com/hyf020908/langgraph-agentops-studio",
+      "claims": [],
+      "family": "github:hyf020908/langgraph-agentops-studio",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "checkpointed-review-decisions",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
