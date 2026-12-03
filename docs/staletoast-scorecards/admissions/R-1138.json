@@ -1,0 +1,31 @@
+{
+  "id": "R-1138",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/samuelj1519/sheltie/blob/0f4bc8e7bce664e4959c6bc3f3198ee5ef8a09e5/crates/sheltie-core/src/work/state.rs",
+  "source_revision": "0f4bc8e7bce664e4959c6bc3f3198ee5ef8a09e5",
+  "evidence_family": "github:samuelj1519/sheltie",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The two-gate fixture separates submitting work from approving its gate and specifies rejection when the recorded approval no longer matches."
+    },
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "The persisted-state validator checks gate membership and matches approval by node and occurrence. A CLI fixture specifies expected behavior on altered state."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned validator and CLI fixture specify a bounded, inspectable condition. No independent execution or field results were observed."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A workflow maintainer can compare an intact two-gate record with an altered one to check whether approval from a different gate is accepted."
+    }
+  },
+  "appraisal_sha256": "7dd4646e81c9766a9e60bc370ae75f859ab8f7f4989d0e633a467428a99441cd"
+}
