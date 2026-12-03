@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "versions": [
+    {
+      "version": "v1",
+      "status": "published",
+      "date": "2026-11-23",
+      "method": "collaborative-intelligence-v1",
+      "summary": "The seven starting weights set when the rubric shipped. They are editorial: no research derivation backs these numbers.",
+      "weights": {
+        "direction": 15,
+        "authority": 15,
+        "coordination": 20,
+        "execution": 15,
+        "outcomes": 15,
+        "evidence": 15,
+        "contribution": 5
+      },
+      "approval": null
+    },
+    {
+      "version": "v2-proposed-2026-12-03",
+      "status": "proposed",
+      "date": "2026-12-03",
+      "method": "collaborative-intelligence-v1+research",
+      "summary": "Weights blended between the published v1 numbers and each dimension's share of graded research evidence.",
+      "weights": {
+        "direction": 14,
+        "authority": 17,
+        "coordination": 18,
+        "execution": 12,
+        "outcomes": 23,
+        "evidence": 11,
+        "contribution": 5
+      },
+      "detail": {
+        "direction": {
+          "current": 15,
+          "proposed": 14,
+          "research_share": 0.1335,
+          "top_records": [
+            "020",
+            "C-002",
+            "080",
+            "083",
+            "038"
+          ]
+        },
+        "authority": {
+          "current": 15,
+          "proposed": 17,
+          "research_share": 0.2056,
+          "top_records": [
+            "C-422",
+            "C-426",
+            "C-428",
+            "036",
+            "066"
+          ]
+        },
+        "coordination": {
+          "current": 20,
+          "proposed": 18,
+          "research_share": 0.1751,
+          "top_records": [
+            "028",
+            "030",
+            "044",
+            "045",
+            "096"
+          ]
+        },
+        "execution": {
+          "current": 15,
+          "proposed": 12,
+          "research_share": 0.0835,
+          "top_records": [
+            "C-418",
+            "C-420",
+            "C-415",
+            "C-416",
+            "C-417"
+          ]
+        },
+        "outcomes": {
+          "current": 15,
+          "proposed": 23,
+          "research_share": 0.3289,
+          "top_records": [
+            "C-411",
+            "011",
+            "C-458",
+            "010",
+            "C-455"
+          ]
+        },
+        "evidence": {
+          "current": 15,
+          "proposed": 11,
+          "research_share": 0.0734,
+          "top_records": [
+            "040",
+            "049",
+            "050",
+            "015",
+            "065"
+          ]
+        },
+        "contribution": {
+          "current": 5,
+          "proposed": 5,
+          "research_share": null,
+          "top_records": []
+        }
+      },
+      "approval": null,
+      "inputs": {
+        "research_method": "research-evidence-v1",
+        "graded_records": 180,
+        "blend": 0.5
+      }
+    }
+  ]
+}
