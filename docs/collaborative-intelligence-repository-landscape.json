@@ -51705,6 +51705,40 @@
       "license_status": "Pinned README declares GPL-3.0-or-later and the root LICENSE contains GPL version 3. Dependency terms, hosted services and maintenance were not assessed.",
       "aliases": [],
       "evidence_family": "github:tinyhumansai/tinyflows"
+    },
+    {
+      "id": "R-1148",
+      "repository": "SecurityRonin/docx-mcp",
+      "url": "https://github.com/SecurityRonin/docx-mcp",
+      "snapshot_commit": "591f13dd49a375c0cc1da34d2b4d0feddec591ed",
+      "snapshot_date": "2026-12-03",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "reviewable-document-revisions",
+      "category": "workflow-runtime",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/SecurityRonin/docx-mcp/blob/591f13dd49a375c0cc1da34d2b4d0feddec591ed/docx_mcp/document/tracks.py",
+      "evidence_note": "The README describes agent edits represented as Word tracked changes, with an option to write edits directly. The implementation can filter bulk rejection by recorded author. The unrun synthetic fixtures expect the returned paragraph text to contain the inserted word after accepting insertion 10 and the deleted word after rejecting deletion 20. A document reviewer can use these two visible text outcomes as acceptance checks for proposed edits. A recorded author label does not establish authenticated identity or consent. Static source inspection only. Review time, deployment and downstream adoption remain unknown.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "P",
+        "human_authority": "U",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "U",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "upstream_revision": "591f13dd49a375c0cc1da34d2b4d0feddec591ed",
+      "assessment_status": "mechanism-screened",
+      "license_status": "The pinned repository LICENSE states MIT. Rights to documents edited with this software require separate assessment.",
+      "aliases": [],
+      "evidence_family": "github:securityronin/docx-mcp"
     }
   ],
   "unresolved_identities": [],
@@ -51731,9 +51765,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 325,
+    "detailed_appraisal_count": 326,
     "portable_only_count": 105,
-    "total_repository_count": 1134,
+    "total_repository_count": 1135,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52562,6 +52596,7 @@
     "R-1140",
     "R-1141",
     "R-1143",
-    "R-1144"
+    "R-1144",
+    "R-1148"
   ]
 }
