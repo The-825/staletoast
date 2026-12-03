@@ -1,0 +1,34 @@
+{
+  "id": "R-1143",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/runxhq/runx/blob/bc91888fe1c4689e064214f8c0a464aed6c629c9/skills/webhook-handoff/tests/default-delivers-n8n.yaml",
+  "source_revision": "bc91888fe1c4689e064214f8c0a464aed6c629c9",
+  "evidence_family": "github:runxhq/runx",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The default fixture expects needs_approval. The send fixture explicitly grants deliver approval."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The mocked handoff includes an audience and event ID, and its result includes the receiving workflow acknowledgement."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The bounded send fixture specifies the request count, acknowledgement and receipt state."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned contract definitions and mock fixtures provide inspectable expectations. No execution was observed."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A reusable acceptance check can compare the expected approval stop with the approved handoff and its acknowledgement."
+    }
+  },
+  "appraisal_sha256": "3dbf26d68a75c2058b4d6c42c0e1a0d9b5db230f06382e7256787e3f7fb16e0c"
+}
