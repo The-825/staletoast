@@ -1,0 +1,31 @@
+{
+  "id": "R-1140",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/avgon/open-apa-core/blob/6580b55100c48fba679a6201279c4ed3f13fab1d/src/index.ts",
+  "source_revision": "6580b55100c48fba679a6201279c4ed3f13fab1d",
+  "evidence_family": "github:avgon/open-apa-core",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 1,
+      "basis": "The request records a designated route and one named decision. Distinct approvers and actor authentication are unverified."
+    },
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "The core stores a decision per request ID. Its optional gate checks for undecided requests before an allowed transition."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned source and synthetic fixtures specify route selection and repeated-decision rejection. Execution and field results are unknown."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A workflow maintainer can compare the route count with the number of distinct decisions actually needed to advance."
+    }
+  },
+  "appraisal_sha256": "4c1008ad3b9e923f7c63482877c9f0cd9c92c250a97fe679ba3c2e66354b900b"
+}
