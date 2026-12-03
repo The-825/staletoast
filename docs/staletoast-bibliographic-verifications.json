@@ -6139,6 +6139,17 @@
       "verified_date": "2026-12-02",
       "claim_verification_status": "not-verified-by-bibliographic-check",
       "checked_record": "arxiv:2507.18572v1"
+    },
+    {
+      "id": "C-466",
+      "verified_first_author": "Nick Tugarin",
+      "verified_title": "From Inquiry to Handoff: A Reference Architecture and Design Implications for Photorealistic Conversational AI Agents in First-Contact Services",
+      "year": 2026,
+      "venue_or_record_type": "Human Factors in Design, Engineering, and Computing",
+      "canonical_url": "https://doi.org/10.54941/ahfe1008424",
+      "verified_date": "2026-12-03",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
     }
   ]
 }
