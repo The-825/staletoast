@@ -1,0 +1,31 @@
+{
+  "id": "R-1141",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/mstfgncr23-eng/agentic-growth-copilot/blob/4fded4fc23cafced6d067a4fc229658d56636a0d/src/agent/orchestrator.ts",
+  "source_revision": "4fded4fc23cafced6d067a4fc229658d56636a0d",
+  "evidence_family": "github:mstfgncr23-eng/agentic-growth-copilot",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The fixture expects a pending approval and no action plan before the decision, then submits an approval to resume."
+    },
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "The orchestrator distinguishes a replay from a conflicting command. The integration fixture specifies an unchanged run version on replay."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned TypeScript implementation and synthetic fixtures supply inspectable logic. No runtime or field check was performed."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Maintainers can compare a stored run version and approval-event counts before and after a repeated decision."
+    }
+  },
+  "appraisal_sha256": "645db13a1479316f6ced73719980e1b60d05738f96a34b137ae7ea2ac5496121"
+}

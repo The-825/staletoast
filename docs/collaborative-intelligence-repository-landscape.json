@@ -51603,6 +51603,40 @@
       "license_status": "Apache-2.0 at the pinned root LICENSE. Dependency terms and maintenance are unassessed.",
       "aliases": [],
       "evidence_family": "github:avgon/open-apa-core"
+    },
+    {
+      "id": "R-1141",
+      "repository": "mstfgncr23-eng/agentic-growth-copilot",
+      "url": "https://github.com/mstfgncr23-eng/agentic-growth-copilot",
+      "snapshot_commit": "4fded4fc23cafced6d067a4fc229658d56636a0d",
+      "snapshot_date": "2026-12-03",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "approval-decision-replay",
+      "category": "workflow-runtime",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/mstfgncr23-eng/agentic-growth-copilot/blob/4fded4fc23cafced6d067a4fc229658d56636a0d/src/agent/orchestrator.ts",
+      "evidence_note": "For an already decided approval, resolveApproval returns the stored run as a duplicate when the decision ID and decision status match. A conflicting command on that path raises an approval conflict. The integration fixture submits the same approval twice and compares the run version after replay. This supplies a check on repeated delivery of one decision. R-1139 instead checks whether a submitted decision matches the currently bound packet. The selected fixture does not establish immutable plan contents, reviewer authentication or recovery after a process crash. A native check would replay the same decision against a stored run and compare versions and approval events. Static inspection only.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "P",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "P",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "upstream_revision": "4fded4fc23cafced6d067a4fc229658d56636a0d",
+      "assessment_status": "mechanism-screened",
+      "license_status": "No license file identified in the pinned archive. Reuse rights and ongoing maintenance remain unverified.",
+      "aliases": [],
+      "evidence_family": "github:mstfgncr23-eng/agentic-growth-copilot"
     }
   ],
   "unresolved_identities": [],
@@ -51629,9 +51663,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 322,
+    "detailed_appraisal_count": 323,
     "portable_only_count": 105,
-    "total_repository_count": 1131,
+    "total_repository_count": 1132,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52457,6 +52491,7 @@
     "R-1137",
     "R-1138",
     "R-1139",
-    "R-1140"
+    "R-1140",
+    "R-1141"
   ]
 }
