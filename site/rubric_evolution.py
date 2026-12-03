@@ -26,9 +26,11 @@ TOP_RECORDS = 5
 
 def load_mapping(docs=DOCS):
     mapping = json.loads((Path(docs) / "staletoast-claim-dimensions.json").read_text(encoding="utf-8"))
-    unknown = {m["dimension"] for m in mapping["claims"].values()} - set(repo_rubric.WEIGHTS)
+    unknown = ({m["dimension"] for m in mapping["claims"].values()} | set(mapping["fixed"])) - set(repo_rubric.WEIGHTS)
     if unknown:
         raise ValueError(f"claim map names unknown dimensions: {sorted(unknown)}")
+    if not 0 <= mapping["blend"] <= 1:
+        raise ValueError("blend must be between 0 and 1")
     return mapping
 
 
@@ -59,6 +61,8 @@ def propose(graded, mapping, base=None):
     base = dict(base or repo_rubric.WEIGHTS)
     fixed = mapping["fixed"]
     blend = mapping["blend"]
+    if any(base[k] != v for k, v in fixed.items()):
+        raise ValueError("a fixed dimension's current weight must equal its fixed value")
     mass, contributors = evidence_mass(graded, mapping)
     movable = [k for k in base if k not in fixed]
     pool = 100 - sum(fixed.values())
@@ -124,8 +128,13 @@ def validate(doc, mapping=None):
             problems.append(f"{entry['version']}: unknown status {entry['status']}")
         if set(entry["weights"]) != set(repo_rubric.WEIGHTS) or sum(entry["weights"].values()) != 100:
             problems.append(f"{entry['version']}: weights must cover all seven dimensions and total 100")
-        if entry["status"] == "approved" and not entry.get("approval"):
+        if any(type(w) is not int or w < 0 for w in entry["weights"].values()):
+            problems.append(f"{entry['version']}: weights must be non-negative integers")
+        approval = entry.get("approval")
+        if entry["status"] == "approved" and not approval:
             problems.append(f"{entry['version']}: approved without an approval record")
+        if approval and not {"by", "date", "source"} <= set(approval):
+            problems.append(f"{entry['version']}: approval record needs by, date and source")
         if entry["status"] == "proposed" and entry.get("approval"):
             problems.append(f"{entry['version']}: has an approval record but is still proposed")
     if not live:

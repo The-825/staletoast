@@ -32,16 +32,30 @@ class ResearchRubricTests(unittest.TestCase):
         self.assertEqual(rr.design_rating(row("a", design="Conference user study"))[0], 3)
         self.assertEqual(rr.design_rating(row("a", design="Pinned arXiv v2, human evaluation"))[0], 2)
         self.assertEqual(rr.design_rating(row("a", design="Proceedings entry"))[0], 1)
-        self.assertEqual(rr.design_rating(row("a", design="Study design not appraised"))[0], 0)
 
     def test_unappraised_record_is_not_graded(self):
         rows = [row("a", appraisal_state="automated-screen", directness=None)]
         self.assertEqual(rr.rank(rows), [])
 
     def test_negative_result_scores_like_a_positive_one(self):
-        # Direction of the finding is not an input, so the rule holds by construction.
-        self.assertNotIn("finding", json.dumps(rr.DIMENSIONS))
-        self.assertIn("null or negative", rr.NEGATIVE_FINDING_RULE)
+        positive = row("a", finding="Access to AI raised output.")
+        negative = row("a", finding="Access to AI did not change output.")
+        self.assertEqual(rr.rank([positive])[0]["points"], rr.rank([negative])[0]["points"])
+
+    def test_model_only_experiments_stop_at_benchmark_level(self):
+        item = row("a", design="Conference dynamic-team benchmark experiments", horizon="technical")
+        self.assertEqual(rr.rank([item])[0]["ratings"]["design"]["rating"], 2)
+
+    def test_pretrial_is_not_a_trial(self):
+        self.assertEqual(rr.design_rating(row("a", design="Journal pretrial study"))[0], 2)
+
+    def test_missing_or_unrecognized_inputs_leave_the_record_unranked(self):
+        for field, value in (("design", ""), ("design", "Study design not appraised"), ("horizon", None),
+                             ("horizon", "unheard-of"), ("directness", None), ("review_depth", "unknown")):
+            self.assertEqual(rr.rank([row("a", **{field: value})]), [], (field, value))
+
+    def test_record_with_no_claims_gets_no_corroboration(self):
+        self.assertEqual(rr.rank([row("a", claims=[])])[0]["ratings"]["corroboration"]["rating"], 0)
 
     def test_full_marks_and_ranking_ties(self):
         support_rows = [row(str(i), family=f"F{i}") for i in range(20)]
@@ -99,11 +113,58 @@ class EvolutionTests(unittest.TestCase):
         bad["versions"].append(dict(bad["versions"][0], version="v2", status="approved", approval=None))
         self.assertTrue(any("approval record" in p for p in evolution.validate(bad, self.mapping)))
 
+    def test_round_to_sums_to_total(self):
+        out = evolution._round_to(95, {"a": 31.4, "b": 31.3, "c": 32.3})
+        self.assertEqual(sum(out.values()), 95)
+
+    def test_validate_requires_complete_approval_record(self):
+        bad = deepcopy(self.doc)
+        bad["versions"].append(dict(bad["versions"][0], version="v2", status="approved", approval=dict(by="x")))
+        self.assertTrue(any("by, date and source" in p for p in evolution.validate(bad, self.mapping)))
+
+    def test_validate_rejects_negative_or_fractional_weights(self):
+        bad = deepcopy(self.doc)
+        bad["versions"][0]["weights"]["direction"] = 15.5
+        self.assertTrue(any("non-negative integers" in p for p in evolution.validate(bad, self.mapping)))
+
     def test_proposed_version_cannot_carry_approval(self):
         bad = deepcopy(self.doc)
         bad["versions"].append(dict(bad["versions"][0], version="v2", status="proposed",
                                     approval=dict(by="x", date="2026-12-03", source="y")))
         self.assertTrue(any("still proposed" in p for p in evolution.validate(bad, self.mapping)))
+
+
+class WeightsScriptTests(unittest.TestCase):
+    def run_main(self, root, *extra):
+        import contextlib
+        import io
+        import sys
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import rubric_weights
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            rubric_weights.main(["--root", str(root), "--date", "2026-12-03", *extra])
+        return out.getvalue()
+
+    def make_root(self, tmp):
+        import shutil
+        shutil.copytree(DOCS, Path(tmp) / "docs", ignore=shutil.ignore_patterns("staletoast-scout-*", "staletoast-chart-history"))
+        return Path(tmp)
+
+    def test_dry_run_writes_nothing_and_write_replaces_only_an_open_proposal(self):
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as tmp:
+            root = self.make_root(tmp)
+            path = root / "docs" / evolution.WEIGHTS_FILE
+            before = path.read_bytes()
+            self.assertIn("dry run", self.run_main(root))
+            self.assertEqual(path.read_bytes(), before)
+            first = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual([v["status"] for v in first["versions"]], ["published", "proposed"])
+            self.assertIn("replacing open proposal", self.run_main(root, "--write"))
+            again = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(again["versions"][0], first["versions"][0])
+            self.assertEqual(len(again["versions"]), 2)
 
 
 if __name__ == "__main__":

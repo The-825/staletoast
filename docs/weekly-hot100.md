@@ -1,5 +1,7 @@
 # Weekly Hot100 preparation
 
+See [how the Hot 100 judges](hot100-method.md) for the two rating systems and the weights change log.
+
 **Ships as:** `scripts/weekly_hot100.py`, tested by `site/test_weekly_hot100.py`. Python 3.9 or newer, standard library only. It runs offline. It does not call a network, provider or GitHub, install anything, or execute source from a repository it lists.
 
 The weekly schedule owner is the existing B003 native Codex heartbeat. This command adds no GitHub Actions cron, no paid model route and no new worker. Running it is a preparation step, not a release.

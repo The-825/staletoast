@@ -15,10 +15,10 @@ Not approved. No chart uses these weights.
 | Dimension | Weight | Research share | Strongest research records |
 | --- | ---: | ---: | --- |
 | Human goals and direction | 14 | 13% | 020, C-002, 080, 083, 038 |
-| Delegated authority and consent | 17 | 21% | C-422, C-426, C-428, 036, 066 |
-| Coordination and orchestration | 18 | 18% | 028, 030, 044, 045, 096 |
+| Delegated authority and consent | 17 | 21% | C-422, 036, 066, 067, 068 |
+| Coordination and orchestration | 18 | 17% | 028, 030, 044, 045, 025 |
 | Idea into action | 12 | 8% | C-418, C-420, C-415, C-416, C-417 |
-| Outcomes and learning | 23 | 33% | C-411, 011, C-458, 010, C-455 |
+| Outcomes and learning | 23 | 33% | 011, C-458, 010, C-455, C-406 |
 | Strength of evidence | 11 | 7% | 040, 049, 050, 015, 065 |
 | Distinct contribution and applicability | 5 | n/a | n/a |
 
