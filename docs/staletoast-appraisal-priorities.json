@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "77960341a5a5e72268698bd94de00e95648f854d9ed59e41fd0098fde6d0a591",
   "appraisal_source_sha256": "0099e7dc93314d450354f4095d9e1987ed531dc8a5a663b19878953fd26c831f",
-  "repository_source_sha256": "4dc9a012c626c060211e2439a7eda2b61bcb1f9be5e1a2413c53729c1a667980",
+  "repository_source_sha256": "40c5e682a3c4620cfe0224a8080704136b92aaea3e5bc78b706fa3d4fe4e1e78",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18710,6 +18710,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "approval-and-receiver-acknowledgement",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1144",
+      "repository": "tinyhumansai/tinyflows",
+      "url": "https://github.com/tinyhumansai/tinyflows",
+      "claims": [],
+      "family": "github:tinyhumansai/tinyflows",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "rejection-routing-with-independent-work",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [

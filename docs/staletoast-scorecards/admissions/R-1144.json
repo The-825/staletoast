@@ -1,0 +1,34 @@
+{
+  "id": "R-1144",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/tinyhumansai/tinyflows/blob/0fbebdc508192fc220011f9f37f9db1ee5b2143e/crates/tinyflows/tests/approval_async_e2e.rs",
+  "source_revision": "0fbebdc508192fc220011f9f37f9db1ee5b2143e",
+  "evidence_family": "github:tinyhumansai/tinyflows",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "A mock reviewer rejects a draft, and the test expects rejection to reach the revise branch."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The test checks both the reviewer reason on the revision path and a separate ready flag on the work branch."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "A bounded Rust fixture specifies the rejected port, the revision reason and the ready flag on a separate branch."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned source and fixture assertions are inspectable. The scout did not execute them."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "The reviewer reason and independent branch output provide two concrete acceptance checks for an asynchronous review."
+    }
+  },
+  "appraisal_sha256": "10b336a143afa06fc4be238c48a1771ce0c88ce4032e42a6c74eafdffde9b186"
+}
