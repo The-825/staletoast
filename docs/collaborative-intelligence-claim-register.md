@@ -26,9 +26,9 @@ on the outcome that matters for the bounded task.
 - **Contrary or limiting evidence:** 005, 011, 014, 020, 022, 024, 042
 - **Profile:** high / not fully appraised / high / contested / bounded / repeated
 - **Disposition:** `adopt-method`
-- **Null case:** the cooperative condition does not beat the better baseline, or
+- **Null case:** the collaborative condition does not beat the better baseline, or
   gains disappear when quality, cost, burden, or safety is included.
-- **Next test:** compare no-AI, one-agent, and cooperative modes on the same
+- **Next test:** compare no-AI, one-agent, and collaborative modes on the same
   unseen work item with equal outcome definitions and observed cost.
 
 ### CI-002: Evaluate stages and workflow, not only final output
