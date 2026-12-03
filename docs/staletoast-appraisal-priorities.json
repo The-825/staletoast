@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "2b3f34c2c7345038c2ed7dd9a9df2cc86856ea79139b0b528ff05ef687b40f20",
   "appraisal_source_sha256": "5073f880c77ac69794273e3c573a7f4339a939b94aced096b7816600633ef9c4",
-  "repository_source_sha256": "4aff019c72aabbb084e46e8600d3c164671a985c4a2f564590403e7a5e9660ec",
+  "repository_source_sha256": "de2c19ceaa6f59b75ba1b29b9e3abb39018b27636b207e9023caba9688fe7bbe",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18618,6 +18618,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "approval-by-node-and-occurrence",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1139",
+      "repository": "toreuyar/turbojet",
+      "url": "https://github.com/toreuyar/turbojet",
+      "claims": [],
+      "family": "github:toreuyar/turbojet",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "approval-bound-to-packet-content",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [

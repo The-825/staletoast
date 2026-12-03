@@ -51535,6 +51535,40 @@
       "license_status": "MIT at the pinned root LICENSE. Dependency terms and ongoing maintenance are unassessed.",
       "aliases": [],
       "evidence_family": "github:samuelj1519/sheltie"
+    },
+    {
+      "id": "R-1139",
+      "repository": "toreuyar/turbojet",
+      "url": "https://github.com/toreuyar/turbojet",
+      "snapshot_commit": "f81140f7c5b888d4f0b3ffabd56ded01ec9e15b1",
+      "snapshot_date": "2026-12-02",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "approval-bound-to-packet-content",
+      "category": "workflow-runtime",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/toreuyar/turbojet/blob/f81140f7c5b888d4f0b3ffabd56ded01ec9e15b1/crates/tj-db/src/lib.rs#L3244-L3273",
+      "evidence_note": "For a gate with a bound packet, decide_gate checks the submitted revision ID and content hash against the current binding before writing a decision. The stale-hash fixture expects an error, empty decision and review lists, and a run still waiting at its gate. R-1138 matches gate identity and occurrence. Turbojet binds the submitted decision to the current packet revision and content hash. A native check would compare an intact binding with a changed hash and inspect the decision table and run status. Static source and fixtures only. Effects on review quality, identity assurance and production use are unknown.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "P",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "P",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "upstream_revision": "f81140f7c5b888d4f0b3ffabd56ded01ec9e15b1",
+      "assessment_status": "mechanism-screened",
+      "license_status": "MIT at the pinned root LICENSE. Dependency terms and ongoing maintenance are unassessed.",
+      "aliases": [],
+      "evidence_family": "github:toreuyar/turbojet"
     }
   ],
   "unresolved_identities": [],
@@ -51561,9 +51595,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 320,
+    "detailed_appraisal_count": 321,
     "portable_only_count": 105,
-    "total_repository_count": 1129,
+    "total_repository_count": 1130,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52387,6 +52421,7 @@
     "R-1133",
     "R-1135",
     "R-1137",
-    "R-1138"
+    "R-1138",
+    "R-1139"
   ]
 }
