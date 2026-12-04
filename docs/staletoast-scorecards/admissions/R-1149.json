@@ -1,0 +1,28 @@
+{
+  "id": "R-1149",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/sjarmak/engineering-reliable-coding-agents/blob/637d867f4ebd17f2b1b5c5996bbfd98c9c8d2d07/protocols/recovery-fault-injection.md",
+  "source_revision": "637d867f4ebd17f2b1b5c5996bbfd98c9c8d2d07",
+  "evidence_family": "github:sjarmak/engineering-reliable-coding-agents",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": {
+      "rating": 1,
+      "basis": "A recovery procedure is specified. The inspected protocol contains no executed trace."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned protocol defines a baseline, an interruption, comparison artifacts and a pass condition. No trial result was verified."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A workflow reviewer can compare a baseline effect ledger with the ledger after a synthetic interruption to check for duplicate effects."
+    }
+  },
+  "appraisal_sha256": "63a89051ebcf9135f546303a46b94eb0d3875b6210a9acedea3932d20a5d117c"
+}
