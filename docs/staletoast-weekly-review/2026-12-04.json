@@ -13,7 +13,7 @@
     "edition_date": "2026-12-04",
     "method_version": "collaborative-intelligence-v2",
     "path": "docs/staletoast-chart-history/2026-12-04.json",
-    "sha256": "c0eb3d1155ce29c251b310d82e2fa4d1fb4fc58bc7827daa2e8621cfcbbf1f9f"
+    "sha256": "7606bb2b7b278d75a5177de7f061e4346db5937a9317210f244a2b11863a9c95"
   },
   "appraisal_priorities": {
     "path": "docs/staletoast-appraisal-priorities.json",
@@ -2212,7 +2212,7 @@
   ],
   "performed": [
     "recomputed appraisal priorities with build_priorities.build",
-    "built the dated edition with build_discovery.make_edition",
+    "built the dated edition with judged_chart.build",
     "recorded this receipt"
   ],
   "not_performed": [

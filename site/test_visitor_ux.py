@@ -171,7 +171,7 @@ function charts() {
     unsafeChartHtml: unsafe,
     noneLength: none.length, allLength: some.length, entriesLength: entries.length,
     positionsKept: some.map(e => e.position).join() === entries.map(e => e.position).join(),
-    movement: [ctx.chartMovement({entry_state: "new"}), ctx.chartMovement({entry_state: "continuing", movement: 2}), ctx.chartMovement({entry_state: "continuing", movement: -3}), ctx.chartMovement({entry_state: "continuing", movement: 0})]
+    movement: [ctx.chartMovement({entry_state: "new"}), ctx.chartMovement({entry_state: "continuing", movement: 2}), ctx.chartMovement({entry_state: "continuing", movement: -3}), ctx.chartMovement({entry_state: "continuing", movement: 0}), ctx.chartMovement({entry_state: "continuing", movement: null})]
   };
 }
 
@@ -524,7 +524,7 @@ class BehaviorTests(unittest.TestCase):
         self.assertEqual(0, charts["noneLength"])
         self.assertEqual(charts["entriesLength"], charts["allLength"])
         self.assertTrue(charts["positionsKept"])
-        self.assertEqual(["NEW", "UP 2", "DOWN 3", "UNCHANGED"], charts["movement"])
+        self.assertEqual(["NEW", "UP 2", "DOWN 3", "UNCHANGED", "NOT COMPARED"], charts["movement"])
 
     def test_research_detail_page_has_back_link_next_action_and_reference(self):
         html = self.result["detailResearch"]

@@ -20,6 +20,7 @@ function chartDepthLabel(kind, row) {
 function chartMovement(row) {
   if (row.entry_state === "new") return "NEW";
   if (row.entry_state === "reentry") return "RE-ENTRY";
+  if (row.movement === null || row.movement === undefined) return "NOT COMPARED";
   if (row.movement > 0) return `UP ${row.movement}`;
   if (row.movement < 0) return `DOWN ${-row.movement}`;
   return "UNCHANGED";
@@ -91,7 +92,7 @@ function chartItem(kind, row) {
     : "";
   const prevText = row.previous_position !== null && row.previous_position !== undefined
     ? chartEscape(row.previous_position)
-    : (row.entry_state === "reentry" ? "Off chart" : "First appearance");
+    : (row.entry_state === "reentry" ? "Off chart" : (row.entry_state === "new" ? "First appearance" : "Not compared, new method"));
   return `<li><span class="chart-position" aria-label="Position ${chartEscape(row.position)}">${chartEscape(row.position)}</span><div><h2><a href="${chartEscape(detail)}">${chartEscape(row.title)}</a></h2><p class="badges"><span class="evidence-badge">${chartEscape(chartDepthLabel(kind, row))}</span>${row.record_state === "candidate-not-promoted" ? '<span class="evidence-badge">Candidate, not promoted</span>' : ""}</p><p class="chart-focus">${chartEscape(chartFocus(row))}</p>${correctionNote}${topicPills ? `<p class="topics"><span class="topics-label">Topics</span> ${topicPills}</p>` : ""}<p class="chart-priority">${chartRankLine(row)}${chartEscape(chartMetaContext(kind, row))}</p>${chartJudgment(row)}<p class="card-actions"><a href="${chartEscape(detail)}">View profile</a>${sourceAction}</p><details class="reference"><summary>Reference details</summary><p>Record ID: <code>${chartEscape(row.id)}</code></p><p>Evidence depth code: <code>${chartEscape(row.evidence_depth)}</code></p><p>Family code: <code>${chartEscape(row.family)}</code></p><p>Priority group: ${chartEscape(row.priority_group)}</p><p>Recorded reason: ${chartEscape(EvidenceTopics.text(row.reason))}</p>${row.snapshot_commit ? `<p>Source commit: <code>${chartEscape(row.snapshot_commit)}</code></p>` : ""}</details></div><aside><span class="${chartMovementClass(row)}">${chartEscape(chartMovement(row))}</span><span>Previous: ${prevText}</span><span>Peak: ${chartEscape(row.peak_position)}</span><span>Appearances: ${chartEscape(row.appearances)}</span></aside></li>`;
 }
 function syncChartSelectOptions(kind, entries) {

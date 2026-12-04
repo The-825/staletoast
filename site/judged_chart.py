@@ -67,11 +67,14 @@ def rank_repositories(rows, sources, hand_cards):
     ranked, unranked = [], []
     for row in rows:
         source = sources[row["id"]]
+        derived = derive_card(source)
         hand = hand_cards.get(row["id"])
-        score = rubric.assess(hand, expected_commit=source["snapshot_commit"]) if hand else None
-        basis = "hand-scorecard"
-        if score is None or not score["evidence_bound"]:
-            score, basis = rubric.assess(derive_card(source)), "derived-from-readme"
+        score, basis = rubric.assess(derived), "derived-from-readme"
+        if hand and rubric.assess(hand, expected_commit=source["snapshot_commit"])["evidence_bound"]:
+            # A pinned hand rating beats the README rating for its dimension. Dimensions it leaves unread keep the README rating, so reading code never lowers a rank.
+            merged = dict(hand, ratings={name: hand["ratings"].get(name) or derived["ratings"][name] for name in rubric.WEIGHTS})
+            score = rubric.assess(merged, expected_commit=source["snapshot_commit"])
+            basis = "hand-scorecard" if all(hand["ratings"].get(name) for name in rubric.WEIGHTS) else "hand-scorecard-with-readme"
         if not score["evidence_bound"] or score["unresolved"] == sum(rubric.WEIGHTS.values()):
             unranked.append(row["id"])
             continue
@@ -157,7 +160,7 @@ def make_edition(edition_date, priorities, landscape, prior_editions, catalog, h
                          reason=f"Earned {judgment['points']:g} of 100 points on the published rubric",
                          evidence_depth=row["review_depth"],
                          previous_position=old["position"] if old and comparable else None,
-                         movement=old["position"] - position if old and comparable else None,
+                         movement=old["priority_group"] - group_of(row) if old and comparable else None,
                          entry_state="continuing" if old else ("reentry" if appearances else "new"),
                          peak_position=min([position] + same_method),
                          appearances=len(appearances) + 1, judgment=judgment)

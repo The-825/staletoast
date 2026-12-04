@@ -67,6 +67,32 @@ class RepositoryRankingTests(unittest.TestCase):
         self.assertEqual(ranked[0]["basis"], "hand-scorecard")
         self.assertEqual(ranked[1]["basis"], "derived-from-readme")
 
+    def test_partial_hand_scorecard_never_lowers_a_rank(self):
+        row = source("R-908", **full_mechanisms("V"))
+        card = hand_card("R-908", row)
+        card["ratings"] = {name: None for name in rubric.WEIGHTS}
+        card["ratings"]["authority"] = dict(rating=1, basis="Read the code at the pinned commit.")
+        derived, _ = judged.rank_repositories(self.rows("R-908"), {"R-908": row}, {})
+        ranked, _ = judged.rank_repositories(self.rows("R-908"), {"R-908": row}, {"R-908": card})
+        self.assertEqual(ranked[0]["score"]["established"], derived[0]["score"]["established"])
+        self.assertEqual(ranked[0]["basis"], "hand-scorecard-with-readme")
+
+    def test_hand_rating_beats_readme_rating_for_its_dimension(self):
+        row = source("R-909", **full_mechanisms("V"))
+        card = hand_card("R-909", row)
+        card["ratings"] = {name: None for name in rubric.WEIGHTS}
+        card["ratings"]["authority"] = dict(rating=4, basis="Read the code at the pinned commit.")
+        ranked, _ = judged.rank_repositories(self.rows("R-909"), {"R-909": row}, {"R-909": card})
+        self.assertEqual(ranked[0]["score"]["ratings"]["authority"]["rating"], 4)
+        self.assertEqual(ranked[0]["score"]["ratings"]["coordination"]["rating"], judged.DERIVED_CAP)
+
+    def test_all_null_hand_scorecard_falls_back_to_the_readme_card(self):
+        row = source("R-910", **full_mechanisms("V"))
+        card = hand_card("R-910", row)
+        card["ratings"] = {name: None for name in rubric.WEIGHTS}
+        ranked, unranked = judged.rank_repositories(self.rows("R-910"), {"R-910": row}, {"R-910": card})
+        self.assertEqual((len(ranked), unranked), (1, []))
+
     def test_stale_hand_scorecard_falls_back_to_derived(self):
         row = source("R-903", **full_mechanisms("V"))
         card = hand_card("R-903", row)
@@ -129,6 +155,20 @@ class EditionTests(unittest.TestCase):
             for entry in chart["entries"]:
                 self.assertIsNone(entry["movement"])
                 self.assertIsNone(entry["previous_position"])
+
+    def test_carried_over_entries_are_continuing_without_movement(self):
+        last = self.prior[-1]["charts"]["research"]["entries"]
+        carried = {entry["id"] for entry in last}
+        entries = self.edition["charts"]["research"]["entries"]
+        shared = [entry for entry in entries if entry["id"] in carried]
+        self.assertTrue(shared)
+        self.assertTrue(all(entry["entry_state"] == "continuing" for entry in shared))
+        self.assertTrue(all(entry["peak_position"] == entry["position"] for entry in entries))
+
+    def test_cutoff_tie_count_matches_the_off_chart_group(self):
+        for chart in self.edition["charts"].values():
+            self.assertGreaterEqual(chart["eligible_count"], 100)
+            self.assertLessEqual(chart["cutoff_tied_outside_chart"], len(chart["off_chart_ids"]))
 
     def test_second_judged_edition_reports_movement(self):
         later = judged.make_edition("2026-12-11", self.priorities, self.landscape, self.prior + [self.edition],

@@ -211,7 +211,7 @@ def build_receipt(review_date, prior, edition, edition_text, prior_text, payload
             "Review-ready sidecar appraisals are proposals for editorial review. They do not change appraisal_state, evidence_depth, mechanisms or ranking.",
             "This receipt does not validate findings, authorize adoption, execute source code, commit, freeze an export or release anything."],
         performed=["recomputed appraisal priorities with build_priorities.build",
-                   "built the dated edition with build_discovery.make_edition",
+                   "built the dated edition with judged_chart.build" if is_judged else "built the dated edition with build_discovery.make_edition",
                    "recorded this receipt"],
         not_performed=["primary source recheck", "git commit or push", "catalog and chart data build", "export freeze", "PR gate", "live check"],
         follow_up=["commit the source files, receipt, priorities and edition",
