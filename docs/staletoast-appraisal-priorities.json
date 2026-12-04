@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "77960341a5a5e72268698bd94de00e95648f854d9ed59e41fd0098fde6d0a591",
   "appraisal_source_sha256": "0099e7dc93314d450354f4095d9e1987ed531dc8a5a663b19878953fd26c831f",
-  "repository_source_sha256": "411f98bb3ca5b9ad633a627164be4908115622befbcc3ff68d66daa5712ff0f5",
+  "repository_source_sha256": "9cb65968833accc1340220ef646d0b7b1988ac4a3d6c52e177597d5f59ed2a9b",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18800,6 +18800,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "scoped-approval-grants",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1152",
+      "repository": "shotoku-dev/shotoku",
+      "url": "https://github.com/shotoku-dev/shotoku",
+      "claims": [],
+      "family": "github:shotoku-dev/shotoku",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "one-time-approval",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
