@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "77960341a5a5e72268698bd94de00e95648f854d9ed59e41fd0098fde6d0a591",
   "appraisal_source_sha256": "0099e7dc93314d450354f4095d9e1987ed531dc8a5a663b19878953fd26c831f",

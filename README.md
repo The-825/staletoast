@@ -1,10 +1,19 @@
 # StaleToast
 
-Research worth reading. Repositories worth inspecting.
+The Billboard Hot 100 for humans and AI agents working together.
 
-StaleToast owns the public collaborative-intelligence research and repository
-catalogs, source appraisals, daily discovery pool, editorial rankings and dated
-Hot100 chart history. [Open the site](https://the-825.github.io/staletoast/).
+StaleToast does not count stars. Every research study and repository on the
+weekly chart is judged on a published rubric, with the evidence behind each
+score. The research rubric ([research-evidence-v1](site/research_rubric.py))
+grades design, directness, horizon, read depth and independent corroboration.
+The repository rubric ([collaboration_rubric.py](site/collaboration_rubric.py))
+grades seven dimensions of collaboration. Research findings feed the repository
+weights through a visible [change log](docs/staletoast-rubric-changelog.md).
+[Open the chart](https://the-825.github.io/staletoast/charts.html).
+
+It also owns the public collaborative-intelligence research and repository
+catalogs, source appraisals, daily discovery pool and dated Hot100 chart
+history. [Open the site](https://the-825.github.io/staletoast/).
 
 [Breadcrumbs](https://the-825.github.io/breadcrumbs/workflows.html) owns practical
 workflow guides, reusable prompts and implementation templates. It consumes

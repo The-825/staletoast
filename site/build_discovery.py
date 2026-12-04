@@ -21,6 +21,7 @@ DOCS = ROOT / "docs"
 SITE = ROOT / "site"
 HISTORY = DOCS / "staletoast-chart-history"
 METHOD = "editorial-routing-v1"
+METHOD_JUDGED = "collaborative-intelligence-v2"
 
 
 def correct_source_links(edition, records):
@@ -72,7 +73,7 @@ def editions(history=None):
         record = read(path)
         if date.fromisoformat(record["edition_date"]).isoformat() != record["edition_date"]:
             raise ValueError("chart dates must use YYYY-MM-DD")
-        if path.stem != record["edition_date"] or record.get("method_version") not in (METHOD, rubric.METHOD):
+        if path.stem != record["edition_date"] or record.get("method_version") not in (METHOD, rubric.METHOD, METHOD_JUDGED):
             raise ValueError("chart history identity or method mismatch")
         for kind in ("research", "repositories"):
             rows = record["charts"][kind]["entries"]
@@ -156,6 +157,13 @@ def make_edition(edition_date, priorities, landscape, prior_editions, held_repos
 
 
 def verify_publishable(edition):
+    if edition["method_version"] == METHOD_JUDGED:
+        shortfalls = [f"{name}: {len(chart['entries'])}/{min(100, chart['judged_count'])} judged entries"
+                      for name, chart in edition["charts"].items()
+                      if chart["judged_count"] <= 0 or len(chart["entries"]) < min(100, chart["judged_count"])]
+        if shortfalls:
+            raise ValueError(f"the judged Hot 100 has unfilled places ({'; '.join(shortfalls)})")
+        return
     if edition["method_version"] != rubric.METHOD:
         return
     shortfalls = []
@@ -207,9 +215,14 @@ def main():
         if any(priorities.get(field) != value for field, value in state.source_hashes().items()):
             raise ValueError("appraisal priorities have stale intake or held-source hashes")
         held_all = state.held_ids('research') | state.held_ids('repository')
-        edition = make_edition(args.edition_date, priorities, read(DOCS / "collaborative-intelligence-repository-landscape.json"), earlier,
-                               state.held_ids('repository'), cards=rubric.load_cards_through(DOCS, args.edition_date, held_ids=held_all)
-                               if args.edition_date >= rubric.FIRST_EDITION else None)
+        landscape = read(DOCS / "collaborative-intelligence-repository-landscape.json")
+        import judged_chart
+        if args.edition_date >= judged_chart.FIRST_EDITION:
+            edition = judged_chart.build(DOCS, args.edition_date, priorities, landscape, earlier, state)
+        else:
+            edition = make_edition(args.edition_date, priorities, landscape, earlier, state.held_ids('repository'),
+                                   cards=rubric.load_cards_through(DOCS, args.edition_date, held_ids=held_all)
+                                   if args.edition_date >= rubric.FIRST_EDITION else None)
         edition["source_hashes"] = {field: priorities[field] for field in sources}
         path = HISTORY / f"{args.edition_date}.json"
         if args.check:
