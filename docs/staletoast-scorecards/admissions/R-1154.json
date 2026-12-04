@@ -1,0 +1,37 @@
+{
+  "id": "R-1154",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/nikhilkumar200408/Trust_ai/blob/d8b0fd81bcb43e43459e9bbe855715dedb00b100/backend/tests/test_document_ai.py",
+  "source_revision": "d8b0fd81bcb43e43459e9bbe855715dedb00b100",
+  "evidence_family": "github:nikhilkumar200408/trust_ai",
+  "patterns": [],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "The fixture specifies a human correction with replacement wording and an explicit reason."
+    },
+    "authority": {
+      "rating": 2,
+      "basis": "The same claim correction route rejects the operator in the fixture and accepts the officer correction."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The fixture describes shared claim state: the correction is attached to an answer while the original text and evidence remain available."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The API fixture specifies submission, correction readback and an audit lookup. It was inspected as source."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "A pinned API test specifies the expected response for two roles. Runtime and transfer to actual document workflows are unknown."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A reviewer can check whether a correction remains distinguishable from the original evidence in a synthetic answer."
+    }
+  },
+  "appraisal_sha256": "3f53a150bb71847995ee460193af6e95ec30d53b6f8fb090950c9f3b4b0a4e4a"
+}
