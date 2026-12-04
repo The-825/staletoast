@@ -514,8 +514,9 @@ class BehaviorTests(unittest.TestCase):
         charts = self.result["charts"]
         self.assertIn(f'href="detail.html?type=research&amp;id={charts["researchId"]}"', charts["researchPrimary"])
         self.assertIn("Open original source", charts["researchPrimary"])
-        self.assertIn("Review priority", charts["researchPrimary"])
-        self.assertIn("tied entries share a number", charts["researchPrimary"])
+        self.assertIn("Rank ", charts["researchPrimary"])
+        self.assertIn("tied entries share a rank", charts["researchPrimary"])
+        self.assertIn("How it scored", charts["researchPrimary"])
         self.assertIn(f'href="detail.html?type=repositories&amp;id={charts["repoId"]}"', charts["repoPrimary"])
         if charts["repoCommit"]:
             self.assertNotIn(charts["repoCommit"][:8], charts["repoPrimary"])

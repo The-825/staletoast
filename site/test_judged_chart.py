@@ -97,8 +97,8 @@ class EditionTests(unittest.TestCase):
         cls.landscape = json.loads((DOCS / "collaborative-intelligence-repository-landscape.json").read_text(encoding="utf-8"))
         cls.state = IntakeState(DOCS)
         cls.catalog = build_catalogs.research_catalog(DOCS)
-        cls.prior = discovery.editions()
-        cls.edition = judged.build(DOCS, "2026-12-04", cls.priorities, cls.landscape, cls.prior, cls.state)
+        cls.prior = [row for row in discovery.editions() if row["edition_date"] < judged.FIRST_EDITION]
+        cls.edition = judged.build(DOCS, judged.FIRST_EDITION, cls.priorities, cls.landscape, cls.prior, cls.state)
 
     def test_method_and_publishable(self):
         self.assertEqual(self.edition["method_version"], judged.METHOD)
