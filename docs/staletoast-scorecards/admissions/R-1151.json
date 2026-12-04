@@ -1,0 +1,31 @@
+{
+  "id": "R-1151",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/ucsandman/DashClaw/blob/652154e94c407414cc707d1c02da7104267515f0/app/api/approvals/%5BactionId%5D/grant/route.ts",
+  "source_revision": "652154e94c407414cc707d1c02da7104267515f0",
+  "evidence_family": "github:ucsandman/dashclaw",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The route separates a preview from a grant created by an identified administrator. It rejects an expired source and unscoped target. The operator and same-organization trial exceptions limit creator separation."
+    },
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "The POST handler builds grant rules and invokes the policy write. It returns matching IDs for a separate approval call. The selected test mocks storage."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned route and route-test source expose risk, expiry and target filters. Runtime results and integration coverage remain unknown."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A reviewer can compare the IDs returned by a grant preview with responses from separate per-item approval calls for matching and out-of-scope targets. Receipt availability is unverified."
+    }
+  },
+  "appraisal_sha256": "f01bc6941131ea4fcbfcf5f844f94838cf4fb04a9d933a7eb769306a2bc38f41"
+}

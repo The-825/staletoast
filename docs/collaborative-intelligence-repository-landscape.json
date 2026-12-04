@@ -50593,7 +50593,7 @@
       "lifecycle": "unknown",
       "evidence_depth": "readme-screened",
       "evidence_pointer": "https://github.com/znxzsy/AlignLedger/blob/b04062bba6dfe35a567ca0e3c620935b77e46305/annotation_platform/exporter.py",
-      "evidence_note": "R-032 describes human labeling, model-assisted review and exports. AlignLedger makes a narrower decision observable. Its exporter copies the original slot judgment and applies a second reviewer\u2019s final label to that copy when the recheck marks the first judgment inaccurate. An unresolved inaccuracy excludes the group from the complete five-slot export. Other eligible slots can still produce preference candidates. The selected correction tests expect the stored first-pass verdict to survive and check both exclusion and recovery in exported groups. Proposed native check: compare two otherwise identical five-slot fixtures with one disputed label. Supply a valid final correction in only one. Expect the unresolved group to be absent from complete groups, the resolved group to contain the correction, and both first-pass rows to retain their original values. The fixtures do not establish reviewer independence, label correctness or downstream training benefit. No upstream code or native fixture was run.",
+      "evidence_note": "R-032 describes human labeling, model-assisted review and exports. AlignLedger makes a narrower decision observable. Its exporter copies the original slot judgment and applies a second reviewer’s final label to that copy when the recheck marks the first judgment inaccurate. An unresolved inaccuracy excludes the group from the complete five-slot export. Other eligible slots can still produce preference candidates. The selected correction tests expect the stored first-pass verdict to survive and check both exclusion and recovery in exported groups. Proposed native check: compare two otherwise identical five-slot fixtures with one disputed label. Supply a valid final correction in only one. Expect the unresolved group to be absent from complete groups, the resolved group to contain the correction, and both first-pass rows to retain their original values. The fixtures do not establish reviewer independence, label correctness or downstream training benefit. No upstream code or native fixture was run.",
       "claims": [],
       "mechanisms": {
         "collaboration_topology": "U",
@@ -51812,6 +51812,40 @@
         }
       ],
       "evidence_family": "github:routsom/agent_guard"
+    },
+    {
+      "id": "R-1151",
+      "repository": "ucsandman/DashClaw",
+      "url": "https://github.com/ucsandman/DashClaw",
+      "snapshot_commit": "652154e94c407414cc707d1c02da7104267515f0",
+      "snapshot_date": "2026-11-26",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "scoped-approval-grants",
+      "category": "human-review-workflow",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/ucsandman/DashClaw/blob/652154e94c407414cc707d1c02da7104267515f0/app/api/approvals/%5BactionId%5D/grant/route.ts",
+      "evidence_note": "An identifiable admin can preview a bounded set of pending actions and create a grant limited by action type, target prefix, risk and expiry. The grant endpoint returns IDs for a separate per-item approval path. Operator and same-organization trial identities have a creator-check exception. Use two same-type synthetic actions with different target prefixes and a third above the risk ceiling. Check which IDs appear in preview, then compare the returned IDs to responses from separate per-item approval calls. No agent execution, signed-ledger check, integration outcome, human comparator or workload reduction verified.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "U",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "upstream_revision": "652154e94c407414cc707d1c02da7104267515f0",
+      "assessment_status": "mechanism-screened",
+      "license_status": "The root LICENSE at the selected revision states MIT.",
+      "aliases": [],
+      "evidence_family": "github:ucsandman/dashclaw"
     }
   ],
   "unresolved_identities": [],
@@ -51838,9 +51872,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 328,
+    "detailed_appraisal_count": 329,
     "portable_only_count": 105,
-    "total_repository_count": 1137,
+    "total_repository_count": 1138,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52672,6 +52706,7 @@
     "R-1144",
     "R-1148",
     "R-1149",
-    "R-1150"
+    "R-1150",
+    "R-1151"
   ]
 }
