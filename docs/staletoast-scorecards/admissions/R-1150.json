@@ -1,0 +1,31 @@
+{
+  "id": "R-1150",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/routsom/Agent_Guard/blob/c956417605d97137cf3c5c96bb0681cd27da388c/agent_guard/monitor.py",
+  "source_revision": "c956417605d97137cf3c5c96bb0681cd27da388c",
+  "evidence_family": "github:routsom/agent_guard",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 1,
+      "basis": "On the core review path the user may choose Reject after a change. The watcher advises a manual revert. Authority to prevent the initial write is unverified."
+    },
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "The watcher may ignore or batch an event. If a risk or blast-radius check triggers review, it prompts and calls the decision logger for each risky file. This bounded implementation was inspected statically."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned monitor and checkpoint functions expose the order of operations. Runtime behavior and plugin integrations were not tested."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A reviewer evaluating human control can check whether a file digest changes when the reviewer rejects an edit."
+    }
+  },
+  "appraisal_sha256": "5d6c687931e42f2a4ddaaf257e51c34c375e3a89e9532e68906b6451f708e512"
+}
