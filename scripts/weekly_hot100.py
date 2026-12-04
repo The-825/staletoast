@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "site"))
 
 import collaboration_rubric as rubric
+import judged_chart as judged
 import build_discovery as discovery  # noqa: E402
 import build_priorities as priorities  # noqa: E402
 from intake_state import AUTOMATED, IntakeState  # noqa: E402
@@ -129,7 +130,16 @@ def sidecar_review(docs, payload, edition):
     return dict(sidecars=sidecars, review_ready=ready, other_state_records=other)
 
 
+def judged_coverage(edition):
+    return {chart: dict(judged=block["judged_count"], on_chart=len(block["entries"]),
+                        not_yet_judged=len(block["not_yet_judged_ids"]),
+                        publishable=len(block["entries"]) >= min(100, block["judged_count"]) > 0)
+            for chart, block in edition["charts"].items()}
+
+
 def rubric_coverage(edition):
+    if edition["method_version"] == judged.METHOD:
+        return judged_coverage(edition)
     if edition["method_version"] != rubric.METHOD:
         return None
     summary = {}
@@ -159,7 +169,11 @@ def build_receipt(review_date, prior, edition, edition_text, prior_text, payload
                   {row["id"] for row in payload["repositories"] if row["appraisal_state"] == AUTOMATED}):
         raise ValueError("an automated screen reached the chart; refusing to prepare the edition")
     is_rubric = edition["method_version"] == rubric.METHOD
+    is_judged = edition["method_version"] == judged.METHOD
     order_limit = (
+        "Positions rank points earned on the published rubrics: research on research-evidence-v1, repositories on the seven-dimension collaboration rubric. "
+        "Repository points come from a pinned hand scorecard when one exists, otherwise from README mechanism codes capped at 1 of 4 per dimension; direction and contribution are not yet read. Ties share a rank group."
+        if is_judged else
         "Positions order completed seven-dimension collaboration scorecards by established points, evidence, outcomes and contribution; incomplete or unpinned cards remain provisional."
         if is_rubric
         else "Positions are a display order of editorial routing groups, not scores. No score, grade or finding was created and tied groups remain ties."
@@ -233,9 +247,12 @@ def plan(root, review_date):
     landscape = discovery.read(docs / "collaborative-intelligence-repository-landscape.json")
     state = IntakeState(docs)
     held_all = state.held_ids('research') | state.held_ids('repository')
-    edition = discovery.make_edition(review_date, payload, landscape, earlier,
-                                     state.held_ids('repository'), cards=rubric.load_cards_through(docs, review_date, held_ids=held_all)
-                                     if review_date >= rubric.FIRST_EDITION else None)
+    if review_date >= judged.FIRST_EDITION:
+        edition = judged.build(docs, review_date, payload, landscape, earlier, state)
+    else:
+        edition = discovery.make_edition(review_date, payload, landscape, earlier,
+                                         state.held_ids('repository'), cards=rubric.load_cards_through(docs, review_date, held_ids=held_all)
+                                         if review_date >= rubric.FIRST_EDITION else None)
     edition["source_hashes"] = {field: payload[field] for field in priorities.SOURCES}
     edition_path, edition_text = history / f"{review_date}.json", dump(edition)
     prior = earlier[-1]
@@ -331,10 +348,14 @@ def main(argv=None, root=ROOT):
     except ValueError as error:
         print(f"weekly-hot100: refused: {error}", file=sys.stderr)
         return 2
-    if proposal["receipt"]["current_edition"]["method_version"] == rubric.METHOD:
-        edition = json.loads(proposal["changes"][0][1])
+    method = proposal["receipt"]["current_edition"]["method_version"]
+    edition = json.loads(proposal["changes"][0][1])
+    if method == rubric.METHOD:
         for name, chart in edition["charts"].items():
             print(f"{name}: {chart['complete_scorecards']} complete, {len(chart['provisional'])} provisional")
+    elif method == judged.METHOD:
+        for name, chart in edition["charts"].items():
+            print(f"{name}: {chart['judged_count']} judged, {len(chart['entries'])} on chart")
     mode = "written" if args.write else "dry-run, nothing written"
     print(f"weekly-hot100 {proposal['review_date']} ({mode})")
     for path, _, action in proposal["changes"]:

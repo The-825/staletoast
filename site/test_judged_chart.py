@@ -1,0 +1,166 @@
+import json
+import unittest
+from copy import deepcopy
+from pathlib import Path
+
+import build_catalogs
+import build_discovery as discovery
+import collaboration_rubric as rubric
+import judged_chart as judged
+from intake_state import IntakeState
+
+ROOT = Path(__file__).resolve().parents[1]
+DOCS = ROOT / "docs"
+COMMIT = "a" * 40
+
+
+def source(identity="R-900", **mechanisms):
+    return dict(id=identity, repository=f"owner/{identity.lower()}", url=f"https://github.com/owner/{identity.lower()}",
+                snapshot_commit=COMMIT, snapshot_date="2026-12-01", stars_observed=1, category="agent-runtime",
+                license_status="unknown", mechanisms=mechanisms)
+
+
+def full_mechanisms(code):
+    return {name: code for names in judged.DIMENSION_MECHANISMS.values() for name in names}
+
+
+def hand_card(identity, source_row, rating=3):
+    return dict(id=identity, source=source_row["url"], source_revision=source_row["snapshot_commit"],
+                evidence_family=f"github:{source_row['repository']}", patterns=[],
+                ratings={name: dict(rating=rating, basis="Read the code at the pinned commit.") for name in rubric.WEIGHTS})
+
+
+class DerivedCardTests(unittest.TestCase):
+    def test_unknown_mechanisms_stay_unrated(self):
+        card = judged.derive_card(source(**full_mechanisms("U")))
+        self.assertTrue(all(value is None for value in card["ratings"].values()))
+
+    def test_readme_read_is_capped_and_direction_never_derived(self):
+        card = judged.derive_card(source(**full_mechanisms("V")))
+        self.assertEqual({name for name, value in card["ratings"].items() if value is None}, {"direction", "contribution"})
+        self.assertEqual({value["rating"] for value in card["ratings"].values() if value}, {judged.DERIVED_CAP})
+        self.assertEqual(rubric.assess(card)["established"], 20.0)
+
+    def test_checked_absence_scores_zero_not_unknown(self):
+        card = judged.derive_card(source(**full_mechanisms("N")))
+        self.assertEqual(card["ratings"]["authority"]["rating"], 0)
+        self.assertIn("not observed", card["ratings"]["authority"]["basis"])
+
+    def test_one_known_mechanism_rates_its_dimension(self):
+        card = judged.derive_card(source(human_authority="P", change_expiry="U"))
+        self.assertEqual(card["ratings"]["authority"]["rating"], 1)
+        self.assertIsNone(card["ratings"]["coordination"])
+
+    def test_derived_card_is_evidence_bound(self):
+        self.assertTrue(rubric.assess(judged.derive_card(source(**full_mechanisms("V"))))["evidence_bound"])
+
+
+class RepositoryRankingTests(unittest.TestCase):
+    def rows(self, *ids):
+        return [dict(id=identity) for identity in ids]
+
+    def test_hand_scorecard_overrides_derived_card(self):
+        weak, strong = source("R-901", **full_mechanisms("V")), source("R-902", **full_mechanisms("N"))
+        ranked, _ = judged.rank_repositories(self.rows("R-901", "R-902"), {"R-901": weak, "R-902": strong},
+                                             {"R-902": hand_card("R-902", strong)})
+        self.assertEqual([item["id"] for item in ranked], ["R-902", "R-901"])
+        self.assertEqual(ranked[0]["basis"], "hand-scorecard")
+        self.assertEqual(ranked[1]["basis"], "derived-from-readme")
+
+    def test_stale_hand_scorecard_falls_back_to_derived(self):
+        row = source("R-903", **full_mechanisms("V"))
+        card = hand_card("R-903", row)
+        card["source_revision"] = "b" * 40
+        ranked, _ = judged.rank_repositories(self.rows("R-903"), {"R-903": row}, {"R-903": card})
+        self.assertEqual(ranked[0]["basis"], "derived-from-readme")
+
+    def test_all_unknown_repository_is_not_ranked(self):
+        ranked, unranked = judged.rank_repositories(self.rows("R-904"), {"R-904": source("R-904", **full_mechanisms("U"))}, {})
+        self.assertEqual((ranked, unranked), ([], ["R-904"]))
+
+    def test_ties_share_a_rank_group_and_breadth_breaks_them(self):
+        broad = source("R-905", **full_mechanisms("V"))
+        thin = source("R-906", **full_mechanisms("V"))
+        thin["mechanisms"]["human_authority"] = "N"
+        thin["mechanisms"]["change_expiry"] = "V"
+        twin = source("R-907", **full_mechanisms("V"))
+        sources = {row["id"]: row for row in (broad, thin, twin)}
+        ranked, _ = judged.rank_repositories(self.rows("R-906", "R-907", "R-905"), sources, {})
+        self.assertEqual([item["id"] for item in ranked], ["R-905", "R-907", "R-906"])
+        self.assertEqual([item["rank_group"] for item in ranked], [1, 1, 3])
+
+
+class EditionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.priorities = json.loads((DOCS / "staletoast-appraisal-priorities.json").read_text(encoding="utf-8"))
+        cls.landscape = json.loads((DOCS / "collaborative-intelligence-repository-landscape.json").read_text(encoding="utf-8"))
+        cls.state = IntakeState(DOCS)
+        cls.catalog = build_catalogs.research_catalog(DOCS)
+        cls.prior = discovery.editions()
+        cls.edition = judged.build(DOCS, "2026-12-04", cls.priorities, cls.landscape, cls.prior, cls.state)
+
+    def test_method_and_publishable(self):
+        self.assertEqual(self.edition["method_version"], judged.METHOD)
+        discovery.verify_publishable(self.edition)
+
+    def test_charts_are_full_and_ordered_by_points(self):
+        for chart in self.edition["charts"].values():
+            entries = chart["entries"]
+            self.assertEqual(len(entries), 100)
+            points = [entry["judgment"]["points"] for entry in entries]
+            self.assertEqual(points, sorted(points, reverse=True))
+            self.assertEqual([entry["position"] for entry in entries], list(range(1, 101)))
+
+    def test_equal_points_share_a_group_and_group_is_never_ahead_of_position(self):
+        for chart in self.edition["charts"].values():
+            for entry in chart["entries"]:
+                self.assertLessEqual(entry["priority_group"], entry["position"])
+
+    def test_every_entry_shows_the_evidence_for_each_rating(self):
+        for chart in self.edition["charts"].values():
+            for entry in chart["entries"]:
+                for rating in entry["judgment"]["ratings"].values():
+                    if rating is not None:
+                        self.assertTrue(rating["basis"].strip())
+
+    def test_no_movement_is_claimed_across_a_method_change(self):
+        for chart in self.edition["charts"].values():
+            for entry in chart["entries"]:
+                self.assertIsNone(entry["movement"])
+                self.assertIsNone(entry["previous_position"])
+
+    def test_second_judged_edition_reports_movement(self):
+        later = judged.make_edition("2026-12-11", self.priorities, self.landscape, self.prior + [self.edition],
+                                    self.catalog, {}, self.state.held_ids("repository"))
+        first = later["charts"]["research"]["entries"][0]
+        self.assertEqual(first["movement"], 0)
+        self.assertEqual(first["previous_position"], first["position"])
+
+    def test_scorecard_outside_eligibility_is_refused(self):
+        stray = source("R-NOPE", **full_mechanisms("V"))
+        with self.assertRaises(ValueError):
+            judged.make_edition("2026-12-04", self.priorities, self.landscape, self.prior, self.catalog,
+                                {"R-NOPE": hand_card("R-NOPE", stray)}, self.state.held_ids("repository"))
+
+    def test_edition_must_follow_latest_frozen_date(self):
+        with self.assertRaises(ValueError):
+            judged.make_edition(self.prior[-1]["edition_date"], self.priorities, self.landscape, self.prior,
+                                self.catalog, {}, self.state.held_ids("repository"))
+
+    def test_unfilled_chart_is_not_publishable(self):
+        broken = deepcopy(self.edition)
+        broken["charts"]["research"]["entries"].pop()
+        with self.assertRaises(ValueError):
+            discovery.verify_publishable(broken)
+
+    def test_history_accepts_the_judged_method(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder)
+            (path / "2026-12-04.json").write_text(json.dumps(self.edition), encoding="utf-8")
+            self.assertEqual(discovery.editions(path)[0]["method_version"], judged.METHOD)
+
+
+if __name__ == "__main__":
+    unittest.main()
