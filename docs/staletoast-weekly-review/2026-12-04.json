@@ -1,0 +1,2246 @@
+{
+  "schema_version": 1,
+  "kind": "weekly Hot100 offline preparation receipt, not a findings ledger and not a catalog promotion",
+  "review_date": "2026-12-04",
+  "review_timezone": "America/Los_Angeles",
+  "date_basis": "operator-supplied local calendar date; the machine clock and timezone were not consulted",
+  "prior_edition": {
+    "edition_date": "2026-11-23",
+    "path": "docs/staletoast-chart-history/2026-11-23.json",
+    "sha256": "a333dfb235386dbce15218f06ff3f9c048fa879d9bc8bfccc5273e5d9ffd627a"
+  },
+  "current_edition": {
+    "edition_date": "2026-12-04",
+    "method_version": "collaborative-intelligence-v2",
+    "path": "docs/staletoast-chart-history/2026-12-04.json",
+    "sha256": "c0eb3d1155ce29c251b310d82e2fa4d1fb4fc58bc7827daa2e8621cfcbbf1f9f"
+  },
+  "appraisal_priorities": {
+    "path": "docs/staletoast-appraisal-priorities.json",
+    "date": "2026-12-04",
+    "research_records": 557,
+    "repository_records": 1092
+  },
+  "recorded_source_hashes": {
+    "research_source_sha256": "77960341a5a5e72268698bd94de00e95648f854d9ed59e41fd0098fde6d0a591",
+    "appraisal_source_sha256": "0099e7dc93314d450354f4095d9e1987ed531dc8a5a663b19878953fd26c831f",
+    "repository_source_sha256": "e56db419a2f76cb1ee02791d6beadc567766318216552b98553532c35381b247",
+    "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
+    "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d"
+  },
+  "source_hash_encoding": "UTF-8 with LF line endings, matching committed Git blob content",
+  "counts": {
+    "research": {
+      "prior_eligible": 131,
+      "prior_archive": 508,
+      "eligible": 180,
+      "archive": 557,
+      "chart_entries": 100,
+      "off_chart": 80,
+      "cutoff_tied_outside_chart": 8
+    },
+    "repositories": {
+      "prior_eligible": 239,
+      "prior_archive": 1009,
+      "eligible": 322,
+      "archive": 1092,
+      "chart_entries": 100,
+      "off_chart": 222,
+      "cutoff_tied_outside_chart": 1
+    }
+  },
+  "held_exclusions": {
+    "retained_repository_records": 1131,
+    "retained_research_records": 559,
+    "research_count": 2,
+    "repository_count": 39,
+    "research_ids": [
+      "C-078",
+      "C-092"
+    ],
+    "repository_ids": [
+      "R-354",
+      "R-371",
+      "R-372",
+      "R-374",
+      "R-375",
+      "R-397",
+      "R-409",
+      "R-411",
+      "R-415",
+      "R-421",
+      "R-651",
+      "R-689",
+      "R-703",
+      "R-763",
+      "R-788",
+      "R-789",
+      "R-790",
+      "R-793",
+      "R-796",
+      "R-797",
+      "R-800",
+      "R-803",
+      "R-807",
+      "R-809",
+      "R-810",
+      "R-815",
+      "R-817",
+      "R-819",
+      "R-827",
+      "R-833",
+      "R-909",
+      "R-915",
+      "R-917",
+      "R-920",
+      "R-922",
+      "R-927",
+      "R-933",
+      "R-935",
+      "R-958"
+    ],
+    "meaning": "Retained ledger records are preserved; held identities are excluded from the active projection and charts."
+  },
+  "automated_screens": {
+    "research_in_archive": 377,
+    "repositories_in_archive": 665,
+    "in_current_edition": 0,
+    "rule": "excluded from both charts and unchanged by this review"
+  },
+  "movements": {
+    "research": {
+      "ordering_unchanged": false,
+      "new": 58,
+      "reentry": 3,
+      "moved_up": 0,
+      "moved_down": 0,
+      "unchanged_position_ids": [],
+      "changed": [
+        {
+          "id": "012",
+          "previous_position": null,
+          "position": 1,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "018",
+          "previous_position": null,
+          "position": 2,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "023",
+          "previous_position": null,
+          "position": 3,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "022",
+          "previous_position": null,
+          "position": 4,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "C-411",
+          "previous_position": null,
+          "position": 5,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "014",
+          "previous_position": null,
+          "position": 6,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "C-006",
+          "previous_position": null,
+          "position": 7,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "011",
+          "previous_position": null,
+          "position": 8,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "C-458",
+          "previous_position": null,
+          "position": 9,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "010",
+          "previous_position": null,
+          "position": 10,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "019",
+          "previous_position": null,
+          "position": 11,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "020",
+          "previous_position": null,
+          "position": 12,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "038",
+          "previous_position": null,
+          "position": 13,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "C-418",
+          "previous_position": null,
+          "position": 14,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-422",
+          "previous_position": null,
+          "position": 15,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-455",
+          "previous_position": null,
+          "position": 16,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-420",
+          "previous_position": null,
+          "position": 17,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "017",
+          "previous_position": null,
+          "position": 18,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "069",
+          "previous_position": null,
+          "position": 19,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "072",
+          "previous_position": null,
+          "position": 20,
+          "movement": null,
+          "entry_state": "reentry"
+        },
+        {
+          "id": "015",
+          "previous_position": null,
+          "position": 21,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "040",
+          "previous_position": null,
+          "position": 22,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "013",
+          "previous_position": null,
+          "position": 23,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "036",
+          "previous_position": null,
+          "position": 24,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "065",
+          "previous_position": null,
+          "position": 25,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "066",
+          "previous_position": null,
+          "position": 26,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "067",
+          "previous_position": null,
+          "position": 27,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "068",
+          "previous_position": null,
+          "position": 28,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-002",
+          "previous_position": null,
+          "position": 29,
+          "movement": null,
+          "entry_state": "reentry"
+        },
+        {
+          "id": "C-406",
+          "previous_position": null,
+          "position": 30,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "C-408",
+          "previous_position": null,
+          "position": 31,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "C-409",
+          "previous_position": null,
+          "position": 32,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "C-410",
+          "previous_position": null,
+          "position": 33,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "C-412",
+          "previous_position": null,
+          "position": 34,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "C-413",
+          "previous_position": null,
+          "position": 35,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "C-414",
+          "previous_position": null,
+          "position": 36,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-415",
+          "previous_position": null,
+          "position": 37,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-416",
+          "previous_position": null,
+          "position": 38,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-417",
+          "previous_position": null,
+          "position": 39,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-419",
+          "previous_position": null,
+          "position": 40,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-423",
+          "previous_position": null,
+          "position": 41,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-426",
+          "previous_position": null,
+          "position": 42,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-428",
+          "previous_position": null,
+          "position": 43,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-442",
+          "previous_position": null,
+          "position": 44,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-457",
+          "previous_position": null,
+          "position": 45,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-461",
+          "previous_position": null,
+          "position": 46,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-462",
+          "previous_position": null,
+          "position": 47,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "034",
+          "previous_position": null,
+          "position": 48,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "064",
+          "previous_position": null,
+          "position": 49,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "086",
+          "previous_position": null,
+          "position": 50,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "005",
+          "previous_position": null,
+          "position": 51,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "009",
+          "previous_position": null,
+          "position": 52,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "041",
+          "previous_position": null,
+          "position": 53,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "071",
+          "previous_position": null,
+          "position": 54,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "074",
+          "previous_position": null,
+          "position": 55,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "C-439",
+          "previous_position": null,
+          "position": 56,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "004",
+          "previous_position": null,
+          "position": 57,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "037",
+          "previous_position": null,
+          "position": 58,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "057",
+          "previous_position": null,
+          "position": 59,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "002",
+          "previous_position": null,
+          "position": 60,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "042",
+          "previous_position": null,
+          "position": 61,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "070",
+          "previous_position": null,
+          "position": 62,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "021",
+          "previous_position": null,
+          "position": 63,
+          "movement": null,
+          "entry_state": "reentry"
+        },
+        {
+          "id": "C-407",
+          "previous_position": null,
+          "position": 64,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "C-421",
+          "previous_position": null,
+          "position": 65,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-424",
+          "previous_position": null,
+          "position": 66,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-425",
+          "previous_position": null,
+          "position": 67,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-427",
+          "previous_position": null,
+          "position": 68,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-429",
+          "previous_position": null,
+          "position": 69,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-430",
+          "previous_position": null,
+          "position": 70,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-431",
+          "previous_position": null,
+          "position": 71,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-432",
+          "previous_position": null,
+          "position": 72,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-433",
+          "previous_position": null,
+          "position": 73,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-434",
+          "previous_position": null,
+          "position": 74,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-435",
+          "previous_position": null,
+          "position": 75,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-436",
+          "previous_position": null,
+          "position": 76,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-437",
+          "previous_position": null,
+          "position": 77,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-438",
+          "previous_position": null,
+          "position": 78,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-440",
+          "previous_position": null,
+          "position": 79,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-443",
+          "previous_position": null,
+          "position": 80,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-444",
+          "previous_position": null,
+          "position": 81,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-445",
+          "previous_position": null,
+          "position": 82,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-446",
+          "previous_position": null,
+          "position": 83,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-447",
+          "previous_position": null,
+          "position": 84,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-448",
+          "previous_position": null,
+          "position": 85,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-449",
+          "previous_position": null,
+          "position": 86,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-450",
+          "previous_position": null,
+          "position": 87,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-451",
+          "previous_position": null,
+          "position": 88,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-452",
+          "previous_position": null,
+          "position": 89,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-456",
+          "previous_position": null,
+          "position": 90,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-459",
+          "previous_position": null,
+          "position": 91,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "C-463",
+          "previous_position": null,
+          "position": 92,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "060",
+          "previous_position": null,
+          "position": 93,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "016",
+          "previous_position": null,
+          "position": 94,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "027",
+          "previous_position": null,
+          "position": 95,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "028",
+          "previous_position": null,
+          "position": 96,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "029",
+          "previous_position": null,
+          "position": 97,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "030",
+          "previous_position": null,
+          "position": 98,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "031",
+          "previous_position": null,
+          "position": 99,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "043",
+          "previous_position": null,
+          "position": 100,
+          "movement": null,
+          "entry_state": "continuing"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "C-004",
+          "previous_position": 1
+        },
+        {
+          "id": "025",
+          "previous_position": 2
+        },
+        {
+          "id": "026",
+          "previous_position": 3
+        },
+        {
+          "id": "090",
+          "previous_position": 9
+        },
+        {
+          "id": "C-013",
+          "previous_position": 10
+        },
+        {
+          "id": "C-014",
+          "previous_position": 11
+        },
+        {
+          "id": "C-015",
+          "previous_position": 12
+        },
+        {
+          "id": "C-016",
+          "previous_position": 13
+        },
+        {
+          "id": "C-025",
+          "previous_position": 14
+        },
+        {
+          "id": "075",
+          "previous_position": 15
+        },
+        {
+          "id": "006",
+          "previous_position": 16
+        },
+        {
+          "id": "056",
+          "previous_position": 17
+        },
+        {
+          "id": "C-020",
+          "previous_position": 19
+        },
+        {
+          "id": "C-021",
+          "previous_position": 20
+        },
+        {
+          "id": "033",
+          "previous_position": 21
+        },
+        {
+          "id": "061",
+          "previous_position": 22
+        },
+        {
+          "id": "062",
+          "previous_position": 23
+        },
+        {
+          "id": "063",
+          "previous_position": 24
+        },
+        {
+          "id": "032",
+          "previous_position": 25
+        },
+        {
+          "id": "078",
+          "previous_position": 26
+        },
+        {
+          "id": "079",
+          "previous_position": 27
+        },
+        {
+          "id": "081",
+          "previous_position": 33
+        },
+        {
+          "id": "C-017",
+          "previous_position": 34
+        },
+        {
+          "id": "C-022",
+          "previous_position": 35
+        },
+        {
+          "id": "044",
+          "previous_position": 39
+        },
+        {
+          "id": "045",
+          "previous_position": 40
+        },
+        {
+          "id": "046",
+          "previous_position": 41
+        },
+        {
+          "id": "047",
+          "previous_position": 42
+        },
+        {
+          "id": "048",
+          "previous_position": 43
+        },
+        {
+          "id": "051",
+          "previous_position": 44
+        },
+        {
+          "id": "094",
+          "previous_position": 45
+        },
+        {
+          "id": "096",
+          "previous_position": 46
+        },
+        {
+          "id": "098",
+          "previous_position": 47
+        },
+        {
+          "id": "099",
+          "previous_position": 48
+        },
+        {
+          "id": "100",
+          "previous_position": 49
+        },
+        {
+          "id": "C-018",
+          "previous_position": 50
+        },
+        {
+          "id": "C-019",
+          "previous_position": 51
+        },
+        {
+          "id": "053",
+          "previous_position": 52
+        },
+        {
+          "id": "C-023",
+          "previous_position": 58
+        },
+        {
+          "id": "C-011",
+          "previous_position": 59
+        },
+        {
+          "id": "C-012",
+          "previous_position": 60
+        },
+        {
+          "id": "C-024",
+          "previous_position": 61
+        },
+        {
+          "id": "C-007",
+          "previous_position": 70
+        },
+        {
+          "id": "049",
+          "previous_position": 71
+        },
+        {
+          "id": "050",
+          "previous_position": 72
+        },
+        {
+          "id": "087",
+          "previous_position": 73
+        },
+        {
+          "id": "088",
+          "previous_position": 74
+        },
+        {
+          "id": "097",
+          "previous_position": 75
+        },
+        {
+          "id": "C-003",
+          "previous_position": 76
+        },
+        {
+          "id": "C-008",
+          "previous_position": 77
+        },
+        {
+          "id": "039",
+          "previous_position": 86
+        },
+        {
+          "id": "001",
+          "previous_position": 87
+        },
+        {
+          "id": "085",
+          "previous_position": 88
+        },
+        {
+          "id": "003",
+          "previous_position": 89
+        },
+        {
+          "id": "091",
+          "previous_position": 91
+        },
+        {
+          "id": "092",
+          "previous_position": 92
+        },
+        {
+          "id": "058",
+          "previous_position": 94
+        },
+        {
+          "id": "089",
+          "previous_position": 95
+        },
+        {
+          "id": "054",
+          "previous_position": 96
+        },
+        {
+          "id": "052",
+          "previous_position": 98
+        },
+        {
+          "id": "055",
+          "previous_position": 99
+        }
+      ]
+    },
+    "repositories": {
+      "ordering_unchanged": false,
+      "new": 52,
+      "reentry": 0,
+      "moved_up": 0,
+      "moved_down": 0,
+      "unchanged_position_ids": [],
+      "changed": [
+        {
+          "id": "R-177",
+          "previous_position": null,
+          "position": 1,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-260",
+          "previous_position": null,
+          "position": 2,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-108",
+          "previous_position": null,
+          "position": 3,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-174",
+          "previous_position": null,
+          "position": 4,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-246",
+          "previous_position": null,
+          "position": 5,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-267",
+          "previous_position": null,
+          "position": 6,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-142",
+          "previous_position": null,
+          "position": 7,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-215",
+          "previous_position": null,
+          "position": 8,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-220",
+          "previous_position": null,
+          "position": 9,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-033",
+          "previous_position": null,
+          "position": 10,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-100",
+          "previous_position": null,
+          "position": 11,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-219",
+          "previous_position": null,
+          "position": 12,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-235",
+          "previous_position": null,
+          "position": 13,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-265",
+          "previous_position": null,
+          "position": 14,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-293",
+          "previous_position": null,
+          "position": 15,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-304",
+          "previous_position": null,
+          "position": 16,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-023",
+          "previous_position": null,
+          "position": 17,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-043",
+          "previous_position": null,
+          "position": 18,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-081",
+          "previous_position": null,
+          "position": 19,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-217",
+          "previous_position": null,
+          "position": 20,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-218",
+          "previous_position": null,
+          "position": 21,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-221",
+          "previous_position": null,
+          "position": 22,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-254",
+          "previous_position": null,
+          "position": 23,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-262",
+          "previous_position": null,
+          "position": 24,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-272",
+          "previous_position": null,
+          "position": 25,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-287",
+          "previous_position": null,
+          "position": 26,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-014",
+          "previous_position": null,
+          "position": 27,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-015",
+          "previous_position": null,
+          "position": 28,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-032",
+          "previous_position": null,
+          "position": 29,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-040",
+          "previous_position": null,
+          "position": 30,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-109",
+          "previous_position": null,
+          "position": 31,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-112",
+          "previous_position": null,
+          "position": 32,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-188",
+          "previous_position": null,
+          "position": 33,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-207",
+          "previous_position": null,
+          "position": 34,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-241",
+          "previous_position": null,
+          "position": 35,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-256",
+          "previous_position": null,
+          "position": 36,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-034",
+          "previous_position": null,
+          "position": 37,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-035",
+          "previous_position": null,
+          "position": 38,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-038",
+          "previous_position": null,
+          "position": 39,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-048",
+          "previous_position": null,
+          "position": 40,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-070",
+          "previous_position": null,
+          "position": 41,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-072",
+          "previous_position": null,
+          "position": 42,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-080",
+          "previous_position": null,
+          "position": 43,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-196",
+          "previous_position": null,
+          "position": 44,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-252",
+          "previous_position": null,
+          "position": 45,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-274",
+          "previous_position": null,
+          "position": 46,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-017",
+          "previous_position": null,
+          "position": 47,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-020",
+          "previous_position": null,
+          "position": 48,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-022",
+          "previous_position": null,
+          "position": 49,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-037",
+          "previous_position": null,
+          "position": 50,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-039",
+          "previous_position": null,
+          "position": 51,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-041",
+          "previous_position": null,
+          "position": 52,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-063",
+          "previous_position": null,
+          "position": 53,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-067",
+          "previous_position": null,
+          "position": 54,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-082",
+          "previous_position": null,
+          "position": 55,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-083",
+          "previous_position": null,
+          "position": 56,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-090",
+          "previous_position": null,
+          "position": 57,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-091",
+          "previous_position": null,
+          "position": 58,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-095",
+          "previous_position": null,
+          "position": 59,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-105",
+          "previous_position": null,
+          "position": 60,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-140",
+          "previous_position": null,
+          "position": 61,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-176",
+          "previous_position": null,
+          "position": 62,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-212",
+          "previous_position": null,
+          "position": 63,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-306",
+          "previous_position": null,
+          "position": 64,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-308",
+          "previous_position": null,
+          "position": 65,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-002",
+          "previous_position": null,
+          "position": 66,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-036",
+          "previous_position": null,
+          "position": 67,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-052",
+          "previous_position": null,
+          "position": 68,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-064",
+          "previous_position": null,
+          "position": 69,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-066",
+          "previous_position": null,
+          "position": 70,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-097",
+          "previous_position": null,
+          "position": 71,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-132",
+          "previous_position": null,
+          "position": 72,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-313",
+          "previous_position": null,
+          "position": 73,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-336",
+          "previous_position": null,
+          "position": 74,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-030",
+          "previous_position": null,
+          "position": 75,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-071",
+          "previous_position": null,
+          "position": 76,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-074",
+          "previous_position": null,
+          "position": 77,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-087",
+          "previous_position": null,
+          "position": 78,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-099",
+          "previous_position": null,
+          "position": 79,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-157",
+          "previous_position": null,
+          "position": 80,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-190",
+          "previous_position": null,
+          "position": 81,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-285",
+          "previous_position": null,
+          "position": 82,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-309",
+          "previous_position": null,
+          "position": 83,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-044",
+          "previous_position": null,
+          "position": 84,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-069",
+          "previous_position": null,
+          "position": 85,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-076",
+          "previous_position": null,
+          "position": 86,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-282",
+          "previous_position": null,
+          "position": 87,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-303",
+          "previous_position": null,
+          "position": 88,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-162",
+          "previous_position": null,
+          "position": 89,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-173",
+          "previous_position": null,
+          "position": 90,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-107",
+          "previous_position": null,
+          "position": 91,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-131",
+          "previous_position": null,
+          "position": 92,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-258",
+          "previous_position": null,
+          "position": 93,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-012",
+          "previous_position": null,
+          "position": 94,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-226",
+          "previous_position": null,
+          "position": 95,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-003",
+          "previous_position": null,
+          "position": 96,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-073",
+          "previous_position": null,
+          "position": 97,
+          "movement": null,
+          "entry_state": "continuing"
+        },
+        {
+          "id": "R-103",
+          "previous_position": null,
+          "position": 98,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-179",
+          "previous_position": null,
+          "position": 99,
+          "movement": null,
+          "entry_state": "new"
+        },
+        {
+          "id": "R-237",
+          "previous_position": null,
+          "position": 100,
+          "movement": null,
+          "entry_state": "new"
+        }
+      ],
+      "dropped": [
+        {
+          "id": "R-001",
+          "previous_position": 1
+        },
+        {
+          "id": "R-004",
+          "previous_position": 4
+        },
+        {
+          "id": "R-005",
+          "previous_position": 5
+        },
+        {
+          "id": "R-006",
+          "previous_position": 6
+        },
+        {
+          "id": "R-009",
+          "previous_position": 7
+        },
+        {
+          "id": "R-011",
+          "previous_position": 8
+        },
+        {
+          "id": "R-013",
+          "previous_position": 9
+        },
+        {
+          "id": "R-016",
+          "previous_position": 12
+        },
+        {
+          "id": "R-019",
+          "previous_position": 13
+        },
+        {
+          "id": "R-025",
+          "previous_position": 16
+        },
+        {
+          "id": "R-026",
+          "previous_position": 17
+        },
+        {
+          "id": "R-027",
+          "previous_position": 18
+        },
+        {
+          "id": "R-042",
+          "previous_position": 23
+        },
+        {
+          "id": "R-046",
+          "previous_position": 26
+        },
+        {
+          "id": "R-047",
+          "previous_position": 27
+        },
+        {
+          "id": "R-049",
+          "previous_position": 29
+        },
+        {
+          "id": "R-050",
+          "previous_position": 30
+        },
+        {
+          "id": "R-051",
+          "previous_position": 31
+        },
+        {
+          "id": "R-053",
+          "previous_position": 33
+        },
+        {
+          "id": "R-054",
+          "previous_position": 34
+        },
+        {
+          "id": "R-055",
+          "previous_position": 35
+        },
+        {
+          "id": "R-061",
+          "previous_position": 36
+        },
+        {
+          "id": "R-062",
+          "previous_position": 37
+        },
+        {
+          "id": "R-068",
+          "previous_position": 39
+        },
+        {
+          "id": "R-075",
+          "previous_position": 45
+        },
+        {
+          "id": "R-077",
+          "previous_position": 47
+        },
+        {
+          "id": "R-078",
+          "previous_position": 48
+        },
+        {
+          "id": "R-079",
+          "previous_position": 49
+        },
+        {
+          "id": "R-088",
+          "previous_position": 52
+        },
+        {
+          "id": "R-098",
+          "previous_position": 55
+        },
+        {
+          "id": "R-102",
+          "previous_position": 57
+        },
+        {
+          "id": "R-138",
+          "previous_position": 59
+        },
+        {
+          "id": "R-151",
+          "previous_position": 62
+        },
+        {
+          "id": "R-191",
+          "previous_position": 67
+        },
+        {
+          "id": "R-194",
+          "previous_position": 68
+        },
+        {
+          "id": "R-208",
+          "previous_position": 69
+        },
+        {
+          "id": "R-210",
+          "previous_position": 70
+        },
+        {
+          "id": "R-234",
+          "previous_position": 73
+        },
+        {
+          "id": "R-269",
+          "previous_position": 79
+        },
+        {
+          "id": "R-315",
+          "previous_position": 83
+        },
+        {
+          "id": "R-316",
+          "previous_position": 84
+        },
+        {
+          "id": "R-317",
+          "previous_position": 85
+        },
+        {
+          "id": "R-318",
+          "previous_position": 86
+        },
+        {
+          "id": "R-319",
+          "previous_position": 87
+        },
+        {
+          "id": "R-320",
+          "previous_position": 88
+        },
+        {
+          "id": "R-323",
+          "previous_position": 89
+        },
+        {
+          "id": "R-329",
+          "previous_position": 90
+        },
+        {
+          "id": "R-331",
+          "previous_position": 91
+        },
+        {
+          "id": "R-332",
+          "previous_position": 92
+        },
+        {
+          "id": "R-333",
+          "previous_position": 93
+        },
+        {
+          "id": "R-007",
+          "previous_position": 98
+        },
+        {
+          "id": "R-010",
+          "previous_position": 99
+        }
+      ]
+    }
+  },
+  "source_observation_dates": {
+    "stars_observed_date": {
+      "earliest": "2026-08-27",
+      "latest": "2026-10-13",
+      "unknown": 0
+    },
+    "reviewed_date": {
+      "earliest": "2023-08-11",
+      "latest": "2026-10-13",
+      "unknown": 0
+    },
+    "research": "not carried in chart entries; see the owning ledger and appraisal rows"
+  },
+  "sidecar_review": {
+    "sidecars": [
+      {
+        "path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "sha256": "c2b550aafb5692b4ca7e23a8184fd29581869b4cd15210c9b260fb49a561c687"
+      },
+      {
+        "path": "docs/staletoast-system-fit-appraisals-2026-11-03.json",
+        "sha256": "f14dd7fad2bd8261b675c9ed715184266d8b8e9e0ab05c660c41e12d360f101a"
+      }
+    ],
+    "review_ready": [
+      {
+        "id": "R-1005",
+        "kind": "repository",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "R-1012",
+        "kind": "repository",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "R-1020",
+        "kind": "repository",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "R-1036",
+        "kind": "repository",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "R-1037",
+        "kind": "repository",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "R-626",
+        "kind": "repository",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "R-631",
+        "kind": "repository",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-03.json",
+        "assessment_date": "2026-11-03",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "R-648",
+        "kind": "repository",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "R-673",
+        "kind": "repository",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "R-900",
+        "kind": "repository",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "C-125",
+        "kind": "research",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-03.json",
+        "assessment_date": "2026-11-03",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "C-137",
+        "kind": "research",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "C-143",
+        "kind": "research",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "C-166",
+        "kind": "research",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "C-201",
+        "kind": "research",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "C-403",
+        "kind": "research",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      },
+      {
+        "id": "C-404",
+        "kind": "research",
+        "review_state": "ready-for-next-edition-review",
+        "assessment_path": "docs/staletoast-system-fit-appraisals-2026-11-01.json",
+        "assessment_date": "2026-11-01",
+        "appraisal_state": "automated-screen",
+        "excluded_by_hold": false,
+        "in_current_edition": false,
+        "catalog_promotion": "none; review-ready is not a catalog promotion"
+      }
+    ],
+    "other_state_records": 5
+  },
+  "primary_source_recheck": {
+    "performed": false,
+    "statement": "Primary sources were not rechecked by this offline command. Earlier observation dates and unknowns are carried forward, not refreshed."
+  },
+  "limits": [
+    "Offline run: no primary source, repository, provider or other remote service was contacted.",
+    "Positions rank points earned on the published rubrics: research on research-evidence-v1, repositories on the seven-dimension collaboration rubric. Repository points come from a pinned hand scorecard when one exists, otherwise from README mechanism codes capped at 1 of 4 per dimension; direction and contribution are not yet read. Ties share a rank group.",
+    "Review-ready sidecar appraisals are proposals for editorial review. They do not change appraisal_state, evidence_depth, mechanisms or ranking.",
+    "This receipt does not validate findings, authorize adoption, execute source code, commit, freeze an export or release anything."
+  ],
+  "performed": [
+    "recomputed appraisal priorities with build_priorities.build",
+    "built the dated edition with build_discovery.make_edition",
+    "recorded this receipt"
+  ],
+  "not_performed": [
+    "primary source recheck",
+    "git commit or push",
+    "catalog and chart data build",
+    "export freeze",
+    "PR gate",
+    "live check"
+  ],
+  "follow_up": [
+    "commit the source files, receipt, priorities and edition",
+    "run site/build_catalogs.py, site/build_reader_guide.py and site/build_discovery.py, then commit",
+    "run site/build_export.py --freeze and commit the new export in a second commit",
+    "run the README checks, open a PR and let the merge gate decide, then check the live site"
+  ],
+  "rubric_coverage": {
+    "research": {
+      "judged": 180,
+      "on_chart": 100,
+      "not_yet_judged": 0,
+      "publishable": true
+    },
+    "repositories": {
+      "judged": 322,
+      "on_chart": 100,
+      "not_yet_judged": 0,
+      "publishable": true
+    }
+  }
+}
