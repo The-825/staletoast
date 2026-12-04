@@ -197,17 +197,37 @@ class EditionTests(unittest.TestCase):
         self.assertEqual(now["movement"], 90 - tied["priority_group"])
         self.assertNotEqual(now["movement"], 90 - tied["position"])
 
-    def test_cutoff_tie_count_uses_the_group_of_the_hundredth_entry(self):
+    def cutoff_ties(self, tail):
         def fake(rows, catalog):
-            groups = list(range(1, 100)) + [100, 100, 102]
+            groups = list(range(1, 100)) + tail
             made = [dict(row, graded=dict(points=50, ratings={"design": dict(rating=2, basis="b")}, rank_group=group))
                     for row, group in zip(rows, groups)]
             return made, []
         with unittest.mock.patch.object(judged, "rank_research", fake):
             edition = judged.make_edition("2026-12-11", self.priorities, self.landscape, self.prior + [self.edition],
                                           self.catalog, {}, self.state.held_ids("repository"))
-        chart = edition["charts"]["research"]
+        return edition["charts"]["research"]
+
+    def test_cutoff_tie_count_uses_the_group_of_the_hundredth_entry(self):
+        chart = self.cutoff_ties([100, 100, 102])
         self.assertEqual((len(chart["entries"]), chart["cutoff_tied_outside_chart"], len(chart["off_chart_ids"])), (100, 1, 2))
+
+    def test_no_cutoff_tie_is_reported_when_the_next_record_is_in_a_lower_group(self):
+        chart = self.cutoff_ties([100, 101, 101])
+        self.assertEqual((len(chart["entries"]), chart["cutoff_tied_outside_chart"], len(chart["off_chart_ids"])), (100, 0, 2))
+
+    def test_equal_points_with_different_design_get_different_rank_groups(self):
+        def study(identity, design, depth):
+            return dict(id=identity, title="Synthetic study", family=f"FAM-{identity}", claims=["CI-001"],
+                        design=design, levelEvidence="", directness="D3 target-like", horizon="longitudinal",
+                        review_depth=depth, appraisal_state="source-screened")
+        catalog = [study("A", "Randomized field experiment", "screened-structural"),
+                   study("B", "Controlled experiment", "selected-full-text")]
+        ranked, unranked = judged.rank_research([dict(id="A"), dict(id="B")], catalog)
+        self.assertEqual(unranked, [])
+        self.assertEqual(ranked[0]["graded"]["points"], ranked[1]["graded"]["points"])
+        self.assertEqual([item["id"] for item in ranked], ["A", "B"])
+        self.assertEqual([item["graded"]["rank_group"] for item in ranked], [1, 2])
 
     def test_movement_is_measured_in_rank_groups_and_peak_uses_same_method_editions(self):
         prior = deepcopy(self.edition)
