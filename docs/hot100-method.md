@@ -2,7 +2,7 @@
 
 StaleToast keeps two charts, one for research and one for repositories. Each is a ranking, not a search result. Stars, freshness and popularity are never inputs. This page says what the two rating systems are, how research feeds the repository rubric, and where every change is recorded.
 
-**Status, 2026-12-03.** The two rating systems and the research-to-rubric link are built and tested. The weekly charts still use the earlier review-priority order. The weekly command refuses to publish a rubric edition until each chart has 100 complete scorecards (all seven ratings, evidence pinned). No repository has one yet, so the weekly edition has not run since 2026-11-23. Nothing below changes a published chart until an edition adopts it.
+**Status, 2026-12-04.** The weekly charts rank on these rubrics from the 2026-12-04 edition (`collaborative-intelligence-v2`). Earlier editions keep their editorial order and are not re-scored. Movement is shown only between editions judged the same way, so the first judged edition shows no movement.
 
 ## Two rating systems
 
@@ -23,6 +23,14 @@ Papers and repositories answer different questions, so they are rated differentl
 Rigor is credited, direction is not. A careful null or negative study scores the same as a careful positive one.
 
 These weights are opinionated. They are a judgment about what makes a study worth acting on, shown in full so anyone can disagree with them.
+
+## How each chart ranks today
+
+**Research** ranks by `research-evidence-v1` points. Ties share a rank group and break on design, directness, depth, then the stable source ID. A record with no recorded design, directness, horizon or read depth is not ranked, and is listed as not yet judged.
+
+**Repositories** rank by points earned so far. A hand scorecard counts when it is pinned to the current source commit. Otherwise the card is derived from the recorded README mechanism codes. Visible or partial earns 1 of 4 on its dimension, a checked absence earns 0, and an all-unknown dimension stays not yet read. Direction and contribution are never derived. The most a README-only repository can earn is 20 of 100, so scores are low and tied by design until the code is read. Ties break on README breadth (visible counts 2, partial counts 1 across the 11 recorded mechanisms), then share a rank group. Reading the code and writing a pinned scorecard is how a repository climbs.
+
+Both rankings depend on the weights above. Live weights are still version 1, and a proposed change is not applied until it carries an approval record.
 
 ## How research feeds the repository rubric
 

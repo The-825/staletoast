@@ -4,11 +4,11 @@ See [how the Hot 100 judges](hot100-method.md) for the two rating systems and th
 
 **Ships as:** `scripts/weekly_hot100.py`, tested by `site/test_weekly_hot100.py`. Python 3.9 or newer, standard library only. It runs offline. It does not call a network, provider or GitHub, install anything, or execute source from a repository it lists.
 
-The weekly schedule owner is the existing B003 native Codex heartbeat. This command adds no GitHub Actions cron, no paid model route and no new worker. Running it is a preparation step, not a release.
+The weekly schedule owner is a scheduled cloud routine that runs this command, opens the edition PR and drafts the weekly social post for the owner to publish himself. The earlier B003 heartbeat stopped producing editions after 2026-11-23. This command adds no GitHub Actions cron, no paid model route and no new worker. Running it is a preparation step, not a release.
 
 ## What it does
 
-Given an explicit date, it reuses the approved editorial method and adds no ranking of its own:
+Given an explicit date, it builds the edition with the judged method from 2026-12-04 on (earlier dates keep the editorial order) and adds no ranking of its own:
 
 1. Recomputes the current appraisal priorities with `build_priorities.build` and `build_priorities.render`.
 2. Builds the new dated chart edition with `build_discovery.make_edition`, against the latest earlier frozen edition.
