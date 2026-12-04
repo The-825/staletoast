@@ -74,7 +74,9 @@ def rank_repositories(rows, sources, hand_cards):
             # A pinned hand rating beats the README rating for its dimension. Dimensions it leaves unread keep the README rating, so reading code never lowers a rank.
             merged = dict(hand, ratings={name: hand["ratings"].get(name) or derived["ratings"][name] for name in rubric.WEIGHTS})
             score = rubric.assess(merged, expected_commit=source["snapshot_commit"])
-            basis = "hand-scorecard" if all(hand["ratings"].get(name) for name in rubric.WEIGHTS) else "hand-scorecard-with-readme"
+            used = [name for name in rubric.WEIGHTS if hand["ratings"].get(name)]
+            basis = ("hand-scorecard" if len(used) == len(rubric.WEIGHTS)
+                     else "hand-scorecard-with-readme" if used else "derived-from-readme")
         if not score["evidence_bound"] or score["unresolved"] == sum(rubric.WEIGHTS.values()):
             unranked.append(row["id"])
             continue

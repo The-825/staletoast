@@ -68,7 +68,7 @@ It holds no timestamp, so an identical rerun produces identical bytes.
 
 ## Rules the command enforces
 
-- **No invented evidence.** Positions are a display order of existing routing groups. No score, grade or finding is created. Ties stay ties.
+- **No invented evidence.** Before 2026-12-04, positions are a display order of existing routing groups and no score is created. From 2026-12-04 the command computes points from the published rubrics and records the evidence for each rating. It reads no new evidence. Ties stay ties.
 - **Automated screens stay excluded.** The edition builder already excludes them. The command also refuses to continue if one reaches a chart, and the receipt counts them as zero in the edition.
 - **Review-ready is not promotion.** Sidecar records in the review-ready state are listed for editorial review. They do not change `appraisal_state`, `evidence_depth`, mechanisms or ranking. A later catalog promotion follows its own source contract.
 - **No primary-source recheck.** The command reads local ledgers only. Earlier observation dates and unknowns are carried forward as they are. Do not describe an old finding as fresh because a weekly receipt exists. A recheck is a separate, owner-run step.

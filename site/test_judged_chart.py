@@ -86,12 +86,22 @@ class RepositoryRankingTests(unittest.TestCase):
         self.assertEqual(ranked[0]["score"]["ratings"]["authority"]["rating"], 4)
         self.assertEqual(ranked[0]["score"]["ratings"]["coordination"]["rating"], judged.DERIVED_CAP)
 
+    def test_hand_zero_beats_readme_one_for_its_dimension(self):
+        row = source("R-911", **full_mechanisms("V"))
+        card = hand_card("R-911", row)
+        card["ratings"] = {name: None for name in rubric.WEIGHTS}
+        card["ratings"]["authority"] = dict(rating=0, basis="Read the code: no human gate exists.")
+        ranked, _ = judged.rank_repositories(self.rows("R-911"), {"R-911": row}, {"R-911": card})
+        self.assertEqual(ranked[0]["score"]["ratings"]["authority"]["rating"], 0)
+        self.assertEqual(ranked[0]["score"]["established"], 16.25)
+
     def test_all_null_hand_scorecard_falls_back_to_the_readme_card(self):
         row = source("R-910", **full_mechanisms("V"))
         card = hand_card("R-910", row)
         card["ratings"] = {name: None for name in rubric.WEIGHTS}
         ranked, unranked = judged.rank_repositories(self.rows("R-910"), {"R-910": row}, {"R-910": card})
         self.assertEqual((len(ranked), unranked), (1, []))
+        self.assertEqual(ranked[0]["basis"], "derived-from-readme")
 
     def test_stale_hand_scorecard_falls_back_to_derived(self):
         row = source("R-903", **full_mechanisms("V"))
@@ -165,10 +175,29 @@ class EditionTests(unittest.TestCase):
         self.assertTrue(all(entry["entry_state"] == "continuing" for entry in shared))
         self.assertTrue(all(entry["peak_position"] == entry["position"] for entry in entries))
 
-    def test_cutoff_tie_count_matches_the_off_chart_group(self):
-        for chart in self.edition["charts"].values():
-            self.assertGreaterEqual(chart["eligible_count"], 100)
-            self.assertLessEqual(chart["cutoff_tied_outside_chart"], len(chart["off_chart_ids"]))
+    def test_cutoff_tie_count_is_the_off_chart_records_in_the_cutoff_group(self):
+        rows = [row for row in self.priorities["research"]
+                if not row.get("automated_screen") and row.get("appraisal_state") != "automated-screen"]
+        ranked, _ = judged.rank_research(rows, self.catalog)
+        group = ranked[99]["graded"]["rank_group"]
+        expected = sum(item["graded"]["rank_group"] == group for item in ranked[100:])
+        self.assertGreater(expected, 0)
+        self.assertEqual(self.edition["charts"]["research"]["cutoff_tied_outside_chart"], expected)
+
+    def test_movement_is_measured_in_rank_groups_and_peak_uses_same_method_editions(self):
+        prior = deepcopy(self.edition)
+        entries = prior["charts"]["research"]["entries"]
+        moved = entries[49]
+        moved["position"], moved["priority_group"] = 1, 1
+        entries[0]["position"], entries[0]["priority_group"] = 50, 50
+        later = judged.make_edition("2026-12-11", self.priorities, self.landscape, self.prior + [prior],
+                                    self.catalog, {}, self.state.held_ids("repository"))
+        now = next(entry for entry in later["charts"]["research"]["entries"] if entry["id"] == moved["id"])
+        self.assertEqual(now["previous_position"], 1)
+        self.assertEqual(now["peak_position"], 1)
+        self.assertEqual(now["movement"], 1 - now["priority_group"])
+        self.assertLess(now["movement"], 0)
+        self.assertGreaterEqual(now["appearances"], 2)
 
     def test_second_judged_edition_reports_movement(self):
         later = judged.make_edition("2026-12-11", self.priorities, self.landscape, self.prior + [self.edition],
