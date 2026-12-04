@@ -20,6 +20,7 @@ function chartDepthLabel(kind, row) {
 function chartMovement(row) {
   if (row.entry_state === "new") return "NEW";
   if (row.entry_state === "reentry") return "RE-ENTRY";
+  if (row.movement === null || row.movement === undefined) return "NOT COMPARED";
   if (row.movement > 0) return `UP ${row.movement}`;
   if (row.movement < 0) return `DOWN ${-row.movement}`;
   return "UNCHANGED";
@@ -59,6 +60,27 @@ function chartMetaContext(kind, row) {
   }
   return parts.length ? ` · ${parts.join(" · ")}` : "";
 }
+const CHART_DIMENSION_LABELS = {
+  design: "Study design", directness: "Directness", horizon: "Observed horizon", depth: "How closely we read it",
+  corroboration: "Independent corroboration", direction: "Direction", authority: "Human authority",
+  coordination: "Coordination", execution: "Execution", outcomes: "Outcomes", evidence: "Evidence", contribution: "Contribution"
+};
+function chartJudgment(row) {
+  const judgment = row.judgment;
+  if (!judgment) return "";
+  const points = Number(judgment.points).toLocaleString(undefined, {maximumFractionDigits: 2});
+  const items = Object.entries(judgment.ratings).map(([name, item]) => {
+    const label = CHART_DIMENSION_LABELS[name] || CatalogUI.titleCase(name);
+    return item
+      ? `<li><strong>${chartEscape(label)}:</strong> ${chartEscape(item.rating)} of 4. ${chartEscape(item.basis)}</li>`
+      : `<li><strong>${chartEscape(label)}:</strong> not yet read</li>`;
+  }).join("");
+  const unread = judgment.not_yet_read_points ? ` ${chartEscape(Number(judgment.not_yet_read_points).toLocaleString(undefined, {maximumFractionDigits: 2}))} points are not yet read.` : "";
+  return `<details class="judgment"><summary>How it scored: ${chartEscape(points)} of 100 points</summary><ul>${items}</ul><p class="note">Points are weight times rating over 4, summed.${unread}</p></details>`;
+}
+function chartRankLine(row) {
+  return row.judgment ? `Rank ${chartEscape(row.priority_group)} (tied entries share a rank)` : `Review priority ${chartEscape(row.priority_group)} (tied entries share a number)`;
+}
 function chartItem(kind, row) {
   const detail = `detail.html?type=${chartKindPath(kind)}&id=${encodeURIComponent(row.id)}`;
   const sourceHref = safeChartHttps(row.url);
@@ -70,8 +92,8 @@ function chartItem(kind, row) {
     : "";
   const prevText = row.previous_position !== null && row.previous_position !== undefined
     ? chartEscape(row.previous_position)
-    : (row.entry_state === "reentry" ? "Off chart" : "First appearance");
-  return `<li><span class="chart-position" aria-label="Position ${chartEscape(row.position)}">${chartEscape(row.position)}</span><div><h2><a href="${chartEscape(detail)}">${chartEscape(row.title)}</a></h2><p class="badges"><span class="evidence-badge">${chartEscape(chartDepthLabel(kind, row))}</span>${row.record_state === "candidate-not-promoted" ? '<span class="evidence-badge">Candidate, not promoted</span>' : ""}</p><p class="chart-focus">${chartEscape(chartFocus(row))}</p>${correctionNote}${topicPills ? `<p class="topics"><span class="topics-label">Topics</span> ${topicPills}</p>` : ""}<p class="chart-priority">Review priority ${chartEscape(row.priority_group)} (tied entries share a number)${chartEscape(chartMetaContext(kind, row))}</p><p class="card-actions"><a href="${chartEscape(detail)}">View profile</a>${sourceAction}</p><details class="reference"><summary>Reference details</summary><p>Record ID: <code>${chartEscape(row.id)}</code></p><p>Evidence depth code: <code>${chartEscape(row.evidence_depth)}</code></p><p>Family code: <code>${chartEscape(row.family)}</code></p><p>Priority group: ${chartEscape(row.priority_group)}</p><p>Recorded reason: ${chartEscape(EvidenceTopics.text(row.reason))}</p>${row.snapshot_commit ? `<p>Source commit: <code>${chartEscape(row.snapshot_commit)}</code></p>` : ""}</details></div><aside><span class="${chartMovementClass(row)}">${chartEscape(chartMovement(row))}</span><span>Previous: ${prevText}</span><span>Peak: ${chartEscape(row.peak_position)}</span><span>Appearances: ${chartEscape(row.appearances)}</span></aside></li>`;
+    : (row.entry_state === "reentry" ? "Off chart" : (row.entry_state === "new" ? "First appearance" : "Not compared, new method"));
+  return `<li><span class="chart-position" aria-label="Position ${chartEscape(row.position)}">${chartEscape(row.position)}</span><div><h2><a href="${chartEscape(detail)}">${chartEscape(row.title)}</a></h2><p class="badges"><span class="evidence-badge">${chartEscape(chartDepthLabel(kind, row))}</span>${row.record_state === "candidate-not-promoted" ? '<span class="evidence-badge">Candidate, not promoted</span>' : ""}</p><p class="chart-focus">${chartEscape(chartFocus(row))}</p>${correctionNote}${topicPills ? `<p class="topics"><span class="topics-label">Topics</span> ${topicPills}</p>` : ""}<p class="chart-priority">${chartRankLine(row)}${chartEscape(chartMetaContext(kind, row))}</p>${chartJudgment(row)}<p class="card-actions"><a href="${chartEscape(detail)}">View profile</a>${sourceAction}</p><details class="reference"><summary>Reference details</summary><p>Record ID: <code>${chartEscape(row.id)}</code></p><p>Evidence depth code: <code>${chartEscape(row.evidence_depth)}</code></p><p>Family code: <code>${chartEscape(row.family)}</code></p><p>Priority group: ${chartEscape(row.priority_group)}</p><p>Recorded reason: ${chartEscape(EvidenceTopics.text(row.reason))}</p>${row.snapshot_commit ? `<p>Source commit: <code>${chartEscape(row.snapshot_commit)}</code></p>` : ""}</details></div><aside><span class="${chartMovementClass(row)}">${chartEscape(chartMovement(row))}</span><span>Previous: ${prevText}</span><span>Peak: ${chartEscape(row.peak_position)}</span><span>Appearances: ${chartEscape(row.appearances)}</span></aside></li>`;
 }
 function syncChartSelectOptions(kind, entries) {
   const claimEl = document.querySelector("#chart-claim");
@@ -149,7 +171,7 @@ function renderChart(refreshOptions = false) {
   const latest = chartData.latest.edition_date;
   const editionLabel = edition.edition_date === latest ? "Latest edition" : "Historical edition";
   const latestNote = edition.edition_date === latest ? "" : ` Latest edition: ${latest}.`;
-  document.querySelector("#chart-boundary").textContent = `${editionLabel} ${edition.edition_date}: ${chart.eligible_count} of ${chart.archive_count} records were eligible on that date.${latestNote} ${chart.cutoff_tied_outside_chart ? `${chart.cutoff_tied_outside_chart} records share the cutoff priority but are outside this 100-position edition. ` : ""}Source screening depth varies. The edition reflects an editorial review of recorded evidence.`;
+  document.querySelector("#chart-boundary").textContent = `${editionLabel} ${edition.edition_date}: ${chart.eligible_count} of ${chart.archive_count} records were eligible on that date.${latestNote} ${chart.cutoff_tied_outside_chart ? `${chart.cutoff_tied_outside_chart} records share the cutoff priority but are outside this 100-position edition. ` : ""}${edition.method_version === "collaborative-intelligence-v2" ? `Points are earned on the published rubric. ${kind === "research" ? "Equal points are ordered by design, then directness, then how closely we read the study." : "Equal points are ordered by how many recorded mechanisms the README shows, and parts nobody has read yet are shown as not yet read, never counted as zero."}` : "Source screening depth varies. The edition reflects an editorial review of recorded evidence."}`;
   document.querySelector("#chart-reset").disabled = !query.trim() && !claim && !depth;
   document.querySelector("#chart-empty").hidden = rows.length > 0;
   document.querySelector("#chart-list").innerHTML = rows.map(row => chartItem(kind, row)).join("");

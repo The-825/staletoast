@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "purpose": "Editorial map from each research claim to the one repository-rubric dimension it bears on most. Research on a claim adds evidence weight to that dimension.",
+  "blend": 0.5,
+  "fixed": {"contribution": 5},
+  "claims": {
+    "CI-001": {"dimension": "outcomes", "reason": "Whether collaboration beats the best baseline is an outcome question."},
+    "CI-002": {"dimension": "execution", "reason": "Stage-level evaluation traces a decision into the work that followed."},
+    "CI-003": {"dimension": "authority", "reason": "Observed reliance shows who actually decides to accept or reject help."},
+    "CI-004": {"dimension": "outcomes", "reason": "Process cost is part of comparing results and effort."},
+    "CI-005": {"dimension": "direction", "reason": "Matching ability to task is how people decide what to hand over."},
+    "CI-006": {"dimension": "coordination", "reason": "Traces matter because they let handoffs be attributed and recovered."},
+    "CI-007": {"dimension": "authority", "reason": "Authority bound to function and consequence is the dimension's core question."},
+    "CI-008": {"dimension": "evidence", "reason": "Evidence that expires after change is a statement about evidence strength."},
+    "CI-009": {"dimension": "coordination", "reason": "Memory is shared state that later contributions depend on."},
+    "CI-010": {"dimension": "coordination", "reason": "Grounding decides what context other participants receive."},
+    "CI-011": {"dimension": "authority", "reason": "Visible mode and recovery readiness are about intervention and revocation."},
+    "CI-012": {"dimension": "direction", "reason": "Explanations help people redirect work, not just read it."},
+    "CI-013": {"dimension": "direction", "reason": "Calibrated deferral decides when the human goal takes over."},
+    "CI-014": {"dimension": "coordination", "reason": "Retrieval shapes what shared context reaches each participant."},
+    "CI-015": {"dimension": "outcomes", "reason": "Average quality hiding diversity loss is an outcome-comparison failure."},
+    "CI-016": {"dimension": "coordination", "reason": "Adding agents only helps if coordination does, which is the open question."},
+    "CI-017": {"dimension": "evidence", "reason": "Self-refinement is not independent verification, so it limits evidence strength."}
+  }
+}

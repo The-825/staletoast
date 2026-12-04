@@ -1,12 +1,14 @@
 # Weekly Hot100 preparation
 
+See [how the Hot 100 judges](hot100-method.md) for the two rating systems and the weights change log.
+
 **Ships as:** `scripts/weekly_hot100.py`, tested by `site/test_weekly_hot100.py`. Python 3.9 or newer, standard library only. It runs offline. It does not call a network, provider or GitHub, install anything, or execute source from a repository it lists.
 
-The weekly schedule owner is the existing B003 native Codex heartbeat. This command adds no GitHub Actions cron, no paid model route and no new worker. Running it is a preparation step, not a release.
+The weekly run is owned by a scheduled cloud routine, set up once the 2026-12-04 edition merges. It runs this command, opens the edition PR and drafts the weekly social post for the owner to publish himself. The earlier B003 heartbeat stopped producing editions after 2026-11-23. This command adds no GitHub Actions cron, no paid model route and no new worker. Running it is a preparation step, not a release.
 
 ## What it does
 
-Given an explicit date, it reuses the approved editorial method and adds no ranking of its own:
+Given an explicit date, it builds the edition with the judged method from 2026-12-04 on (earlier dates keep the editorial order) and adds no ranking of its own:
 
 1. Recomputes the current appraisal priorities with `build_priorities.build` and `build_priorities.render`.
 2. Builds the new dated chart edition with `build_discovery.make_edition`, against the latest earlier frozen edition.
@@ -66,7 +68,7 @@ It holds no timestamp, so an identical rerun produces identical bytes.
 
 ## Rules the command enforces
 
-- **No invented evidence.** Positions are a display order of existing routing groups. No score, grade or finding is created. Ties stay ties.
+- **No invented evidence.** Before 2026-12-04, positions are a display order of existing routing groups and no score is created. From 2026-12-04 the command computes points from the published rubrics and records the evidence for each rating. It reads no new evidence. Ties stay ties.
 - **Automated screens stay excluded.** The edition builder already excludes them. The command also refuses to continue if one reaches a chart, and the receipt counts them as zero in the edition.
 - **Review-ready is not promotion.** Sidecar records in the review-ready state are listed for editorial review. They do not change `appraisal_state`, `evidence_depth`, mechanisms or ranking. A later catalog promotion follows its own source contract.
 - **No primary-source recheck.** The command reads local ledgers only. Earlier observation dates and unknowns are carried forward as they are. Do not describe an old finding as fresh because a weekly receipt exists. A recheck is a separate, owner-run step.
