@@ -148,8 +148,10 @@ async function chartCoverage() {
   const historical = snap();
   get("#chart-kind").value = "repositories"; dom.fire("#chart-kind", "change");
   const repositories = snap();
+  get("#edition").value = latest.date; dom.fire("#edition", "change");
+  const repositoriesLatest = snap();
   get("#chart-search").value = "zzzzqqqq"; dom.fire("#chart-search", "input");
-  return {latest, historical, repositories, filtered: snap()};
+  return {latest, historical, repositories, repositoriesLatest, filtered: snap()};
 }
 
 function charts() {
@@ -169,6 +171,7 @@ function charts() {
     researchPrimary: pieces(research)[0], researchReference: pieces(research)[1], researchId: entries[0].id,
     repoPrimary: pieces(repo)[0], repoReference: pieces(repo)[1], repoId: repoEntry.id, repoCommit: repoEntry.snapshot_commit || null,
     unsafeChartHtml: unsafe,
+    notCompared: ctx.chartItem("research", Object.assign({}, entries[0], {entry_state: "continuing", previous_position: null, movement: null})),
     noneLength: none.length, allLength: some.length, entriesLength: entries.length,
     positionsKept: some.map(e => e.position).join() === entries.map(e => e.position).join(),
     movement: [ctx.chartMovement({entry_state: "new"}), ctx.chartMovement({entry_state: "continuing", movement: 2}), ctx.chartMovement({entry_state: "continuing", movement: -3}), ctx.chartMovement({entry_state: "continuing", movement: 0}), ctx.chartMovement({entry_state: "continuing", movement: null})]
@@ -378,6 +381,10 @@ class BehaviorTests(unittest.TestCase):
         self.assertIn(f'Latest edition {latest["edition_date"]}:', views["latest"]["boundary"])
         self.assertIn("Historical edition 2026-11-02: 123 of 500", views["historical"]["boundary"])
         self.assertIn(f'Latest edition: {latest["edition_date"]}.', views["historical"]["boundary"])
+        self.assertIn("ordered by design, then directness", views["latest"]["boundary"])
+        self.assertNotIn("README", views["latest"]["boundary"])
+        self.assertIn("how many recorded mechanisms the README shows", views["repositoriesLatest"]["boundary"])
+        self.assertIn("Source screening depth varies", views["repositories"]["boundary"])
         self.assertEqual(views["latest"]["coverage"], views["historical"]["coverage"])
         self.assertEqual(views["repositories"]["coverage"], views["filtered"]["coverage"])
         self.assertIn("0 of ", views["filtered"]["summary"])
@@ -514,6 +521,8 @@ class BehaviorTests(unittest.TestCase):
         charts = self.result["charts"]
         self.assertIn(f'href="detail.html?type=research&amp;id={charts["researchId"]}"', charts["researchPrimary"])
         self.assertIn("Open original source", charts["researchPrimary"])
+        self.assertIn("Not compared, new method", charts["notCompared"])
+        self.assertIn("NOT COMPARED", charts["notCompared"])
         self.assertIn("Rank ", charts["researchPrimary"])
         self.assertIn("tied entries share a rank", charts["researchPrimary"])
         self.assertIn("How it scored", charts["researchPrimary"])

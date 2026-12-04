@@ -1,5 +1,6 @@
 import json
 import unittest
+import unittest.mock
 from copy import deepcopy
 from pathlib import Path
 
@@ -183,6 +184,30 @@ class EditionTests(unittest.TestCase):
         expected = sum(item["graded"]["rank_group"] == group for item in ranked[100:])
         self.assertGreater(expected, 0)
         self.assertEqual(self.edition["charts"]["research"]["cutoff_tied_outside_chart"], expected)
+
+    def test_movement_follows_rank_group_not_position_inside_a_tie(self):
+        entries = self.edition["charts"]["research"]["entries"]
+        tied = next(entry for entry in entries if entry["priority_group"] < entry["position"])
+        prior = deepcopy(self.edition)
+        row = next(entry for entry in prior["charts"]["research"]["entries"] if entry["id"] == tied["id"])
+        row["position"], row["priority_group"] = 90, 90
+        later = judged.make_edition("2026-12-11", self.priorities, self.landscape, self.prior + [prior],
+                                    self.catalog, {}, self.state.held_ids("repository"))
+        now = next(entry for entry in later["charts"]["research"]["entries"] if entry["id"] == tied["id"])
+        self.assertEqual(now["movement"], 90 - tied["priority_group"])
+        self.assertNotEqual(now["movement"], 90 - tied["position"])
+
+    def test_cutoff_tie_count_uses_the_group_of_the_hundredth_entry(self):
+        def fake(rows, catalog):
+            groups = list(range(1, 100)) + [100, 100, 102]
+            made = [dict(row, graded=dict(points=50, ratings={"design": dict(rating=2, basis="b")}, rank_group=group))
+                    for row, group in zip(rows, groups)]
+            return made, []
+        with unittest.mock.patch.object(judged, "rank_research", fake):
+            edition = judged.make_edition("2026-12-11", self.priorities, self.landscape, self.prior + [self.edition],
+                                          self.catalog, {}, self.state.held_ids("repository"))
+        chart = edition["charts"]["research"]
+        self.assertEqual((len(chart["entries"]), chart["cutoff_tied_outside_chart"], len(chart["off_chart_ids"])), (100, 1, 2))
 
     def test_movement_is_measured_in_rank_groups_and_peak_uses_same_method_editions(self):
         prior = deepcopy(self.edition)

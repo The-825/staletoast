@@ -4,7 +4,7 @@ See [how the Hot 100 judges](hot100-method.md) for the two rating systems and th
 
 **Ships as:** `scripts/weekly_hot100.py`, tested by `site/test_weekly_hot100.py`. Python 3.9 or newer, standard library only. It runs offline. It does not call a network, provider or GitHub, install anything, or execute source from a repository it lists.
 
-The weekly schedule owner is a scheduled cloud routine that runs this command, opens the edition PR and drafts the weekly social post for the owner to publish himself. The earlier B003 heartbeat stopped producing editions after 2026-11-23. This command adds no GitHub Actions cron, no paid model route and no new worker. Running it is a preparation step, not a release.
+The weekly run is owned by a scheduled cloud routine, set up once the 2026-12-04 edition merges. It runs this command, opens the edition PR and drafts the weekly social post for the owner to publish himself. The earlier B003 heartbeat stopped producing editions after 2026-11-23. This command adds no GitHub Actions cron, no paid model route and no new worker. Running it is a preparation step, not a release.
 
 ## What it does
 

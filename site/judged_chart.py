@@ -91,6 +91,9 @@ def rank_research(rows, catalog):
     graded = [item for item in research_rubric.rank(catalog) if item["id"] in eligible]
     graded_ids = {item["id"] for item in graded}
     by_id = {row["id"]: row for row in rows}
+    for item in graded:
+        item["rank_group"] = None
+    _group(graded, lambda item: (-item["points"], *(-item["ratings"][name]["rating"] for name in ("design", "directness", "depth"))))
     return [dict(by_id[item["id"]], graded=item) for item in graded], sorted(eligible - graded_ids)
 
 
