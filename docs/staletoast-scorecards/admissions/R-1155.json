@@ -1,0 +1,37 @@
+{
+  "id": "R-1155",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/EmeaAppGbb/spec2cloud/blob/f1b01887d772415b7598ace3a46ec5d7ce20e214/docs/state-and-gates.md",
+  "source_revision": "f1b01887d772415b7598ace3a46ec5d7ce20e214",
+  "evidence_family": "github:emeaappgbb/spec2cloud",
+  "patterns": [],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "In the Track B walkthrough the team states local build constraints and selects behavioral documentation."
+    },
+    "authority": {
+      "rating": 2,
+      "basis": "The human-gate protocol presents the assessment to a person who selects the path. The walkthrough records that choice."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "In the worked Track B handoff the team assessment changes the work into behavioral scenarios and manual checks."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The two worked walkthroughs trace contrasting testability assessments into different artifacts; neither is a verified deployment."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned protocol and two walkthroughs are inspectable. No field measurements or independently run tests were checked."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "An evaluator of a legacy migration can check whether missing dependencies change the requested evidence from a test run to a manual checklist."
+    }
+  },
+  "appraisal_sha256": "9280bc9597e1987f7a83ba59ba64e68de1dd61cda2fa0e4b94efb3008c38ac9c"
+}
