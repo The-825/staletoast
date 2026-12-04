@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "77960341a5a5e72268698bd94de00e95648f854d9ed59e41fd0098fde6d0a591",
   "appraisal_source_sha256": "0099e7dc93314d450354f4095d9e1987ed531dc8a5a663b19878953fd26c831f",
-  "repository_source_sha256": "472c9ff8fe7ee49275c0493fd9dbea5b70b7f052db23e5e02096ec798f894760",
+  "repository_source_sha256": "d5732c8a22792ae150957a6ebac8bb1eb072abf7beee5be4456d7e95256ad86b",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18836,6 +18836,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "claim-correction-with-preserved-evidence",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1155",
+      "repository": "EmeaAppGbb/spec2cloud",
+      "url": "https://github.com/EmeaAppGbb/spec2cloud",
+      "claims": [],
+      "family": "github:emeaappgbb/spec2cloud",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "brownfield-testability-gate",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [

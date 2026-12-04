@@ -51914,6 +51914,40 @@
       "license_status": "No license identified in GitHub metadata or root tree. Reuse rights unknown.",
       "aliases": [],
       "evidence_family": "github:nikhilkumar200408/trust_ai"
+    },
+    {
+      "id": "R-1155",
+      "repository": "EmeaAppGbb/spec2cloud",
+      "url": "https://github.com/EmeaAppGbb/spec2cloud",
+      "snapshot_commit": "f1b01887d772415b7598ace3a46ec5d7ce20e214",
+      "snapshot_date": "2026-12-04",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "brownfield-testability-gate",
+      "category": "human-review-workflow",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/EmeaAppGbb/spec2cloud/blob/f1b01887d772415b7598ace3a46ec5d7ce20e214/docs/state-and-gates.md",
+      "evidence_note": "The pinned README describes approval gates for spec-driven Azure delivery. docs/state-and-gates.md describes recording a pending gate in state.json, presenting artifacts to a human and proceeding or returning for changes. It routes brownfield features to automated tests, manual checks, or a combination according to a testability checklist. The audit format correlates snapshots by timestamp and leaves feature ID optional. The inspected examples do not bind an authenticated approval to the exact specification or test revision. No deployment, test run, or operational outcome was verified. A reviewer could check whether an edited specification invalidates the earlier approval before release. The pinned human-gate skill and the brownfield-doc-only and brownfield-testable walkthroughs illustrate a team selecting documentation when external systems cannot run locally and an automated baseline when the service can run. These are worked examples in documentation.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "U",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "upstream_revision": "f1b01887d772415b7598ace3a46ec5d7ce20e214",
+      "assessment_status": "mechanism-screened",
+      "license_status": "GitHub identifies MIT at observation. LICENSE.md exists at the pin. License text was not independently inspected.",
+      "aliases": [],
+      "evidence_family": "github:emeaappgbb/spec2cloud"
     }
   ],
   "unresolved_identities": [],
@@ -51940,9 +51974,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 331,
+    "detailed_appraisal_count": 332,
     "portable_only_count": 105,
-    "total_repository_count": 1140,
+    "total_repository_count": 1141,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52777,6 +52811,7 @@
     "R-1150",
     "R-1151",
     "R-1152",
-    "R-1154"
+    "R-1154",
+    "R-1155"
   ]
 }
