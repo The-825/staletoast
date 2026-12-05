@@ -325,8 +325,23 @@ class StaticTests(unittest.TestCase):
         self.assertNotIn("charts.js", index)
         self.assertNotIn("catalog-ui.js", index)
         self.assertIn("quality certification", index)
-        self.assertEqual(1, len(refs.scripts))
-        self.assertRegex(refs.scripts[0], r"^home\.js\?v=\d{8}-\d+$")
+        self.assertEqual(2, len(refs.scripts))
+        self.assertRegex(refs.scripts[0], r"^analytics\.js\?v=\d{8}-\d+$")
+        self.assertRegex(refs.scripts[1], r"^home\.js\?v=\d{8}-\d+$")
+
+    def test_every_page_loads_page_view_analytics_and_says_so(self):
+        for page in SITE.glob("*.html"):
+            html = page.read_text(encoding="utf-8")
+            scripts = parse(page.name).scripts
+            self.assertEqual(1, sum(src.startswith("analytics.js?") for src in scripts), page.name)
+            self.assertIn("We use Google Analytics to count page views.", html, page.name)
+            self.assertNotIn("googletagmanager", html, page.name)
+        script = (SITE / "analytics.js").read_text(encoding="utf-8")
+        self.assertIn('"G-7S406508PK"', script)
+        self.assertIn("allow_google_signals: false", script)
+        self.assertIn("window.location.origin + window.location.pathname", script)
+        self.assertNotIn("window.location.href", script)
+        self.assertNotIn("location.search", script)
 
     def test_scripts_share_one_cache_version_and_resolve(self):
         versions = set()
