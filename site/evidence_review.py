@@ -151,7 +151,7 @@ def render(root):
                         f'<p>Reviewed revision: <code>{escape(row["reviewed_revision"])}</code></p></article>')
     header = ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
               '<meta name="viewport" content="width=device-width,initial-scale=1">'
-              '<title>Claim evidence review | StaleToast</title><link rel="stylesheet" href="app.css"><script src="analytics.js?v=20261205-1"></script></head>'
+              '<title>Claim evidence review | StaleToast</title><link rel="stylesheet" href="app.css"><script src="analytics.js?v=20261205-2"></script></head>'
               '<body class="trail-bg"><a class="skip" href="#main">Skip to content</a>'
               '<header><div class="nav"><a class="brand" href="index.html">Stale<span>Toast</span></a>'
               '<nav aria-label="Primary"><a href="index.html">Home</a><a href="research.html">Research</a>'
