@@ -1,9 +1,12 @@
-// Page views only, for the StaleToast GA4 web stream. The location sent drops the
-// query string and fragment. This holds only while enhanced measurement stays off
-// on the stream: its history-change page views and site search (the q parameter)
-// would send the live URL and search text.
+// Page views only. Keep the tag off pages opened with search or filter text
+// and leave enhanced measurement off in the StaleToast web stream.
 (function () {
   "use strict";
+  var location = window.location;
+  var referrer = document.referrer;
+  if (location.search || location.hash || /[?#]/.test(referrer)) {
+    return;
+  }
   var MEASUREMENT_ID = "G-7S406508PK";
   var tag = document.createElement("script");
   tag.async = true;
@@ -13,9 +16,12 @@
   window.gtag = function () { window.dataLayer.push(arguments); };
   window.gtag("js", new Date());
   window.gtag("config", MEASUREMENT_ID, {
-    page_location: window.location.origin + window.location.pathname,
-    page_referrer: document.referrer ? document.referrer.split(/[?#]/)[0] : "",
+    send_page_view: false,
     allow_google_signals: false,
     allow_ad_personalization_signals: false
+  });
+  window.gtag("event", "page_view", {
+    page_location: location.origin + location.pathname,
+    page_referrer: referrer
   });
 })();
