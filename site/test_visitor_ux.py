@@ -325,8 +325,53 @@ class StaticTests(unittest.TestCase):
         self.assertNotIn("charts.js", index)
         self.assertNotIn("catalog-ui.js", index)
         self.assertIn("quality certification", index)
-        self.assertEqual(1, len(refs.scripts))
-        self.assertRegex(refs.scripts[0], r"^home\.js\?v=\d{8}-\d+$")
+        self.assertEqual(2, len(refs.scripts))
+        self.assertRegex(refs.scripts[0], r"^analytics\.js\?v=\d{8}-\d+$")
+        self.assertRegex(refs.scripts[1], r"^home\.js\?v=\d{8}-\d+$")
+
+    def test_every_page_loads_page_view_analytics_and_says_so(self):
+        for page in SITE.glob("*.html"):
+            html = page.read_text(encoding="utf-8")
+            scripts = parse(page.name).scripts
+            self.assertEqual(1, sum(src.startswith("analytics.js?") for src in scripts), page.name)
+            self.assertIn("We use Google Analytics to count page views.", html, page.name)
+            self.assertNotIn("googletagmanager", html, page.name)
+        script = (SITE / "analytics.js").read_text(encoding="utf-8")
+        self.assertIn('"G-7S406508PK"', script)
+        self.assertIn("allow_google_signals: false", script)
+
+    @unittest.skipUnless(shutil.which("node"), "node is required for behavior tests")
+    def test_analytics_skips_urls_that_could_expose_search_text(self):
+        harness = r"""
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const vm = require("node:vm");
+const source = fs.readFileSync(process.argv[1], "utf8");
+function load(url, referrer) {
+  const window = {location: new URL(url)};
+  const scripts = [];
+  const document = {referrer, createElement: () => ({}), head: {appendChild: tag => scripts.push(tag)}};
+  vm.runInNewContext(source, {window, document});
+  return {scripts, calls: (window.dataLayer || []).map(args => Array.from(args))};
+}
+const base = "https://the-825.github.io/staletoast/";
+const clean = base + "methodology.html";
+const mutablePages = ["research", "repositories", "charts", "claims"].map(page => [base + page + ".html", ""]);
+for (const [url, referrer] of [[clean + "?q=example", ""], [clean + "#example", ""], [clean, clean + "?q=example"], ...mutablePages]) {
+  assert.equal(load(url, referrer).scripts.length, 0);
+  assert.equal(load(url, referrer).calls.length, 0);
+}
+const {scripts, calls} = load(clean, "");
+assert.equal(scripts.length, 1);
+const configs = calls.filter(call => call[0] === "config");
+assert.equal(configs.length, 1);
+assert.equal(configs[0][2].page_location, clean);
+assert.notEqual(configs[0][2].send_page_view, false);
+assert.equal(calls.filter(call => call[0] === "event").length, 0);
+"""
+        completed = subprocess.run(["node", "-e", harness, str(SITE / "analytics.js")],
+                                   capture_output=True, text=True, timeout=10)
+        self.assertEqual(completed.returncode, 0, completed.stderr)
 
     def test_scripts_share_one_cache_version_and_resolve(self):
         versions = set()

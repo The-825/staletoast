@@ -151,7 +151,7 @@ def render(root):
                         f'<p>Reviewed revision: <code>{escape(row["reviewed_revision"])}</code></p></article>')
     header = ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
               '<meta name="viewport" content="width=device-width,initial-scale=1">'
-              '<title>Claim evidence review | StaleToast</title><link rel="stylesheet" href="app.css"></head>'
+              '<title>Claim evidence review | StaleToast</title><link rel="stylesheet" href="app.css"><script src="analytics.js?v=20261205-2"></script></head>'
               '<body class="trail-bg"><a class="skip" href="#main">Skip to content</a>'
               '<header><div class="nav"><a class="brand" href="index.html">Stale<span>Toast</span></a>'
               '<nav aria-label="Primary"><a href="index.html">Home</a><a href="research.html">Research</a>'
@@ -163,7 +163,7 @@ def render(root):
               f'Chart positions and prior ratings refer to {edition_date}. '
               'The trial scores one dimension at a time. Missing evidence leaves the rating open. '
               'Published chart positions and weights stay separate.</p></section>')
-    return header + '<section class="method-grid">' + "\n".join(sections) + '</section></main></body></html>\n'
+    return header + '<section class="method-grid">' + "\n".join(sections) + '</section></main><footer><p>We use Google Analytics to count page views.</p></footer></body></html>\n'
 
 
 def generate(root, check):
