@@ -37,7 +37,7 @@ class RubricTests(unittest.TestCase):
         ranked, provisional = prepare(rows, dict(a=full, b=full, c=partial))
         self.assertEqual([(r["id"], r["appraisal_priority_rank"]) for r in ranked], [("a", 1), ("b", 1)])
         self.assertEqual(ranked[0]["rubric_score"]["established"], 100)
-        self.assertEqual([(r["established"], r["unresolved"]) for r in provisional], [(85, 15), (0, 100)])
+        self.assertEqual([(r["established"], r["unresolved"]) for r in provisional], [(100 - WEIGHTS["outcomes"], WEIGHTS["outcomes"]), (0, 100)])
         self.assertEqual(ranked[0]["rubric_score"]["evidence_family"], "synthetic-family")
         accepted, pending = prepare([dict(id="a")], {"a": dict(full, source="TBD")})
         self.assertEqual(accepted, [])

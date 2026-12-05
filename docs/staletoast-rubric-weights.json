@@ -19,11 +19,11 @@
       "approval": null
     },
     {
-      "version": "v2-proposed-2026-12-03",
-      "status": "proposed",
+      "version": "v2",
+      "status": "approved",
       "date": "2026-12-03",
       "method": "collaborative-intelligence-v1+research",
-      "summary": "Weights blended between the published v1 numbers and each dimension's share of graded research evidence.",
+      "summary": "Weights blended between the v1 numbers and each dimension's share of graded research evidence. Live from the next weekly edition.",
       "weights": {
         "direction": 14,
         "authority": 17,
@@ -113,7 +113,11 @@
           "top_records": []
         }
       },
-      "approval": null,
+      "approval": {
+        "by": "Jovan Smith",
+        "date": "2026-12-05",
+        "source": "Owner decision card, 2026-12-05: adopt the research-blended weights for collaborative-intelligence-v2"
+      },
       "inputs": {
         "research_method": "research-evidence-v1",
         "graded_records": 180,

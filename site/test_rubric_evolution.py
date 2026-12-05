@@ -153,6 +153,10 @@ class WeightsScriptTests(unittest.TestCase):
     def make_root(self, tmp):
         import shutil
         shutil.copytree(DOCS, Path(tmp) / "docs", ignore=shutil.ignore_patterns("staletoast-scout-*", "staletoast-chart-history"))
+        path = Path(tmp) / "docs" / evolution.WEIGHTS_FILE
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        doc["versions"].append(dict(doc["versions"][-1], version="v3-proposed-2026-12-03", status="proposed", approval=None))
+        path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         return Path(tmp)
 
     def test_dry_run_writes_nothing_and_write_replaces_only_an_open_proposal(self):
@@ -164,11 +168,11 @@ class WeightsScriptTests(unittest.TestCase):
             self.assertIn("dry run", self.run_main(root))
             self.assertEqual(path.read_bytes(), before)
             first = json.loads(path.read_text(encoding="utf-8"))
-            self.assertEqual([v["status"] for v in first["versions"]], ["published", "proposed"])
+            self.assertEqual([v["status"] for v in first["versions"]], ["published", "approved", "proposed"])
             self.assertIn("replacing open proposal", self.run_main(root, "--write"))
             again = json.loads(path.read_text(encoding="utf-8"))
-            self.assertEqual(again["versions"][0], first["versions"][0])
-            self.assertEqual(len(again["versions"]), 2)
+            self.assertEqual(again["versions"][:2], first["versions"][:2])
+            self.assertEqual(len(again["versions"]), 3)
 
 
 if __name__ == "__main__":
