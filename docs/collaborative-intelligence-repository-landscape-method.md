@@ -44,7 +44,7 @@ Transfers are filtered before import. Operated repositories, private portfolio
 identities, internal paths, private evidence, and sensitive records never enter
 the public ledger. The import records only an aggregate exclusion count.
 
-The versioned `portfolio_contract` in [`kit.json`](../kit.json) is the routing
+The versioned `portfolio_contract` in [`kit.json` in Breadcrumbs](https://github.com/The-825/breadcrumbs/blob/main/kit.json) is the routing
 contract for this boundary. It names Breadcrumbs as the owner of portable public
 intake, requires positive public visibility and stable provenance, keeps source
 evidence and operational authority in the source repository, and points to the
