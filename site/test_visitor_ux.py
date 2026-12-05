@@ -339,9 +339,40 @@ class StaticTests(unittest.TestCase):
         script = (SITE / "analytics.js").read_text(encoding="utf-8")
         self.assertIn('"G-7S406508PK"', script)
         self.assertIn("allow_google_signals: false", script)
-        self.assertIn("window.location.origin + window.location.pathname", script)
-        self.assertNotIn("window.location.href", script)
-        self.assertNotIn("location.search", script)
+        self.assertIn("send_page_view: false", script)
+
+    @unittest.skipUnless(shutil.which("node"), "node is required for behavior tests")
+    def test_analytics_skips_urls_that_could_expose_search_text(self):
+        harness = r"""
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const vm = require("node:vm");
+const source = fs.readFileSync(process.argv[1], "utf8");
+function load(url, referrer) {
+  const window = {location: new URL(url)};
+  const scripts = [];
+  const document = {referrer, createElement: () => ({}), head: {appendChild: tag => scripts.push(tag)}};
+  vm.runInNewContext(source, {window, document});
+  return {scripts, calls: (window.dataLayer || []).map(args => Array.from(args))};
+}
+const base = "https://the-825.github.io/staletoast/";
+const clean = base + "methodology.html";
+const mutablePages = ["research", "repositories", "charts", "claims"].map(page => [base + page + ".html", ""]);
+for (const [url, referrer] of [[clean + "?q=example", ""], [clean + "#example", ""], [clean, clean + "?q=example"], ...mutablePages]) {
+  assert.equal(load(url, referrer).scripts.length, 0);
+  assert.equal(load(url, referrer).calls.length, 0);
+}
+const {scripts, calls} = load(clean, "");
+assert.equal(scripts.length, 1);
+assert.equal(calls.find(call => call[0] === "config")[2].send_page_view, false);
+const events = calls.filter(call => call[0] === "event");
+assert.equal(events.length, 1);
+assert.equal(events[0][1], "page_view");
+assert.equal(events[0][2].page_location, clean);
+"""
+        completed = subprocess.run(["node", "-e", harness, str(SITE / "analytics.js")],
+                                   capture_output=True, text=True, timeout=10)
+        self.assertEqual(completed.returncode, 0, completed.stderr)
 
     def test_scripts_share_one_cache_version_and_resolve(self):
         versions = set()

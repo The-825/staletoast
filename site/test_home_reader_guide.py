@@ -123,10 +123,10 @@ class IndexStructureTests(unittest.TestCase):
 
     def test_existing_invariants_kept(self):
         self.assertIn('<nav aria-label="Primary">', self.html)
-        self.assertIn("app.css?v=20261204-1", self.html)
+        self.assertIn("app.css?v=20261205-1", self.html)
         self.assertEqual(self.html.count("<script"), 2)
-        self.assertIn('<script src="analytics.js?v=20261204-1"></script>', self.html)
-        self.assertIn('<script src="home.js?v=20261204-1"></script>', self.html)
+        self.assertIn('<script src="analytics.js?v=20261205-1"></script>', self.html)
+        self.assertIn('<script src="home.js?v=20261205-1"></script>', self.html)
         self.assertIn("quality certification", self.html)
         for banned in ("chart-list", "charts.js", "catalog-ui.js"):
             self.assertNotIn(banned, self.html)
