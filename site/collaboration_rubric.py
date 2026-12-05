@@ -10,12 +10,12 @@ from urllib.parse import urlsplit
 METHOD = "collaborative-intelligence-v1"
 FIRST_EDITION = "2026-11-23"
 WEIGHTS = dict(
-    direction=15,
-    authority=15,
-    coordination=20,
-    execution=15,
-    outcomes=15,
-    evidence=15,
+    direction=14,
+    authority=17,
+    coordination=18,
+    execution=12,
+    outcomes=23,
+    evidence=11,
     contribution=5,
 )
 PATTERNS = {
@@ -35,7 +35,7 @@ FINDING_DIRECTIONS = {
 DIMENSIONS = {
     "direction": {
         "label": "Human goals and direction",
-        "weight": 15,
+        "weight": 14,
         "question": "Can people express constraints, define success, and redirect work?",
         "anchors": {
             "0": "Checked absence or out of scope, with recorded reason.",
@@ -47,7 +47,7 @@ DIMENSIONS = {
     },
     "authority": {
         "label": "Delegated authority and consent",
-        "weight": 15,
+        "weight": 17,
         "question": "Do participants know who can commit, approve, intervene, or revoke?",
         "anchors": {
             "0": "Checked absence or out of scope, with recorded reason.",
@@ -59,7 +59,7 @@ DIMENSIONS = {
     },
     "coordination": {
         "label": "Coordination and orchestration",
-        "weight": 20,
+        "weight": 18,
         "question": "Do contributions change another participant's action and resolve handoffs or conflicts?",
         "anchors": {
             "0": "Checked absence or out of scope, with recorded reason.",
@@ -71,7 +71,7 @@ DIMENSIONS = {
     },
     "execution": {
         "label": "Idea into action",
-        "weight": 15,
+        "weight": 12,
         "question": "Can a decision or design change be traced into real use or verified workflow behavior?",
         "anchors": {
             "0": "Checked absence or out of scope, with recorded reason.",
@@ -83,7 +83,7 @@ DIMENSIONS = {
     },
     "outcomes": {
         "label": "Outcomes and learning",
-        "weight": 15,
+        "weight": 23,
         "question": "Are results, effort, and failure modes compared against a credible alternative?",
         "anchors": {
             "0": "Checked absence or no outcome comparison recorded.",
@@ -95,7 +95,7 @@ DIMENSIONS = {
     },
     "evidence": {
         "label": "Strength of evidence",
-        "weight": 15,
+        "weight": 11,
         "question": "How rigorous and verifiable are the methods, baselines, pinned code, or tests?",
         "anchors": {
             "0": "Unverified assertion or out of scope.",
