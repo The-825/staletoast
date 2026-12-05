@@ -4,7 +4,9 @@
   "use strict";
   var location = window.location;
   var referrer = document.referrer;
-  if (location.search || location.hash || /[?#]/.test(referrer)) {
+  // These pages also change the URL in place after loading.
+  var changesUrlInPlace = /\/(?:research|repositories|charts|claims)\.html$/.test(location.pathname);
+  if (changesUrlInPlace || location.search || location.hash || /[?#]/.test(referrer)) {
     return;
   }
   var MEASUREMENT_ID = "G-7S406508PK";

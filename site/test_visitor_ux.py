@@ -355,8 +355,10 @@ function load(url, referrer) {
   vm.runInNewContext(source, {window, document});
   return {scripts, calls: (window.dataLayer || []).map(args => Array.from(args))};
 }
-const clean = "https://the-825.github.io/staletoast/research.html";
-for (const [url, referrer] of [[clean + "?q=example", ""], [clean + "#example", ""], [clean, clean + "?q=example"]]) {
+const base = "https://the-825.github.io/staletoast/";
+const clean = base + "methodology.html";
+const mutablePages = ["research", "repositories", "charts", "claims"].map(page => [base + page + ".html", ""]);
+for (const [url, referrer] of [[clean + "?q=example", ""], [clean + "#example", ""], [clean, clean + "?q=example"], ...mutablePages]) {
   assert.equal(load(url, referrer).scripts.length, 0);
   assert.equal(load(url, referrer).calls.length, 0);
 }
