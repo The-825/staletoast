@@ -339,7 +339,6 @@ class StaticTests(unittest.TestCase):
         script = (SITE / "analytics.js").read_text(encoding="utf-8")
         self.assertIn('"G-7S406508PK"', script)
         self.assertIn("allow_google_signals: false", script)
-        self.assertIn("send_page_view: false", script)
 
     @unittest.skipUnless(shutil.which("node"), "node is required for behavior tests")
     def test_analytics_skips_urls_that_could_expose_search_text(self):
@@ -364,11 +363,11 @@ for (const [url, referrer] of [[clean + "?q=example", ""], [clean + "#example", 
 }
 const {scripts, calls} = load(clean, "");
 assert.equal(scripts.length, 1);
-assert.equal(calls.find(call => call[0] === "config")[2].send_page_view, false);
-const events = calls.filter(call => call[0] === "event");
-assert.equal(events.length, 1);
-assert.equal(events[0][1], "page_view");
-assert.equal(events[0][2].page_location, clean);
+const configs = calls.filter(call => call[0] === "config");
+assert.equal(configs.length, 1);
+assert.equal(configs[0][2].page_location, clean);
+assert.notEqual(configs[0][2].send_page_view, false);
+assert.equal(calls.filter(call => call[0] === "event").length, 0);
 """
         completed = subprocess.run(["node", "-e", harness, str(SITE / "analytics.js")],
                                    capture_output=True, text=True, timeout=10)

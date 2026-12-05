@@ -19,14 +19,9 @@
   window.gtag = function () { window.dataLayer.push(arguments); };
   window.gtag("js", new Date());
   window.gtag("config", MEASUREMENT_ID, {
-    send_page_view: false,
     page_location: pageLocation,
     page_referrer: referrer,
     allow_google_signals: false,
     allow_ad_personalization_signals: false
-  });
-  window.gtag("event", "page_view", {
-    page_location: pageLocation,
-    page_referrer: referrer
   });
 })();
