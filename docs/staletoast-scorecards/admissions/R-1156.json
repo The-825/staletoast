@@ -1,0 +1,34 @@
+{
+  "id": "R-1156",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/synaptent/aragora/blob/7bf2c9bab6f254cf978fa345e2f65730a413a65f/aragora-verify/README.md",
+  "source_revision": "7bf2c9bab6f254cf978fa345e2f65730a413a65f",
+  "evidence_family": "github:synaptent/aragora",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 0,
+      "basis": "The assessed offline verifier checks supplied receipt content and keys. Delegating work, approving actions and revoking authority are outside the assessed subpackage."
+    },
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "The pinned verifier and test fixtures provide a bounded executable trace for signed, changed and unsigned receipts. This appraisal inspected the trace statically."
+    },
+    "outcomes": {
+      "rating": 0,
+      "basis": "The assessed README, verifier and fixture assertions provide no comparison of human or team outcomes."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned verifier and specific test assertions are inspectable. Test execution and trusted signer governance remain unverified."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A reviewer can distinguish a tampered signed fixture from a structurally valid unsigned fixture before relying on a receipt."
+    }
+  },
+  "appraisal_sha256": "47f7c700d5646468204e3f5fe5f6482b38b1369145d3555a2119bab93bfb57b3"
+}
