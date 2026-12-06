@@ -17,8 +17,11 @@ Record actual queries, source dates, exclusions, duplicates, access limits and
 separate discovery/screen/appraisal counts. Report shortfalls rather than force
 screens or additions. The daily and monthly limits below still apply.
 
-Add sources per category only when quality supports their inclusion. Twelve is
-the daily maximum, including sources already added that day. Zero is valid. Use the existing appraisal and ranking method; do not lower its evidence
+Add sources per category only when quality supports their inclusion. The daily
+maximum is twelve research articles and twenty-five repositories (repository cap
+confirmed November 30, 2026), including sources already added that day. The
+intake policy JSON and `scripts/ingest_intake.py` still enforce twelve per
+category until they are updated. Zero is valid. Use the existing appraisal and ranking method; do not lower its evidence
 requirements to fill a quota. Rediscovery and reconsideration are not new growth.
 
 Keep unselected leads in the existing next-round pool with a stable pool ID,
