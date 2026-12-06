@@ -1,0 +1,37 @@
+{
+  "id": "R-1158",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/DY-2026/GameDesignOS/blob/ada4bf9e60c2c90a4c84866e4bfd191e3767d164/gamedesignos/demo.py",
+  "source_revision": "ada4bf9e60c2c90a4c84866e4bfd191e3767d164",
+  "evidence_family": "github:dy-2026/gamedesignos",
+  "patterns": [],
+  "ratings": {
+    "direction": {
+      "rating": 1,
+      "basis": "The README describes starting from a designer intent. No live human redirection was verified."
+    },
+    "authority": {
+      "rating": 2,
+      "basis": "The synthetic example leaves acceptance to a separate decision step. The CLI requires an explicit actor string and reason, without demonstrated actor authentication."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The synthetic workflow transitions from reviewed evidence to a human decision node, with the pending decision preserved for the next actor."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The pinned demo and CLI test trace a reviewed synthetic experiment to a proposed decision and the human gate. Execution was not observed."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned implementation and assertions are inspectable. No upstream test or field outcome was verified."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A designer can check that the demonstration leaves a proposal pending before an explicit acceptance step."
+    }
+  },
+  "appraisal_sha256": "fcd1ef2393f9340c3076faad23f9ac98d0cb5879d0aaecc616ae612b35a9fb23"
+}
