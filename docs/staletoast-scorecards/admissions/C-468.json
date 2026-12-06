@@ -1,0 +1,44 @@
+{
+  "id": "C-468",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "effective_from": "2026-12-07",
+  "source": "https://arxiv.org/pdf/2602.05299v1",
+  "primary_source": "https://arxiv.org/abs/2602.05299v1",
+  "source_revision": "sha256:a29e766dcaf7775b5156bd86ead04aecd78fd54a547c1232b1dff02a9dee9c57",
+  "evidence_family": "IMTEYAZ-FREELANCER-CODESIGN",
+  "patterns": [
+    "many-humans-one-agent"
+  ],
+  "finding_direction": "design-only",
+  "ratings": {
+    "direction": {
+      "rating": 1,
+      "basis": "Sections 3 and 4 describe participant-led design goals and a proposed human coordinator. No goal redirection in the proposed tool was observed."
+    },
+    "authority": {
+      "rating": 1,
+      "basis": "Participants argue that people retain consequential choices, including who joins a bid team. The proposed system supplies no tested approval or revocation path."
+    },
+    "coordination": {
+      "rating": 1,
+      "basis": "A dedicated human coordinator and auxiliary AI are proposed. Team handoff and conflict resolution in that design were not exercised."
+    },
+    "execution": {
+      "rating": 1,
+      "basis": "DALL-E images supported the workshop. The auxiliary AI design itself remains conceptual."
+    },
+    "outcomes": {
+      "rating": 0,
+      "basis": "Methods and results report co-design themes and past experiences. No measured outcome comparison evaluates the proposed tool."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned full text documents recruitment, seven Zoom sessions, Slack refinement and the reflexive analysis. One platform and a selected sample limit transfer."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Temporary creative teams can check whether a proposed edit preserves its contributor, source and approver in a synthetic review."
+    }
+  },
+  "appraisal_sha256": "dac84f140636d57d67c0bd69faaba0f88cea30b0e94e7726d6a67d6e29eb3a4d"
+}
