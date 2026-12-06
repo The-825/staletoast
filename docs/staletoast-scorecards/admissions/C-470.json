@@ -1,0 +1,42 @@
+{
+  "id": "C-470",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "effective_from": "2026-12-07",
+  "source": "https://arxiv.org/pdf/2611.14901v1",
+  "primary_source": "https://arxiv.org/abs/2611.14901v1",
+  "source_revision": "sha256:f209948dfd3b1655a9a4d4223aa84c8ac9d48b9c8807187593e8d0aa477f3435",
+  "evidence_family": "TIAN-MULTI-AGENT-DELIBERATION",
+  "patterns": [
+    "one-human-many-agents",
+    "one-human-one-agent"
+  ],
+  "finding_direction": "conditional",
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "Participants answer before assistance and then submit the final decision. AI models contribute discussion messages."
+    },
+    "coordination": {
+      "rating": 3,
+      "basis": "The active base-persona two-model condition with three discussion rounds improved final accuracy over multi-round one-model Chatbot on response verification. Fact-checking did not show a significant difference for that pair. The design did not establish a matched token budget."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The paper documents controlled verification sessions with final answers and no longitudinal field deployment."
+    },
+    "outcomes": {
+      "rating": 3,
+      "basis": "The controlled analysis separates final accuracy by task and reports greater frustration for active versus passive participation."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The pinned full text documents random treatment assignment, two samples, defined baselines and corrected comparisons, including the constructed one-round proxy."
+    },
+    "contribution": {
+      "rating": 3,
+      "basis": "The task-dependent contrast supports a bounded second-assistant test with equal rounds and token budget, recording both final accuracy and user effort."
+    }
+  },
+  "appraisal_sha256": "79b80a6878a10d932f79020062fcfcdba80fda22774df85efb879a3933502056"
+}
