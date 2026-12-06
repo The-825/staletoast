@@ -40,7 +40,7 @@ class DerivedCardTests(unittest.TestCase):
         card = judged.derive_card(source(**full_mechanisms("V")))
         self.assertEqual({name for name, value in card["ratings"].items() if value is None}, {"direction", "contribution"})
         self.assertEqual({value["rating"] for value in card["ratings"].values() if value}, {judged.DERIVED_CAP})
-        self.assertEqual(rubric.assess(card)["established"], 20.0)
+        self.assertEqual(rubric.assess(card)["established"], sum(w for name, w in rubric.WEIGHTS.items() if name not in {"direction", "contribution"}) / 4)
 
     def test_checked_absence_scores_zero_not_unknown(self):
         card = judged.derive_card(source(**full_mechanisms("N")))
@@ -94,7 +94,7 @@ class RepositoryRankingTests(unittest.TestCase):
         card["ratings"]["authority"] = dict(rating=0, basis="Read the code: no human gate exists.")
         ranked, _ = judged.rank_repositories(self.rows("R-911"), {"R-911": row}, {"R-911": card})
         self.assertEqual(ranked[0]["score"]["ratings"]["authority"]["rating"], 0)
-        self.assertEqual(ranked[0]["score"]["established"], 16.25)
+        self.assertEqual(ranked[0]["score"]["established"], (sum(rubric.WEIGHTS.values()) - rubric.WEIGHTS["direction"] - rubric.WEIGHTS["contribution"] - rubric.WEIGHTS["authority"]) / 4)
 
     def test_all_null_hand_scorecard_falls_back_to_the_readme_card(self):
         row = source("R-910", **full_mechanisms("V"))

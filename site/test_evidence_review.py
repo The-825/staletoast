@@ -4,6 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
+from collaboration_rubric import WEIGHTS
 from evidence_review import compare, generate, score_claim
 
 
@@ -46,7 +47,7 @@ class EvidenceReviewTest(unittest.TestCase):
         self.assertEqual(result["position"], 17)
         self.assertEqual(result["previous_rating"], 1)
         self.assertEqual(result["rating"], 2)
-        self.assertEqual(result["points"], 7.5)
+        self.assertEqual(result["points"], WEIGHTS["execution"] * 2 / 4)
         self.assertIn("Recheck", result["freshness"])
         self.assertIsNone(compare(row, {}, {})["previous_rating"])
         self.assertIsNone(compare(record(category="research"), positions, {})["position"])
