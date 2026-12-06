@@ -44,11 +44,13 @@ Transfers are filtered before import. Operated repositories, private portfolio
 identities, internal paths, private evidence, and sensitive records never enter
 the public ledger. The import records only an aggregate exclusion count.
 
-The versioned `portfolio_contract` in [`kit.json`](../kit.json) is the routing
-contract for this boundary. It names Breadcrumbs as the owner of portable public
-intake, requires positive public visibility and stable provenance, keeps source
-evidence and operational authority in the source repository, and points to the
-fail-closed importer. Portable intake may expand without claiming detailed review.
+[`catalog-contract.json`](../catalog-contract.json) is the routing contract for this
+boundary. It names StaleToast as the owner of the research and repository
+catalogs, limits them to public or synthetic evidence, and requires the owning
+consumer to validate before adoption. Source evidence and operational authority
+stay in the source repository. The fail-closed importer,
+`scripts/repository_landscape.py`, requires positive public visibility and stable
+provenance. Portable intake may expand without claiming detailed review.
 
 ## Inclusion and exclusion
 
