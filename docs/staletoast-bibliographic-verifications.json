@@ -6161,6 +6161,17 @@
       "verified_date": "2026-12-06",
       "claim_verification_status": "not-verified-by-bibliographic-check",
       "checked_record": "arxiv:2602.05299v1"
+    },
+    {
+      "id": "C-470",
+      "verified_first_author": "Harry Yizhou Tian",
+      "verified_title": "Understanding the Effects of Multi-Agent Deliberation for Human-AI Decision-Making",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2026,
+      "canonical_url": "https://arxiv.org/abs/2611.14901v1",
+      "verified_date": "2026-12-06",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2611.14901v1"
     }
   ]
 }
