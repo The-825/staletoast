@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "a5ab52becb8505897e45db1fa484efa0129ac849ea054a2d83328e46b08b8b2a",
   "appraisal_source_sha256": "eafce0382e63360782ec80692c6ecc873d5daa0699d6f2c368c4cdade641603d",
-  "repository_source_sha256": "2a4988102ca933e64d0fab94b0cec401feb1ab699f101242dd5298ab1299c834",
+  "repository_source_sha256": "4f47e50ef0990ff4051de911e5f299516d0110792d0ba20ee77f96624a3fccfe",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -18984,6 +18984,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "stored-blueprint-version-approval",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1163",
+      "repository": "wuxiulike/handoff-lab",
+      "url": "https://github.com/wuxiulike/handoff-lab",
+      "claims": [],
+      "family": "github:wuxiulike/handoff-lab",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "required-test-evidence-review",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [

@@ -1,0 +1,34 @@
+{
+  "id": "R-1163",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/wuxiulike/handoff-lab/blob/892f641c3ce6ed96f45d2e325866615bac1edcb9/tools/ai_flow.py#L1366-L1420",
+  "source_revision": "892f641c3ce6ed96f45d2e325866615bac1edcb9",
+  "evidence_family": "github:wuxiulike/handoff-lab",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The code can turn an AI reviewer's recommendation into changes requested before it writes approval, separating the recommendation from the accepted review state. Operator identity and revocation are outside this example."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The changes-requested branch below the round cap updates the next actor to the worker and writes fix guidance for the next round."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "Pinned code implements the test-log check and state transition. The round-completion test stubs the pipeline's inputs and asserts its completion message even with approval false."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Static inspection of tools/ai_flow.py supports the code transition: https://github.com/wuxiulike/handoff-lab/blob/892f641c3ce6ed96f45d2e325866615bac1edcb9/tools/ai_flow.py#L1556-L1583. The separate synthetic fixture stubs the pipeline and unapproved state and asserts a single completion message: https://github.com/wuxiulike/handoff-lab/blob/892f641c3ce6ed96f45d2e325866615bac1edcb9/tests/test_pipeline_state.py#L251-L280. The test was not run during appraisal."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A workflow implementer can compare the same proposed approval with a real test log and with a placeholder, and check whether approval state and the next actor differ."
+    }
+  },
+  "appraisal_sha256": "bb5993e6d8c487c61a5f4722f7a7118d370912e8bed7a9554cab0126f08c6800"
+}
