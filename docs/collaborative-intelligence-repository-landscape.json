@@ -52050,6 +52050,40 @@
       "license_status": "No license-named file was found in the pinned tree and no software license declaration was identified in the root README. Reuse rights and continued maintenance are unverified.",
       "aliases": [],
       "evidence_family": "github:zhaoqianxue/reviewpilot"
+    },
+    {
+      "id": "R-1161",
+      "repository": "HumanStudy-Hub/HumanStudy-Bench",
+      "url": "https://github.com/HumanStudy-Hub/HumanStudy-Bench",
+      "snapshot_commit": "75a018777ddc4c7f42916f4b157df237578fb753",
+      "snapshot_date": "2026-12-07",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "maintainer-gate-for-simulation-protocol-release",
+      "category": "human-review-workflow",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/HumanStudy-Hub/HumanStudy-Bench/blob/75a018777ddc4c7f42916f4b157df237578fb753/scripts/research/revisions.py",
+      "evidence_note": "If a proposed revision passes the earlier guards and reaches the protocol.json branch, the pinned integration code returns needs_review with requiresMaintainer before the general acceptance review check. For the specific synthetic proposal, the pinned fixture asserts that a passing checks report, a populated contributor-supplied fidelity.signed_by field and a matching accept review leave the current pointer absent. A separate fixture asserts that the maintenance path skips agent review for this case. These results are assertions in static files, not tests run for this appraisal. The implementation and companion preprint arXiv:2602.00685 form one evidence family. A catalog maintainer could verify that current.json remains absent after submitting the synthetic fixture with a matching accept review. Simulator fidelity, study outcomes and the behavior of an actual production release remain unverified.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "P",
+        "human_authority": "P",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "U",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "upstream_revision": "75a018777ddc4c7f42916f4b157df237578fb753",
+      "assessment_status": "mechanism-screened",
+      "license_status": "MIT software license in the pinned LICENSE. Rights to reused source studies and participant data and continued maintenance are unverified.",
+      "aliases": [],
+      "evidence_family": "arxiv:2602.00685"
     }
   ],
   "unresolved_identities": [],
@@ -52076,9 +52110,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 335,
+    "detailed_appraisal_count": 336,
     "portable_only_count": 105,
-    "total_repository_count": 1144,
+    "total_repository_count": 1145,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -52917,6 +52951,7 @@
     "R-1155",
     "R-1156",
     "R-1158",
-    "R-1159"
+    "R-1159",
+    "R-1161"
   ]
 }
