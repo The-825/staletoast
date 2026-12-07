@@ -1,0 +1,34 @@
+{
+  "id": "R-1162",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/ashishki/workflow-to-agent-studio/blob/379039858ccef607ca64d2600df21b3140071893/tests/integration/test_review_state.py",
+  "source_revision": "379039858ccef607ca64d2600df21b3140071893",
+  "evidence_family": "github:ashishki/workflow-to-agent-studio",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The synthetic operator-approval fixture expects a version-mismatch rejection and no saved approval when the submitted design differs from the stored version."
+    },
+    "coordination": {
+      "rating": 1,
+      "basis": "The README describes a reviewer checklist and approved implementation handoff. The pinned fixtures do not trace an implementer acting on that handoff."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "A synthetic integration fixture expects a successful review to persist an approval and audit event for the stored version. No test was executed during appraisal."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned tests provide inspectable inputs and assertions for the blueprint version checks. They supply no observed workflow or adoption outcomes."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Workflow implementers can check whether submitting an ostensibly valid blueprint against a mismatched stored version leaves approval absent. The conforming case provides a comparison."
+    }
+  },
+  "appraisal_sha256": "c9edd76190b695ac8deb064c7ee856e3ed2ca0c68077ca570785a9851157350e"
+}
