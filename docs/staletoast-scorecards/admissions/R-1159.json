@@ -1,0 +1,37 @@
+{
+  "id": "R-1159",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/zhaoqianxue/reviewpilot/blob/4f0eba44650fe27aac2bdb3993ef58aabfd69488/reviewpilot_core/screening_criteria.py",
+  "source_revision": "4f0eba44650fe27aac2bdb3993ef58aabfd69488",
+  "evidence_family": "github:zhaoqianxue/reviewpilot",
+  "patterns": [],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "The pinned code validates the submitted revision against the saved revision and accepts validated inclusion and exclusion edits, including draft saves."
+    },
+    "authority": {
+      "rating": 2,
+      "basis": "The code defines a guard rejecting unfinalized criteria, and the README describes finalization before screening. A separate fixture exercises human correction with an allowed full-text eligibility value."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "On a changed criteria save, including a draft save, the code requests stale marking for screening, retrieval, extraction, and categorization when a stage has a last valid result or a prior attempt."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "A test fixture checks the correction request and updated PRISMA counts. No upstream tests or operational runs were performed in this appraisal."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned implementation and fixtures are inspectable, including supported inputs, the stale revision check, and expected counts after a correction."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A reviewer can check whether a changed inclusion rule prevents earlier downstream results from still being marked current."
+    }
+  },
+  "appraisal_sha256": "3c34f973107d48ef31a09c6c470923cb420e06fa297df8411c81e095e9651717"
+}
