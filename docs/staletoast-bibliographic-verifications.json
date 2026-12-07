@@ -6172,6 +6172,17 @@
       "verified_date": "2026-12-06",
       "claim_verification_status": "not-verified-by-bibliographic-check",
       "checked_record": "arxiv:2611.14901v1"
+    },
+    {
+      "id": "C-473",
+      "verified_first_author": "Enes Ulas Dincer",
+      "verified_title": "Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2026,
+      "canonical_url": "https://arxiv.org/abs/2612.02316v2",
+      "verified_date": "2026-12-07",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2612.02316v2"
     }
   ]
 }

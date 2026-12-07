@@ -1,0 +1,39 @@
+{
+  "id": "C-473",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://arxiv.org/html/2612.02316v2",
+  "source_revision": "arXiv:2612.02316v2",
+  "evidence_family": "DINCER-FLEET-OVERSIGHT",
+  "patterns": [
+    "one-human-many-agents"
+  ],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The fleet study distinguishes effective needs that reach human control from needs that go unserved. The record does not establish general authorization or revocation rules."
+    },
+    "coordination": {
+      "rating": 3,
+      "basis": "The fleet comparison measures missed access to assistance and time until human control across concurrent demand levels. The effect is bounded by the two simulated tasks and tested interface."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "A bounded simulation uses human operators, observed interventions and defined control-start events in two simulated manipulation tasks."
+    },
+    "outcomes": {
+      "rating": 3,
+      "basis": "Section 5.3 reports coverage, response delay and throughput separately. Its throughput result is inconclusive. Section 5.4 reports workload by condition."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The controlled fleet study reports sample, blocks, model effects, confidence intervals and multiplicity correction. Separate cohorts and simulated tasks limit transfer."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A software workflow operator can replay fixed synthetic escalation scenarios at different concurrency levels and measure coverage, response time and useful interventions per minute."
+    }
+  },
+  "appraisal_sha256": "6d7f402420b1c4b488b301c959193e23a5c52af82783e5908a95a2fa1876e8bc"
+}
