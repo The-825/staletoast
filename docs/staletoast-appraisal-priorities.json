@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "909e432ff4dc8dfc504ee4d5e18638130c742ffc07a7ee2f20bc94f7a41ef5f6",
   "appraisal_source_sha256": "ed9906fc69076c1148a9047fde84506c1a8914334d70e93ed4a93299bda7cec9",
-  "repository_source_sha256": "6e3ba526ecf90458a171c34fa3362efe616f455ef89e15395d8a2012c71187b1",
+  "repository_source_sha256": "cc65b92b0b56a28230922dd60dc66e405f396fb229d66ac32138e17bc43d33c7",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -19116,6 +19116,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "reviewer-recommendation-and-durable-memory-disposition",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1168",
+      "repository": "robbin/agent-relay",
+      "url": "https://github.com/robbin/agent-relay",
+      "claims": [],
+      "family": "github:robbin/agent-relay",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "required-receipt-before-remote-completion",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
