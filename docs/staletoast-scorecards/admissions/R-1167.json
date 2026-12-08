@@ -1,0 +1,37 @@
+{
+  "id": "R-1167",
+  "effective_from": "2026-12-11",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/trikkago-cmyk/cortex-workflow-p0/blob/8bbaf8213ab689a6d32f24e0cb806f641135e9d4/test/vnext-phase1-store.test.js#L67-L101",
+  "source_revision": "8bbaf8213ab689a6d32f24e0cb806f641135e9d4",
+  "evidence_family": "github:trikkago-cmyk/cortex-workflow-p0",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": {
+      "rating": 2,
+      "basis": "The pinned engine and unrun direct-call fixture distinguish a reviewer recommendation from a separate acceptance call. The role of the caller is unverified."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "An unrun fixture expects a reviewer recommendation, a checkpoint candidate count, and a task-brief memory reference before a separately invoked disposition."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "Pinned engine methods and an authored bounded fixture show the input and expected disposition. The appraiser did not execute the fixture."
+    },
+    "outcomes": {
+      "rating": 0,
+      "basis": "The inspected memory review path and fixture assert state and attribution. They contain no comparison of quality, effort, or operational outcomes."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned engine and test show the request fields and expected state. The direct method fixture does not verify authentication or live behavior."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Memory workflow implementers can hold source references fixed and compare state after recommendation and after a separate acceptance call."
+    }
+  },
+  "appraisal_sha256": "3ba2b0177b8d79b57785832165a2eccc34cc5525cdee062a1b9ac0a3876f8ca8"
+}

@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "da81abbb441631d7c9f82fa48d9a2a275169d7d81b458fd6a7eb776a3f517dd9",
   "appraisal_source_sha256": "5b3815f3934a3df573f785fabe28459d01e89516538cafb6250d41a02205b075",
-  "repository_source_sha256": "b661c877d0eb3522ffdb1f4c029be19769ae200dea32a46fd882deaf590840bd",
+  "repository_source_sha256": "6e3ba526ecf90458a171c34fa3362efe616f455ef89e15395d8a2012c71187b1",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -19058,6 +19058,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "expiry-reclaim-and-stale-lease-term-rejection",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1167",
+      "repository": "trikkago-cmyk/cortex-workflow-p0",
+      "url": "https://github.com/trikkago-cmyk/cortex-workflow-p0",
+      "claims": [],
+      "family": "github:trikkago-cmyk/cortex-workflow-p0",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "reviewer-recommendation-and-durable-memory-disposition",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
