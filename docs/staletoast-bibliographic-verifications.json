@@ -6205,6 +6205,17 @@
       "verified_date": "2026-12-08",
       "claim_verification_status": "not-verified-by-bibliographic-check",
       "checked_record": "arxiv:2606.10906v2"
+    },
+    {
+      "id": "C-477",
+      "verified_first_author": "Weien Li",
+      "verified_title": "Who Takes the Lead? Model Ability and Task-Conditioned Collaboration with Humans",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2026,
+      "canonical_url": "https://arxiv.org/abs/2610.27148v1",
+      "verified_date": "2026-12-08",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2610.27148v1"
     }
   ]
 }
