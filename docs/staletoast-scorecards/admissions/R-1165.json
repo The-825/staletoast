@@ -1,0 +1,28 @@
+{
+  "id": "R-1165",
+  "effective_from": "2026-12-07",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/yzhu0225/must-bench/blob/cdc9bc2d74ae57fcc66acc31458d8546cacca911/tests/test_core.py#L69-L83",
+  "source_revision": "cdc9bc2d74ae57fcc66acc31458d8546cacca911",
+  "evidence_family": "github:yzhu0225/must-bench",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "The pinned test constructs a prediction with no selected IDs and aggregate profile metadata. It expects one false activation on a no-memory task. The tests were not run during appraisal."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned test and evaluator expose the input markers, metric denominator and expected count. The inspected README says public labels are LLM-calibrated. No user outcome is established."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A memory evaluator can hold selected IDs empty and memory_utility_mode unset, then set only memory_exposure in one synthetic prediction and compare activation counts."
+    }
+  },
+  "appraisal_sha256": "8fdbdd454f075475d34f435b6d0ebfb1b06aaf48013a60a13ffb25efa07d4061"
+}
