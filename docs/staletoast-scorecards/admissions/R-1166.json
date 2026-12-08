@@ -1,0 +1,34 @@
+{
+  "id": "R-1166",
+  "effective_from": "2026-12-11",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/jklthinking/retinue/blob/3554e73470c2ff57c08d242c9ca55daef14b60b7/tests/test_orchestration_lease.py#L129-L203",
+  "source_revision": "3554e73470c2ff57c08d242c9ca55daef14b60b7",
+  "evidence_family": "github:jklthinking/retinue",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "One unrun static fixture expects dispatch to reopen on expiry. A second expects rejection of a prior worker attempt after a second worker claims the task. Together they show the intended handoff and its recovery check."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The pinned implementation and pytest fixture provide a bounded workflow trace. The appraisal did not run the tests."
+    },
+    "outcomes": {
+      "rating": 0,
+      "basis": "The inspected engine and lease tests are scoped to state and error behavior. They contain no comparison of quality, effort or field outcomes."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned engine, fixtures and license text establish inspectable evidence with a term-omission limitation. End-to-end and concurrent execution were not verified."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Coordination implementers can compare prior and current supplied terms after ownership transfer and check omission behavior separately."
+    }
+  },
+  "appraisal_sha256": "0b010c36ae593e11f8035919cfc5bdd4cb78dd9134621f83fe26ffb0417f6091"
+}
