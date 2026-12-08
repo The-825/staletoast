@@ -6194,6 +6194,17 @@
       "verified_date": "2026-12-08",
       "claim_verification_status": "not-verified-by-bibliographic-check",
       "checked_record": "arxiv:2602.11865v1"
+    },
+    {
+      "id": "C-475",
+      "verified_first_author": "Eric Nalisnick",
+      "verified_title": "Human-AI Teaming Through the Lens of Calibration",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2026,
+      "canonical_url": "https://arxiv.org/abs/2606.10906v2",
+      "verified_date": "2026-12-08",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2606.10906v2"
     }
   ]
 }
