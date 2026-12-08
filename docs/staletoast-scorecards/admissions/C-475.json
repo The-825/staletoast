@@ -1,0 +1,34 @@
+{
+  "id": "C-475",
+  "effective_from": "2026-12-11",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://arxiv.org/html/2606.10906v2",
+  "source_revision": "arXiv:2606.10906v2",
+  "evidence_family": "NALISNICK-TEAM-CALIBRATION",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 1,
+      "basis": "The formal model specifies a router choosing one of two predictors. It does not show a worked handoff with an interacting user."
+    },
+    "execution": {
+      "rating": 1,
+      "basis": "The scoped delegation result is a theorem plus a mathematical illustration. No operational execution trace was appraised."
+    },
+    "outcomes": {
+      "rating": 0,
+      "basis": "The reviewed delegation section compares mathematical risks. It does not record observed outcome or effort comparisons for deployed delegation."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "The pinned Theorem 4.1, its proof location, and Figure 4 state the assumptions and illustrate the information boundary. Evidence is scoped to the formal result."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A routing evaluator can hold router inputs equal across two synthetic cases and vary a human-only cue to test whether the preferred predictor changes."
+    }
+  },
+  "appraisal_sha256": "b7922832dc91debaac425f766d985609c8b978f527e70343a7c7f11cf409da7a"
+}
