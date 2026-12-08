@@ -6183,6 +6183,17 @@
       "verified_date": "2026-12-07",
       "claim_verification_status": "not-verified-by-bibliographic-check",
       "checked_record": "arxiv:2612.02316v2"
+    },
+    {
+      "id": "C-474",
+      "verified_first_author": "Nenad Toma\u0161ev",
+      "verified_title": "Intelligent AI Delegation",
+      "venue_or_record_type": "arXiv preprint",
+      "year": 2026,
+      "canonical_url": "https://arxiv.org/abs/2602.11865v1",
+      "verified_date": "2026-12-08",
+      "claim_verification_status": "not-verified-by-bibliographic-check",
+      "checked_record": "arxiv:2602.11865v1"
     }
   ]
 }

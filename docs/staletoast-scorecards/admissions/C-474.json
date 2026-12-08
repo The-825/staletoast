@@ -1,0 +1,38 @@
+{
+  "id": "C-474",
+  "effective_from": "2026-12-11",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://arxiv.org/html/2602.11865v1",
+  "source_revision": "arXiv:2602.11865v1",
+  "evidence_family": "TOMASEV-INTELLIGENT-DELEGATION",
+  "patterns": [],
+  "finding_direction": "design-only",
+  "ratings": {
+    "direction": {
+      "rating": 1,
+      "basis": "Section 4.4 describes revised objectives and constraints as inputs to reassignment, without a human redirection trace."
+    },
+    "authority": {
+      "rating": 1,
+      "basis": "The paper proposes task-scoped permissions and oversight. There is no observed revocation or authority transfer."
+    },
+    "coordination": {
+      "rating": 1,
+      "basis": "Figure 2 and section 4.4 describe a reassignment cycle and propose a backup rule. No handoff was observed."
+    },
+    "execution": {
+      "rating": 1,
+      "basis": "The framework and hypothetical backup clause are conceptual. No implemented handoff or empirical execution trace was verified."
+    },
+    "outcomes": {
+      "rating": 0,
+      "basis": "The reviewed framework sections propose requirements and examples. They contain no comparison of handoff outcomes or effort."
+    },
+    "evidence": null,
+    "contribution": {
+      "rating": 2,
+      "basis": "Workflow coordinators can ask a synthetic successor to read back the scope, accountable owner and verification criterion before resuming delegated work."
+    }
+  },
+  "appraisal_sha256": "a464d56c82d84e73c6daa8a37beb0627c4318a955e337f29fbf99201886b6ee8"
+}
