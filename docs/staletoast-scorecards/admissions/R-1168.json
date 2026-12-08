@@ -1,0 +1,34 @@
+{
+  "id": "R-1168",
+  "effective_from": "2026-12-11",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/robbin/agent-relay/blob/bd64b16f47da781cb42e8302439c9bf7e8fb6662/tests/test-relay-runner-regressions.sh#L108-L143",
+  "source_revision": "bd64b16f47da781cb42e8302439c9bf7e8fb6662",
+  "evidence_family": "github:robbin/agent-relay",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The pinned macOS runner and unrun fixtures provide a worked case in which receipt failure is expected to leave the remote task accepted."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The repository contains the guarded completion path and authored failure regressions. This appraisal did not run them."
+    },
+    "outcomes": {
+      "rating": 0,
+      "basis": "The inspected fixtures assert task states and receipt history. The scoped evidence contains no comparative operational outcomes or effort measures."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned runner, regression fixture, README and MIT license provide inspectable evidence. Other clients, simultaneous retries and external side effects were not checked."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Handoff operators can compare remote state and retained local evidence after successful completion and after a required-receipt failure."
+    }
+  },
+  "appraisal_sha256": "f8ff578bcc6ac10515bf19df7b1fe5ac23a584d7929406df640b25d53a3f73b8"
+}
