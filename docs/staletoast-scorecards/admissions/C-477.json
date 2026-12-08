@@ -1,0 +1,42 @@
+{
+  "id": "C-477",
+  "effective_from": "2026-12-11",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://arxiv.org/html/2610.27148v1",
+  "source_revision": "arXiv:2610.27148v1",
+  "evidence_family": "LI-SHARED-CONTROL-MAZE",
+  "patterns": [
+    "one-human-one-agent"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 0,
+      "basis": "The researchers set a fixed shared target and instruction. Human goal or constraint redirection was outside the maze protocol."
+    },
+    "authority": {
+      "rating": 2,
+      "basis": "The agent allocates the move, while a human allocated a move can override the suggested direction. The protocol separates recommendation from execution."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "The shared state, movement log and guided handoff show how a recommendation enters the human move. The comparisons do not isolate a cooperation gain against a different coordination mechanism."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "Four participants completed the reported 480 bounded maze co-play episodes. The study is a benchmark rather than a deployed workflow."
+    },
+    "outcomes": {
+      "rating": 3,
+      "basis": "The paper reports condition-specific allocation, including a model with no positive selectivity, and separately compares team success and turn efficiency."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "The co-play design crosses model, author-operator, fixed maze seed and route advantage. The estimates remain descriptive because there are only four operators."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "An evaluator can change which partner has the shorter route while retaining the same goal and separately score allocation and guidance."
+    }
+  },
+  "appraisal_sha256": "fdea883df577b2d1c2dedbb038898b0c7365c9b1023b7c63ab113a8a0c3d058d"
+}
