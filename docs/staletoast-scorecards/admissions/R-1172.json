@@ -1,0 +1,31 @@
+{
+  "id": "R-1172",
+  "effective_from": "2026-12-11",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/dormitivegit/software-evidence-controls/blob/85048fdd71703ad78f3a2ea4a50ebc4bbfdca41a/tests/test_pm04_corpus.py#L288-L296",
+  "source_revision": "85048fdd71703ad78f3a2ea4a50ebc4bbfdca41a",
+  "evidence_family": "github:dormitivegit/software-evidence-controls",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": null,
+    "execution": {
+      "rating": 2,
+      "basis": "The pinned verifier and local fixtures show a bounded integrity-check implementation. The appraisal did not execute them."
+    },
+    "outcomes": {
+      "rating": 0,
+      "basis": "The inspected fixtures assert integrity findings and contain no comparative operational outcome measures."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "Pinned code, fixtures and license establish a checkable scope and explicit dependence on caller-provided identities."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A handoff recipient can check whether a matching manifest and root are accepted and whether independent mismatches produce different findings."
+    }
+  },
+  "appraisal_sha256": "a8a98c872427d2155f232f77e8463d7305dd83cd781bab5d2e611372ee1d4e06"
+}

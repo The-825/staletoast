@@ -52288,6 +52288,40 @@
       "license_status": "The pinned LICENSE contains the MIT license. Continued maintenance and downstream service terms are unverified.",
       "aliases": [],
       "evidence_family": "github:robbin/agent-relay"
+    },
+    {
+      "id": "R-1172",
+      "repository": "dormitivegit/software-evidence-controls",
+      "url": "https://github.com/dormitivegit/software-evidence-controls",
+      "snapshot_commit": "85048fdd71703ad78f3a2ea4a50ebc4bbfdca41a",
+      "snapshot_date": "2026-12-08",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "caller-pinned-corpus-manifest-and-root",
+      "category": "task-coordination",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/dormitivegit/software-evidence-controls/blob/85048fdd71703ad78f3a2ea4a50ebc4bbfdca41a/tests/test_pm04_corpus.py#L288-L296",
+      "evidence_note": "PM-04 compares an optional caller-supplied SHA-256 with the SHA-256 of the exact manifest bytes. It separately checks caller-supplied expected source roots against the stored lexical and real root sequences. An unrun fixture supplies a correct digest and root, then changes the digest alone and then both inputs. Its assertions expect a pass for the match and distinct integrity findings for a wrong digest and a wrong root. Another fixture expects a wrong root to stop source-level verification. A bounded check can vary each caller-supplied identity while holding the same manifest and corpus fixed. The check does not establish that selected roots or exclusions are complete. No deployment or test execution was observed.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "U",
+        "workflow_state": "U",
+        "human_authority": "U",
+        "memory_context": "U",
+        "trace_recovery": "P",
+        "evaluation_surface": "P",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "upstream_revision": "85048fdd71703ad78f3a2ea4a50ebc4bbfdca41a",
+      "assessment_status": "mechanism-screened",
+      "license_status": "The pinned root LICENSE identifies itself as Apache License 2.0. Downstream artifact rights and ongoing maintenance were not assessed.",
+      "aliases": [],
+      "evidence_family": "github:dormitivegit/software-evidence-controls"
     }
   ],
   "unresolved_identities": [],
@@ -52314,9 +52348,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 342,
+    "detailed_appraisal_count": 343,
     "portable_only_count": 105,
-    "total_repository_count": 1151,
+    "total_repository_count": 1152,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -53162,6 +53196,7 @@
     "R-1165",
     "R-1166",
     "R-1167",
-    "R-1168"
+    "R-1168",
+    "R-1172"
   ]
 }

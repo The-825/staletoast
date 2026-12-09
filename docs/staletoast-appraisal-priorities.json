@@ -4,7 +4,7 @@
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "3b128302b2e2e7c7d9bff9607c4eafd2246f912cae5d6c6d4bcc852ba002fb0f",
   "appraisal_source_sha256": "0cda67e41df21dc340a11a98e30c3ae2730663574d7a36f0ea870ebaa6eec09f",
-  "repository_source_sha256": "cc65b92b0b56a28230922dd60dc66e405f396fb229d66ac32138e17bc43d33c7",
+  "repository_source_sha256": "26266bfbe26e688473e7fac25dcf99c94990ed955bcfa44aa78dd738a562af3c",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
   "rank_meaning": "dense priority groups; ties remain ties, stable IDs order display only",
@@ -19154,6 +19154,24 @@
       "review_depth": "readme-screened",
       "lifecycle": "unknown",
       "selection_aspect": "required-receipt-before-remote-completion",
+      "appraisal_state": "source-screened",
+      "appraisal_priority_rank": 18,
+      "priority_key": [
+        17,
+        0,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "R-1172",
+      "repository": "dormitivegit/software-evidence-controls",
+      "url": "https://github.com/dormitivegit/software-evidence-controls",
+      "claims": [],
+      "family": "github:dormitivegit/software-evidence-controls",
+      "review_depth": "readme-screened",
+      "lifecycle": "unknown",
+      "selection_aspect": "caller-pinned-corpus-manifest-and-root",
       "appraisal_state": "source-screened",
       "appraisal_priority_rank": 18,
       "priority_key": [
