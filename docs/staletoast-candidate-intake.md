@@ -71,10 +71,10 @@ rank, movement, rank reasons, evidence state, and history link. A drop from a
 chart does not delete an archived source or reverse a prior appraisal. Re-rank
 only on a logged new source, claim need, contradiction, correction, or material
 change, and preserve the previous rank and date.
-Chart publication and dated history now ship through the
-[discovery builder and workflow guide](discovery-charts-and-workflows.md).
-Priority generation, source-link errata and archive retention follow that
-document's current contract.
+Chart publication and dated history ship through
+[weekly Hot100 preparation](weekly-hot100.md) and
+[how the Hot 100 judges](hot100-method.md). Source-link errata live in
+`staletoast-chart-link-corrections.json`.
 
 ## Reviewed downstream handoff
 
