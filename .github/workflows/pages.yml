@@ -115,20 +115,20 @@ jobs:
       - id: deployment
         if: steps.published.outputs.published != 'true' && steps.verify.outputs.stale != 'true'
         continue-on-error: true
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
       - name: Wait for the artifact index
         if: steps.deployment.outcome == 'failure'
         run: sleep 20
       - id: deployment_retry
         if: steps.deployment.outcome == 'failure'
         continue-on-error: true
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
       - name: Wait for the artifact index again
         if: steps.deployment_retry.outcome == 'failure'
         run: sleep 40
       - id: deployment_final
         if: steps.deployment_retry.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
   # A build that finds main already moved publishes nothing. This run hands off to
   # a fresh one on current main, so the newer site still goes out when the commit
   # that moved main touched nothing that starts a publish itself.
