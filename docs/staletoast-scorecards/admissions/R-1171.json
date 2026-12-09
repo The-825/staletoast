@@ -1,0 +1,31 @@
+{
+  "id": "R-1171",
+  "effective_from": "2026-12-11",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://github.com/3338902669-ops/agent-orchestra/blob/aff49cfe4d2bff3fd9f6a68730a5a32fb709154a/scripts/orchestrator/lib.mjs#L741-L787",
+  "source_revision": "aff49cfe4d2bff3fd9f6a68730a5a32fb709154a",
+  "evidence_family": "github:3338902669-ops/agent-orchestra",
+  "patterns": [],
+  "ratings": {
+    "direction": null,
+    "authority": null,
+    "coordination": {
+      "rating": 2,
+      "basis": "The supplied task state and scripted scenario illustrate a second claim on the same resource being refused while a competing live lock exists."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "The pinned library implements a bounded state update and the benchmark supplies a scripted call path. This appraisal did not execute it."
+    },
+    "outcomes": null,
+    "evidence": {
+      "rating": 2,
+      "basis": "The exact pin exposes the state machine, a scenario and the restriction that the baseline sets its own conflict count."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "A local operator can test whether a second claim is rejected under an existing same-resource lock and accepted when no competitor holds it."
+    }
+  },
+  "appraisal_sha256": "2212ef586a75212f91f46d2d70f21e3cc1b09e922f8249aa3e5d61043ff89cc7"
+}

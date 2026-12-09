@@ -52322,6 +52322,40 @@
       "license_status": "The pinned root LICENSE identifies itself as Apache License 2.0. Downstream artifact rights and ongoing maintenance were not assessed.",
       "aliases": [],
       "evidence_family": "github:dormitivegit/software-evidence-controls"
+    },
+    {
+      "id": "R-1171",
+      "repository": "3338902669-ops/agent-orchestra",
+      "url": "https://github.com/3338902669-ops/agent-orchestra",
+      "snapshot_commit": "aff49cfe4d2bff3fd9f6a68730a5a32fb709154a",
+      "snapshot_date": "2026-12-08",
+      "stars_observed": null,
+      "popularity_observed_date": null,
+      "selection_aspect": "workspace-resource-claim-conflict",
+      "category": "task-coordination",
+      "lifecycle": "unknown",
+      "evidence_depth": "readme-screened",
+      "evidence_pointer": "https://github.com/3338902669-ops/agent-orchestra/blob/aff49cfe4d2bff3fd9f6a68730a5a32fb709154a/scripts/orchestrator/lib.mjs#L741-L787",
+      "evidence_note": "The pinned state library checks a proposed resource claim against other live task locks in the supplied state. It compares normalized resource identities and treats files inside a claimed directory as overlapping resources. Its scripted benchmark creates two tasks for the same file, calls the claim function for the first and records whether the second claim is rejected. The single-agent and naive multi-agent comparator paths share a scripted function that assigns the conflict count directly. The scenario therefore illustrates the local claim rule. It does not establish fewer conflicts in live teams or atomic cross-process locking. A bounded check can keep the file and state fixed and compare the second claim while the first task holds the resource and after the competing claim is absent. No upstream code was executed.",
+      "claims": [],
+      "mechanisms": {
+        "collaboration_topology": "P",
+        "workflow_state": "P",
+        "human_authority": "U",
+        "memory_context": "U",
+        "trace_recovery": "U",
+        "evaluation_surface": "P",
+        "collaboration_baseline": "U",
+        "cost_burden": "U",
+        "change_expiry": "U",
+        "independent_verification": "U",
+        "interoperability": "U"
+      },
+      "upstream_revision": "aff49cfe4d2bff3fd9f6a68730a5a32fb709154a",
+      "assessment_status": "mechanism-screened",
+      "license_status": "The pinned root LICENSE identifies itself as Apache License 2.0. Separate specification rights and long-term maintenance were not assessed.",
+      "aliases": [],
+      "evidence_family": "github:3338902669-ops/agent-orchestra"
     }
   ],
   "unresolved_identities": [],
@@ -52348,9 +52382,9 @@
     "authority": "descriptive-only"
   },
   "review_summary": {
-    "detailed_appraisal_count": 343,
+    "detailed_appraisal_count": 344,
     "portable_only_count": 105,
-    "total_repository_count": 1152,
+    "total_repository_count": 1153,
     "latest_review_wave": "R4",
     "latest_review_wave_count": 106,
     "portable_only_triaged_count": 105,
@@ -53197,6 +53231,7 @@
     "R-1166",
     "R-1167",
     "R-1168",
-    "R-1172"
+    "R-1172",
+    "R-1171"
   ]
 }
