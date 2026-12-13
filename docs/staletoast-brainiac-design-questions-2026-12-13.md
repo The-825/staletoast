@@ -57,6 +57,29 @@ here can change Brainiac's rules. No private data is in this file.
 | BQ-26 | Coordination | How should work be split across agents and model families so no one hoards it and handoffs hold? | CI-016, CI-005, CI-013 |
 | BQ-27 | Cost | When does starting small and escalating beat starting large, counting cost and rework? | CI-004, CI-001, CI-005 |
 
+## D. One adversarial question per Brainiac model
+
+Each asks for the strongest critiques, failure cases and attacks on the model's
+approach. Counter-evidence is rated beside the supporting research, so a concept
+that keeps losing to its critics drops in rating. Today four cited claims record
+contrary or limiting evidence (CI-001, CI-005, CI-012, CI-016), and every claim
+has a null case; these questions ask for more.
+
+| ID | Model | Adversarial question | Extends |
+|---|---|---|---|
+| BQ-28 | Decision | When does scoring work before it starts pick the wrong work, or cost more than it saves? | CI-001 contrary evidence |
+| BQ-29 | Memory | How do shared records go wrong: stale facts trusted, poisoned entries, or records nobody reads? | CI-008, CI-009 null cases |
+| BQ-30 | Risk | Which attacks or edge cases slip past consequence tiers and data-boundary checks? | CI-007, CI-010 null cases |
+| BQ-31 | Judgment | When does routing decisions to a person make outcomes worse, through fatigue, rubber-stamping or delay? | CI-003, CI-013 |
+| BQ-32 | Context | When does a front-door summary mislead an agent more than reading the source would? | CI-014 null case |
+| BQ-33 | Verification | When does cross-family review miss what same-family review catches, or agree on the same mistake? | CI-017 null case |
+| BQ-34 | Feedback | When do process grades reward following the steps over a good outcome? | CI-002, CI-001 contrary evidence |
+| BQ-35 | Learning | When do rules made from repeated corrections harden a mistake or block a better approach? | none |
+| BQ-36 | Voice | When does a strict voice standard cut clarity or trust for some readers? | CI-012 contrary evidence |
+| BQ-37 | Workflow | When do fixed plays and gates slow urgent or unusual work more than they protect it? | CI-016 contrary evidence |
+| BQ-38 | Coordination | When does splitting work across agents and families lose context or create conflicts the split was meant to prevent? | CI-016, CI-005 contrary evidence |
+| BQ-39 | Cost | When does starting on a smaller model cost more in rework, delay and review than starting large? | CI-004, CI-001 contrary evidence |
+
 BQ-03 and BQ-23 ask the same thing from two directions and should share one scout
 pass. BQ-04 and BQ-27 likewise.
 
