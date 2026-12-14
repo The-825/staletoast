@@ -1,0 +1,584 @@
+{
+  "title": "Sources we built on",
+  "as_of": "2026-08-13",
+  "recorded": "2026-12-13",
+  "provenance": "Scout ledger from the 825 founder's own portal build, July to August 2026. The private origin page was retired on December 13, 2026. This record keeps the source, date, outcome and the concept borrowed, never private details of the build.",
+  "status_definitions": {
+    "shipped": "The idea is in use.",
+    "docketed": "Accepted as a follow-up but not built.",
+    "bookmark": "Kept for reference.",
+    "passed": "Evaluated and declined."
+  },
+  "docket_rule": "A docket without a close date goes stale. 34 of 72 ideas were docketed and never closed on the original page.",
+  "principle": "Borrow the pattern, not the dependency.",
+  "rows": [
+    {
+      "url": "https://github.com/microsoft/agent-governance-toolkit",
+      "label": "microsoft/agent-governance-toolkit",
+      "scout_batch": "agent-governance-toolkit",
+      "date": "2026-07-31",
+      "status": "docketed",
+      "concept": "Borrowed an explicit confirmation gate for write tools that cannot be undone; docketed."
+    },
+    {
+      "url": "https://github.com/Riccardo8888/agent-link",
+      "label": "Riccardo8888/agent-link",
+      "scout_batch": "agent-link",
+      "date": "2026-08-11",
+      "status": "docketed",
+      "concept": "Borrowed typed coordination tools for agent-to-agent messages in place of parsing shell output; docketed."
+    },
+    {
+      "url": "https://neoneye.github.io/agent-memory-atlas",
+      "label": "neoneye.github.io/agent-memory-atlas",
+      "scout_batch": "agent-memory-atlas, atlas-mining",
+      "date": "2026-08-08",
+      "status": "shipped",
+      "concept": "Borrowed a retrieval exam that probes for results that must not appear, plus a dedup pattern for kept memory records; shipped, and the atlas stays a reference taxonomy."
+    },
+    {
+      "url": "https://github.com/hesreallyhim/awesome-claude-code",
+      "label": "hesreallyhim/awesome-claude-code",
+      "scout_batch": "awesome-claude-code, claude-ecosystem-sweep",
+      "date": "2026-08-11",
+      "status": "passed",
+      "concept": "Considered listing our build in this curated directory; not submitted because the project was too new for the listing rules."
+    },
+    {
+      "url": "https://github.com/basicmachines-co/basic-memory",
+      "label": "basicmachines-co/basic-memory",
+      "scout_batch": "basic-memory",
+      "date": "2026-07-25",
+      "status": "shipped",
+      "concept": "Borrowed a relates-to link field between recorded conclusions; shipped in our memory schema."
+    },
+    {
+      "url": "https://github.com/basicmachines-co/basic-memory-skills",
+      "label": "basicmachines-co/basic-memory-skills",
+      "scout_batch": "basic-memory-skills",
+      "date": "2026-07-25",
+      "status": "docketed",
+      "concept": "Borrowed a memory defragmentation idea as an auditor for stale memory entries; docketed."
+    },
+    {
+      "url": "https://github.com/vishalsachdev/canvas-mcp",
+      "label": "vishalsachdev/canvas-mcp",
+      "scout_batch": null,
+      "date": "2026-07-20",
+      "status": "docketed",
+      "concept": "Borrowed an accessibility (WCAG) check catalog and an author-name tokenization pattern; docketed."
+    },
+    {
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "label": "ChromeDevTools/chrome-devtools-mcp",
+      "scout_batch": "chrome-devtools-mcp",
+      "date": "2026-07-20",
+      "status": "shipped",
+      "concept": "Adopted on one local machine for attended form setup and live browser inspection of our build; in use."
+    },
+    {
+      "url": "https://github.com/datumbrain/claude-code-privacy-guard",
+      "label": "datumbrain/claude-code-privacy-guard",
+      "scout_batch": "claude-code-privacy-guard",
+      "date": "2026-08-09",
+      "status": "shipped",
+      "concept": "Passed on the tool and built our own prompt-time secrets guard hook from the idea; shipped."
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code-security-review",
+      "label": "anthropics/claude-code-security-review",
+      "scout_batch": "claude-ecosystem-sweep",
+      "date": "2026-07-17",
+      "status": "shipped",
+      "concept": "Adopted an automated security review workflow on pull requests that change backend services; shipped."
+    },
+    {
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "label": "anthropics/claude-plugins-official",
+      "scout_batch": "claude-ecosystem-sweep",
+      "date": "2026-07-17",
+      "status": "shipped",
+      "concept": "Vendored one published agent skill by copy at a pinned commit; shipped."
+    },
+    {
+      "url": "https://github.com/upstash/context7",
+      "label": "upstash/context7",
+      "scout_batch": "claude-ecosystem-sweep",
+      "date": "2026-07-17",
+      "status": "passed",
+      "concept": "Passed: documentation search servers were judged an injection channel into agent context."
+    },
+    {
+      "url": "https://github.com/vercel-labs/skills",
+      "label": "vercel-labs/skills",
+      "scout_batch": "claude-ecosystem-sweep",
+      "date": "2026-07-17",
+      "status": "docketed",
+      "concept": "Informed a rule to vendor skills by copying a pinned file rather than installing them blindly; docketed."
+    },
+    {
+      "url": "https://github.com/kid-sid/claude-spellbook",
+      "label": "kid-sid/claude-spellbook",
+      "scout_batch": "claude-spellbook",
+      "date": "2026-07-04",
+      "status": "bookmark",
+      "concept": "Kept as a skill design reference; hybrid retrieval noted as a future upgrade path."
+    },
+    {
+      "url": "https://github.com/tirth8205/code-review-graph",
+      "label": "tirth8205/code-review-graph",
+      "scout_batch": "code-review-graph",
+      "date": "2026-07-26",
+      "status": "bookmark",
+      "concept": "Kept for an opt-in trial on one local machine of an impact-radius tool before a large refactor."
+    },
+    {
+      "url": "https://github.com/Abhijeet777ui/contextops",
+      "label": "Abhijeet777ui/contextops",
+      "scout_batch": "contextops-contextos-flightplan",
+      "date": "2026-08-11",
+      "status": "docketed",
+      "concept": "Borrowed the idea of inspecting the assembled context payload for bloat at read time; docketed."
+    },
+    {
+      "url": "https://github.com/DTM-repo/Context-OS",
+      "label": "DTM-repo/Context-OS",
+      "scout_batch": "contextops-contextos-flightplan",
+      "date": "2026-08-11",
+      "status": "docketed",
+      "concept": "Same context-bloat inspection idea, from a second source; docketed."
+    },
+    {
+      "url": "https://github.com/DataFog/datafog-python",
+      "label": "DataFog/datafog-python",
+      "scout_batch": "datafog-pii-firewall",
+      "date": "2026-08-09",
+      "status": "shipped",
+      "concept": "Passed on the library, but it surfaced a bug where our own privacy filter echoed raw values; the fix shipped."
+    },
+    {
+      "url": "https://github.com/devoteamgcloud/dataform-assertions",
+      "label": "devoteamgcloud/dataform-assertions",
+      "scout_batch": "dataform-assertions",
+      "date": "2026-08-05",
+      "status": "shipped",
+      "concept": "Borrowed a not-null and unique assertion pair as local data checks with no new dependency; shipped."
+    },
+    {
+      "url": "https://github.com/Dicklesworthstone/destructive_command_guard",
+      "label": "Dicklesworthstone/destructive_command_guard",
+      "scout_batch": "destructive-command-guard",
+      "date": "2026-07-14",
+      "status": "shipped",
+      "concept": "Borrowed a deny list for destructive commands, extended to block direct database write calls from agents; shipped."
+    },
+    {
+      "url": "https://github.com/Harshitk-cp/engram",
+      "label": "Harshitk-cp/engram",
+      "scout_batch": "engram-cortexgraph",
+      "date": "2026-08-08",
+      "status": "docketed",
+      "concept": "Refined a planned decay formula for memory health scoring; docketed."
+    },
+    {
+      "url": "https://github.com/prefrontal-systems/cortexgraph",
+      "label": "prefrontal-systems/cortexgraph",
+      "scout_batch": "engram-cortexgraph",
+      "date": "2026-08-08",
+      "status": "docketed",
+      "concept": "Refined a planned rule to promote memories based on actual use; docketed."
+    },
+    {
+      "url": "https://github.com/ussumant/useful-agent-skills",
+      "label": "ussumant/useful-agent-skills",
+      "scout_batch": "fable-low-power",
+      "date": "2026-08-12",
+      "status": "docketed",
+      "concept": "Borrowed a usage-window-aware model downshift that runs only when triggered; docketed."
+    },
+    {
+      "url": "https://github.com/Sahir619/fable-method",
+      "label": "Sahir619/fable-method",
+      "scout_batch": "fable-method",
+      "date": "2026-08-08",
+      "status": "docketed",
+      "concept": "Borrowed a bounded retry stop line and a trap-fixture evaluation; docketed."
+    },
+    {
+      "url": "https://github.com/mrtooher/fable-mode",
+      "label": "mrtooher/fable-mode",
+      "scout_batch": "fable-mode",
+      "date": "2026-07-04",
+      "status": "shipped",
+      "concept": "Passed on the skill; the recurring finding shipped as an adversarial verification step before shipping."
+    },
+    {
+      "url": "https://github.com/github/gh-aw",
+      "label": "github/gh-aw",
+      "scout_batch": "gh-aw",
+      "date": "2026-08-02",
+      "status": "docketed",
+      "concept": "Borrowed a rule to withhold shell access from headless agents whose task is only git and pull request mechanics; docketed."
+    },
+    {
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "label": "Graphify-Labs/graphify",
+      "scout_batch": "graphify",
+      "date": "2026-07-11",
+      "status": "bookmark",
+      "concept": "Scoped a one-off trial for planning a large front-end file split; not installed, kept for reference."
+    },
+    {
+      "url": "https://github.com/mudler/LocalRecall",
+      "label": "mudler/LocalRecall",
+      "scout_batch": "localrecall",
+      "date": "2026-07-11",
+      "status": "docketed",
+      "concept": "Passed on the service and borrowed a hybrid lexical plus dense retrieval pattern for our knowledge search; docketed."
+    },
+    {
+      "url": "https://github.com/googleapis/genai-toolbox",
+      "label": "googleapis/genai-toolbox",
+      "scout_batch": "mcp-toolbox-databases",
+      "date": "2026-07-20",
+      "status": "shipped",
+      "concept": "Did not deploy; borrowed a blocked write mode as a standing rule in our agent prompts; shipped."
+    },
+    {
+      "url": "https://github.com/mem0ai/mem0",
+      "label": "mem0ai/mem0",
+      "scout_batch": "mem0",
+      "date": "2026-07-11",
+      "status": "docketed",
+      "concept": "Passed on the dependency and planned a native hybrid retrieval pattern with full-text indexing and rank fusion; docketed."
+    },
+    {
+      "url": "https://github.com/microsoft/conductor",
+      "label": "microsoft/conductor",
+      "scout_batch": "microsoft-conductor",
+      "date": "2026-07-30",
+      "status": "passed",
+      "concept": "Passed: every piece already had an equivalent in our build."
+    },
+    {
+      "url": "https://github.com/teng-lin/notebooklm-py",
+      "label": "teng-lin/notebooklm-py",
+      "scout_batch": "notebooklm-py",
+      "date": "2026-07-11",
+      "status": "shipped",
+      "concept": "Named as the documented fallback client for a notebook sync if the current client breaks; in use."
+    },
+    {
+      "url": "https://github.com/thisisnsh/planx",
+      "label": "thisisnsh/planx",
+      "scout_batch": "planx",
+      "date": "2026-08-12",
+      "status": "docketed",
+      "concept": "Borrowed the idea of durable session plans for large or protected-path changes; docketed."
+    },
+    {
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "label": "DietrichGebert/ponytail",
+      "scout_batch": "ponytail",
+      "date": "2026-07-11",
+      "status": "shipped",
+      "concept": "Borrowed a decision ladder to follow before writing new code; shipped in our coding conventions."
+    },
+    {
+      "url": "https://github.com/github/github-mcp-server",
+      "label": "github/github-mcp-server",
+      "scout_batch": "repo-discovery-tooling",
+      "date": "2026-07-17",
+      "status": "passed",
+      "concept": "Passed: the existing GitHub connector already covered repository and code search."
+    },
+    {
+      "url": "https://github.com/Arindam200/reddit-mcp",
+      "label": "Arindam200/reddit-mcp",
+      "scout_batch": "repo-discovery-tooling",
+      "date": "2026-07-17",
+      "status": "bookmark",
+      "concept": "Kept as the pattern source if community listening is ever built."
+    },
+    {
+      "url": "https://github.com/Hawstein/mcp-server-reddit",
+      "label": "Hawstein/mcp-server-reddit",
+      "scout_batch": "repo-discovery-tooling",
+      "date": "2026-07-17",
+      "status": "passed",
+      "concept": "Passed: a local-process server with a low bus factor, versus owning about 100 lines ourselves."
+    },
+    {
+      "url": "https://github.com/praw-dev/praw",
+      "label": "praw-dev/praw",
+      "scout_batch": "repo-discovery-tooling",
+      "date": "2026-07-17",
+      "status": "bookmark",
+      "concept": "Kept as the library to use if a community listening tool is ever built."
+    },
+    {
+      "url": "https://github.com/bjgreenberg/senior-engineering-partner",
+      "label": "bjgreenberg/senior-engineering-partner",
+      "scout_batch": "senior-engineering-partner",
+      "date": "2026-07-04",
+      "status": "shipped",
+      "concept": "Borrowed an explicit risk-tier statement for agent instructions and added shell script linting to CI; shipped."
+    },
+    {
+      "url": "https://github.com/stanford-earth/stanford_r25",
+      "label": "stanford-earth/stanford_r25",
+      "scout_batch": null,
+      "date": "2026-08-10",
+      "status": "docketed",
+      "concept": "Used as feasibility evidence for reading from a scheduling system's web services; an access request was queued; docketed."
+    },
+    {
+      "url": "https://github.com/kepano/obsidian-skills",
+      "label": "kepano/obsidian-skills",
+      "scout_batch": "skills-batch",
+      "date": "2026-08-10",
+      "status": "shipped",
+      "concept": "One of six sources behind three small habit additions: rewind over correct, compactor ranking and blame lookups; shipped."
+    },
+    {
+      "url": "https://github.com/1f916-ai/1f916",
+      "label": "1f916-ai/1f916",
+      "scout_batch": "skills-batch",
+      "date": "2026-08-10",
+      "status": "shipped",
+      "concept": "One of six sources behind three small habit additions: rewind over correct, compactor ranking and blame lookups; shipped."
+    },
+    {
+      "url": "https://github.com/RohanAdwankar/ws-term",
+      "label": "RohanAdwankar/ws-term",
+      "scout_batch": "skills-batch",
+      "date": "2026-08-10",
+      "status": "shipped",
+      "concept": "One of six sources behind three small habit additions: rewind over correct, compactor ranking and blame lookups; shipped."
+    },
+    {
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "label": "shanraisshan/claude-code-best-practice",
+      "scout_batch": "skills-batch",
+      "date": "2026-08-10",
+      "status": "shipped",
+      "concept": "One of six sources behind three small habit additions: rewind over correct, compactor ranking and blame lookups; shipped."
+    },
+    {
+      "url": "https://github.com/Blaise-g/germinai-skills",
+      "label": "Blaise-g/germinai-skills",
+      "scout_batch": "skills-batch",
+      "date": "2026-08-10",
+      "status": "shipped",
+      "concept": "One of six sources behind three small habit additions: rewind over correct, compactor ranking and blame lookups; shipped."
+    },
+    {
+      "url": "https://github.com/niksh06/cogit",
+      "label": "niksh06/cogit",
+      "scout_batch": "skills-batch",
+      "date": "2026-08-10",
+      "status": "shipped",
+      "concept": "One of six sources behind three small habit additions: rewind over correct, compactor ranking and blame lookups; shipped."
+    },
+    {
+      "url": "https://github.com/bleak-ai/gcontext",
+      "label": "bleak-ai/gcontext",
+      "scout_batch": "skills-batch-b",
+      "date": "2026-08-10",
+      "status": "shipped",
+      "concept": "One of four sources behind two small borrows: uncontrolled-channel vocabulary and red-first test discipline; shipped."
+    },
+    {
+      "url": "https://github.com/SohailKhan0525/skills",
+      "label": "SohailKhan0525/skills",
+      "scout_batch": "skills-batch-b",
+      "date": "2026-08-10",
+      "status": "shipped",
+      "concept": "One of four sources behind two small borrows: uncontrolled-channel vocabulary and red-first test discipline; shipped."
+    },
+    {
+      "url": "https://github.com/randommonicle/claude-skills",
+      "label": "randommonicle/claude-skills",
+      "scout_batch": "skills-batch-b",
+      "date": "2026-08-10",
+      "status": "shipped",
+      "concept": "One of four sources behind two small borrows: uncontrolled-channel vocabulary and red-first test discipline; shipped."
+    },
+    {
+      "url": "https://github.com/OpenSenseNova/SenseNova-Skills",
+      "label": "OpenSenseNova/SenseNova-Skills",
+      "scout_batch": "skills-batch-b",
+      "date": "2026-08-10",
+      "status": "shipped",
+      "concept": "One of four sources behind two small borrows: uncontrolled-channel vocabulary and red-first test discipline; shipped."
+    },
+    {
+      "url": "https://github.com/AtlasCloudAI/atlas-cloud-skills",
+      "label": "AtlasCloudAI/atlas-cloud-skills",
+      "scout_batch": "skills-batch-c",
+      "date": "2026-08-11",
+      "status": "docketed",
+      "concept": "Borrowed capability-degradation reporting for our model routing guide; docketed."
+    },
+    {
+      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "label": "VoltAgent/awesome-agent-skills",
+      "scout_batch": "skills-batch-c",
+      "date": "2026-08-11",
+      "status": "bookmark",
+      "concept": "Kept as a discovery source for future scout runs."
+    },
+    {
+      "url": "https://github.com/sqlfluff/sqlfluff",
+      "label": "sqlfluff/sqlfluff",
+      "scout_batch": "sqlfluff",
+      "date": "2026-07-30",
+      "status": "docketed",
+      "concept": "Scoped a SQL lint job as a follow-up; docketed."
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-dataplex-auto-data-quality",
+      "label": "GoogleCloudPlatform/terraform-google-dataplex-auto-data-quality",
+      "scout_batch": "terraform-dataplex-adq",
+      "date": "2026-07-11",
+      "status": "docketed",
+      "concept": "Borrowed the pattern, not the module, for a future scheduled data quality scan; docketed."
+    },
+    {
+      "url": "https://github.com/Mibayy/token-savior",
+      "label": "Mibayy/token-savior",
+      "scout_batch": "token-savior",
+      "date": "2026-08-08",
+      "status": "docketed",
+      "concept": "Skipped the install and logged two future dockets: memory health scoring and a post-tool output compactor."
+    },
+    {
+      "url": "https://github.com/uber/piranha",
+      "label": "uber/piranha",
+      "scout_batch": "uber-piranha",
+      "date": "2026-07-20",
+      "status": "shipped",
+      "concept": "Borrowed a two-way lint that finds stale feature flag references; shipped."
+    },
+    {
+      "url": "https://github.com/UniTime/unitime",
+      "label": "UniTime/unitime",
+      "scout_batch": "unitime",
+      "date": "2026-07-31",
+      "status": "docketed",
+      "concept": "Passed on the system as a duplicate of existing scheduling tools; the one borrowable idea waits on vendor API access; docketed."
+    },
+    {
+      "url": "https://github.com/Unleash/unleash",
+      "label": "Unleash/unleash",
+      "scout_batch": "unleash",
+      "date": "2026-07-29",
+      "status": "docketed",
+      "concept": "Borrowed a flag type field with an expected lifetime per type for feature flags; docketed."
+    },
+    {
+      "url": "https://github.com/JCarterJohnson/vibecoded-design-tells",
+      "label": "JCarterJohnson/vibecoded-design-tells",
+      "scout_batch": "vibecoded-design-tells",
+      "date": "2026-07-04",
+      "status": "shipped",
+      "concept": "Borrowed a pre-push lint for dash overuse and filler cadence in prose; shipped."
+    },
+    {
+      "url": "https://github.com/LouPineWays/vibecoding-common-sense",
+      "label": "LouPineWays/vibecoding-common-sense",
+      "scout_batch": "vibecoding-common-sense",
+      "date": "2026-08-12",
+      "status": "docketed",
+      "concept": "Borrowed a log field for recording when a skill misfires; docketed."
+    },
+    {
+      "url": "https://github.com/addyosmani/agent-skills",
+      "label": "addyosmani/agent-skills",
+      "scout_batch": "agent-tooling-batch",
+      "date": "2026-08-12",
+      "status": "docketed",
+      "concept": "Borrowed an anti-rationalization checklist table for operator habits; docketed."
+    },
+    {
+      "url": "https://github.com/vitali87/code-graph-rag",
+      "label": "vitali87/code-graph-rag",
+      "scout_batch": "agent-tooling-batch",
+      "date": "2026-08-12",
+      "status": "bookmark",
+      "concept": "Named as the preferred call-graph trial over a similar tool for a large file split; kept for reference."
+    },
+    {
+      "url": "https://github.com/cloud-custodian/cloud-custodian",
+      "label": "cloud-custodian/cloud-custodian",
+      "scout_batch": "infra-agent-tooling-batch",
+      "date": "2026-08-13",
+      "status": "docketed",
+      "concept": "Borrowed a scheduled cloud policy compliance sweep to complement existing infrastructure checks; docketed."
+    },
+    {
+      "url": "https://github.com/browserbase/stagehand",
+      "label": "browserbase/stagehand",
+      "scout_batch": "infra-agent-tooling-batch",
+      "date": "2026-08-13",
+      "status": "docketed",
+      "concept": "Borrowed self-healing natural language browser locators as a future fix for flaky tests; docketed."
+    },
+    {
+      "url": "https://github.com/aashaexo/soundshuman",
+      "label": "aashaexo/soundshuman",
+      "scout_batch": "skills-tooling-batch",
+      "date": "2026-08-13",
+      "status": "docketed",
+      "concept": "Borrowed a broader pattern catalog and weighted scoring for our prose style lint; docketed."
+    },
+    {
+      "url": "https://github.com/browser-use/browser-use",
+      "label": "browser-use/browser-use",
+      "scout_batch": "skills-tooling-batch",
+      "date": "2026-08-13",
+      "status": "docketed",
+      "concept": "Noted as an attended-only form-filling candidate, never autonomous; docketed with caveats."
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code-action",
+      "label": "anthropics/claude-code-action",
+      "scout_batch": "anthropic-official-batch",
+      "date": "2026-08-13",
+      "status": "docketed",
+      "concept": "Borrowed a live checkbox progress pattern for pull requests, to try on the next batch; docketed."
+    },
+    {
+      "url": "https://github.com/anthropics/courses",
+      "label": "anthropics/courses",
+      "scout_batch": "anthropic-official-batch",
+      "date": "2026-08-13",
+      "status": "docketed",
+      "concept": "Borrowed a labeled answer-quality evaluation set for a domain question tool; docketed."
+    },
+    {
+      "url": "https://github.com/anthropics/claude-cookbooks",
+      "label": "anthropics/claude-cookbooks",
+      "scout_batch": "anthropic-official-batch",
+      "date": "2026-08-13",
+      "status": "docketed",
+      "concept": "Same evaluation set idea as the previous source; retrieval and tool-use patterns were confirmed as already in place; docketed."
+    },
+    {
+      "url": "https://github.com/JaWaMi73/AutoDream",
+      "label": "JaWaMi73/AutoDream",
+      "scout_batch": "autodream-jawami73 (scout-discover)",
+      "date": "2026-08-12",
+      "status": "docketed",
+      "concept": "Borrowed date normalization for memory cleanup and a hook-triggered active capture idea; docketed."
+    },
+    {
+      "url": "https://github.com/vectorize-io/hindsight",
+      "label": "vectorize-io/hindsight",
+      "scout_batch": "hindsight-vectorize (scout-discover)",
+      "date": "2026-08-12",
+      "status": "docketed",
+      "concept": "Named reflect as a memory teaching category for our memory cleanup and rollup scripts; docketed."
+    }
+  ]
+}

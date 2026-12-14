@@ -5,6 +5,7 @@ import re
 from pathlib import Path
 from ledger_markdown import cells, source_link
 from build_priorities import identified_rows
+import build_lineage as lineage
 import build_scope_map as scope_map
 import collaboration_rubric as rubric
 from intake_state import AUTOMATED, IntakeState, validate_catalog_semantics
@@ -212,3 +213,4 @@ if __name__ == "__main__":
         encoding="utf-8",
         newline="\n",
     )
+    lineage.write_web_view()
