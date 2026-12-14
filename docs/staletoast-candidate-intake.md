@@ -57,6 +57,10 @@ log. Portable identity intake may expand; a detailed appraisal requires a named
 mechanism gap, pinned snapshot, and the repository method's evidence procedure.
 The detailed-appraisal saturation rule does not cap portable intake.
 
+## Brainiac design questions, 2026-12-13
+
+[Thirty-nine named design questions](staletoast-brainiac-design-questions-2026-12-13.md) (BQ-01 to BQ-39) from Brainiac's rubric check: research gaps, new rubric layers, one standing question per Brainiac model and one adversarial question per model. Each names the claim or ranked research question it extends. A scout pass may start from any of them; none is a finding.
+
 ## Rolling chart and cumulative archive
 
 The StaleToast view uses two dated editorial charts: one for
