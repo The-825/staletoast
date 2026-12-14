@@ -1,5 +1,5 @@
 name: Repository evaluation request
-description: Submit a public repository for possible review through the Breadcrumbs method.
+description: Submit a public repository for possible review by StaleToast.
 title: "Evaluation request: "
 labels: ["evaluation-request", "queue: submitted"]
 body:
@@ -34,7 +34,7 @@ body:
     id: gap
     attributes:
       label: Mechanism gap or material update
-      description: Explain what this repository adds that is not already represented in the 100-repository landscape.
+      description: Explain what this repository adds that is not already represented in the repository landscape.
     validations:
       required: true
   - type: textarea
