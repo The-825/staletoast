@@ -145,3 +145,13 @@ The [Claude Code skills documentation](https://code.claude.com/docs/en/skills#in
 In one frozen batch of 33 public leads, the existing screen and pilot agreed on source qualification: three qualified, fourteen awaited primary verification, and sixteen fell outside the broad facet. The project step retained one for the named experiment and routed two to other concerns. Both runs reported zero source duplicates. The result shows the effect of supplying project assessments on this batch. Independent relevance, decision time, cost, runtime adoption and general improvement remain unmeasured.
 
 **Next check:** use a different repository and pre-label relevant gaps independently, then compare missed gaps, repeated recommendations and time to a testable decision. Keep this result with the design question and use the existing appraisal process before assigning a grade or updating chart eligibility.
+
+## Targeted decision-model search, 2026-12-06
+
+Design question: When should a team agent keep working, transfer a decision to a person, or continue independent work while waiting? Existing ledger entries 080, 081, 083 and C-425 cover learned deferral. This search focused on the sequence of choices after the first attempted action fails.
+
+| Queue ID | Primary source | Screen and next check |
+|---|---|---|
+| Q-P-006 | [Towards Adjustable Autonomy for the Real World](https://doi.org/10.1613/jair.1037), JAIR 17 (2002), [archived abstract v1, June 22, 2011](https://arxiv.org/abs/1106.4573v1) | Abstract screened December 6, 2026. The authors model conditional transfers of control and the team's cost of waiting, and report a deployed research-group assistant. This is an analogy for current agent teams. Appraise the full paper's baseline, costs, and failure cases before rating transfer to modern tools. |
+
+Search record: targeted public web and scholarly search, no date restriction. Query: `mixed initiative autonomy adjustable autonomy costs transfer of control decision making Scerri Pynadath Tambe paper`. Included primary papers with a sequential human-agent control mechanism. Excluded duplicate versions, generic autonomy commentary and papers limited to a single prediction. Checked the repository for the title, author and archive identifier before assigning the queue ID. One new candidate retained for appraisal. No effect size or current-system performance claim was extracted.
