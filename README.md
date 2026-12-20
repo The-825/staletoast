@@ -48,6 +48,8 @@ Python 3.9 or newer, standard library only. No upstream package installation or
 provider call is required.
 
 ```sh
+python -m unittest discover -s ci-kit/workflows/tests
+python site/evidence_review.py --check
 python site/build_priorities.py --check
 python site/build_catalogs.py
 python site/build_reader_guide.py
