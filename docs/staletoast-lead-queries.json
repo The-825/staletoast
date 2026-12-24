@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "authority": "discovery searches only; a match is a lead, never a finding, a rating or a chart position",
+  "queries": [
+    {"component": "authority-and-handoff", "papers": "abs:\"AI agents\" AND (abs:handoff OR abs:delegation)", "repositories": "\"agent handoff\""},
+    {"component": "memory-and-correction", "papers": "abs:\"agent memory\" AND (abs:stale OR abs:correction OR abs:outdated)", "repositories": "\"agent memory\""},
+    {"component": "recovery-and-replay", "papers": "abs:agents AND abs:\"language model\" AND abs:\"failure recovery\"", "repositories": "\"durable agents\""},
+    {"component": "evaluation-and-evidence", "papers": "abs:\"coding agents\" AND abs:verification", "repositories": "\"agent evaluation\""},
+    {"component": "provenance-and-data-diff", "papers": "abs:provenance AND abs:agents AND abs:\"language model\"", "repositories": "\"agent provenance\""},
+    {"component": "cost-and-coordination-burden", "papers": "abs:\"multi-agent\" AND abs:\"single agent\" AND abs:cost", "repositories": "\"agent token usage\""},
+    {"component": "cross-harness-tracing", "papers": "abs:agents AND abs:observability AND abs:\"language model\"", "repositories": "\"agent observability\""},
+    {"component": "security-and-containment", "papers": "abs:\"prompt injection\" AND abs:agents AND abs:defense", "repositories": "\"agent sandbox\""},
+    {"component": "deliberation-and-dissent", "papers": "abs:\"multi-agent debate\"", "repositories": "\"multi-agent debate\""},
+    {"component": "learning-from-operation", "papers": "abs:\"coding agents\" AND (abs:lessons OR abs:\"instruction files\")", "repositories": "\"self-improving agents\""},
+    {"component": "orchestration-and-automation", "papers": "abs:orchestration AND abs:\"coding agents\"", "repositories": "\"agent orchestration\""}
+  ]
+}

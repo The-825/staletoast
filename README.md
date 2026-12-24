@@ -85,6 +85,12 @@ for consideration. Sources outside the current Hot100 can return to the pool
 under their original identity. Preserve original analysis and dated rankings.
 See [intake and pool policy](docs/staletoast-intake-policy.md).
 
+`scripts/gather_leads.py` does the searching. The Daily source leads workflow
+runs it each morning with the queries in `docs/staletoast-lead-queries.json`,
+adds star and citation growth over 1, 7 and 30 days, and saves the result to the
+`intake-leads` branch. Leads are metadata, not catalog records. Growth decides
+what gets read first, never a rating.
+
 The [scope map](docs/staletoast-scope-map.md) names the components of
 collaborative intelligence a round can search for. On November 27 it added
 security and containment, deliberation and dissent, learning from operation,
