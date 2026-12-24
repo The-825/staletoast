@@ -148,6 +148,10 @@ class IngestIntakeTests(unittest.TestCase):
             rebuilt = json.loads((tmp_docs / "staletoast-appraisal-priorities.json").read_text(encoding="utf-8"))
             self.assertIn("C-1001", {r["id"] for r in rebuilt["research"]})
             self.assertIn("R-2001", {r["id"] for r in rebuilt["repositories"]})
+            before = (ROOT / "docs" / "staletoast-bibliographic-verifications.json").read_text(encoding="utf-8")
+            after = (tmp_docs / "staletoast-bibliographic-verifications.json").read_text(encoding="utf-8")
+            kept = before[:before.rindex("}", 0, before.rindex("]"))]
+            self.assertTrue(after.startswith(kept), "intake rewrote existing bibliographic entries")
 
     def test_script_has_no_network_or_subprocess_imports(self):
         source = (ROOT / "scripts" / "ingest_intake.py").read_text(encoding="utf-8")
