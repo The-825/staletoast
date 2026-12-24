@@ -1,0 +1,43 @@
+{
+  "id": "C-480",
+  "effective_from": "2026-12-25",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://arxiv.org/html/2612.13980v1",
+  "source_revision": "arXiv:2612.13980v1",
+  "evidence_family": "SALOMON-HANDOFF-IDENTITY",
+  "patterns": [
+    "one-human-many-agents",
+    "agent-to-agent"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "A worked case follows a user's denial into the second agent's behavior."
+    },
+    "authority": {
+      "rating": 3,
+      "basis": "Traces show a manual lead starting an automatic teammate that wrote without a prompt, and a comparison setting that restored the gate. The limits by build and setup are stated."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "Worked traces show misread replies, unlinked reports and two handoffs that kept the sender's qualifications intact."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "Recorded sessions trace messages through to files and tool results. They are research cases rather than sampled everyday use."
+    },
+    "outcomes": {
+      "rating": 1,
+      "basis": "Cases report what happened without a matched baseline or a frequency estimate."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "Traced events with identifiers and hashes, limited by selected cases, withheld raw logs and varied setups."
+    },
+    "contribution": {
+      "rating": 3,
+      "basis": "Names five relationships a receiver can check before acting: identity, request link, execution context, evidence and authority."
+    }
+  },
+  "appraisal_sha256": "fd1b2ef06d6edd969b0efbcf300cdcadcacf3333de2e175e23c0c5d9b4cc9208"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "C-481",
+  "effective_from": "2026-12-25",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://arxiv.org/html/2610.33588v1",
+  "source_revision": "arXiv:2610.33588v1",
+  "evidence_family": "CHOU-DEVELOPER-MANAGERS",
+  "patterns": [
+    "one-human-many-agents"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "Observed prompts show developers setting, configuring and redirecting agent work."
+    },
+    "authority": {
+      "rating": 1,
+      "basis": "Participants describe turning to colleagues for authority. The study does not test who may approve or revoke agent actions."
+    },
+    "coordination": {
+      "rating": 2,
+      "basis": "Observed sessions show one person interleaving several agent tasks and checking responses. No coordination gain was isolated."
+    },
+    "execution": {
+      "rating": 3,
+      "basis": "Eleven practitioners were observed doing their own work, with stated limits from the small sample and meeting-free sessions."
+    },
+    "outcomes": {
+      "rating": 1,
+      "basis": "Time and switching were described without a baseline, and correctness was not measured."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "Observational study with coded recordings and follow-up interviews. The sample is small and recruited through the authors' access."
+    },
+    "contribution": {
+      "rating": 2,
+      "basis": "Identifies checking time and response-only checks as burdens to measure for a person directing agents."
+    }
+  },
+  "appraisal_sha256": "ac53b2dc15ab073a9fbb0595a0d131f30715be7c789631bbec6e7b5623cee8da"
+}

@@ -6216,6 +6216,50 @@
       "verified_date": "2026-12-08",
       "claim_verification_status": "not-verified-by-bibliographic-check",
       "checked_record": "arxiv:2610.27148v1"
+    },
+    {
+      "id": "C-478",
+      "verified_first_author": "Hassan Hassanzadeh Aliabadi",
+      "verified_title": "Lessons Outlive Their Failures: A Case Study of Rules for AI Coding Agents",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2610.32578v1",
+      "verified_date": "2026-12-24",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-479",
+      "verified_first_author": "Xiaobo Chen",
+      "verified_title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.04274v1",
+      "verified_date": "2026-12-24",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-480",
+      "verified_first_author": "Shayell Aharon Salomon",
+      "verified_title": "Who Said That? Identity and Intent in Coding-Agent Handoffs",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.13980v1",
+      "verified_date": "2026-12-24",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-481",
+      "verified_first_author": "Yi-Hung Chou",
+      "verified_title": "Developers as Managers of AI Agents: A Workplace Shadowing Study",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2610.33588v1",
+      "verified_date": "2026-12-24",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
     }
   ]
 }

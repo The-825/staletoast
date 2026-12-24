@@ -1,0 +1,42 @@
+{
+  "id": "C-479",
+  "effective_from": "2026-12-25",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://arxiv.org/html/2612.04274v1",
+  "source_revision": "arXiv:2612.04274v1",
+  "evidence_family": "CHEN-PREREG-HANDOFFS",
+  "patterns": [
+    "agent-to-agent"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 1,
+      "basis": "User preferences and joint constraints are written into the tasks. No person redirected work during a run."
+    },
+    "authority": {
+      "rating": 0,
+      "basis": "Approval, revocation and commit authority were outside the protocol."
+    },
+    "coordination": {
+      "rating": 4,
+      "basis": "A crossed design varies visibility, handoff form and rereading on matched tasks, separating the interface from the shared request."
+    },
+    "execution": {
+      "rating": 2,
+      "basis": "Bounded fictional tasks run across more than 8,000 workflows. No deployed use was observed."
+    },
+    "outcomes": {
+      "rating": 4,
+      "basis": "Parallel conditions are compared with a single-context baseline on conformance and cost, including null results, equivalence tests and earlier effects traced to artifacts."
+    },
+    "evidence": {
+      "rating": 3,
+      "basis": "Seven frozen preregistered layers with exact scoring and fresh-task replications. No independent replication was found in the source."
+    },
+    "contribution": {
+      "rating": 3,
+      "basis": "Supplies a checkable rule: log empty and cut-off handoffs and score a single-agent baseline before crediting a format."
+    }
+  },
+  "appraisal_sha256": "e1fbc1c0697709d63a5063a79c72bab12fc38963e218e25f2f8d6940c878c5c1"
+}
