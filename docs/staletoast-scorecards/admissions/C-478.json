@@ -1,0 +1,42 @@
+{
+  "id": "C-478",
+  "effective_from": "2026-12-25",
+  "anchor_revision": "a557ce70c3ef4062f4dd71767bba79605b650302",
+  "source": "https://arxiv.org/html/2610.32578v1",
+  "source_revision": "arXiv:2610.32578v1",
+  "evidence_family": "ALIABADI-RULE-LIFETIME",
+  "patterns": [
+    "one-human-many-agents"
+  ],
+  "ratings": {
+    "direction": {
+      "rating": 2,
+      "basis": "The maintainer states constraints as prose rules or executable checks after a mistake, with logged examples. Redirection during a task was not tested."
+    },
+    "authority": {
+      "rating": 1,
+      "basis": "Hooks and commit checks describe gates on agent actions. The replay of the destructive reset never reached the guard, so its boundary was not demonstrated."
+    },
+    "coordination": {
+      "rating": 1,
+      "basis": "Three agent tools share the repository and its rule files. The paper does not evaluate a handoff between them."
+    },
+    "execution": {
+      "rating": 3,
+      "basis": "Rules and checks ran in one working repository for six weeks and 912 commits, with recorded side effects and stated single-user limits."
+    },
+    "outcomes": {
+      "rating": 2,
+      "basis": "Replays compare the state before a fix with the same state plus the fix, three runs per condition. Only the stale-count scenario showed a difference, and it was not statistically significant."
+    },
+    "evidence": {
+      "rating": 2,
+      "basis": "Retrospective single-repository study with a codebook and a blind second coding pass. The author is also the designer and maintainer, and the raw data is private."
+    },
+    "contribution": {
+      "rating": 3,
+      "basis": "Gives a bounded test for retiring a correction rule: replay the original failure on the current model with the rule removed."
+    }
+  },
+  "appraisal_sha256": "a2b2efa4dd3f51fd8921fb530a9bbe41db22a52c93a6f1cda3cf1bbd832ed67b"
+}

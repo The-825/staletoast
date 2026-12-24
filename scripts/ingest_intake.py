@@ -618,7 +618,7 @@ def prepare_intake(payload: dict, as_of: str, root: Path = ROOT, *, write: bool 
     # Validate bibliographic manifest in memory before touching disk.
     bib.validate_bibliographic_metadata(ledger_text, bib_manifest)
     landscape_text = json.dumps(landscape, indent=2, ensure_ascii=False) + "\n"
-    bib_text = json.dumps(bib_manifest, indent=2, ensure_ascii=False) + "\n"
+    bib_text = json.dumps(bib_manifest, indent=2, ensure_ascii=True) + "\n"
 
     # Validate priorities rebuild in an isolated temp docs mirror before touching real files.
     with tempfile.TemporaryDirectory() as tmp_dir:
