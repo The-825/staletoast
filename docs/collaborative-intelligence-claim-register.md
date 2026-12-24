@@ -12,7 +12,9 @@ Source IDs resolve through the
 `directness / validity / independence / consistency / transfer / durability`.
 The 001 through 100 source pass is screened, not a complete full-text
 risk-of-bias review. Validity therefore remains bounded even when a design looks
-strong from the reviewed record.
+strong from the reviewed record. A claim with a `Source check` line had its
+strongest supporting and contrary sources read in the main text, at the versions
+named there. Its validity value covers those sources only.
 
 ## Active claims
 
@@ -24,7 +26,11 @@ on the outcome that matters for the bounded task.
 
 - **Supports:** 001, 002, 010, 013, 018, 019, 023, 039, 085
 - **Contrary or limiting evidence:** 005, 011, 014, 020, 022, 024, 042
-- **Profile:** high / not fully appraised / high / contested / bounded / repeated
+- **Boundary:** the relevant baseline is the best option actually available. Where
+  law, ethics or safety rules out full automation, that can be the human alone.
+- **Source check:** [December 24, 2026](staletoast-claim-source-check-2026-12-24.md),
+  main text of 005, 010 and 022.
+- **Profile:** high / moderate / high / contested / bounded / repeated
 - **Disposition:** `adopt-method`
 - **Null case:** the collaborative condition does not beat the better baseline, or
   gains disappear when quality, cost, burden, or safety is included.
@@ -38,8 +44,13 @@ have different owners and outcomes, so one final-output measure cannot establish
 collaboration quality.
 
 - **Supports:** 001, 003, 004, 006, 012, 013, 017, 025, 030, 058, 090-092
-- **Limits:** most agent evidence uses benchmarks or short workflows.
-- **Profile:** moderate / not fully appraised / high / convergent / bounded / repeated
+- **Limits:** most agent evidence uses benchmarks or short workflows. In one
+  study training a model on grade-school math, step feedback added little to final
+  accuracy ([Uesato et al.](https://arxiv.org/abs/2211.14275v1), not catalogued).
+  The sources read do not test the named stages or their owners.
+- **Source check:** [December 24, 2026](staletoast-claim-source-check-2026-12-24.md),
+  main text of 017, 030 and Uesato et al.
+- **Profile:** moderate / low / high / convergent / bounded / repeated
 - **Disposition:** `adopt-method`
 - **Null case:** stage measures add no explanatory or corrective value beyond
   final outcome and only increase burden.
@@ -244,10 +255,14 @@ the diversity or resilience of the collective output portfolio.
 equal-cost comparison shows that decomposition, topology, or independent
 information improves the bounded outcome.
 
-- **Supports:** 024-026, 087-093
-- **Contrary or limiting evidence:** selected benchmarks show gains, losses,
-  judge bias, and architecture-specific effects.
-- **Profile:** moderate / not fully appraised / moderate / contested / narrow / technical-only
+- **Supports:** 024-026, 088-093
+- **Contrary or limiting evidence:** 087 reports debate gains without an equal-cost
+  control. Sampling one model many times and voting raised accuracy at higher cost
+  ([Li et al.](https://arxiv.org/abs/2402.05120v2), not catalogued). Selected
+  benchmarks also show losses, judge bias, and architecture-specific effects.
+- **Source check:** [December 24, 2026](staletoast-claim-source-check-2026-12-24.md),
+  main text of 024, 087 and Li et al.
+- **Profile:** moderate / low / moderate / contested / narrow / technical-only
 - **Disposition:** `adopt-method`
 - **Null case:** multi-agent work consistently beats one strong agent under equal
   cost on unseen, nonparallel tasks.

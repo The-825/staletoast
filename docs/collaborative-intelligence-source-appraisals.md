@@ -5,6 +5,10 @@
 **Scope:** second-pass appraisal of sources 001 through 100. Each row is
 `screened`, not a complete full-text risk-of-bias assessment. Existing findings
 remain in the [source ledger](collaborative-intelligence-research-ledger.md).
+The main text of 005, 010, 017, 022, 024, 030 and 087 was later read for CI-001,
+CI-002 or CI-016 only, as recorded in the
+[December 24, 2026 source check](staletoast-claim-source-check-2026-12-24.md).
+Their rows below are the original screen.
 
 Directness codes are defined in Method v2.0. Evidence-family labels flag possible
 shared lineage or method, not proven dependence. `Single` means one bounded task
