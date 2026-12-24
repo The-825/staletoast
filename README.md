@@ -91,8 +91,9 @@ adds star and citation growth over 1, 7 and 30 days, and saves the result to the
 `intake-leads` branch. Leads are metadata, not catalog records. Growth decides
 what gets read first, never a rating.
 
-The [daily relay](docs/staletoast-daily-relay.md) says how one agent scores new
-sources, a second scores them blind, and the first settles the differences.
+The [daily relay](docs/staletoast-daily-relay.md) says how one agent records new
+sources, a second checks them, and the first settles the differences. It gives no
+scores while the rubric is being rebuilt.
 
 The [scope map](docs/staletoast-scope-map.md) names the components of
 collaborative intelligence a round can search for. On November 27 it added
