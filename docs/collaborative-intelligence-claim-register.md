@@ -47,7 +47,8 @@ collaboration quality.
 - **Limits:** most agent evidence uses benchmarks or short workflows. In one
   study training a model on grade-school math, step feedback added little to final
   accuracy ([Uesato et al.](https://arxiv.org/abs/2211.14275v1), not catalogued).
-  The sources read do not test the named stages or their owners.
+  That bears on the cost of stage checks, not on whether a final measure is
+  enough. Of the sources read, only 017 tracks who did part of the work.
 - **Source check:** [December 24, 2026](staletoast-claim-source-check-2026-12-24.md),
   main text of 017, 030 and Uesato et al.
 - **Profile:** moderate / low / high / convergent / bounded / repeated

@@ -7,7 +7,7 @@ December 24, 2026. Three claims in the [claim register](collaborative-intelligen
 | Claim | Does it hold? | What limits it | Validity |
 | --- | --- | --- | --- |
 | CI-001, benefit is conditional | Yes | The right baseline depends on whether anyone could work alone in that setting | moderate |
-| CI-002, evaluate stages and workflow | The core point holds: one final measure can miss what happened inside | No source read tests the named stages or their owners. In one study training a model on grade-school math, step feedback added little to final accuracy | low |
+| CI-002, evaluate stages and workflow | The core point holds: one final measure can miss what happened inside | One source measures who did the writing. None covers selection, review, correction and closeout, or different owners across the full list | low |
 | CI-016, more agents are not a general advantage | Yes, as "it depends on the task" | The equal-cost half of the claim is a requirement we set, not something these papers cleanly tested. Simple voting did improve accuracy, at more cost | low |
 
 Validity here answers the method's question: how credible is the reviewed design for this exact claim? The same standard applies to all three: a claim is marked `low` when the sources read support its direction but none tests its exact wording. It covers only the sources read below. The other sources linked to each claim remain `screened`.
@@ -52,9 +52,11 @@ The last three are not in the research ledger. They are leads cited here, not ca
 
 **Its limits.** Team type was randomized. Communication style, delegation and recognition were not, and the authors call those paths correlational. There was no person-working-alone condition, and 83 human-human sessions were dropped after a partner left, which could only affect that arm. The gain in clicks that runs through better text is small, about 1%. The paths through image quality were close to zero for clicks and view time, so the field data do not show two effects cancelling out. Text and image quality are parts of the output, not stages of the work.
 
+**What it does measure about the process.** The paper logs messages, direct edits and the share of the writing done by the partner. That share was 58% in human-AI teams and 50% in human-human teams, and the authors describe the pattern as task handoff. So one stage, producing the text, was tracked by who did it.
+
 **More support, 030.** AgentBoard scores progress toward a goal as well as success. Two models with success rates of 2.1% and 3.9% had progress rates of 18.9% and 24.6%. The measure tracked human judgment closely (correlation above 0.95), but the judges were the paper's own authors, subgoals were hand labeled, and the environments were mostly simulated. It shows that stage measures separate models. It does not show that using them fixes anything.
 
-**Strongest limit, Uesato et al.** The register listed no contrary source for this claim. This one trains models on grade-school math using feedback on either the final answer or each reasoning step.
+**Support on measurement, and a limit on cost: Uesato et al.** The register listed no limiting source for this claim. This one trains models on grade-school math using feedback on either the final answer or each reasoning step.
 
 | Training | Final-answer error | Reasoning error among correct answers |
 | --- | ---: | ---: |
@@ -67,9 +69,9 @@ The last three are not in the research ledger. They are leads cited here, not ca
 
 Final accuracy was close with either kind of feedback, with far less labeling for outcome feedback. Reasoning errors were much higher under the simpler outcome methods, but an outcome-trained reward model closed much of that gap. The authors warn this may be special to math, where wrong steps rarely reach a right answer. They suggest outcome feedback for work with a reliable and complete final check, and process feedback for the rest. It is one dataset and one base model, with wide disagreement between raters, and it is about training models, not running teams.
 
-**What changes.** The claim stands with a limit. A final measure can miss differences inside the work, and a correct answer can hide wrong steps. Whether stage checks are worth their cost where a complete, reliable final check exists is open, and the one study read here suggests the gain in final accuracy may be small.
+**What changes.** The measurement half of the claim is supported: similar final results hid different reasoning errors in one study and different ways of working in another. The small gain in final accuracy is not evidence against measuring stages, because the claim never says that measuring them improves the result. It bears on a separate question, which is cost. Whether stage checks are worth their cost where a complete, reliable final check exists is open, and the one study read here suggests the gain in final accuracy may be small.
 
-**Why low.** The claim names generation, selection, review, correction, handoff and closeout, each with possible different owners. None of these sources varies or measures those stages, two of them involve no collaboration, and none shows that measuring stages leads to better correction.
+**Why low.** The word covers the full wording, not the measurement half. The claim names generation, selection, review, correction, handoff and closeout, each with possibly different owners. Only 017 tracks who did part of the work, and only for writing the text. None of the three covers the full list, and two involve no collaboration.
 
 ## CI-016: more agents are not a general advantage
 
@@ -108,4 +110,4 @@ The ledger rows are left as they are. These are notes for a later correction, no
 
 ## Limits of this check
 
-One agent did the reading and the write-up. A second agent of the same model family (Claude) read the papers first, wrote its own notes, then checked this record. It found two factual errors and several missing limits, all corrected here, and it questioned rating CI-002 above CI-016 when neither has a source testing its exact wording. CI-002 was lowered to match. It could not check the METR update. A reviewer from another model family would be a stronger check. The validity words are judgments about these sources, not measurements. The search for contrary evidence was targeted, not systematic, so a stronger contrary paper may exist. The remaining claims, CI-003 to CI-015 and CI-017, are still not fully appraised.
+One agent did the reading and the write-up. A second agent of the same model family (Claude) read the papers first, wrote its own notes, then checked this record. It found two factual errors and several missing limits, all corrected here, and it questioned rating CI-002 above CI-016 when neither has a source testing its exact wording. CI-002 was lowered to match. It could not check the METR update. Codex, from a different model family, then reviewed the pull request. It pointed out that 017 measures delegation, and that the first draft held CI-002 to a benefit the claim does not state. Both are corrected here. The validity words are judgments about these sources, not measurements. The search for contrary evidence was targeted, not systematic, so a stronger contrary paper may exist. The remaining claims, CI-003 to CI-015 and CI-017, are still not fully appraised.
