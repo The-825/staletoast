@@ -1,0 +1,46 @@
+# Daily search for new public sources, with star and citation growth.
+# Writes metadata to the intake-leads branch only. It never writes to main,
+# rates a source, or runs upstream code. A failed source turns the run red
+# after the others are saved.
+name: Daily source leads
+on:
+  schedule:
+    - cron: "23 13 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-leads
+  cancel-in-progress: false
+jobs:
+  gather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Open the leads branch
+        run: |
+          if git ls-remote --exit-code --heads origin intake-leads; then
+            git fetch --depth 1 origin intake-leads
+            git worktree add -B intake-leads ../leads FETCH_HEAD
+          else
+            git worktree add --orphan -b intake-leads ../leads
+          fi
+      - name: Gather
+        id: gather
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/gather_leads.py --out ../leads
+      - name: Save
+        if: always() && steps.gather.outcome != 'skipped'
+        run: |
+          git -C ../leads add -A
+          git -C ../leads diff --cached --quiet && exit 0
+          git -C ../leads -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "leads: $(date -u +%F)"
+          git push origin intake-leads
