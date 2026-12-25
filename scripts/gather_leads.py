@@ -6,7 +6,8 @@ rating. A lead is a pointer for a later appraisal.
 
 Usage: python scripts/gather_leads.py --out DIR [--date YYYY-MM-DD]
 
-DIR keeps history.json (dated counts), one dated receipt per day and latest.md.
+DIR keeps bank.json (every lead ever found, never trimmed), history.json (dated
+counts), one dated receipt per day and latest.md.
 Exits 1 when a source failed, after saving what the others returned.
 """
 from __future__ import annotations
@@ -157,7 +158,32 @@ def share_out(rows: list[dict], cap: int) -> list[dict]:
     return list(chosen.values())
 
 
-def gather(config: dict, known: set[str], history: dict, today: date, get=fetch) -> tuple[dict, dict]:
+def deposit(bank: dict[str, dict], found: list[dict], known: set[str], today: date) -> dict[str, dict]:
+    """Add every lead to the bank, including those over the daily cap. Nothing leaves it."""
+    updated = dict(bank)
+    for row in found:
+        old = updated.get(row["key"], {})
+        updated[row["key"]] = {
+            "title": row["title"], "url": row["url"], "created": row["created"],
+            "count": old.get("count") if row["count"] is None else row["count"],
+            "components": sorted({*old.get("components", []), *row["components"]}),
+            "first_seen": old.get("first_seen", today.isoformat()), "last_seen": today.isoformat()}
+    return {key: {**updated[key], "in_catalog": key in known} for key in sorted(updated)}
+
+
+def bank_size(bank: dict[str, dict]) -> dict[str, int]:
+    """Banked sources still waiting for a first read."""
+    return {kind: sum(k.startswith(prefix) and not row["in_catalog"] for k, row in bank.items())
+            for kind, prefix in (("repositories", "github:"), ("papers", "arxiv:"))}
+
+
+def dump_bank(bank: dict[str, dict]) -> str:
+    """One lead per line, so each day's change stays small."""
+    return "{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v)}" for k, v in bank.items()) + "\n}\n"
+
+
+def gather(config: dict, known: set[str], history: dict, today: date, get=fetch,
+           bank: dict | None = None) -> tuple[dict, dict, dict]:
     pools: dict[str, dict[str, dict]] = {"repositories": {}, "papers": {}}
     searches, failures = [], []
     for query in config["queries"]:
@@ -216,7 +242,10 @@ def gather(config: dict, known: set[str], history: dict, today: date, get=fetch)
     rising = [r for r in rising if any(r["growth"].values())]
     rising.sort(key=lambda r: (-max(v or 0 for v in r["growth"].values()), r["key"]))
     receipt["rising_recorded_papers"] = rising[:20]
-    return receipt, dict(sorted(updated.items()))
+    banked = deposit(bank or {}, [row for pool in pools.values() for row in pool.values()], known, today)
+    receipt["bank"] = bank_size(banked)
+    receipt["bank_added"] = len(banked.keys() - (bank or {}).keys())
+    return receipt, dict(sorted(updated.items())), banked
 
 
 def render(receipt: dict) -> str:
@@ -224,12 +253,14 @@ def render(receipt: dict) -> str:
     lines = [
         f"# Source leads for {receipt['date']}", "",
         "Found by automated search. Nobody has read or rated these. Names and titles come from their authors and may be misleading.",
-        "Star and citation counts help decide what to read next. They say nothing about quality.", ""]
+        "Star and citation counts help decide what to read next. They say nothing about quality.", "",
+        f"The bank (`bank.json`) holds {receipt['bank']['repositories']} repositories and {receipt['bank']['papers']} papers "
+        f"not yet in the catalog. {receipt['bank_added']} sources were added today.", ""]
     if receipt["failures"]:
         lines += ["## Searches that failed", ""] + [f"- {clean(f)}" for f in receipt["failures"]] + [""]
     for kind, unit in (("repositories", "Stars"), ("papers", "Citations")):
         lines += [f"## New {kind}", "",
-                  f"{len(receipt['leads'][kind])} listed, {receipt['over_cap'][kind]} more over the daily cap, "
+                  f"{len(receipt['leads'][kind])} listed, {receipt['over_cap'][kind]} more kept only in the bank, "
                   f"{receipt['already_recorded'][kind]} already in the catalog.", "",
                   f"| Lead | Date | {unit} | 1 day | 7 days | 30 days | Scope |", "| --- | --- | ---: | ---: | ---: | ---: | --- |"]
         for row in receipt["leads"][kind]:
@@ -257,15 +288,18 @@ def main() -> int:
     args.out.mkdir(parents=True, exist_ok=True)
     history_path = args.out / "history.json"
     history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {}
+    bank_path = args.out / "bank.json"
+    bank = json.loads(bank_path.read_text(encoding="utf-8")) if bank_path.exists() else {}
     config = json.loads((ROOT / "docs" / "staletoast-lead-queries.json").read_text(encoding="utf-8"))
     known = set(ingest_intake._load_corpus_index(ROOT / "docs")["by_key"])
-    receipt, updated = gather(config, known, history, args.date)
+    receipt, updated, banked = gather(config, known, history, args.date, bank=bank)
     dump = lambda value: json.dumps(value, indent=1, ensure_ascii=True) + "\n"
     history_path.write_text(json.dumps(updated, separators=(",", ":")) + "\n", encoding="utf-8")
+    bank_path.write_text(dump_bank(banked), encoding="utf-8")
     (args.out / f"{args.date}.json").write_text(dump(receipt), encoding="utf-8")
     (args.out / "latest.md").write_text(render(receipt), encoding="utf-8")
     print(f"leads {args.date}: repositories={len(receipt['leads']['repositories'])} "
-          f"papers={len(receipt['leads']['papers'])} failures={len(receipt['failures'])}")
+          f"papers={len(receipt['leads']['papers'])} bank={sum(receipt['bank'].values())} failures={len(receipt['failures'])}")
     for failure in receipt["failures"]:
         print(f"::error::{clean(failure)}")
     return 1 if receipt["failures"] else 0
