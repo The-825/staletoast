@@ -88,8 +88,9 @@ See [intake and pool policy](docs/staletoast-intake-policy.md).
 `scripts/gather_leads.py` does the searching. The Daily source leads workflow
 runs it each morning with the queries in `docs/staletoast-lead-queries.json`,
 adds star and citation growth over 1, 7 and 30 days, and saves the result to the
-`intake-leads` branch. Leads are metadata, not catalog records. Growth decides
-what gets read first, never a rating.
+`intake-leads` branch. Every lead found is also added to `bank.json` there and
+never removed. Leads are metadata, not catalog records. Growth decides what gets
+read first, never a rating.
 
 The [daily relay](docs/staletoast-daily-relay.md) says how one agent records new
 sources, a second checks them, and the first settles the differences. It gives no
