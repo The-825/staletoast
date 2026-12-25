@@ -1,0 +1,1723 @@
+{
+ "date": "2026-12-25",
+ "authority": "discovery searches only; a match is a lead, never a finding, a rating or a chart position",
+ "searches": [
+  {
+   "component": "authority-and-handoff",
+   "kind": "repositories",
+   "query": "\"agent handoff\"",
+   "results": 100
+  },
+  {
+   "component": "authority-and-handoff",
+   "kind": "papers",
+   "query": "abs:\"AI agents\" AND (abs:handoff OR abs:delegation)",
+   "results": 30
+  },
+  {
+   "component": "memory-and-correction",
+   "kind": "repositories",
+   "query": "\"agent memory\"",
+   "results": 100
+  },
+  {
+   "component": "memory-and-correction",
+   "kind": "papers",
+   "query": "abs:\"agent memory\" AND (abs:stale OR abs:correction OR abs:outdated)",
+   "results": 30
+  },
+  {
+   "component": "recovery-and-replay",
+   "kind": "repositories",
+   "query": "\"durable agents\"",
+   "results": 99
+  },
+  {
+   "component": "recovery-and-replay",
+   "kind": "papers",
+   "query": "abs:agents AND abs:\"language model\" AND abs:\"failure recovery\"",
+   "results": 26
+  },
+  {
+   "component": "evaluation-and-evidence",
+   "kind": "repositories",
+   "query": "\"agent evaluation\"",
+   "results": 100
+  },
+  {
+   "component": "evaluation-and-evidence",
+   "kind": "papers",
+   "query": "abs:\"coding agents\" AND abs:verification",
+   "results": 30
+  },
+  {
+   "component": "provenance-and-data-diff",
+   "kind": "repositories",
+   "query": "\"agent provenance\"",
+   "results": 34
+  },
+  {
+   "component": "provenance-and-data-diff",
+   "kind": "papers",
+   "query": "abs:provenance AND abs:agents AND abs:\"language model\"",
+   "results": 30
+  },
+  {
+   "component": "cost-and-coordination-burden",
+   "kind": "repositories",
+   "query": "\"agent token usage\"",
+   "results": 62
+  },
+  {
+   "component": "cost-and-coordination-burden",
+   "kind": "papers",
+   "query": "abs:\"multi-agent\" AND abs:\"single agent\" AND abs:cost",
+   "results": 30
+  },
+  {
+   "component": "cross-harness-tracing",
+   "kind": "repositories",
+   "query": "\"agent observability\"",
+   "results": 99
+  },
+  {
+   "component": "cross-harness-tracing",
+   "kind": "papers",
+   "query": "abs:agents AND abs:observability AND abs:\"language model\"",
+   "results": 30
+  },
+  {
+   "component": "security-and-containment",
+   "kind": "repositories",
+   "query": "\"agent sandbox\"",
+   "results": 100
+  },
+  {
+   "component": "security-and-containment",
+   "kind": "papers",
+   "query": "abs:\"prompt injection\" AND abs:agents AND abs:defense",
+   "results": 30
+  },
+  {
+   "component": "deliberation-and-dissent",
+   "kind": "repositories",
+   "query": "\"multi-agent debate\"",
+   "results": 85
+  },
+  {
+   "component": "deliberation-and-dissent",
+   "kind": "papers",
+   "query": "abs:\"multi-agent debate\"",
+   "results": 30
+  },
+  {
+   "component": "learning-from-operation",
+   "kind": "repositories",
+   "query": "\"self-improving agents\"",
+   "results": 98
+  },
+  {
+   "component": "learning-from-operation",
+   "kind": "papers",
+   "query": "abs:\"coding agents\" AND (abs:lessons OR abs:\"instruction files\")",
+   "results": 30
+  },
+  {
+   "component": "orchestration-and-automation",
+   "kind": "repositories",
+   "query": "\"agent orchestration\"",
+   "results": 100
+  },
+  {
+   "component": "orchestration-and-automation",
+   "kind": "papers",
+   "query": "abs:orchestration AND abs:\"coding agents\"",
+   "results": 30
+  },
+  {
+   "component": "context-and-knowledge",
+   "kind": "repositories",
+   "query": "\"context engineering\"",
+   "results": 99
+  },
+  {
+   "component": "context-and-knowledge",
+   "kind": "papers",
+   "query": "abs:\"context engineering\" AND abs:agents",
+   "results": 30
+  },
+  {
+   "component": "decision-and-judgment",
+   "kind": "repositories",
+   "query": "\"decision support\" agents",
+   "results": 100
+  },
+  {
+   "component": "decision-and-judgment",
+   "kind": "papers",
+   "query": "abs:\"language model\" AND abs:agents AND (abs:\"decision support\" OR abs:calibration)",
+   "results": 30
+  },
+  {
+   "component": "risk-and-trust",
+   "kind": "repositories",
+   "query": "\"agent governance\"",
+   "results": 100
+  },
+  {
+   "component": "risk-and-trust",
+   "kind": "papers",
+   "query": "abs:\"AI agents\" AND (abs:trust OR abs:\"risk assessment\")",
+   "results": 30
+  },
+  {
+   "component": "human-oversight",
+   "kind": "repositories",
+   "query": "\"human in the loop\" agents",
+   "results": 97
+  },
+  {
+   "component": "human-oversight",
+   "kind": "papers",
+   "query": "abs:agents AND (abs:\"human oversight\" OR abs:\"human in the loop\")",
+   "results": 30
+  },
+  {
+   "component": "human-ai-collaboration",
+   "kind": "repositories",
+   "query": "\"human-ai collaboration\"",
+   "results": 100
+  },
+  {
+   "component": "human-ai-collaboration",
+   "kind": "papers",
+   "query": "abs:\"human-AI collaboration\" OR abs:\"collective intelligence\"",
+   "results": 30
+  }
+ ],
+ "failures": [],
+ "cap_per_category": 50,
+ "leads": {
+  "repositories": [
+   {
+    "key": "github:muratcankoylan/agent-skills-for-context-engineering",
+    "title": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "created": "2025-12-21",
+    "count": 18572,
+    "components": [
+     "context-and-knowledge"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:deploynet2003/agentops",
+    "title": "Deploynet2003/agentops",
+    "url": "https://github.com/Deploynet2003/agentops",
+    "created": "2026-12-22",
+    "count": 230,
+    "components": [
+     "cross-harness-tracing"
+    ],
+    "growth": {
+     "1d": 33,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:masonzhou848/agno-agents",
+    "title": "masonzhou848/agno-agents",
+    "url": "https://github.com/masonzhou848/agno-agents",
+    "created": "2026-12-22",
+    "count": 226,
+    "components": [
+     "orchestration-and-automation"
+    ],
+    "growth": {
+     "1d": 31,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:mervew2003/langgraph",
+    "title": "Mervew2003/langgraph",
+    "url": "https://github.com/Mervew2003/langgraph",
+    "created": "2026-12-22",
+    "count": 217,
+    "components": [
+     "orchestration-and-automation",
+     "human-oversight"
+    ],
+    "growth": {
+     "1d": 26,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:cachekernel2/openai-agents-sdk",
+    "title": "cachekernel2/openai-agents-sdk",
+    "url": "https://github.com/cachekernel2/openai-agents-sdk",
+    "created": "2026-12-22",
+    "count": 221,
+    "components": [
+     "authority-and-handoff"
+    ],
+    "growth": {
+     "1d": 23,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:hindsightai/hindsight",
+    "title": "hindsightai/hindsight",
+    "url": "https://github.com/hindsightai/hindsight",
+    "created": "2025-10-30",
+    "count": 76261,
+    "components": [
+     "memory-and-correction"
+    ],
+    "growth": {
+     "1d": 17,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:sipyourdrink-ltd/bernstein",
+    "title": "sipyourdrink-ltd/bernstein",
+    "url": "https://github.com/sipyourdrink-ltd/bernstein",
+    "created": "2026-03-22",
+    "count": 1225,
+    "components": [
+     "risk-and-trust"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:nanocodexyz/nanocode",
+    "title": "nanocodexyz/nanocode",
+    "url": "https://github.com/nanocodexyz/nanocode",
+    "created": "2026-07-15",
+    "count": 1302,
+    "components": [
+     "recovery-and-replay"
+    ],
+    "growth": {
+     "1d": 2,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:laith-devlm/komabot",
+    "title": "laith-devlm/KomaBot",
+    "url": "https://github.com/laith-devlm/KomaBot",
+    "created": "2026-12-15",
+    "count": 11,
+    "components": [
+     "human-ai-collaboration"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:hzeroto/coevodagger",
+    "title": "hzeroto/CoEvoDAgger",
+    "url": "https://github.com/hzeroto/CoEvoDAgger",
+    "created": "2026-12-20",
+    "count": 4,
+    "components": [
+     "learning-from-operation"
+    ],
+    "growth": {
+     "1d": 1,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:earendil-works/gondolin",
+    "title": "earendil-works/gondolin",
+    "url": "https://github.com/earendil-works/gondolin",
+    "created": "2026-02-03",
+    "count": 2609,
+    "components": [
+     "security-and-containment"
+    ],
+    "growth": {
+     "1d": 1,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:heysanjeevv/portfoliointelligenceai",
+    "title": "heysanjeevv/PortfolioIntelligenceAI",
+    "url": "https://github.com/heysanjeevv/PortfolioIntelligenceAI",
+    "created": "2026-12-05",
+    "count": 15,
+    "components": [
+     "decision-and-judgment"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:chenshanghu749-beep/orbit",
+    "title": "chenshanghu749-beep/orbit",
+    "url": "https://github.com/chenshanghu749-beep/orbit",
+    "created": "2026-12-24",
+    "count": 1,
+    "components": [
+     "cost-and-coordination-burden"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:hassanakbar078-tech/multi-agent-debate-system",
+    "title": "hassanakbar078-tech/multi-agent-debate-system",
+    "url": "https://github.com/hassanakbar078-tech/multi-agent-debate-system",
+    "created": "2026-12-24",
+    "count": 0,
+    "components": [
+     "deliberation-and-dissent"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:kustcl/blender2rlenv",
+    "title": "kustcl/Blender2RLEnv",
+    "url": "https://github.com/kustcl/Blender2RLEnv",
+    "created": "2026-12-23",
+    "count": 2,
+    "components": [
+     "evaluation-and-evidence"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:vaibhaav-tiwari/cross-agent-provenance",
+    "title": "Vaibhaav-Tiwari/cross-agent-provenance",
+    "url": "https://github.com/Vaibhaav-Tiwari/cross-agent-provenance",
+    "created": "2026-12-22",
+    "count": 0,
+    "components": [
+     "provenance-and-data-diff"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:ai-boost/awesome-prompts",
+    "title": "ai-boost/awesome-prompts",
+    "url": "https://github.com/ai-boost/awesome-prompts",
+    "created": "2024-01-19",
+    "count": 9535,
+    "components": [
+     "context-and-knowledge"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:grafana/agento11y",
+    "title": "grafana/agento11y",
+    "url": "https://github.com/grafana/agento11y",
+    "created": "2026-03-31",
+    "count": 295,
+    "components": [
+     "cross-harness-tracing"
+    ],
+    "growth": {
+     "1d": 1,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:dongsheikh27/google-adk",
+    "title": "dongsheikh27/google-adk",
+    "url": "https://github.com/dongsheikh27/google-adk",
+    "created": "2026-12-22",
+    "count": 215,
+    "components": [
+     "orchestration-and-automation"
+    ],
+    "growth": {
+     "1d": 19,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:agentscope-ai/agentteams",
+    "title": "agentscope-ai/AgentTeams",
+    "url": "https://github.com/agentscope-ai/AgentTeams",
+    "created": "2026-02-21",
+    "count": 6420,
+    "components": [
+     "human-oversight"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:bujidaovo/folio-relay",
+    "title": "bujidaovO/folio-relay",
+    "url": "https://github.com/bujidaovO/folio-relay",
+    "created": "2026-10-31",
+    "count": 1,
+    "components": [
+     "authority-and-handoff"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:always-on-intelligence/awesome-always-on-personal-intelligence",
+    "title": "Always-On-Intelligence/awesome-always-on-personal-intelligence",
+    "url": "https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence",
+    "created": "2026-05-19",
+    "count": 357,
+    "components": [
+     "memory-and-correction"
+    ],
+    "growth": {
+     "1d": 3,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:a2aproject/polis",
+    "title": "a2aproject/polis",
+    "url": "https://github.com/a2aproject/polis",
+    "created": "2026-11-26",
+    "count": 28,
+    "components": [
+     "risk-and-trust"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:rocketride-org/rocketride-server",
+    "title": "rocketride-org/rocketride-server",
+    "url": "https://github.com/rocketride-org/rocketride-server",
+    "created": "2026-02-11",
+    "count": 19805,
+    "components": [
+     "recovery-and-replay"
+    ],
+    "growth": {
+     "1d": 2,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:pilgrimagecoding/obsidian-handnote-public",
+    "title": "Pilgrimagecoding/obsidian-handnote-public",
+    "url": "https://github.com/Pilgrimagecoding/obsidian-handnote-public",
+    "created": "2026-10-22",
+    "count": 24,
+    "components": [
+     "human-ai-collaboration"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:human-agent-society/reef",
+    "title": "Human-Agent-Society/reef",
+    "url": "https://github.com/Human-Agent-Society/reef",
+    "created": "2026-08-31",
+    "count": 7623,
+    "components": [
+     "learning-from-operation"
+    ],
+    "growth": {
+     "1d": 1,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:kubernetes-sigs/agent-sandbox",
+    "title": "kubernetes-sigs/agent-sandbox",
+    "url": "https://github.com/kubernetes-sigs/agent-sandbox",
+    "created": "2025-08-12",
+    "count": 4999,
+    "components": [
+     "security-and-containment"
+    ],
+    "growth": {
+     "1d": 1,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:jmagly/aiwg",
+    "title": "jmagly/aiwg",
+    "url": "https://github.com/jmagly/aiwg",
+    "created": "2025-08-14",
+    "count": 239,
+    "components": [
+     "decision-and-judgment"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:drewinglis/pi-roam-otel",
+    "title": "drewinglis/pi-roam-otel",
+    "url": "https://github.com/drewinglis/pi-roam-otel",
+    "created": "2026-12-24",
+    "count": 0,
+    "components": [
+     "cost-and-coordination-burden"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:rakshanajk13-oss/multi_agent_debate_room",
+    "title": "rakshanajk13-oss/Multi_agent_debate_room",
+    "url": "https://github.com/rakshanajk13-oss/Multi_agent_debate_room",
+    "created": "2026-12-24",
+    "count": 0,
+    "components": [
+     "deliberation-and-dissent"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:angelel02/evalite",
+    "title": "Angelel02/Evalite",
+    "url": "https://github.com/Angelel02/Evalite",
+    "created": "2026-12-22",
+    "count": 1,
+    "components": [
+     "evaluation-and-evidence"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:rantax-shavesh/firebreak",
+    "title": "Rantax-Shavesh/firebreak",
+    "url": "https://github.com/Rantax-Shavesh/firebreak",
+    "created": "2026-12-21",
+    "count": 0,
+    "components": [
+     "provenance-and-data-diff"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:open-gsd/gsd-pi",
+    "title": "open-gsd/gsd-pi",
+    "url": "https://github.com/open-gsd/gsd-pi",
+    "created": "2026-05-22",
+    "count": 1454,
+    "components": [
+     "context-and-knowledge"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:ms1ny-hue/afhq-arize-agent-observability",
+    "title": "ms1ny-hue/afhq-arize-agent-observability",
+    "url": "https://github.com/ms1ny-hue/afhq-arize-agent-observability",
+    "created": "2026-12-24",
+    "count": 0,
+    "components": [
+     "cross-harness-tracing"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:demondamon/agenticx",
+    "title": "DemonDamon/AgenticX",
+    "url": "https://github.com/DemonDamon/AgenticX",
+    "created": "2024-03-15",
+    "count": 1480,
+    "components": [
+     "orchestration-and-automation"
+    ],
+    "growth": {
+     "1d": 5,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:anandapurva55/agentic-claims-adjudication-aws",
+    "title": "anandapurva55/agentic-claims-adjudication-aws",
+    "url": "https://github.com/anandapurva55/agentic-claims-adjudication-aws",
+    "created": "2026-11-15",
+    "count": 282,
+    "components": [
+     "human-oversight"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:envisions-ai/portable-context",
+    "title": "Envisions-ai/portable-context",
+    "url": "https://github.com/Envisions-ai/portable-context",
+    "created": "2026-12-23",
+    "count": 1,
+    "components": [
+     "authority-and-handoff"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:0xkernveil/blooddb",
+    "title": "0xkernveil/BloodDB",
+    "url": "https://github.com/0xkernveil/BloodDB",
+    "created": "2026-12-23",
+    "count": 76,
+    "components": [
+     "memory-and-correction"
+    ],
+    "growth": {
+     "1d": 2,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:mor765504-gif/mgrs",
+    "title": "mor765504-gif/MGRS",
+    "url": "https://github.com/mor765504-gif/MGRS",
+    "created": "2026-11-08",
+    "count": 36,
+    "components": [
+     "risk-and-trust"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:hesandaliyanage/anchor",
+    "title": "HesandaLiyanage/anchor",
+    "url": "https://github.com/HesandaLiyanage/anchor",
+    "created": "2026-12-24",
+    "count": 0,
+    "components": [
+     "recovery-and-replay"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:microsoft/anthropomorphicintelligence",
+    "title": "microsoft/AnthropomorphicIntelligence",
+    "url": "https://github.com/microsoft/AnthropomorphicIntelligence",
+    "created": "2025-07-01",
+    "count": 163,
+    "components": [
+     "human-ai-collaboration"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:mario-andreschak/flujo",
+    "title": "mario-andreschak/FLUJO",
+    "url": "https://github.com/mario-andreschak/FLUJO",
+    "created": "2025-02-26",
+    "count": 678,
+    "components": [
+     "learning-from-operation"
+    ],
+    "growth": {
+     "1d": 1,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:adityahegde712/agentsandbox",
+    "title": "AdityaHegde712/AgentSandbox",
+    "url": "https://github.com/AdityaHegde712/AgentSandbox",
+    "created": "2026-12-23",
+    "count": 0,
+    "components": [
+     "security-and-containment"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:alfredqianqian/business-investment-intelligence",
+    "title": "AlfredQianQian/Business-Investment-Intelligence",
+    "url": "https://github.com/AlfredQianQian/Business-Investment-Intelligence",
+    "created": "2026-11-30",
+    "count": 10,
+    "components": [
+     "decision-and-judgment"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:elementhydrogen/agent-token-monitor",
+    "title": "Elementhydrogen/agent-token-monitor",
+    "url": "https://github.com/Elementhydrogen/agent-token-monitor",
+    "created": "2026-12-24",
+    "count": 0,
+    "components": [
+     "cost-and-coordination-burden"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:ruksana230707-lgtm/multi_agent_debate_room",
+    "title": "ruksana230707-lgtm/Multi_agent_debate_room",
+    "url": "https://github.com/ruksana230707-lgtm/Multi_agent_debate_room",
+    "created": "2026-12-24",
+    "count": 0,
+    "components": [
+     "deliberation-and-dissent"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:kbei/pivotbench",
+    "title": "KBEI/PivotBench",
+    "url": "https://github.com/KBEI/PivotBench",
+    "created": "2026-12-21",
+    "count": 13,
+    "components": [
+     "evaluation-and-evidence"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:sunburst07/memory-agent",
+    "title": "Sunburst07/memory-agent",
+    "url": "https://github.com/Sunburst07/memory-agent",
+    "created": "2026-12-21",
+    "count": 0,
+    "components": [
+     "provenance-and-data-diff"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:neolabhq/context-engineering-kit",
+    "title": "NeoLabHQ/context-engineering-kit",
+    "url": "https://github.com/NeoLabHQ/context-engineering-kit",
+    "created": "2025-11-13",
+    "count": 1915,
+    "components": [
+     "context-and-knowledge"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "github:rj42-coder/agentscope",
+    "title": "RJ42-CODER/AgentScope",
+    "url": "https://github.com/RJ42-CODER/AgentScope",
+    "created": "2026-12-24",
+    "count": 0,
+    "components": [
+     "cross-harness-tracing"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   }
+  ],
+  "papers": [
+   {
+    "key": "arxiv:2612.13799",
+    "title": "Accelerating research through human-AI collaboration: A case study in quantum foundations",
+    "url": "https://arxiv.org/abs/2612.13799v1",
+    "created": "2026-12-08",
+    "count": 12,
+    "components": [
+     "human-ai-collaboration"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.23541",
+    "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+    "url": "https://arxiv.org/abs/2612.23541v2",
+    "created": "2026-12-15",
+    "count": 3,
+    "components": [
+     "risk-and-trust"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2610.28577",
+    "title": "Cache Engineering for Agents",
+    "url": "https://arxiv.org/abs/2610.28577v1",
+    "created": "2026-10-20",
+    "count": 13,
+    "components": [
+     "context-and-knowledge"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.07908",
+    "title": "AI Agents Can Self-Govern",
+    "url": "https://arxiv.org/abs/2612.07908v1",
+    "created": "2026-12-04",
+    "count": 4,
+    "components": [
+     "human-oversight"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.29384",
+    "title": "Self-Induced Livelock in LLM Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.29384v1",
+    "created": "2026-12-17",
+    "count": 1,
+    "components": [
+     "decision-and-judgment"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.40183",
+    "title": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",
+    "url": "https://arxiv.org/abs/2612.40183v1",
+    "created": "2026-12-24",
+    "count": null,
+    "components": [
+     "cross-harness-tracing"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.38163",
+    "title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
+    "url": "https://arxiv.org/abs/2612.38163v1",
+    "created": "2026-12-23",
+    "count": null,
+    "components": [
+     "evaluation-and-evidence"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.38337",
+    "title": "KDA: Kernel Design Agents",
+    "url": "https://arxiv.org/abs/2612.38337v1",
+    "created": "2026-12-23",
+    "count": null,
+    "components": [
+     "learning-from-operation"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.38377",
+    "title": "Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces",
+    "url": "https://arxiv.org/abs/2612.38377v1",
+    "created": "2026-12-23",
+    "count": null,
+    "components": [
+     "provenance-and-data-diff"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.39205",
+    "title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
+    "url": "https://arxiv.org/abs/2612.39205v1",
+    "created": "2026-12-23",
+    "count": null,
+    "components": [
+     "authority-and-handoff"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.36512",
+    "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+    "url": "https://arxiv.org/abs/2612.36512v1",
+    "created": "2026-12-22",
+    "count": 0,
+    "components": [
+     "cross-harness-tracing",
+     "security-and-containment"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.37731",
+    "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "url": "https://arxiv.org/abs/2612.37731v2",
+    "created": "2026-12-22",
+    "count": 0,
+    "components": [
+     "orchestration-and-automation"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.34423",
+    "title": "RoboColon: Evidence-Grounded Multi-Agent Collaboration for Trustworthy Polyp Diagnosis",
+    "url": "https://arxiv.org/abs/2612.34423v1",
+    "created": "2026-12-21",
+    "count": 0,
+    "components": [
+     "deliberation-and-dissent"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.33038",
+    "title": "AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory",
+    "url": "https://arxiv.org/abs/2612.33038v1",
+    "created": "2026-12-20",
+    "count": 0,
+    "components": [
+     "memory-and-correction"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.33297",
+    "title": "Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection",
+    "url": "https://arxiv.org/abs/2612.33297v1",
+    "created": "2026-12-20",
+    "count": 0,
+    "components": [
+     "cost-and-coordination-burden"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.24235",
+    "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+    "url": "https://arxiv.org/abs/2612.24235v1",
+    "created": "2026-12-15",
+    "count": 1,
+    "components": [
+     "recovery-and-replay"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.15369",
+    "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+    "url": "https://arxiv.org/abs/2612.15369v1",
+    "created": "2026-12-09",
+    "count": 1,
+    "components": [
+     "human-ai-collaboration"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2611.35799",
+    "title": "Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $ mathbb{R}^3$",
+    "url": "https://arxiv.org/abs/2611.35799v1",
+    "created": "2026-11-26",
+    "count": 8,
+    "components": [
+     "risk-and-trust"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2608.21156",
+    "title": "Graph Engineering in the Era of LLM Agents: From Individual Intelligence to System Intelligence",
+    "url": "https://arxiv.org/abs/2608.21156v2",
+    "created": "2026-08-21",
+    "count": 23,
+    "components": [
+     "context-and-knowledge"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2611.39858",
+    "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+    "url": "https://arxiv.org/abs/2611.39858v1",
+    "created": "2026-11-29",
+    "count": 2,
+    "components": [
+     "human-oversight"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.26123",
+    "title": "Hybrid Inference: Serving LLMs on Local GPUs with SLO-Aware Remote Offloading",
+    "url": "https://arxiv.org/abs/2612.26123v1",
+    "created": "2026-12-16",
+    "count": 1,
+    "components": [
+     "decision-and-judgment"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.40244",
+    "title": "Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs",
+    "url": "https://arxiv.org/abs/2612.40244v1",
+    "created": "2026-12-24",
+    "count": null,
+    "components": [
+     "cross-harness-tracing"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.39844",
+    "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.39844v1",
+    "created": "2026-12-23",
+    "count": null,
+    "components": [
+     "evaluation-and-evidence"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.38860",
+    "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+    "url": "https://arxiv.org/abs/2612.38860v1",
+    "created": "2026-12-23",
+    "count": null,
+    "components": [
+     "learning-from-operation"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.38480",
+    "title": "SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents",
+    "url": "https://arxiv.org/abs/2612.38480v1",
+    "created": "2026-12-23",
+    "count": null,
+    "components": [
+     "provenance-and-data-diff"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.33857",
+    "title": "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives",
+    "url": "https://arxiv.org/abs/2612.33857v1",
+    "created": "2026-12-21",
+    "count": 0,
+    "components": [
+     "authority-and-handoff"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.36688",
+    "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
+    "url": "https://arxiv.org/abs/2612.36688v1",
+    "created": "2026-12-22",
+    "count": 0,
+    "components": [
+     "security-and-containment"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.33947",
+    "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+    "url": "https://arxiv.org/abs/2612.33947v1",
+    "created": "2026-12-21",
+    "count": 0,
+    "components": [
+     "evaluation-and-evidence",
+     "orchestration-and-automation"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.35826",
+    "title": "Equilibrium of Thoughts: Reasoning as Iterative Stabilization Under Adversarial Probing",
+    "url": "https://arxiv.org/abs/2612.35826v1",
+    "created": "2026-12-21",
+    "count": 0,
+    "components": [
+     "deliberation-and-dissent"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.21501",
+    "title": "Ontology-Guided Memory for Consequence-Aware Visual Task Planning",
+    "url": "https://arxiv.org/abs/2612.21501v2",
+    "created": "2026-12-14",
+    "count": 0,
+    "components": [
+     "memory-and-correction"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.30413",
+    "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+    "url": "https://arxiv.org/abs/2612.30413v1",
+    "created": "2026-12-18",
+    "count": 0,
+    "components": [
+     "cost-and-coordination-burden"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.21840",
+    "title": "Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents",
+    "url": "https://arxiv.org/abs/2612.21840v1",
+    "created": "2026-12-14",
+    "count": 4,
+    "components": [
+     "recovery-and-replay"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.12732",
+    "title": "ASGM: Agent System G\u00f6del Machine",
+    "url": "https://arxiv.org/abs/2612.12732v1",
+    "created": "2026-12-08",
+    "count": 1,
+    "components": [
+     "human-ai-collaboration"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.01242",
+    "title": "Imagine, Don't Narrate: The Generative Bottleneck in World Models of Interaction Dynamics",
+    "url": "https://arxiv.org/abs/2612.01242v1",
+    "created": "2026-12-01",
+    "count": 2,
+    "components": [
+     "risk-and-trust"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2610.20959",
+    "title": "Same Context, Different Agents: A Behavioral Study of Semantic Layers, Multi-Agent Orchestration and Memory Compaction in Data Agents",
+    "url": "https://arxiv.org/abs/2610.20959v2",
+    "created": "2026-10-14",
+    "count": 5,
+    "components": [
+     "context-and-knowledge"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.16094",
+    "title": "UNAGI: An Operational Framework for Measuring Developer Performance in Agentic Coding",
+    "url": "https://arxiv.org/abs/2612.16094v1",
+    "created": "2026-12-10",
+    "count": 1,
+    "components": [
+     "human-oversight"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.22791",
+    "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents",
+    "url": "https://arxiv.org/abs/2612.22791v1",
+    "created": "2026-12-14",
+    "count": 1,
+    "components": [
+     "decision-and-judgment"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.38446",
+    "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+    "url": "https://arxiv.org/abs/2612.38446v1",
+    "created": "2026-12-23",
+    "count": null,
+    "components": [
+     "cross-harness-tracing"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.37328",
+    "title": "AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills",
+    "url": "https://arxiv.org/abs/2612.37328v2",
+    "created": "2026-12-22",
+    "count": 0,
+    "components": [
+     "evaluation-and-evidence"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.33355",
+    "title": "Same Stale Fact, Different Carrier: Where Outdated Repository Context Misleads Coding Agents",
+    "url": "https://arxiv.org/abs/2612.33355v1",
+    "created": "2026-12-20",
+    "count": 0,
+    "components": [
+     "learning-from-operation"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.39387",
+    "title": "Toward autonomous curation of large-scale thermoelectric plot data",
+    "url": "https://arxiv.org/abs/2612.39387v1",
+    "created": "2026-12-23",
+    "count": null,
+    "components": [
+     "provenance-and-data-diff"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.34105",
+    "title": "From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging",
+    "url": "https://arxiv.org/abs/2612.34105v1",
+    "created": "2026-12-21",
+    "count": 0,
+    "components": [
+     "authority-and-handoff"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.37946",
+    "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+    "url": "https://arxiv.org/abs/2612.37946v1",
+    "created": "2026-12-22",
+    "count": null,
+    "components": [
+     "security-and-containment"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.23942",
+    "title": "AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents",
+    "url": "https://arxiv.org/abs/2612.23942v2",
+    "created": "2026-12-15",
+    "count": 0,
+    "components": [
+     "orchestration-and-automation"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.33133",
+    "title": "Socratic Elenchus-Inspired Multi-Agent Debate for Mitigating Hallucinations in Large Language Models",
+    "url": "https://arxiv.org/abs/2612.33133v1",
+    "created": "2026-12-20",
+    "count": 5,
+    "components": [
+     "deliberation-and-dissent"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.12386",
+    "title": "MOCNav: Direction-Aware Evidence Competition over Multi-view Object-Centric Memory for Object-Goal Navigation",
+    "url": "https://arxiv.org/abs/2612.12386v1",
+    "created": "2026-12-08",
+    "count": 0,
+    "components": [
+     "memory-and-correction"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.28759",
+    "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+    "url": "https://arxiv.org/abs/2612.28759v1",
+    "created": "2026-12-17",
+    "count": 0,
+    "components": [
+     "cost-and-coordination-burden"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2612.22936",
+    "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+    "url": "https://arxiv.org/abs/2612.22936v1",
+    "created": "2026-12-14",
+    "count": 0,
+    "components": [
+     "recovery-and-replay"
+    ],
+    "growth": {
+     "1d": 0,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2611.35470",
+    "title": "Beyond Automation: How LLMs Change Human Penetration Testing",
+    "url": "https://arxiv.org/abs/2611.35470v1",
+    "created": "2026-11-26",
+    "count": 1,
+    "components": [
+     "human-ai-collaboration"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   },
+   {
+    "key": "arxiv:2611.41223",
+    "title": "Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",
+    "url": "https://arxiv.org/abs/2611.41223v1",
+    "created": "2026-11-30",
+    "count": 2,
+    "components": [
+     "risk-and-trust"
+    ],
+    "growth": {
+     "1d": null,
+     "7d": null,
+     "30d": null
+    }
+   }
+  ]
+ },
+ "already_recorded": {
+  "repositories": 24,
+  "papers": 2
+ },
+ "over_cap": {
+  "repositories": 1386,
+  "papers": 402
+ },
+ "rising_recorded_papers": [],
+ "bank": {
+  "repositories": 1436,
+  "papers": 452
+ },
+ "bank_added": 1914
+}
