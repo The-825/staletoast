@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "kind": "derived appraisal routing projection, not a second findings ledger",
   "research_source_sha256": "7395cfe9c082108818456ba95db39b0de927c6f4642075ac68c81c38da318562",
-  "appraisal_source_sha256": "c39725b2d3ca7cd17d09cdb94dea1de1cc98f9c9f1ea62d06a7047e8a1f73ff5",
+  "appraisal_source_sha256": "d9ea3d520bf472298183c17c80927c7998db891a59885cd3321648fde0ec1c06",
   "repository_source_sha256": "fa83db28ad3b4993baad1b2e45845404cbb6d6b7ab4cd11b40973a8d69ff3f36",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
