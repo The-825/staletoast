@@ -125,5 +125,87 @@
       ]
     }
   ],
-  "comparison_with_scout": null
+  "comparison_with_scout": {
+    "covers": [
+      "C-483",
+      "C-484",
+      "C-485"
+    ],
+    "not_compared": "C-482. Its ledger row, appraisal and bibliographic record were not opened, so that a later reading can still come first. The scout log was read with every line naming C-482 or its arXiv id removed. The log's title and the pull request text still name its topic.",
+    "checked": "Titles, authors, the figures quoted in the ledger and appraisal rows, and the stated limits, against the same extracted text used for the reading above.",
+    "not_checked": [
+      "The licence statements (CC BY 4.0 for C-483 and C-484, arXiv nonexclusive for C-485) and the arXiv submission dates. The extracted PDFs do not show them. The C-483 paper itself is dated December 18, 2026.",
+      "Whether the linked arXiv pages load. arXiv is not reachable from the review session.",
+      "The appraisals' comparisons with C-478, C-479 and C-481, which have no independent review yet."
+    ],
+    "errors": [
+      {
+        "record_id": "C-484",
+        "where": "ledger row",
+        "severity": "should fix",
+        "issue": "The row says the 4x-budget gains of 1.6 and -0.3 points on the two newest models were not distinguishable from zero. On the larger 509-query check the Sonnet 5 gain was +3.0 [+0.2, +5.7], which excludes zero. The scout's appraisal reports the 3.0 result but the ledger row does not, so a reader of the ledger alone gets the weaker version.",
+        "suggested_fix": "Add the larger Sonnet 5 check to the ledger row, and its interval to the appraisal."
+      },
+      {
+        "record_id": "C-484",
+        "where": "appraisal",
+        "severity": "should fix",
+        "issue": "It says Sonnet 5, Gemini 3.8 Flash, Sonnet 4.6 and Qwen3-235B were compared on seven benchmarks. Two of the seven, the ADRS and SkyDiscover discovery sets, were run on Gemini 3.1 Pro, and the four named models were not all run in every experiment.",
+        "suggested_fix": "Say the four models were used on up to five benchmarks and Gemini 3.1 Pro on the two discovery sets."
+      },
+      {
+        "record_id": "C-484",
+        "where": "appraisal",
+        "severity": "minor",
+        "issue": "It says the slowest tenth of runs finished in 0.68 to 0.88 times the time. The paper reports 90th-percentile latency, which is a cutoff and not the time taken by the slowest tenth.",
+        "suggested_fix": "Say 90th-percentile latency."
+      }
+    ],
+    "differences": [
+      {
+        "record_id": "C-483",
+        "point": "The ledger gives the main result as first scored (11.1 points) and the appraisal gives it after the scoring fix (12.5). Both are in the paper. The ledger should say which one it uses."
+      },
+      {
+        "record_id": "C-483",
+        "point": "The reviewer recorded that the paper cites arXiv 2610.30571 as reporting the opposite result for a trust-the-code sentence. The scout lists that paper as the next to read but the record does not mention the conflict."
+      },
+      {
+        "record_id": "C-483",
+        "point": "The reviewer recorded that most of the secondary outcome is searches for a stale name that never reached a patch. The scout reports the 37.5 points as detected influence without saying so."
+      },
+      {
+        "record_id": "C-484",
+        "point": "The scout says separate contexts won by 7.0 points on Sonnet 5 because the single context cut later phases short. The paper supports that, but the lead remained at 5.8 points [+0.8, +11.3] for sequential separate contexts under matched per-phase limits. The reviewer treats this as contrary evidence and the scout does not mention it."
+      },
+      {
+        "record_id": "C-484",
+        "point": "The scout says the BBEH gap was near zero on both Sonnet models without one task family. That is right, but on Gemini 3.8 Flash a gap of -2.5 [-3.3, -1.8] remained, which favors the single agent."
+      },
+      {
+        "record_id": "C-484",
+        "point": "The scout does not cover the comparisons with three published multi-agent systems, or the case where five parallel branches beat one solver inside ScientistOne by 5.0 points."
+      },
+      {
+        "record_id": "C-484",
+        "point": "The scout reports team cost at 1.2 to 1.6 times the single agent. The reviewer also recorded cells where the single agent cost more."
+      },
+      {
+        "record_id": "C-485",
+        "point": "The scout does not mention that with GPT-4o as the simulated user the full-read rate stayed at 98.2 percent for the prompted brief and 89.6 for the trained one. This weakens the claim that briefs cut reading."
+      },
+      {
+        "record_id": "C-485",
+        "point": "The scout does not mention that briefs covered no more unstated user intents than direct answers on Llama-3.1-8B."
+      },
+      {
+        "record_id": "C-485",
+        "point": "The scout could not read the Appendix D prompt tables in the HTML version. They were readable in the PDF text, and nothing in them changes the findings."
+      }
+    ],
+    "agreement": "Apart from the errors above, every figure checked in the three ledger rows and appraisals matches the paper. Both readings reach the same main conclusion and the same central limits for each paper, and both leave all three as candidates.",
+    "reviewer_corrections": [
+      "The reading of C-484 above says teams cost 1.2 to 1.6 times the single agent on the two newer models. Appendix G extends that range to Sonnet 4.6, as the scout wrote. The latency figure does apply only to the two newer models."
+    ]
+  }
 }
