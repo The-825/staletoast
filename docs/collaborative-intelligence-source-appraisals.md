@@ -8,7 +8,10 @@ remain in the [source ledger](collaborative-intelligence-research-ledger.md).
 The main text of 005, 010, 017, 022, 024, 030 and 087 was later read for CI-001,
 CI-002 or CI-016 only, as recorded in the
 [December 24, 2026 source check](staletoast-claim-source-check-2026-12-24.md).
-Their rows below are the original screen.
+The main text of 011 and 028, and part of 020, 040 and 063, was later read for
+CI-004 to CI-008 only, as recorded in the
+[December 25, 2026 source check](staletoast-claim-source-check-2026-12-25.md).
+All of these rows below are the original screen.
 
 Directness codes are defined in Method v2.0. Evidence-family labels flag possible
 shared lineage or method, not proven dependence. `Single` means one bounded task

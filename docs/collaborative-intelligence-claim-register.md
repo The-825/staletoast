@@ -13,7 +13,7 @@ Source IDs resolve through the
 The 001 through 100 source pass is screened, not a complete full-text
 risk-of-bias review. Validity therefore remains bounded even when a design looks
 strong from the reviewed record. A claim with a `Source check` line had its
-strongest supporting and contrary sources read in the main text, at the versions
+strongest supporting and contrary sources read, at the versions and to the extent
 named there. Its validity value covers those sources only.
 
 ## Active claims
@@ -81,8 +81,15 @@ quality, throughput, independence, or willingness to engage even when intended
 as safeguards.
 
 - **Supports:** 009, 011, 014, 021, 024, 026, 042, 072, 074
-- **Limits:** burden measures are inconsistent across studies.
-- **Profile:** moderate / not fully appraised / moderate / convergent / bounded / single-task
+- **Contrary or limiting evidence:** optional, filtered feedback on peer reviews
+  led to more updates and slightly longer discussion in a large randomized trial
+  ([Thakkar et al.](https://arxiv.org/abs/2504.09737v1), not catalogued). Reviewer
+  time was not measured.
+- **Limits:** burden measures are inconsistent across studies. The sources read
+  show lower quality and output, not lower independence or willingness to engage.
+- **Source check:** [December 25, 2026](staletoast-claim-source-check-2026-12-25.md),
+  main text of 011 and Thakkar et al., with 024 from the first check.
+- **Profile:** moderate / low / moderate / convergent / bounded / single-task
 - **Disposition:** `adopt-method`
 - **Null case:** the protocol improves the named outcome with no material time,
   burden, or independence cost.
@@ -97,8 +104,14 @@ as one provider-level property.
 
 - **Supports:** 002, 018-024, 032, 038-042, 069, 093
 - **Contrary or limiting evidence:** apparently similar tasks can fall on
-  different sides of the useful frontier.
-- **Profile:** high / not fully appraised / high / mixed / bounded / repeated
+  different sides of the useful frontier. Across 591 language models, one general
+  factor explained about two thirds of the differences on 12 text benchmarks
+  ([Ilić and Gignac](https://arxiv.org/abs/2310.11616v3), not catalogued).
+- **Boundary:** a general label can help choose between models. It does not show
+  that a chosen model is reliable on a particular task.
+- **Source check:** [December 25, 2026](staletoast-claim-source-check-2026-12-25.md),
+  part of 020 and the main text of Ilić and Gignac.
+- **Profile:** high / low / high / mixed / bounded / repeated
 - **Disposition:** `adopt-method`
 - **Null case:** one stable capability label predicts performance across the
   relevant task and version changes.
@@ -111,8 +124,13 @@ as one provider-level property.
 failures that final success or failure hides.
 
 - **Supports:** 006, 025, 027-031, 056, 075, 090
-- **Limits:** benchmark traces may not transfer to private, consequential work.
-- **Profile:** moderate / not fully appraised / moderate / convergent / narrow / technical-only
+- **Limits:** benchmark traces may not transfer to private, consequential work. No
+  source read tests a privacy-minimal trace, and in 028 removing inputs lost much
+  of the gain. Long logs are hard to diagnose from
+  ([Zhang et al.](https://arxiv.org/abs/2505.00212v3), not catalogued).
+- **Source check:** [December 25, 2026](staletoast-claim-source-check-2026-12-25.md),
+  main text of 028 and Zhang et al.
+- **Profile:** moderate / low / moderate / convergent / narrow / technical-only
 - **Disposition:** `prototype`
 - **Null case:** the trace does not improve attribution, correction, or replay
   enough to justify its privacy and operational cost.
@@ -126,8 +144,13 @@ action require separate authority boundaries; one agent-wide autonomy level is
 not sufficient.
 
 - **Supports:** 029, 031-033, 061-063, 070-071, 078-079
-- **Limits:** foundational automation evidence predates current agent systems.
-- **Profile:** moderate / not fully appraised / high / convergent / bounded / repeated
+- **Limits:** foundational automation evidence predates current agent systems. It
+  supports one main boundary, between analysis and choosing an action, not five.
+  Whether it scales to complex systems is disputed
+  ([Wickens et al.](https://doi.org/10.1177/0018720820901957), not catalogued).
+- **Source check:** [December 25, 2026](staletoast-claim-source-check-2026-12-25.md),
+  part of 063, Wickens et al. and Noyan.
+- **Profile:** moderate / low / high / convergent / bounded / repeated
 - **Disposition:** `adopt-method`
 - **Null case:** a single autonomy level preserves the same safety, clarity, and
   recovery across all functions.
@@ -141,8 +164,15 @@ revalidated after material changes to models, prompts, tools, policy, data, task
 or participant expertise.
 
 - **Supports:** 012, 015, 027, 034-040, 043, 065, 081
-- **Limits:** exact invalidation thresholds are not established.
-- **Profile:** moderate / not fully appraised / moderate / convergent / bounded / repeated
+- **Contrary or limiting evidence:** a large, unannounced model change did not hurt
+  team results in one photo search study, though people behaved differently and
+  could not tell it had happened
+  ([Mohanty et al.](https://arxiv.org/abs/2311.10652v6), not catalogued).
+- **Limits:** exact invalidation thresholds are not established. The sources read
+  test model changes only.
+- **Source check:** [December 25, 2026](staletoast-claim-source-check-2026-12-25.md),
+  part of 040, and the main text of Yu et al. and Mohanty et al.
+- **Profile:** moderate / low / moderate / convergent / bounded / repeated
 - **Disposition:** `adopt-method`
 - **Null case:** the prior result remains calibrated after the named change.
 - **Next test:** maintain a change manifest and run a targeted replay before
