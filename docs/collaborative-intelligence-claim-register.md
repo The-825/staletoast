@@ -66,8 +66,14 @@ outcomes.
 
 - **Supports:** 005, 007, 009, 015, 021, 033-037, 041, 057, 064-072, 078
 - **Contrary context:** 066 and 068 show both aversion and appreciation; 067 shows
-  that bounded control can change use.
-- **Profile:** high / not fully appraised / high / mixed / bounded / repeated
+  that bounded control can change use. Trust reported after every case, with
+  immediate feedback, tracked the next choice closely
+  ([Srinivasan and Thomason](https://arxiv.org/abs/2502.13321v2), not catalogued).
+- **Boundary:** reported trust can signal when to step in. It does not show that
+  the reliance was right.
+- **Source check:** [December 25, 2026, third batch](staletoast-claim-source-check-2026-12-25-b.md),
+  main text of 009, C-442 and three uncatalogued studies.
+- **Profile:** high / low / high / mixed / bounded / repeated
 - **Disposition:** `adopt-method`
 - **Null case:** a stated-trust measure predicts correct acceptance, rejection,
   escalation, and correction as well as behavioral measures.
@@ -185,8 +191,12 @@ temporal and causal reasoning, role, efficiency, capacity, provenance,
 correction, custody, isolation, and deletion.
 
 - **Supports:** 043-047, 051, 053, 094-100
-- **Limits:** technical benchmarks do not validate repository governance.
-- **Profile:** moderate / not fully appraised / high / convergent / narrow / technical-only
+- **Limits:** technical benchmarks do not validate repository governance. The
+  sources read do not test role, capacity, provenance, custody or isolation.
+- **Source check:** [December 25, 2026, third batch](staletoast-claim-source-check-2026-12-25-b.md),
+  main text of 043,
+  STALE and MemCut.
+- **Profile:** moderate / low / high / convergent / narrow / technical-only
 - **Disposition:** `adopt-method`
 - **Null case:** recall or context-window performance predicts correction,
   authority, and deletion behavior in the owning system.
@@ -199,8 +209,16 @@ correction, custody, isolation, and deletion.
 correction state, but do not need universal access to all source content.
 
 - **Supports:** 006, 052-058, 089
-- **Limits:** most evidence concerns human teams or conceptual frameworks.
-- **Profile:** low / not fully appraised / high / convergent / bounded / repeated
+- **Contrary or limiting evidence:** no handoff format held an advantage across
+  preregistered test sets (C-479). A compact record beat a recent transcript of the
+  same length, but the full history still scored higher
+  ([HSC-Bench](https://arxiv.org/abs/2610.36523v1), not catalogued).
+- **Limits:** most evidence concerns human teams or conceptual frameworks. Shared
+  ownership and correction state are not tested in the sources read.
+- **Source check:** [December 25, 2026, third batch](staletoast-claim-source-check-2026-12-25-b.md),
+  main text of C-479,
+  Facts Without Rules and HSC-Bench.
+- **Profile:** low / low / high / mixed / bounded / repeated
 - **Disposition:** `prototype`
 - **Null case:** the compact grounding record does not reduce wrong-premise work
   or requires copying protected source content.
@@ -215,7 +233,13 @@ automation.
 
 - **Supports:** 035, 059-065
 - **Limits:** direct generative-agent field evidence remains sparse.
-- **Profile:** low / not fully appraised / high / convergent / bounded / repeated
+- **Boundary:** hidden state undermines authority, but showing the state is not
+  shown to be enough. In a 12-person test it did not clearly improve accuracy
+  ([Grunde-McLaughlin et al.](https://arxiv.org/abs/2602.16844v1), not catalogued).
+- **Source check:** [December 25, 2026, third batch](staletoast-claim-source-check-2026-12-25-b.md),
+  main text of
+  Looks Fine to Me and Grunde-McLaughlin et al.
+- **Profile:** low / low / high / convergent / bounded / repeated
 - **Disposition:** `adopt-method`
 - **Null case:** routine reliability alone predicts safe intervention and
   recovery.
@@ -229,8 +253,12 @@ confidence, preference, or explanation presence.
 
 - **Supports:** 005, 009, 021, 037, 072-079
 - **Contrary or limiting evidence:** transparency can increase confidence or
-  simulability without improving correction.
-- **Profile:** high / not fully appraised / high / contested / bounded / single-task
+  simulability without improving correction. Explanations that made errors easy to
+  spot did reduce overreliance on hard tasks (C-442).
+- **Source check:** [December 25, 2026, third batch](staletoast-claim-source-check-2026-12-25-b.md),
+  main text of 009
+  and C-442.
+- **Profile:** high / low / high / contested / bounded / single-task
 - **Disposition:** `adopt-method`
 - **Null case:** explanation presence alone improves the named behavior without
   increasing bias or burden.
@@ -243,8 +271,14 @@ current task region, expert, option coverage, and distribution, with abstention
 and escalation preserved.
 
 - **Supports:** 002, 038-042, 080-085
-- **Limits:** evidence is strongest for structured tasks with observable labels.
-- **Profile:** moderate / not fully appraised / high / convergent / narrow / single-task
+- **Limits:** evidence is strongest for structured tasks with observable labels. A
+  rule trained on many experts can adapt to a new one from a small sample
+  ([Tailor et al.](https://arxiv.org/abs/2403.02683v2), not catalogued), so a change of
+  expert can call for a recheck rather than a rebuild.
+- **Source check:** [December 25, 2026, third batch](staletoast-claim-source-check-2026-12-25-b.md),
+  main text of 083
+  and Tailor et al.
+- **Profile:** moderate / low / high / convergent / narrow / single-task
 - **Disposition:** `prototype`
 - **Null case:** an uncalibrated or permanent routing rule performs as well after
   expert or distribution change.
@@ -258,8 +292,16 @@ approaches solve different retrieval problems and must preserve links to
 versioned leaf evidence.
 
 - **Supports:** 043-047, 051, 094-100
-- **Limits:** benchmark gains do not establish source authority or correction.
-- **Profile:** moderate / not fully appraised / high / convergent / narrow / technical-only
+- **Contrary or limiting evidence:** keyword search plus a reordering model beat
+  keyword search alone on 16 of 18 test sets
+  ([BEIR](https://arxiv.org/abs/2104.08663v4), not catalogued). It was not best on
+  every set, and no graph or long-context method was tested.
+- **Limits:** benchmark gains do not establish source authority or correction. Links
+  to versioned leaf evidence are not tested in the sources read.
+- **Source check:** [December 25, 2026, third batch](staletoast-claim-source-check-2026-12-25-b.md),
+  main text of BEIR
+  and Han et al.
+- **Profile:** moderate / low / high / convergent / narrow / technical-only
 - **Disposition:** `prototype`
 - **Null case:** one retrieval mode performs equivalently across local, global,
   temporal, update, and association queries while preserving governance.
@@ -272,8 +314,15 @@ versioned leaf evidence.
 the diversity or resilience of the collective output portfolio.
 
 - **Supports:** 013, 017, 086, 088
-- **Limits:** direct evidence is narrow and mostly short-horizon.
-- **Profile:** moderate / not fully appraised / low / sparse / narrow / single-task
+- **Contrary evidence:** showing people many AI ideas as examples raised the
+  variety of the group's ideas in one larger study
+  ([Ashkinaze et al.](https://arxiv.org/abs/2401.13481v3), not catalogued).
+- **Limits:** direct evidence is narrow and mostly short-horizon. Repeated
+  assistance is not tested in the sources read.
+- **Source check:** [December 25, 2026, third batch](staletoast-claim-source-check-2026-12-25-b.md),
+  most of the main
+  text of 086 and the main text of Ashkinaze et al.
+- **Profile:** moderate / low / low / contested / narrow / single-task
 - **Disposition:** `watch`
 - **Null case:** assisted and unassisted portfolios have equivalent diversity and
   downstream option value at matched quality.
@@ -307,8 +356,16 @@ family may improve an output but cannot independently verify a durable claim,
 correction, or authority change.
 
 - **Supports:** 048-050, 087-088, 097
-- **Limits:** independence varies by model, evidence source, and evaluator.
-- **Profile:** moderate / not fully appraised / moderate / convergent / bounded / technical-only
+- **Contrary or limiting evidence:** a model trained against an outside answer
+  checker learned to correct some of its own math and code
+  ([SCoRe](https://arxiv.org/abs/2409.12917v2), not catalogued).
+- **Limits:** independence varies by model, evidence source, and evaluator. Models
+  from different makers also share errors
+  ([Kim et al.](https://arxiv.org/abs/2506.07962v1), not catalogued).
+- **Source check:** [December 25, 2026, third batch](staletoast-claim-source-check-2026-12-25-b.md),
+  main text of
+  Huang et al., SCoRe and Kim et al., none of them catalogued.
+- **Profile:** moderate / low / moderate / convergent / bounded / technical-only
 - **Disposition:** `adopt-method`
 - **Null case:** same-model critique detects material errors at the same rate as
   an independent source, tool, or reviewer.

@@ -11,6 +11,9 @@ CI-002 or CI-016 only, as recorded in the
 The main text of 011 and 028, and part of 020, 040 and 063, was later read for
 CI-004 to CI-008 only, as recorded in the
 [December 25, 2026 source check](staletoast-claim-source-check-2026-12-25.md).
+The main text of 009, 043 and 083, and most of 086, was later read for CI-003,
+CI-009, CI-012, CI-013 or CI-015 only, as recorded in the
+[third batch](staletoast-claim-source-check-2026-12-25-b.md).
 All of these rows below are the original screen.
 
 Directness codes are defined in Method v2.0. Evidence-family labels flag possible
