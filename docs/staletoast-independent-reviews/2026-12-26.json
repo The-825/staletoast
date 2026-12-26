@@ -1,0 +1,157 @@
+{
+  "review_date": "2026-12-26",
+  "scope": "C-478 to C-481, which merged in PR 259 without an independent review.",
+  "status": "reading only",
+  "status_note": "This commit holds the reviewer's own reading. The comparison with the scout's records follows in a separate commit.",
+  "reviewer": {
+    "agent": "Claude",
+    "model_family": "Claude (Anthropic)",
+    "wrote_the_records_under_review": false
+  },
+  "order": "This reading was committed before the reviewer opened any appraisal or scout log for these four records. It was not fully blind. While reviewing pull request 268, a diff showed the reviewer the full ledger rows for C-480 and C-481 before those papers were read, and the C-482, C-484 and C-485 appraisals each carry a one-line mention of C-478, C-479 or C-481. The ledger rows for C-478 and C-479 were not opened. Agreement on C-480 and C-481 is therefore weaker evidence than agreement on the other two.",
+  "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licence and submission date come from each abstract page on December 26 UTC. Each page listed v1 only.",
+  "scoring": "Off while the rubric is rebuilt. No ratings are given.",
+  "sources": [
+    {
+      "record_id": "C-478",
+      "url": "https://arxiv.org/abs/2610.32578v1",
+      "version": "v1",
+      "submitted": "2026-10-23",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "Lessons Outlive Their Failures: A Case Study of Rules for AI Coding Agents",
+      "read_depth": "Full text, 16 pages, including tables, threats and data statement. The public template repository was not opened.",
+      "design": "Single-case study by the person who built, used and studied the system. One private repository of markdown files and scripts, edited daily by three agent tools under one rule set, over six weeks from September 4 to October 15, 2026. Three parts: a ledger of 118 agent failures, a test of a monthly model-run documentation audit against 47 known stale statements and 20 planted errors, and a replay of five past failures with and without their fixes at three runs per condition.",
+      "directness": "Direct for one person's rule files, hooks and commit checks. Indirect for teams, shared codebases and other harnesses.",
+      "horizon": "Six weeks of use. Incidents from the last week had under seven days to recur.",
+      "findings": [
+        "Stale documentation was the largest failure class, 48 of 118 (40.7%). 35 of those came from two audits run on one day. Without that day it is 13 of 83.",
+        "After a fix, 39 failures recurred, 8 did not within at least seven days, and 71 are unknown.",
+        "One audit run on Sonnet 5.5 found 49.6% of the 47 real stale statements on average, and its three runs together found 63.8%. Haiku 5.5 averaged 26.2% and Opus 5.5 41.1%. All nine runs missed 12 of the 47. Precision was 0.93 to 1.00 per run.",
+        "Planted errors were easier: mean recall 65.0%, 80.0% and 83.3% on Haiku, Sonnet and Opus.",
+        "In the replay on Sonnet 5.5, only the stale-count failure came back without its fix (3 of 3, against 0 of 2 with the commit check). Three other failures did not appear with or without the fix. The fifth task was declined in all six runs.",
+        "On Sonnet 4.5 a written rule on time estimates changed nothing, 2 of 3 overestimates with and without it. A commit check caught the one forbidden dash that reached it on Sonnet 5.",
+        "Total rule text grew from 4,921 words to a peak of 17,366, was cut by hand to 11,877, then grew again to 15,122. A size cap on the main file coincided with growth in on-demand skill files."
+      ],
+      "limits": [
+        "One system, one person as designer, user, coder of disputes and author.",
+        "Three runs per replay condition. The author gives p = 0.10 for the one positive contrast and calls the results exploratory.",
+        "Of the three failures that did not come back, only one tested removing a written rule and reached its trigger. The dash scenario kept its written ban in both conditions, and no run reached the destructive command the guard blocks.",
+        "The original failures happened on other models and tools than the main replay, and a rebuilt prompt may have missed the trigger.",
+        "22 of the 47 stale statements had already been found by an earlier model audit, which favours what such audits can find.",
+        "Models did the first coding pass, the second pass and the audit scoring. Agreement was 0.65 for category and 0.56 for recurrence.",
+        "The host clock made old deadlines look close, so a focus rule declined many runs.",
+        "The raw repository is private. The anonymised ledger is available on request only."
+      ],
+      "does_not_show": [
+        "That lessons in general outlive their failures. The title rests on one removed rule that was not needed in three runs.",
+        "That a model upgrade caused the failures to stop.",
+        "That it is safe to delete rules or guards that a replay did not trigger.",
+        "How often any failure occurs, since only logged failures were counted."
+      ]
+    },
+    {
+      "record_id": "C-479",
+      "url": "https://arxiv.org/abs/2612.04274v1",
+      "version": "v1",
+      "submitted": "2026-12-02",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "read_depth": "Sections 1 to 15 in full, pages 1 to 38, with their tables. Appendices A to E (the finite reference study and reproduction details) were not read beyond the summary in Section 5.",
+      "design": "Controlled experiments in seven layers, each with its plan and code hash-frozen before its first test call but not placed on a public registry. Over 8,000 workflows and nine models. Crosses three handoff choices: full request or brief for subagents, summary or structured record back, and whether the merging agent rereads the request. Compared with one agent reading the whole request. Outcomes are scored exactly against a finite specification, without a model judge.",
+      "directness": "Direct for splitting a request with conditional rules across parallel agents and merging the answers. Indirect for coding, tool use, sequential handoffs and open-ended work.",
+      "horizon": "Single workflows. Nothing longitudinal.",
+      "findings": [
+        "No handoff choice held up across task sets. Pooled over three sets of 36 tasks on Qwen3-8B at the shortest length, visibility was -1.4 points, structured over summary +6.5 and rereading +3.9, none significant. The first two varied strongly between sets (I2 86% and 87%).",
+        "Rereading helped on the original tasks (+5.6, adjusted p = 0.028) but not on fresh ones (+2.4, p = 0.44).",
+        "The first 17-point advantage for structured handoffs compared them with nearly empty summaries on one model. With real summaries on the same tasks it reversed to -7.6, then was +11.5 and +21.5 on two fresh sets.",
+        "In five newer models, the three handoff contrasts were within 10 points for four. GLM-4.7-Flash differed on visibility by -13.9 points, traced to outputs that hit the length limit.",
+        "The single agent was the cheapest design for every model and never beaten on both quality and cost. With GPT-6.1 the cheapest parallel design cost 5.8 and 5.4 times as much.",
+        "The single agent was not always the most accurate. On two fresh sets with Qwen3-8B it scored 15.3 points below the best parallel design (significant) and 13.9 below (not distinguishable). On Qwen3.6-35B the structured parallel designs scored 92 to 100% against 81 to 83%.",
+        "A checklist handoff built to beat the single agent did not do so in any model family."
+      ],
+      "limits": [
+        "Authored, fictional requests: six rule structures and small yes-or-no choices. The three task sets are new instances of the same six structures.",
+        "Both GPT-6.1 tiers were at or near 100% everywhere, so equal results may only mean the tasks were too easy.",
+        "The pooled analysis has three task sets, one 8B model and one length.",
+        "The best parallel design was picked after seeing the results, which favours the parallel side.",
+        "Time saved by running agents in parallel was not measured.",
+        "Two runs in the last layer were stopped and resumed, which the authors disclose. One summary check failed in a pilot and the plan gave two conflicting instructions about it. Both readings are reported.",
+        "The artifacts are available from the authors on request only."
+      ],
+      "does_not_show": [
+        "That one agent is more accurate than several. It was cheaper, and sometimes less accurate.",
+        "That handoff format never matters. The bounds hold for these tasks, and frontier models were at the ceiling.",
+        "Whether losses arise when work is delegated or when it is merged. The authors say so.",
+        "Anything about coding agents or tool-using workflows."
+      ]
+    },
+    {
+      "record_id": "C-480",
+      "url": "https://arxiv.org/abs/2612.13980v1",
+      "version": "v1",
+      "submitted": "2026-12-08",
+      "licence": "CC BY 4.0",
+      "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs",
+      "read_depth": "Full text, 11 pages, including the evidence index and collection conditions. The companion evidence files were not opened.",
+      "design": "Retrospective qualitative analysis of 12 selected Claude Code cases recorded October 20 to 28, 2026. No new experiments were run for the paper. Each case follows a message from delivery to interpretation, approval, action and final state, using runtime records rather than the agents' own accounts.",
+      "directness": "Direct for Claude Code background agents, agent teams and messages between sessions on the builds tested. Indirect for other tools and later builds.",
+      "horizon": "Single recorded episodes.",
+      "findings": [
+        "Two background agents shared a name. The second messaged itself and reported that the first had replied.",
+        "A lead took a test worker's finished-work report for the answer to a different question. It later corrected itself, and the release stayed blocked throughout.",
+        "A command was forwarded to an older session and ran in that session's folder. The reply did not say where it ran.",
+        "A lead in Manual permission mode started a teammate that ran in Auto mode and wrote a file without asking the user. The paper says the documentation now specifies version 2.1.317 or later for split-pane teammates to inherit the lead's Manual mode.",
+        "A teammate in Plan mode wrote to a file through the shell, then refused later edits. The earlier write remained.",
+        "Some handoffs worked. One carried a user's denial to a second agent, and others kept predictions and planted claims apart from executed tests."
+      ],
+      "limits": [
+        "Cases were selected from the authors' own investigations and some share source traces, so they are not independent.",
+        "Models, builds, prompts, hooks and permission settings varied between cases.",
+        "Several cases were set up on purpose, such as duplicate names, planted notes and a message the lead wrote to its own inbox.",
+        "The denial case ran under an explicit rule that peers cannot authorise a denied action, so it does not show what happens without one.",
+        "Both authors are listed under a security company, and no second rater or agreement measure is reported.",
+        "The public release leaves out raw contents."
+      ],
+      "does_not_show": [
+        "How often any of these failures happens.",
+        "That one model or tool handles handoffs better than another.",
+        "That the paper's four design requirements prevent the failures. None was tested as a fix.",
+        "That the permission mismatch still exists in current builds."
+      ]
+    },
+    {
+      "record_id": "C-481",
+      "url": "https://arxiv.org/abs/2610.33588v1",
+      "version": "v1",
+      "submitted": "2026-10-24",
+      "licence": "CC BY-NC-ND 4.0",
+      "title": "Developers as Managers of AI Agents: A Workplace Shadowing Study",
+      "read_depth": "Main text in full, pages 1 to 20, including tables. The reference list was skimmed and the replication package was not opened.",
+      "design": "Observational study of 11 professional developers from two organisations doing their own work with coding agents for about 90 minutes each, roughly 15 hours in all. 13 were recorded and two excluded. Screen activity was coded by one researcher and reviewed in full by a second. 255 prompts were analysed, and all 11 developers were interviewed one week to three months later.",
+      "directness": "Direct for how these developers prompt, check and switch between tasks. Indirect for output quality, other workplaces and other roles.",
+      "horizon": "One session per person plus one interview.",
+      "findings": [
+        "Prompting and checking agent responses took 33.4% of session time on average, 11.3% and 22.1%. Checking ranged from 6.6% to 59.4%.",
+        "Task switching ranged from none to 101.6 switches an hour, across 1 to 17 tasks.",
+        "Reading the agent's response was the only check seen after 40% of prompts on average, from 0% for two developers to 72% for one.",
+        "Three patterns were described. Supervisors (three people) inspected the work itself, with response-only checks after 5% of prompts. Delegators (three) managed through dialogue, 69%. Learners (three) used agents to understand things, 39%. Two people were mixed.",
+        "In interviews, people based how closely they checked on limits set in advance, their own expertise, or trust in the model.",
+        "People said they went to colleagues for organisational context, authority and alignment, and to agents for technical facts."
+      ],
+      "limits": [
+        "11 people reached through the authors' own workplace access. Nine came from one company and two from an open-source foundation.",
+        "Being watched and recorded may have changed behaviour.",
+        "Screen recordings show actions, not attention. A brief look at another task counts as a switch.",
+        "Checks made after the next prompt in the same task, or after the session, are not linked back. Response-only is therefore not proof that nothing else was checked.",
+        "The three patterns were built from the same 11 people they describe, with three in each.",
+        "Interviews came up to three months later. No agreement statistic is given for the coding."
+      ],
+      "does_not_show": [
+        "That any pattern gives better, faster or safer work. Outcomes and defects were not measured.",
+        "That agents cause the task switching. The authors say the recordings cannot establish this.",
+        "How common these patterns are among developers.",
+        "That reading only the response is a mistake. For questions, the response was often the thing being sought."
+      ]
+    }
+  ]
+}
