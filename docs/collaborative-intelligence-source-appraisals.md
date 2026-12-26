@@ -251,7 +251,7 @@ MemoryAgentBench and MemoryArena share authors and a research lineage; reused Lo
 
 ## November 1 automated abstract relevance screens
 
-These candidate rows identify relevant primary abstracts. They do not appraise findings, establish claim support or promote candidates.
+These candidate rows identify relevant primary abstracts. They do not appraise findings, establish claim support or promote candidates. A row that starts `selected-full-text` was read in full later, under [backlog reading](staletoast-daily-relay.md#backlog-reading). It still supports no claim.
 
 | ID | Design | Directness | Family | Horizon | Flags | Claims |
 |---|---|---|---|---|---|---|

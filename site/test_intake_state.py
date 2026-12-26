@@ -8,7 +8,7 @@ import intake_state as intake
 
 def batch(**extra):
     return dict(
-        research=[dict(id='C-026', kind='research', screen_method=intake.SCREEN_METHODS['research'])],
+        research=[dict(id='C-026', kind='research', url='https://arxiv.org/abs/2601.00001v1', screen_method=intake.SCREEN_METHODS['research'])],
         repositories=[dict(id='R-337', kind='repository', screen_method=intake.SCREEN_METHODS['repository']),
                       dict(id='R-338', kind='repository', screen_method=intake.SCREEN_METHODS['repository'])],
         **extra)
@@ -18,7 +18,15 @@ def held(identity='R-337', kind='repository', **extra):
     return dict(id=identity, kind=kind, state='held', reason='synthetic reason', **extra)
 
 
-def write(root, records=None, batch_value=None, schema=1):
+PINNED = 'https://arxiv.org/abs/2601.00001v1'
+
+
+def reading(**extra):
+    return dict(dict(id='C-026', url=PINNED, read_date='2026-12-26', read_depth='selected-full-text'), **extra)
+
+
+def write(root, records=None, batch_value=None, schema=1, readings=()):
+    (root / intake.READINGS_NAME).write_text(json.dumps(dict(schema_version=1, records=list(readings))), encoding='utf-8')
     (root / intake.BATCH_NAME).write_text(json.dumps(batch_value or batch()), encoding='utf-8')
     if records is not None:
         (root / intake.DISPOSITIONS_NAME).write_text(json.dumps(dict(schema_version=schema, records=records)), encoding='utf-8')
@@ -56,6 +64,32 @@ class IntakeStateTests(unittest.TestCase):
         value['research'][0]['screen_method'] = 'expert-panel'
         with self.assertRaisesRegex(ValueError, 'screen method'):
             self.load(records=[], batch_value=value).appraisal_state('research', 'C-026')
+
+    def test_a_full_reading_moves_only_its_own_record_out_of_the_automated_state(self):
+        state = self.load(records=[], readings=[reading()])
+        self.assertEqual(intake.SCREENED, state.appraisal_state('research', 'C-026'))
+        self.assertEqual(intake.AUTOMATED, state.appraisal_state('repository', 'R-337'))
+
+    def test_missing_or_malformed_readings_fail_closed(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            write(root, [])
+            (root / intake.READINGS_NAME).unlink()
+            with self.assertRaisesRegex(ValueError, 'required'):
+                intake.IntakeState(root)
+        for name, readings, message in [
+                ('duplicate', [reading(), reading()], 'duplicate'),
+                ('abstract only', [reading(read_depth='abstract-only')], 'depth'),
+                ('bad date', [reading(read_date='2026-12-40')], 'read_date'),
+                ('compact date', [reading(read_date='20261226')], 'read_date'),
+                ('extra field', [reading(score=4)], 'exactly'),
+                ('unknown source', [reading(id='C-999')], 'not a batch research'),
+                ('repository', [reading(id='R-337')], 'not a batch research'),
+                ('later version', [reading(url=PINNED[:-1] + '2')], 'pinned')]:
+            with self.subTest(name), self.assertRaisesRegex(ValueError, message):
+                self.load(records=[], readings=readings)
+        with self.assertRaisesRegex(ValueError, 'held'):
+            self.load(records=[held('C-026', 'research')], readings=[reading()])
 
     def test_held_ids_are_kind_scoped_and_need_batch_records(self):
         state = self.load(records=[held(replacement_id='R-338')])
