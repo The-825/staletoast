@@ -208,7 +208,19 @@
       },
       {
         "record_id": "C-482",
-        "point": "Both readings noticed that the default settings were the best ones on the reported held-out sets."
+        "point": "The scout does not report the result for keeping past runs and rules together: 49.3 percent on average, worse than past runs only in seven of nine settings."
+      },
+      {
+        "record_id": "C-482",
+        "point": "The scout says the audit of errors passed between lessons supports no causal claim. The reviewer adds that it gives no group counts, that the paper says its totals were not recomputed or verified against event logs, and that the flagged rules may mark harder tasks and not bad rules."
+      },
+      {
+        "record_id": "C-482",
+        "point": "The scout does not say that the AutoRefine baseline is the authors' own adaptation, which changes retrieval and synthesis as well as pruning."
+      },
+      {
+        "record_id": "C-482",
+        "point": "The scout does not say that the proposed design can still carry errors forward through stored runs, as the paper states."
       },
       {
         "record_id": "C-483",
@@ -251,9 +263,10 @@
         "point": "The scout could not read the Appendix D prompt tables in the HTML version. They were readable in the PDF text, and nothing in them changes the findings."
       }
     ],
-    "agreement": "No factual error was found in C-482. For the other three, every figure checked in the ledger rows and appraisals as first committed matches the paper, apart from the errors above. Both readings reach the same main conclusion and the same central limits for each paper, and both leave all four as candidates.",
+    "agreement": "No factual error was found in C-482. Both readings of it noticed that the default settings were the best ones on the same held-out sets that were reported. For the other three, every figure checked in the ledger rows and appraisals as first committed matches the paper, apart from the errors above. Both readings reach the same main conclusion and the same central limits for each paper, and both leave all four as candidates.",
     "reviewer_corrections": [
-      "The reading of C-484 above says teams cost 1.2 to 1.6 times the single agent on the two newer models. Appendix G extends that range to Sonnet 4.6, as the scout wrote. The latency figure does apply only to the two newer models."
+      "The reading of C-484 above says teams cost 1.2 to 1.6 times the single agent on the two newer models. Appendix G extends that range to Sonnet 4.6, as the scout wrote. The latency figure does apply only to the two newer models.",
+      "The first version of the C-482 comparison, in commit defa73c, listed that point about default settings as a difference. It is an agreement. That version also left out four differences, now added."
     ]
   }
 }
