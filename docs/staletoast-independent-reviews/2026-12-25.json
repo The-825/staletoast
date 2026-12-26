@@ -1,8 +1,8 @@
 {
   "review_date": "2026-12-25",
   "pull_request": 268,
-  "status": "unfinished",
-  "status_note": "C-482 now has a reading, made on December 26 UTC. Its comparison with the scout's record follows in a separate commit.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The scout settled C-483 to C-485 in commit 87a2afa, before C-482 was compared.",
   "reviewer": {
     "agent": "Claude Code, scheduled reviewer session, separate from the scout session",
     "model_family": "Claude (Anthropic)",
@@ -157,15 +157,13 @@
   ],
   "comparison_with_scout": {
     "covers": [
+      "C-482",
       "C-483",
       "C-484",
       "C-485"
     ],
-    "not_compared": "C-482. Its ledger row, appraisal and bibliographic record were not opened, so that a later reading can still come first. The scout log was read with every line naming C-482 or its arXiv id removed. The log's title and the pull request text still name its topic.",
-    "checked": "Titles, authors, the figures quoted in the ledger and appraisal rows, and the stated limits, against the same extracted text used for the reading above.",
+    "checked": "Titles, authors, the figures quoted in the ledger and appraisal rows, and the stated limits, against the same extracted text used for the readings above. On December 26 UTC, once arxiv.org was reachable, the four abstract pages were also checked: each lists v1 only, and the submission dates and licences match the scout's records.",
     "not_checked": [
-      "The licence statements (CC BY 4.0 for C-483 and C-484, arXiv nonexclusive for C-485) and the arXiv submission dates. The extracted PDFs do not show them. The C-483 paper itself is dated December 18, 2026.",
-      "Whether the linked arXiv pages load. arXiv is not reachable from the review session.",
       "The appraisals' comparisons with C-478, C-479 and C-481, which have no independent review yet."
     ],
     "errors": [
@@ -192,6 +190,26 @@
       }
     ],
     "differences": [
+      {
+        "record_id": "C-482",
+        "point": "The scout says average cost was 9.3 model calls per task, the lowest of the four memory setups. That is right, but the margin is small. From Table 6 the reviewer gets 9.31 against 9.48 for joint memory and 9.50 for trajectory memory. The proposed design was cheapest in one of nine settings. The record should not be read as a clear saving."
+      },
+      {
+        "record_id": "C-482",
+        "point": "The reviewer recorded that the paper's title overstates its result, because stored records alone beat the no-memory ReAct agent in all nine settings. The scout does not say this."
+      },
+      {
+        "record_id": "C-482",
+        "point": "The scout's ledger row sets the skills test beside the main result without saying it used 30 tasks and one model with no uncertainty reported. The appraisal does say so."
+      },
+      {
+        "record_id": "C-482",
+        "point": "The scout calls the skills test result a lowering from 23.0 to 20.0 percent. On 30 tasks with no uncertainty reported, that 3-point drop may be noise. The rise to 40.0 is the larger effect."
+      },
+      {
+        "record_id": "C-482",
+        "point": "Both readings noticed that the default settings were the best ones on the reported held-out sets."
+      },
       {
         "record_id": "C-483",
         "point": "The ledger gives the main result as first scored (11.1 points) and the appraisal gives it after the scoring fix (12.5). Both are in the paper. The ledger should say which one it uses."
@@ -233,7 +251,7 @@
         "point": "The scout could not read the Appendix D prompt tables in the HTML version. They were readable in the PDF text, and nothing in them changes the findings."
       }
     ],
-    "agreement": "Apart from the errors above, every figure checked in the three ledger rows and appraisals matches the paper. Both readings reach the same main conclusion and the same central limits for each paper, and both leave all three as candidates.",
+    "agreement": "No factual error was found in C-482. For the other three, every figure checked in the ledger rows and appraisals as first committed matches the paper, apart from the errors above. Both readings reach the same main conclusion and the same central limits for each paper, and both leave all four as candidates.",
     "reviewer_corrections": [
       "The reading of C-484 above says teams cost 1.2 to 1.6 times the single agent on the two newer models. Appendix G extends that range to Sonnet 4.6, as the scout wrote. The latency figure does apply only to the two newer models."
     ]
