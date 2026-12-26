@@ -1,4 +1,29 @@
 {
   "schema_version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "C-066",
+      "url": "https://arxiv.org/abs/2410.11860v1",
+      "read_date": "2026-12-26",
+      "read_depth": "selected-full-text"
+    },
+    {
+      "id": "C-071",
+      "url": "https://arxiv.org/abs/2208.07960v1",
+      "read_date": "2026-12-26",
+      "read_depth": "selected-full-text"
+    },
+    {
+      "id": "C-153",
+      "url": "https://arxiv.org/abs/2603.26942v1",
+      "read_date": "2026-12-26",
+      "read_depth": "selected-full-text"
+    },
+    {
+      "id": "C-055",
+      "url": "https://arxiv.org/abs/2610.10352v1",
+      "read_date": "2026-12-26",
+      "read_depth": "selected-full-text"
+    }
+  ]
 }
