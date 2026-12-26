@@ -23,11 +23,11 @@ Only scoring waits for the rubric. Searching, reading and recording continue, so
 
 ## Scout
 
-1. **Settle first.** For each open draft from the relay with a finished review, follow the settling rules below, run the README checks, update the log and mark the pull request ready. If a draft has waited more than two weekdays for a review, leave it as a draft and say so in the run's report.
+1. **Settle first.** For each open draft from the relay with a finished review, follow the settling rules below, run the README checks, update the log, make sure the description has its `Relied on:` line and mark the pull request ready. If a draft has waited more than two weekdays for a review, leave it as a draft and say so in the run's report.
 2. **Pick.** Read `latest.md` and `bank.json` on `intake-leads`, and the retained pool. Choose up to four papers by the question they inform, not by count or growth. Zero is a valid day.
 3. **Screen for fakes.** A repository whose name copies a known project, or that gained many stars within days of being created, is not evidence of interest. Note it and move on.
 4. **Read and record.** Read the paper itself, at a named version. Add the records with `scripts/ingest_intake.py` and the existing formats, and write the dated scout log.
-5. **Open a draft pull request** on `claude/relay-YYYY-MM-DD`. List the sources, versions and record IDs in the description. **(scoring)** Add scorecards, and leave the scores out of the description.
+5. **Open a draft pull request** on `claude/relay-YYYY-MM-DD`. List the sources, versions and record IDs in the description, and add the `Relied on:` line that [AGENTS.md](../AGENTS.md) describes, or the merge gate skips it. **(scoring)** Add scorecards, and leave the scores out of the description.
 
 While two relay drafts are unsettled, open no third one. Add the day's sources to the newest draft that has no review yet. If both have reviews, settle them first. If neither can take more, record the day's picks in the run's report and say what is stuck.
 
