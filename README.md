@@ -49,6 +49,7 @@ provider call is required.
 
 ```sh
 python -m unittest discover -s ci-kit/workflows/tests
+python scripts/decisions_in_hand.py --check
 python site/evidence_review.py --check
 python site/build_priorities.py --check
 python site/build_catalogs.py

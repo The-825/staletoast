@@ -34,7 +34,9 @@ import sys
 CODEX_BOT = "chatgpt-codex-connector[bot]"
 CODEX_MARKER = "codex-review-state:v1"
 BAD_CONCLUSIONS = {"failure", "cancelled", "timed_out", "action_required", "startup_failure", "stale"}
-GATE_JOB_NAMES = {"automerge", "auto-merge", "merge", "squash merge", "auto-merge agent prs", "label agent prs"}
+# "relied on" judges the PR body, which can be fixed without a new head, so its earlier failures stay
+# on the head for good. The merge gate asks that question itself before it merges.
+GATE_JOB_NAMES = {"relied on", "automerge", "auto-merge", "merge", "squash merge", "auto-merge agent prs", "label agent prs"}
 
 # Operator-only paths: merge machinery, deploy and promotion, schema changes,
 # secrets and environment config, dependency manifests. Globs use fnmatch,

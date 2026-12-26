@@ -86,7 +86,7 @@ The command does not commit, freeze an export or push. A person or the Codex own
 3. Run `python site/build_export.py --freeze`. It writes a new `exports/<catalog-revision>.json` and updates the pin. Earlier snapshots stay.
 4. Commit the export and pin as a second commit.
 5. Run the full README checks, including `python site/build_priorities.py --check`, `python site/build_discovery.py --check`, `python site/build_export.py` and the full `unittest` discovery.
-6. Open the PR with Summary, Test plan and What's NOT in scope. The installed merge gate decides the merge. A green receipt grants no merge, publication or adoption authority.
+6. Open the PR with Summary, Test plan and What's NOT in scope. Add the `Relied on:` line that [AGENTS.md](../AGENTS.md) describes, or the gate skips it. The installed merge gate decides the merge. A green receipt grants no merge, publication or adoption authority.
 7. After the gate merges, check the live site and the published export.
 
 ## Design limits
