@@ -34,7 +34,7 @@ function researchCard(item) {
   const directness = CatalogUI.directnessText(item);
   const order = automated ? "Not ranked, awaiting appraisal" : `${item.evidenceOrder} of ${item.evidenceOrderCount}`;
   const sourceHref = safeHttps(item.url);
-  return `<article class="record-card">
+  return `<article class="record-card" data-record="${escapeHtml(item.id)}">
     <p class="badges"><span class="pill depth">${escapeHtml(depth.label)}</span>${hotBadge(item)}${item.record_state === "candidate-not-promoted" ? '<span class="pill">Candidate, not promoted</span>' : ""}</p>
     <h3>${detailLink("research", item.id, item.title)}</h3>
     <p class="finding">${escapeHtml(EvidenceTopics.text(item.finding))}</p>
@@ -66,7 +66,7 @@ function repositoryCard(item) {
     ? `All ${item.mechanismTotal} unknown`
     : `${item.visibleMechanisms} visible, ${item.partialMechanisms} partial, ${item.unknownMechanisms} unknown, of ${item.mechanismTotal}`;
   const sourceHref = safeHttps(item.url);
-  return `<article class="record-card">
+  return `<article class="record-card" data-record="${escapeHtml(item.id)}">
     <p class="badges"><span class="pill depth">${escapeHtml(depth.label)}</span>${hotBadge(item)}${automated ? '<span class="pill">Unvetted third-party repository</span>' : ""}</p>
     <h3>${detailLink("repositories", item.id, item.repository)}</h3>
     <p class="finding">${escapeHtml(EvidenceTopics.text(item.evidence_note))}</p>
@@ -92,7 +92,7 @@ function repositoryCard(item) {
 function researchRow(item) {
   const automated = isAutomated(item);
   const directness = CatalogUI.directnessText(item);
-  return `<tr>
+  return `<tr data-record="${escapeHtml(item.id)}">
     <td class="rank">${escapeHtml(item.id)}</td>
     <td class="rank">${automated ? "Unranked<br><small>(awaiting appraisal)</small>" : `${item.evidenceOrder}<small> / ${item.evidenceOrderCount}</small>`}</td>
     <td><strong>${detailLink("research", item.id, item.title)}</strong>${item.record_state === "candidate-not-promoted" ? '<br><span class="pill">Candidate, not promoted</span>' : ""}<br><span class="pill">${escapeHtml(CatalogUI.researchDepth(item).label)}</span><br><a href="${escapeHtml(item.url)}">Original source</a></td>
@@ -111,7 +111,7 @@ function repositoryRow(item) {
   const categoryRank = item.categoryPopularityOrder ? `${item.categoryPopularityOrder} / ${item.categoryPopularityCount}` : "Not collected";
   const stars = item.stars_observed === null ? "Not collected" : `<strong>${Number(item.stars_observed).toLocaleString()}</strong><br><small>observed ${escapeHtml(item.starsObservedDate)}</small>`;
   const automated = isAutomated(item);
-  return `<tr>
+  return `<tr data-record="${escapeHtml(item.id)}">
     <td class="rank">${popularity}</td>
     <td><strong>${detailLink("repositories", item.id, item.repository)}</strong>${automated ? '<br><span class="pill">Unvetted third-party repository</span>' : ""}<br><a href="${escapeHtml(item.url)}">GitHub repository</a></td>
     <td><strong>${categoryRank}</strong></td>
@@ -134,15 +134,38 @@ const currentState = () => ({
   claim: $("#claim").value, depth: $("#depth").value, sort: $("#sort").value
 });
 
-function render() {
+function visibleRecord(id) {
+  const selector = tableView ? "tbody tr" : "#cards article";
+  return Array.from(document.querySelectorAll(selector)).find(row => row.dataset.record === id);
+}
+
+function focusRecord(id, control) {
+  const row = visibleRecord(id);
+  const target = row && Array.from(row.querySelectorAll("a, summary")).find(node =>
+    control ? node.getAttribute("href") === control.getAttribute("href") : node.matches('a[href^="detail.html"]'));
+  (target || row?.querySelector('a[href^="detail.html"]') || $("#results")).focus();
+}
+
+function render(returnId) {
+  // Read only the current page. Hidden cards also carry state during table view.
+  const expanded = new Set(Array.from(document.querySelectorAll("#cards details[open]"),
+    details => details.closest("article").dataset.record));
+  const activeControl = document.activeElement;
+  const focusedId = activeControl?.closest("[data-record]")?.dataset.record;
   const state = currentState();
   const matches = CatalogUI.sortItems(CatalogUI.filterItems(type, items, state, id => EvidenceTopics.label(id)), state.sort);
+  const position = returnId && matches.findIndex(item => item.id === returnId);
+  if (returnId && position >= 0) page = Math.floor(position / Number($("#page-size").value)) + 1;
   const range = CatalogUI.paginate(matches.length, page, Number($("#page-size").value));
   page = range.page;
   const visible = matches.slice(range.start ? range.start - 1 : 0, range.end);
   $("#cards").innerHTML = visible.map(type === "research" ? researchCard : repositoryCard).join("");
   $("tbody").innerHTML = visible.map(type === "research" ? researchRow : repositoryRow).join("");
-  $("#count").textContent = CatalogUI.countText(items.length, matches.length, range, type === "research" ? "research records" : "repositories");
+  for (const details of document.querySelectorAll("#cards details")) {
+    details.open = expanded.has(details.closest("article").dataset.record);
+  }
+  const count = CatalogUI.countText(items.length, matches.length, range, type === "research" ? "research records" : "repositories");
+  if ($("#count").textContent !== count) $("#count").textContent = count;
   const filterDescriptors = [
     {selector: "#search", name: "Search", value: state.query.trim(), text: `"${state.query.trim()}"`},
     {selector: "#filter", name: type === "research" ? "Directness" : "Category", value: state.filter, text: state.filter ? selectedText("#filter") : ""},
@@ -166,6 +189,8 @@ function render() {
   $("#page-status").textContent = `Page ${range.page} of ${range.pages}`;
   $("#cards").hidden = tableView || matches.length === 0;
   $("#table-view").hidden = !tableView || matches.length === 0;
+  if (returnId) focusRecord(returnId);
+  else if (focusedId) focusRecord(focusedId, activeControl);
 }
 
 function addOptions(control, pairs) {
@@ -216,7 +241,7 @@ function syncLocation() {
   if (typeof history === "undefined" || typeof history.replaceState !== "function" || typeof location === "undefined") return;
   const state = currentState();
   const params = new URLSearchParams();
-  if (state.query.trim()) params.set("q", state.query.trim());
+  // Typed searches belong to this history entry, never to a copied URL.
   if (state.filter) params.set("filter", state.filter);
   if (state.theme) params.set("theme", state.theme);
   if (state.claim) params.set("claim", state.claim);
@@ -224,7 +249,11 @@ function syncLocation() {
   if (state.sort && state.sort !== "rank") params.set("sort", state.sort);
   const queryString = params.toString();
   const base = location.pathname || `${type}.html`;
-  history.replaceState(null, "", `${base}${queryString ? `?${queryString}` : ""}${location.hash || ""}`);
+  try {
+    history.replaceState({catalog: type, query: state.query}, "", `${base}${queryString ? `?${queryString}` : ""}${location.hash || ""}`);
+  } catch {
+    // Rate limits on history writes must not interrupt filtering.
+  }
 }
 
 function goToPage(delta) {
@@ -234,11 +263,24 @@ function goToPage(delta) {
   $("#results").scrollIntoView({block: "start"});
 }
 
-function setView(table) {
+function setView(table, returnId) {
   tableView = table;
   $("#view-toggle").textContent = table ? "Show cards" : "Show comparison table";
   $("#view-toggle").setAttribute("aria-pressed", String(table));
-  render();
+  render(returnId);
+}
+
+function rememberProfile(event) {
+  const link = event.target.closest('a[href^="detail.html"]');
+  if (!link || event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+  try {
+    history.replaceState({
+      catalog: type, ...currentState(), record: link.closest("[data-record]").dataset.record,
+      page, size: $("#page-size").value, tableView
+    }, "");
+  } catch {
+    // History restrictions must not prevent following a profile link.
+  }
 }
 
 async function catalog() {
@@ -302,7 +344,18 @@ async function catalog() {
   $("#prev").addEventListener("click", () => goToPage(-1));
   $("#next").addEventListener("click", () => goToPage(1));
   $("#view-toggle").addEventListener("click", () => setView(!tableView));
-  render();
+  $("#results").addEventListener("click", rememberProfile);
+  const saved = typeof history !== "undefined" && history.state;
+  if (saved && saved.catalog === type) {
+    $("#search").value = saved.query;
+    for (const key of ["filter", "theme", "claim", "depth", "sort"]) {
+      const control = $("#" + key);
+      if (saved[key] === "" || hasOptionValue(control, saved[key])) control.value = saved[key];
+    }
+    if (hasOptionValue($("#page-size"), saved.size)) $("#page-size").value = saved.size;
+    page = saved.page || 1;
+    setView(Boolean(saved.tableView), saved.record);
+  } else render();
 }
 
 catalog().catch(() => {
