@@ -28,12 +28,28 @@ No new search was run by hand. The papers came from `latest.md` and `bank.json` 
 
 These papers were seen, are absent from the corpus and were not appraised: arXiv 2610.30571, 2612.26833, 2612.31933, 2612.13974, 2612.04570, 2612.07908, 2612.39205 and 2612.33038. They stay leads. 2610.30571, on outdated instruction files overriding the code, is the first to read next because it asks nearly the same question as C-483.
 
+## Settling, in progress
+
+An independent reviewer read C-483, C-484 and C-485 before opening these records. Its [review](staletoast-independent-reviews/2026-12-25.json) is marked unfinished because C-482 has not been read, so this round is not settled. The first version of each row is in commit 91827d0. These changes were made after the comparison:
+
+| Record | Reviewer's point | Change |
+| --- | --- | --- |
+| C-483 | The ledger and appraisal gave the main result under different scoring | The ledger now gives both, 12.5 points corrected and 11.1 as first scored |
+| C-483 | Most of the secondary measure is searches that never reached a patch, and another paper reports the opposite on the trust-the-code sentence | Both added |
+| C-484 | The ledger left out the larger Sonnet 5 check, whose interval excludes zero | Added to the ledger, with the interval in both places |
+| C-484 | The appraisal said four models ran on all seven benchmarks | Corrected, and Gemini 3.1 Pro named for the discovery problems |
+| C-484 | The appraisal described 90th-percentile latency wrongly | Corrected |
+| C-484 | Evidence on both sides was missing: the matched-limit test, the Gemini gap on BBEH, published teams, parallel branches and cells where one agent cost more | Added |
+| C-485 | The second simulated user and the coverage of unstated intents were missing | Both added |
+
+No reading of a finding was left in dispute. The reviewer is from the same model family as the scout, so the two can share blind spots.
+
 ## Shortfalls
 
 - The target is 4 to 12 deeper appraisals a day. This round has four, all papers.
 - Repository code could not be read from the session that ran this round, so there are no repository appraisals.
 - The queue of automated screens awaiting appraisal was not reduced.
 - The daily search's two runs so far were both started by hand. Its first scheduled run, due at 13:23 UTC on December 25, had not appeared when this log was written.
-- No independent reviewer had read these appraisals when this log was written.
+- C-482 has had no independent reading yet.
 
 No upstream code was run, no source dependency was installed and no author was contacted.
