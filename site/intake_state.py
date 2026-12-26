@@ -1,19 +1,23 @@
 """Intake state for expanded corpora: held dispositions and explicit appraisal states.
 
-Standard library only. Appraisal state comes from structured batch data
-(`screen_method`), never from explanatory flag text. Dispositions are required and
-fail closed, so a missing or malformed file can never publish held sources.
+Standard library only. Appraisal state comes from structured data (the batch
+`screen_method` and the backlog readings file), never from explanatory flag text.
+Dispositions and readings are required and fail closed, so a missing or malformed
+file can never publish held sources or pass a screen off as a reading.
 """
 from __future__ import annotations
 
 import hashlib
 import json
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 BATCH_NAME = "staletoast-expansion-2026-11-01.json"
 DISPOSITIONS_NAME = "staletoast-source-dispositions.json"
+READINGS_NAME = "staletoast-backlog-readings.json"
+READING_DEPTH = "selected-full-text"
 AUTOMATED = "automated-screen"
 SCREENED = "source-screened"
 APPRAISAL_STATES = (AUTOMATED, SCREENED)
@@ -62,6 +66,35 @@ def load_dispositions(docs: Path = DOCS) -> dict[str, dict]:
     return held
 
 
+def _iso_date(value) -> bool:
+    try:
+        return isinstance(value, str) and date.fromisoformat(value).isoformat() == value
+    except ValueError:
+        return False
+
+
+def load_readings(docs: Path = DOCS) -> dict[str, dict]:
+    """Return full-text readings of automated research intake by source ID. Bad data raises."""
+    data = _read_json(docs / READINGS_NAME, "backlog readings")
+    if not isinstance(data, dict) or data.get("schema_version") != 1 or not isinstance(data.get("records"), list):
+        raise ValueError("backlog readings must have schema_version 1 and a records list")
+    readings: dict[str, dict] = {}
+    for record in data["records"]:
+        if not isinstance(record, dict) or set(record) != {"id", "url", "read_date", "read_depth"}:
+            raise ValueError("backlog reading needs exactly id, url, read_date and read_depth")
+        identity = record["id"]
+        if not isinstance(identity, str) or not identity.strip():
+            raise ValueError("backlog reading lacks an ID")
+        if identity in readings:
+            raise ValueError(f"{identity}: duplicate backlog reading")
+        if record["read_depth"] != READING_DEPTH:
+            raise ValueError(f"{identity}: backlog reading depth must be {READING_DEPTH}")
+        if not _iso_date(record["read_date"]):
+            raise ValueError(f"{identity}: backlog reading needs an ISO read_date")
+        readings[identity] = record
+    return readings
+
+
 def intake_index(batch: dict) -> dict[str, dict]:
     """Index every batch record, held ones included, by source ID."""
     index: dict[str, dict] = {}
@@ -82,6 +115,7 @@ class IntakeState:
         self.held = load_dispositions(docs)
         self.batch = _read_json(docs / BATCH_NAME, "expansion batch")
         self.intake = intake_index(self.batch)
+        self.readings = load_readings(docs)
         self._hashes = {
             field: hashlib.sha256((docs / name).read_text(encoding="utf-8").encode("utf-8")).hexdigest()
             for field, name in (("disposition_source_sha256", DISPOSITIONS_NAME), ("batch_source_sha256", BATCH_NAME))
@@ -93,6 +127,15 @@ class IntakeState:
             replacement = record.get("replacement_id")
             if replacement and (replacement not in self.intake or self.intake[replacement]["kind"] != record["kind"]):
                 raise ValueError(f"{identity}: replacement is not a batch record of that kind")
+
+        for identity, reading in self.readings.items():
+            target = self.intake.get(identity)
+            if target is None or target["kind"] != "research":
+                raise ValueError(f"{identity}: backlog reading is not a batch research record")
+            if identity in self.held:
+                raise ValueError(f"{identity}: a held source cannot carry a backlog reading")
+            if reading["url"] != target.get("url"):
+                raise ValueError(f"{identity}: backlog reading is not of the pinned paper version")
 
     def is_held(self, kind: str, identity: str) -> bool:
         record = self.held.get(identity)
@@ -107,7 +150,7 @@ class IntakeState:
             return SCREENED
         if record["kind"] != kind or record.get("screen_method") != SCREEN_METHODS[kind]:
             raise ValueError(f"{identity}: unknown intake screen method")
-        return AUTOMATED
+        return SCREENED if identity in self.readings else AUTOMATED
 
     def source_hashes(self) -> dict[str, str]:
         return dict(self._hashes)

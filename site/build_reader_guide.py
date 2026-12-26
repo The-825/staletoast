@@ -19,6 +19,7 @@ INPUTS = ['docs/staletoast-reader-selections.json',
           'site/build_reader_guide.py', 'site/build_catalogs.py',
           'site/build_priorities.py', 'site/ledger_markdown.py',
           'site/intake_state.py', 'docs/staletoast-expansion-2026-11-01.json',
+          'docs/staletoast-backlog-readings.json',
           'docs/staletoast-source-dispositions.json']
 
 
