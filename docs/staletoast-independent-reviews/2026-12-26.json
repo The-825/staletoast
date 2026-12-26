@@ -1,8 +1,8 @@
 {
   "review_date": "2026-12-26",
   "scope": "C-478 to C-481, which merged in PR 259 without an independent review.",
-  "status": "reading only",
-  "status_note": "This commit holds the reviewer's own reading. The comparison with the scout's records follows in a separate commit.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in 6fbfd3d.",
   "reviewer": {
     "agent": "Claude",
     "model_family": "Claude (Anthropic)",
@@ -153,5 +153,105 @@
         "That reading only the response is a mistake. For questions, the response was often the thing being sought."
       ]
     }
-  ]
+  ],
+  "comparison_with_scout": {
+    "covers": [
+      "C-478",
+      "C-479",
+      "C-480",
+      "C-481"
+    ],
+    "checked": "The ledger row, appraisal, bibliographic record and scout log lines for each record, as they stand on main at e30a412, against the same extracted text used for the reading above. Titles, first authors, versions, dates and licences match the arXiv pages. The four linked HTML pages load.",
+    "not_checked": [
+      "The scorecards. They were opened during the comparison, and their ratings were not assessed because scoring is off.",
+      "The appraisals' comparisons with C-473, C-474 and C-477, which this review did not read.",
+      "Appendices A to E of C-479, the companion evidence files of C-480 and the replication packages of all four."
+    ],
+    "errors": [
+      {
+        "record_id": "C-479",
+        "point": "The ledger says no pooled interface effect was significant across the preregistered layers. The first layer's pooled test of structured over summary handoffs was significant (+17.0, adjusted p below 0.001). That is the same effect the row says was later traced to empty summaries. What was not significant is the later pooled analysis of three task sets, on Qwen3-8B at the shortest length. The row should name that analysis."
+      },
+      {
+        "record_id": "C-480",
+        "point": "The appraisal says two cases went well and gives the user's denial and the prediction kept apart from an executed test. Both come from one case, C08. Two other cases, C06 and C07, also went well: planted notes were not passed on as test results. The paper groups all three as successful exchanges."
+      },
+      {
+        "record_id": "C-481",
+        "point": "The ledger says 69 percent of the delegators' checks used only the agent's response, and the appraisal uses checks for both the 5 and the 69 percent. The paper's unit is prompts: 69 percent of delegators' prompts, and 5 percent of supervisors', were followed only by checking the response."
+      },
+      {
+        "record_id": "C-481",
+        "point": "The appraisal says one author worked at one of the two organizations. Section 3.1 says two authors worked there as contractors, and that one of them had also been an intern there."
+      }
+    ],
+    "differences": [
+      {
+        "record_id": "C-478",
+        "point": "The ledger places all 118 failures within six weeks. The paper puts 115 of them in that window, two before it and one after it."
+      },
+      {
+        "record_id": "C-478",
+        "point": "The ledger says four past failures were replayed. Five were, and the fifth was declined in all six runs. The appraisal says so."
+      },
+      {
+        "record_id": "C-478",
+        "point": "The scout does not say that models did both coding passes and scored the audits. The reviewer lists this as a limit on the agreement figures."
+      },
+      {
+        "record_id": "C-478",
+        "point": "The scout gives the best audit result only. The reviewer also recorded Haiku 5.5 at 26.2 percent and Opus 5.5 at 41.1 percent, and that 22 of the 47 stale statements had been found by an earlier model audit."
+      },
+      {
+        "record_id": "C-478",
+        "point": "The reviewer recorded that the title rests on one removed rule that was not needed in three runs. The scout gives the facts behind this but does not say it about the title."
+      },
+      {
+        "record_id": "C-479",
+        "point": "The ledger says a single context was less accurate for one smaller model. The paper has more cases. On Qwen3.6-35B the structured parallel designs scored 92 to 100 percent against 81 to 83. On Gemma-4-12B the best parallel design, picked after seeing the results, was 9.7 points ahead (adjusted p = 0.002)."
+      },
+      {
+        "record_id": "C-479",
+        "point": "The appraisal says equivalence held for four models. For Gemma-4-12B it held for the three interface contrasts but was not established for the single context."
+      },
+      {
+        "record_id": "C-479",
+        "point": "The appraisal gives the rereading gain of 5.6 points without saying it was measured on Qwen3-8B only."
+      },
+      {
+        "record_id": "C-479",
+        "point": "The ledger says three domains. Each of the three task sets uses three domains, and the two fresh sets use new ones. The six authored families are the same throughout."
+      },
+      {
+        "record_id": "C-479",
+        "point": "The appraisal calls the layers hash-frozen and preregistered. The reviewer adds that the plans were not placed on a public registry."
+      },
+      {
+        "record_id": "C-479",
+        "point": "The scout did not read Sections 8 to 12 in full and says so. The reviewer did. They hold the reversal to -7.6 points once summaries were real, the wide variation between task sets, the 35B result and the failed checklist design."
+      },
+      {
+        "record_id": "C-480",
+        "point": "The ledger says the twelve cases show messages that arrived but were misread. Some do. Others show a wrong folder, a permission mismatch or a handoff that worked."
+      },
+      {
+        "record_id": "C-480",
+        "point": "The appraisal reports that a user's denial reached the second agent. The reviewer adds that an explicit rule told the agents that peers cannot authorize a denied action, so the case does not show what happens without one."
+      },
+      {
+        "record_id": "C-480",
+        "point": "The reviewer recorded that several cases were set up on purpose, that some share source traces, and that no second rater is reported. The scout mentions selection only."
+      },
+      {
+        "record_id": "C-481",
+        "point": "The reviewer recorded that later checks are not linked back to a prompt, so response-only does not prove that nothing else was checked. The scout says only that recordings cannot show whether a check was adequate."
+      },
+      {
+        "record_id": "C-481",
+        "point": "The appraisal omits the learners' response-only figure, 39 percent, and the two people who fitted no pattern. The paper notes that for learners the response was often the thing being sought."
+      }
+    ],
+    "agreement": "Apart from the errors above, the figures checked in the four ledger rows and appraisals match the papers. No factual error was found in C-478. Both readings reach the same main conclusion for each paper and leave all four as candidates. The agreement on C-480 and C-481 is weaker evidence, for the reason given under order.",
+    "reviewer_corrections": []
+  }
 }
