@@ -88,4 +88,5 @@ entries that touch your work before you start. The ledger wins if the two differ
 - D-10 (2026-12-24): The daily relay runs without the owner as a step
 - D-12 (2026-12-25): Decisions are handed over at the start, and a pull request names the one it relied on
 - D-13 (2026-12-26): Papers are scored by two model families, repositories are not yet
+- D-14 (2026-12-26): Gemini can score papers, and a third rating never changes the score
 <!-- decisions in force: end -->

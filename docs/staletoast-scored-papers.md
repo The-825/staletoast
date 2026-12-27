@@ -4,6 +4,6 @@
 
 Papers rated on the source rubric (`source-rubric-v4`). [How a paper is scored](staletoast-paper-scoring.md).
 
-A total appears only after two scorers from different model families have rated the paper and every gap is settled. **Matched** is how many of the four ratings agreed before settling, so a low number means the total is less certain. **Read** is the least that either scorer read. **Claims too much** is a warning and never changes the total.
+A total appears only after two scorers from different model families have rated the paper and every gap is settled. **Matched** is how many of the four ratings agreed before settling, so a low number means the total is less certain. **Read** is the least that either scorer read. **Claims too much** is a warning and never changes the total. **Third rating** is an optional extra opinion from another model family. It never changes any other column.
 
 No paper has been scored on this rubric yet.
