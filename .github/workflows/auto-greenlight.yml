@@ -103,7 +103,7 @@ jobs:
           ONLY_PR: ${{ github.event.issue.number || github.event.workflow_run.pull_requests[0].number || inputs.pr_number }}
           AGENT_PREFIX: claude/,codex/ # EDIT ME: comma-separated agent branch namespaces
           MERGE_GATE_WORKFLOW: automerge.yml   # EDIT ME: your merge gate's filename
-          OWNER_ONLY: ci-kit/*,scripts/*,site/build_export.py   # The merge policy and the checks CI runs live here
+          OWNER_ONLY: ci-kit/*,scripts/*,site/build_export.py,site/test_automerge_merge_errors.py,site/test_governance_checks.py   # The merge policy and the checks CI runs live here
           TRIAL_UNTIL: "2027-01-31"   # D-15
           TRIAL_ZONE: America/Los_Angeles
         run: python3 .github/scripts/auto_greenlight.py
