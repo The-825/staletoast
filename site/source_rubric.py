@@ -2,7 +2,8 @@
 
 Two scorers from different model families rate a paper without seeing each other's
 answer. Gaps are settled by quoting the paper, or the lower rating stands. Until both
-have scored it and every gap is settled, a paper shows its ratings and no total. This
+have scored it and every gap is settled, a paper shows its ratings and no total. An
+optional third rating is shown beside the score and never changes it. This
 module checks the score files and writes the public list. It never rates anything.
 
 The questions, the ladder and the steps are in docs/staletoast-paper-scoring.md.
@@ -68,7 +69,10 @@ def _check_scorer(scorer, where):
         raise ValueError(f"{where} read must be one of: {', '.join(READ)}")
     if not isinstance(scorer["date"], str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", scorer["date"]):
         raise ValueError(f"{where} date must use YYYY-MM-DD")
-    date.fromisoformat(scorer["date"])
+    try:
+        date.fromisoformat(scorer["date"])
+    except ValueError as error:
+        raise ValueError(f"{where} date is not a real day: {error}") from error
     _keys(scorer["ratings"], QUESTIONS, f"{where} ratings")
     for name, item in scorer["ratings"].items():
         _keys(item, ("rating", "evidence"), f"{where} {name}")
@@ -105,10 +109,23 @@ def _check_settled(item, pair, where):
         raise ValueError(f"{where} 'lower stands' needs two known ratings and keeps the lower one")
 
 
+def _check_third(third, scorers, where):
+    _check_scorer(third, f"{where} third rating")
+    if len(scorers) != 2:
+        raise ValueError(f"{where} needs both scorers before a third rating")
+    if third["family"] in {s["family"] for s in scorers}:
+        raise ValueError(f"{where} third rating must come from a model family that hasn't scored it")
+    if third["answer"] in {s["answer"] for s in scorers}:
+        raise ValueError(f"{where} third rating needs its own answer link")
+
+
 def assess(card):
     """Check one score file and return what may be shown for it."""
     where = str(card.get("id", "score file")) if isinstance(card, dict) else "score file"
-    _keys(card, ("id", "rubric", "source", "version", "scorers", "settled"), where)
+    if not isinstance(card, dict):
+        raise ValueError(f"{where} must be an object")
+    _keys({key: value for key, value in card.items() if key != "third"},
+          ("id", "rubric", "source", "version", "scorers", "settled"), where)
     if card["rubric"] != RUBRIC:
         raise ValueError(f"{where} was not scored on {RUBRIC}")
     _link(card["source"], f"{where} source")
@@ -124,8 +141,11 @@ def assess(card):
     if not isinstance(card["settled"], dict) or not set(card["settled"]) <= set(QUESTIONS):
         raise ValueError(f"{where} settles an unknown question")
 
+    if "third" in card:
+        _check_third(card["third"], card["scorers"], where)
+
     flags = [s["claims_too_much"]["quote"] for s in card["scorers"] if s["claims_too_much"]["answer"]]
-    result = dict(id=card["id"], total=None, matched=None, ratings={}, quotes=flags, flagged=len(flags),
+    result = dict(id=card["id"], total=None, matched=None, ratings={}, quotes=flags, flagged=len(flags), third=card.get("third"),
                   scorers=len(card["scorers"]), read=max((s["read"] for s in card["scorers"]), key=READ.index))
     if len(card["scorers"]) == 1:
         if card["settled"]:
@@ -200,6 +220,19 @@ def _cell(value):
     return " ".join(str(value).split()).replace("|", "\\|")
 
 
+def _third(third):
+    if third is None:
+        return "None"
+    notes = [", ".join(f"{label} {third['ratings'][name]['rating']}" for name, label in QUESTIONS.items())]
+    if third["claims_too_much"]["answer"]:
+        notes.append(f'says it claims too much: "{third["claims_too_much"]["quote"]}"')
+    if third["read"] != READ[0]:
+        notes.append(f"read {third['read']}")
+    if third["saw_other_rating"]:
+        notes.append("not blind")
+    return _cell(f"{third['agent']}: {'; '.join(notes)}")
+
+
 def render(scored):
     lines = [
         "# Scored papers", "",
@@ -207,11 +240,12 @@ def render(scored):
         f"Papers rated on the source rubric (`{RUBRIC}`). [How a paper is scored](staletoast-paper-scoring.md).", "",
         "A total appears only after two scorers from different model families have rated the paper and every gap is settled. "
         "**Matched** is how many of the four ratings agreed before settling, so a low number means the total is less certain. "
-        "**Read** is the least that either scorer read. **Claims too much** is a warning and never changes the total.", ""]
+        "**Read** is the least that either scorer read. **Claims too much** is a warning and never changes the total. "
+        "**Third rating** is an optional extra opinion from another model family. It never changes any other column.", ""]
     if not scored:
         return "\n".join(lines + ["No paper has been scored on this rubric yet.", ""])
-    lines += ["| Paper | Score of 100 | Matched | " + " | ".join(QUESTIONS.values()) + " | Read | Claims too much |",
-              "| --- | --- | --- | " + "--- | " * len(QUESTIONS) + "--- | --- |"]
+    lines += ["| Paper | Score of 100 | Matched | " + " | ".join(QUESTIONS.values()) + " | Read | Claims too much | Third rating |",
+              "| --- | --- | --- | " + "--- | " * len(QUESTIONS) + "--- | --- | --- |"]
     for item in scored:
         total = f"{item['total']:g}" if item["total"] is not None else f"No total: {item['status']}"
         matched = f"{item['matched']} of {len(QUESTIONS)}" if item["matched"] is not None else "one scorer"
@@ -221,7 +255,7 @@ def render(scored):
             warning = f"Yes, said {item['flagged']} of {item['scorers']}: {quotes}"
         ratings = " | ".join(str(item["ratings"][name]) for name in QUESTIONS)
         lines.append(f"| {item['id']}: [{_cell(item['title'])}]({item['source']}) ({_cell(item['version'])}) "
-                     f"| {total} | {matched} | {ratings} | {_cell(item['read'])} | {warning} |")
+                     f"| {total} | {matched} | {ratings} | {_cell(item['read'])} | {warning} | {_third(item['third'])} |")
     return "\n".join(lines + [""])
 
 

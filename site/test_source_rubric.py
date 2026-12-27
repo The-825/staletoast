@@ -109,6 +109,35 @@ class SourceRubricTests(unittest.TestCase):
         self.assertEqual((plain["total"], plain["flagged"]), (warned["total"], 0))
         self.assertEqual(warned["quotes"], ["Always better | wow"])
 
+    def test_third_rating_is_shown_and_changes_nothing_else(self):
+        gap = scorer("anthropic"), scorer("openai", (3, 1, 2, 2))
+        cards = (card(scorer("anthropic"), scorer("openai")), card(*gap), card(*gap, fair=settle(3)),
+                 card(scorer("anthropic"), scorer("openai", (2, 1, 2, "unknown"))),
+                 card(scorer("anthropic"), dict(scorer("openai"), saw_other_rating=True)),
+                 card(scorer("anthropic"), scorer("openai", read="abstract only")))
+        third = dict(scorer("google", (4, 4, 4, "unknown"), flagged=True, read="abstract only"), agent="Gemini", saw_other_rating=True)
+        for item in cards:
+            plain, with_third = sr.assess(item), sr.assess(dict(item, third=third))
+            self.assertEqual(with_third.pop("third"), third)
+            self.assertIsNone(plain.pop("third"))
+            self.assertEqual(plain, with_third)
+        row = sr.render([dict(sr.assess(dict(cards[0], third=third)), title="A", source="https://example.org/paper", version="v1")])
+        self.assertIn("| No | Gemini: Fair comparison 4, Real setting 4, Holds up 4, Checkable unknown; "
+                      'says it claims too much: "Always better \\| wow"; read abstract only; not blind |', row)
+
+    def test_third_rating_rules(self):
+        pair, third = (scorer("anthropic"), scorer("openai")), scorer("google")
+        self.refuses(dict(card(pair[0]), third=third), "both scorers before")
+        self.refuses(dict(card(*pair), third=dict(third, family="openai")), "hasn't scored it")
+        self.refuses(dict(card(*pair), third=dict(third, answer="https://example.org/openai")), "its own answer link")
+        self.refuses(dict(card(*pair), third=scorer("google", (5, 1, 2, 2))), "third rating fair must be 0 to 4")
+        self.refuses(dict(card(*pair), third=None), "third rating must have exactly")
+        self.refuses(dict(card(*pair), fourth=third), "must have exactly")
+        self.refuses([], "must be an object")
+
+    def test_gemini_can_be_one_of_the_two(self):
+        self.assertEqual(sr.assess(card(scorer("anthropic"), scorer("google")))["status"], "final")
+
     def test_bad_values_are_refused(self):
         good = card(scorer("anthropic"))
         for path, value, message in (
@@ -121,6 +150,7 @@ class SourceRubricTests(unittest.TestCase):
                 (("answer",), "x", "https link"),
                 (("saw_other_rating",), "no", "true or false"),
                 (("date",), 20261226, "YYYY-MM-DD"),
+                (("date",), "2026-13-40", "scorer 1 date is not a real day"),
                 (("read",), "skimmed", "read must be")):
             bad = deepcopy(good)
             target = bad["scorers"][0]
@@ -142,7 +172,7 @@ class SourceRubricTests(unittest.TestCase):
                 state.return_value.held_ids.return_value = set()
                 page = sr.render(sr.load(docs, [dict(id="C-001", title="A | B", url="https://example.org/paper")]))
                 self.assertIn("| 43.75 | 4 of 4 | 2 | 1 | 2 | 2 | full text and appendices | "
-                              'Yes, said 1 of 2: "Always better \\| wow" |', page)
+                              'Yes, said 1 of 2: "Always better \\| wow" | None |', page)
                 self.assertIn("A \\| B", page)
                 with self.assertRaisesRegex(ValueError, "a different paper"):
                     sr.load(docs, [dict(id="C-001", title="B", url="https://example.org/other")])

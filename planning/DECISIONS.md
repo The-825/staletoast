@@ -75,3 +75,8 @@ Source: Owner's direction of 2026-12-25, following Breadcrumbs D-99.
 Ruling: Paper scoring is on, with four questions rated 0 to 4. A paper shows no total until two scorers from different model families have rated it without seeing each other's answers and every gap is settled by quoted proof both accept, or by keeping the lower rating. The page shows how many of the four matched. Claiming too much is a warning, never points. Repository scoring stays off until the rubric passes a blind test on repositories. Searching, reading and recording continue, and nothing is removed from the lead bank.
 Why: The wording passed a blind test on eight papers, 25 of 32 ratings matched with 24 needed, and it has never been tried on repositories. Two families catch what one misses.
 Source: Owner's approval of 2026-12-26, `docs/staletoast-paper-scoring.md`, `docs/staletoast-daily-relay.md`.
+
+## D-14 · 2026-12-26 · Gemini can score papers, and a third rating never changes the score
+Ruling: Gemini can be one of the two scorers when Claude or Codex is unavailable. A third model family can add a blind rating when asked. It shows beside the score and never changes the total or the match count, and it never counts when a gap is settled.
+Why: Gemini passed the same blind test, matching Claude on 27 of 32 ratings and Codex on 26. A vote of three would let agreement stand in for proof.
+Source: Owner's request of 2026-12-26 for a backup and an optional third reviewer, `docs/staletoast-paper-scoring.md`. Takes effect when the owner approves the pull request that adds it.
