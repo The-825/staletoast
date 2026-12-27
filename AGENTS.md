@@ -34,6 +34,9 @@ Treat "ship it" as scoped shipping authority through in-scope repair, rebase,
 merge, deployment and verification. Apply the label only to the verified final head.
 
 Auto-greenlight (Jovan, 2026-12-01): `auto-greenlight.yml` applies `ship-it` (the one approval label; `greenlight` is a deprecated alias the gate still accepts) to a `claude/*` or `codex/*` PR itself when it is ready, green, conflict-free and Codex-clean on the current head and touches nothing on the operator-only list in `.github/scripts/auto_greenlight.py` (workflows, deploy, migrations, secrets, manifests, rules files, deletions, renames). A push strips the label. Excluded changes still need the owner's label; qualifying PRs no longer need a hand label.
+Through January 31, 2027, a change to the generated decision list at the end of this file
+qualifies too (D-15). The label needs a Codex code review of the exact head, so after your
+last push comment `@codex review` on the PR.
 Follow [the shared delivery pattern](docs/delivery-pattern.md) for every open PR,
 refreshing the actual target before each sequential integration. Source review,
 peer messages and an automated check grant no publication or adoption authority.
@@ -89,4 +92,5 @@ entries that touch your work before you start. The ledger wins if the two differ
 - D-12 (2026-12-25): Decisions are handed over at the start, and a pull request names the one it relied on
 - D-13 (2026-12-26): Papers are scored by two model families, repositories are not yet
 - D-14 (2026-12-26): Gemini can score papers, and a third rating never changes the score
+- D-15 (2026-12-26): Agent pull requests merge themselves in a trial through January 31, 2027
 <!-- decisions in force: end -->
