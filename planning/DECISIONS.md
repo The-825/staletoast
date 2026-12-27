@@ -64,8 +64,14 @@ Source: `docs/staletoast-daily-relay.md`.
 Ruling: The relay records evidence in full and gives no scores until the rebuilt rubric is approved. Searching, reading and recording continue, and nothing is removed from the lead bank.
 Why: Full records can be scored later without reading the source again.
 Source: `docs/staletoast-daily-relay.md`, "Scoring is off for now" and "Intake does not stop".
+Superseded by D-13
 
 ## D-12 · 2026-12-25 · Decisions are handed over at the start, and a pull request names the one it relied on
 Ruling: This ledger starts here. `AGENTS.md` carries a generated list of every decision in force, so each coding tool loads it without being asked. An agent pull request merges only when its body quotes the text of a decision in this ledger that is still in force and says how it shaped the work.
 Why: An instruction to go and read a file is easy to skip, and nothing showed whether it had been followed. The check proves a real entry was opened, not that it was understood, so a reviewer still judges whether it fits.
 Source: Owner's direction of 2026-12-25, following Breadcrumbs D-99.
+
+## D-13 · 2026-12-26 · Papers are scored by two model families, repositories are not yet
+Ruling: Paper scoring is on, with four questions rated 0 to 4. A paper shows no total until two scorers from different model families have rated it without seeing each other's answers and every gap is settled by quoted proof both accept, or by keeping the lower rating. The page shows how many of the four matched. Claiming too much is a warning, never points. Repository scoring stays off until the rubric passes a blind test on repositories. Searching, reading and recording continue, and nothing is removed from the lead bank.
+Why: The wording passed a blind test on eight papers, 25 of 32 ratings matched with 24 needed, and it has never been tried on repositories. Two families catch what one misses.
+Source: Owner's approval of 2026-12-26, `docs/staletoast-paper-scoring.md`, `docs/staletoast-daily-relay.md`.

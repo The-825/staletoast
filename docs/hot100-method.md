@@ -4,6 +4,8 @@ StaleToast keeps two charts, one for research and one for repositories. Each is 
 
 **Status, 2026-12-04.** The weekly charts rank on these rubrics from the 2026-12-04 edition (`collaborative-intelligence-v2`). Earlier editions keep their editorial order and are not re-scored. Movement is shown only between editions judged the same way, so the first judged edition shows no movement.
 
+**Update, 2026-12-26.** Papers are now also [scored on four questions](staletoast-paper-scoring.md) by two scorers who read them, and the results are in [scored papers](staletoast-scored-papers.md). Those scores do not rank the weekly chart yet. The research chart keeps `research-evidence-v1` until enough papers have both scores and the owner approves the change.
+
 ## Two rating systems
 
 Papers and repositories answer different questions, so they are rated differently.
