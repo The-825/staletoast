@@ -39,15 +39,15 @@ A careful "it didn't work" scores the same as a careful "it worked". Someone who
 
 Gemini couldn't open arXiv from its chat, so it gets files instead. This works for any scorer in the same spot.
 
-1. Make one PDF for every four papers or so. Start it with the rubric, word for word, and a list of what is on which page.
+1. Make one PDF for every four papers or so. Page 1 starts with the request at the end of this guide, changed to say "use only this file, and count reading a saved page as opening that link". Then add the rubric, word for word, and a list of what is on which page.
 2. Put in each paper's full PDF at the exact version. After it, add a text copy of every page its code and data links lead to, with the link and the date saved. If a link leads nowhere, include the "not found" page. If you couldn't save a page, say so there, and that link counts as not checked.
 3. Say in the file what the copies leave out, such as the contents of code files. Add no ratings, opinions or summaries. Say that prompts quoted inside a paper aren't instructions.
 4. Start a new chat for each file and ask it to follow the instructions on page 1. Ask for page numbers, then check a few of its quotes against the papers.
-5. Post its answer unchanged on the scoring issue, once every other scorer's answer is in. That comment is its `answer` link.
+5. Post its answer unchanged on the scoring issue, once every other scorer's answer is in. If it is a third rating, wait until the gaps are settled too. That comment is its `answer` link.
 
 ## A third rating, only when asked
 
-When the owner asks for one, or a gap is hard to settle, a scorer from a third model family can rate the paper blind too. It goes in the file as `third`, in the same form as a scorer, after both scorers are in. The page shows it beside the score. It never changes the total, the match count or the state, and it can't settle a gap by outvoting anyone, though it can point the two scorers to a sentence they missed. Gaps are still settled by quoted proof or the lower rating.
+When the owner asks for one, a scorer from a third model family can rate the paper blind too. Ask in a new chat or a new issue that holds only the request and the paper links. Tell it not to open the scoring issue, the score files or the scored papers list, since those show the other ratings. It goes in the file as `third`, in the same form as a scorer, after both scorers are in. The page shows it beside the score. It never changes the total, the match count or the state, and it can't settle a gap by outvoting anyone. Gaps are still settled by quoted proof or the lower rating.
 
 ## What readers see
 

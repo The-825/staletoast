@@ -69,7 +69,10 @@ def _check_scorer(scorer, where):
         raise ValueError(f"{where} read must be one of: {', '.join(READ)}")
     if not isinstance(scorer["date"], str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", scorer["date"]):
         raise ValueError(f"{where} date must use YYYY-MM-DD")
-    date.fromisoformat(scorer["date"])
+    try:
+        date.fromisoformat(scorer["date"])
+    except ValueError as error:
+        raise ValueError(f"{where} date is not a real day: {error}") from error
     _keys(scorer["ratings"], QUESTIONS, f"{where} ratings")
     for name, item in scorer["ratings"].items():
         _keys(item, ("rating", "evidence"), f"{where} {name}")

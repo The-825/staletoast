@@ -77,6 +77,6 @@ Why: The wording passed a blind test on eight papers, 25 of 32 ratings matched w
 Source: Owner's approval of 2026-12-26, `docs/staletoast-paper-scoring.md`, `docs/staletoast-daily-relay.md`.
 
 ## D-14 · 2026-12-26 · Gemini can score papers, and a third rating never changes the score
-Ruling: Gemini can be one of the two scorers when Claude or Codex is unavailable. A third model family can add a blind rating when asked. It shows beside the score and never changes the total, the match count or how a gap is settled.
+Ruling: Gemini can be one of the two scorers when Claude or Codex is unavailable. A third model family can add a blind rating when asked. It shows beside the score and never changes the total or the match count, and it never counts when a gap is settled.
 Why: Gemini passed the same blind test, matching Claude on 27 of 32 ratings and Codex on 26. A vote of three would let agreement stand in for proof.
 Source: Owner's request of 2026-12-26 for a backup and an optional third reviewer, `docs/staletoast-paper-scoring.md`. Takes effect when the owner approves the pull request that adds it.

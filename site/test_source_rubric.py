@@ -110,14 +110,18 @@ class SourceRubricTests(unittest.TestCase):
         self.assertEqual(warned["quotes"], ["Always better | wow"])
 
     def test_third_rating_is_shown_and_changes_nothing_else(self):
-        pairs = ((scorer("anthropic"), scorer("openai")), (scorer("anthropic"), scorer("openai", (3, 1, 2, 2))))
+        gap = scorer("anthropic"), scorer("openai", (3, 1, 2, 2))
+        cards = (card(scorer("anthropic"), scorer("openai")), card(*gap), card(*gap, fair=settle(3)),
+                 card(scorer("anthropic"), scorer("openai", (2, 1, 2, "unknown"))),
+                 card(scorer("anthropic"), dict(scorer("openai"), saw_other_rating=True)),
+                 card(scorer("anthropic"), scorer("openai", read="abstract only")))
         third = dict(scorer("google", (4, 4, 4, "unknown"), flagged=True, read="abstract only"), agent="Gemini", saw_other_rating=True)
-        for pair in pairs:
-            plain, with_third = sr.assess(card(*pair)), sr.assess(dict(card(*pair), third=third))
+        for item in cards:
+            plain, with_third = sr.assess(item), sr.assess(dict(item, third=third))
             self.assertEqual(with_third.pop("third"), third)
             self.assertIsNone(plain.pop("third"))
             self.assertEqual(plain, with_third)
-        row = sr.render([dict(sr.assess(dict(card(*pairs[0]), third=third)), title="A", source="https://example.org/paper", version="v1")])
+        row = sr.render([dict(sr.assess(dict(cards[0], third=third)), title="A", source="https://example.org/paper", version="v1")])
         self.assertIn("| No | Gemini: Fair comparison 4, Real setting 4, Holds up 4, Checkable unknown; "
                       'says it claims too much: "Always better \\| wow"; read abstract only; not blind |', row)
 
@@ -146,6 +150,7 @@ class SourceRubricTests(unittest.TestCase):
                 (("answer",), "x", "https link"),
                 (("saw_other_rating",), "no", "true or false"),
                 (("date",), 20261226, "YYYY-MM-DD"),
+                (("date",), "2026-13-40", "scorer 1 date is not a real day"),
                 (("read",), "skimmed", "read must be")):
             bad = deepcopy(good)
             target = bad["scorers"][0]
