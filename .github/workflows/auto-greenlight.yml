@@ -12,13 +12,14 @@ on:
     types: [synchronize]
   issue_comment:
     types: [created, edited]
-  # Codex often finishes before the slowest check, and nothing else looks again
-  # until the schedule. Name every workflow whose checks run on a PR.
+  # EDIT ME: name every workflow whose checks run on a PR. A name you do not
+  # have is ignored. sync-ci-kit.yml overwrites this list, so if yours is
+  # missing, add it to the template, not only to your copy.
   workflow_run:
-    workflows: ["CI", "Secret scan"]
+    workflows: ["CI", "Required checks", "Syntax checks", "Secret scan", "E2E smoke", "Function scan", "Knowledge-base delete guard"]
     types: [completed]
   schedule:
-    - cron: "17 15,18,21,0 * * 1-5"
+    - cron: "17 15,18,21,0 * * *"
   workflow_dispatch:
     inputs:
       pr_number:
@@ -36,17 +37,14 @@ permissions:
 env:
   APPROVAL_LABEL: "ship-it"   # EDIT ME: your operator approval label
 
-concurrency:
-  group: auto-greenlight-${{ github.event.pull_request.number || github.event.issue.number || github.event.workflow_run.pull_requests[0].number || inputs.pr_number || 'sweep' }}
-  cancel-in-progress: false
-
 jobs:
   strip:
     name: Drop approval on new push
     # Job-level so unlabeled pushes skip without spending a runner minute.
     if: >
       github.event_name == 'pull_request' &&
-      contains(github.event.pull_request.labels.*.name, 'ship-it')
+      (contains(github.event.pull_request.labels.*.name, 'ship-it') ||
+       contains(github.event.pull_request.labels.*.name, 'greenlight'))
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
@@ -55,9 +53,25 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
           PR: ${{ github.event.pull_request.number }}
+          PRESENT: ${{ toJSON(github.event.pull_request.labels.*.name) }}
+          PUSHED: ${{ github.event.pull_request.updated_at }}
         run: |
-          gh api -X DELETE "repos/$REPO/issues/$PR/labels/$APPROVAL_LABEL" --silent
-          echo "Removed $APPROVAL_LABEL from #$PR after a new push."
+          # Both names count as approval (greenlight is the permanent alias), so a push drops whichever is present.
+          # A label newer than the push stays: auto-update-branches re-applies it after a clean base update.
+          for LABEL in ship-it greenlight; do
+            jq -e --arg l "$LABEL" 'index($l)' <<<"$PRESENT" >/dev/null || continue
+            AT=$(gh api --paginate --slurp "repos/$REPO/issues/$PR/timeline?per_page=100" | jq -r --arg l "$LABEL" \
+              '[.[][] | select(.event == "labeled" and .label.name == $l) | .created_at] | max // empty') || AT=""
+            if [[ "$AT" > "$PUSHED" ]]; then
+              echo "Kept $LABEL on #$PR: it was applied after this push."
+            elif gh api -X DELETE "repos/$REPO/issues/$PR/labels/$LABEL" --silent; then
+              echo "Removed $LABEL from #$PR after a new push."
+            else
+              # Someone else may have taken it off first. Fail only if it is still there.
+              gh api "repos/$REPO/issues/$PR/labels" --jq '.[].name' > names
+              if grep -qxF "$LABEL" names; then exit 1; fi
+            fi
+          done
 
   label:
     name: Label safe agent PRs
@@ -68,6 +82,11 @@ jobs:
        github.event.workflow_run.pull_requests[0].number) ||
       (github.event.issue.pull_request &&
        github.event.comment.user.login == 'chatgpt-codex-connector[bot]')
+    # On this job, not the workflow: GitHub keeps one waiting run per group and
+    # drops the older one, which could drop strip or a real evaluation.
+    concurrency:
+      group: auto-greenlight-${{ github.event.issue.number || github.event.workflow_run.pull_requests[0].number || inputs.pr_number || 'sweep' }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -84,4 +103,7 @@ jobs:
           ONLY_PR: ${{ github.event.issue.number || github.event.workflow_run.pull_requests[0].number || inputs.pr_number }}
           AGENT_PREFIX: claude/,codex/ # EDIT ME: comma-separated agent branch namespaces
           MERGE_GATE_WORKFLOW: automerge.yml   # EDIT ME: your merge gate's filename
+          OWNER_ONLY: ci-kit/*,scripts/*,site/build_export.py   # The merge policy and the checks CI runs live here
+          TRIAL_UNTIL: "2027-01-31"   # D-15
+          TRIAL_ZONE: America/Los_Angeles
         run: python3 .github/scripts/auto_greenlight.py
