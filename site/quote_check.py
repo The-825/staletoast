@@ -66,16 +66,19 @@ def html_text(page):
     parser.close()
     return "".join(parser.parts)
 
+KEPT = "\u00ac\u00b7%<>=+^~\u2264\u2265\u2260\u00b1\u2248\u00d7"
+
 
 def squash(text):
     """Drop spacing, hyphens and quote marks so layout can't cause a miss.
 
-    Decimal points and minus signs stay, because 0.23 for 23 or for -0.23 is a wrong quote.
+    Decimal points, minus signs, exponent signs and comparison signs stay, because
+    0.23 for -0.23, 1e-3 for 1e+3 or p < 0.05 for p > 0.05 is a wrong quote.
     """
     text = re.sub(r"[\u2010-\u2015\u2212]", "-", unicodedata.normalize("NFKC", text)).casefold()
-    text = re.sub(r"(?:^|(?<=[\s(\[=<>,]))-\s?(?=\d|\.\d)", "\u00ac", text)
+    text = re.sub(r"(?:^|(?<=[\s(\[=<>,^\u2264\u2265\u2260\u00b1\u2248~])|(?<=\de))-\s?(?=\d|\.\d)", "\u00ac", text)
     text = re.sub(r"(?<=\d)\.(?=\d)", "\u00b7", text)
-    return "".join(ch for ch in text if ch.isalnum() or ch in "\u00ac\u00b7%")
+    return "".join(ch for ch in text if ch.isalnum() or ch in KEPT)
 
 
 def look_up(quote, texts):

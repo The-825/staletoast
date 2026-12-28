@@ -38,6 +38,13 @@ class QuoteCheckTests(unittest.TestCase):
                       "of trials below 19% error"):
             self.assertEqual(qc.look_up(wrong, [paper]), qc.NOT_FOUND, wrong)
 
+    def test_a_flipped_comparison_or_exponent_is_not_found(self):
+        paper = "The effect was significant at p < 0.05 with a rate of 1e-3 per trial and n \u2265 40."
+        self.assertEqual(qc.look_up("significant at p<0.05 with a rate of 1e-3 per trial and n \u2265 40", [paper]), qc.FOUND)
+        for wrong in ("The effect was significant at p > 0.05 with a rate", "The effect was significant at p = 0.05 with a rate",
+                      "with a rate of 1e+3 per trial", "with a rate of 1e3 per trial", "per trial and n \u2264 40."):
+            self.assertEqual(qc.look_up(wrong, [paper]), qc.NOT_FOUND, wrong)
+
     def test_an_unopened_paper_is_never_a_pass_or_a_miss(self):
         rows = qc.check(scored(), [(None, "html: HTTP Error 404"), (None, "pdf: no pdftotext")])
         self.assertEqual([row[2] for row in rows], [qc.UNOPENED, qc.UNOPENED])
