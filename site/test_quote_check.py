@@ -45,6 +45,13 @@ class QuoteCheckTests(unittest.TestCase):
                       "with a rate of 1e+3 per trial", "with a rate of 1e3 per trial", "per trial and n \u2264 40."):
             self.assertEqual(qc.look_up(wrong, [paper]), qc.NOT_FOUND, wrong)
 
+    def test_a_quote_that_stops_inside_a_word_is_not_found(self):
+        paper = "The treatment was effectively useless. Later the retreatment was effective, but only once."
+        self.assertEqual(qc.look_up("The treatment was effective.", [paper]), qc.NOT_FOUND)
+        self.assertEqual(qc.look_up("treatment was effective, but only", [paper]), qc.NOT_FOUND)
+        self.assertEqual(qc.look_up("the retreatment was effective, but only once", [paper]), qc.FOUND)
+        self.assertEqual(qc.look_up("well known result holds", ["a well-\nknown result holds here"]), qc.FOUND)
+
     def test_an_unopened_paper_is_never_a_pass_or_a_miss(self):
         rows = qc.check(scored(), [(None, "html: HTTP Error 404"), (None, "pdf: no pdftotext")])
         self.assertEqual([row[2] for row in rows], [qc.UNOPENED, qc.UNOPENED])

@@ -74,27 +74,45 @@ def squash(text):
 
     Decimal points, minus signs, exponent signs and comparison signs stay, because
     0.23 for -0.23, 1e-3 for 1e+3 or p < 0.05 for p > 0.05 is a wrong quote.
+    Returns the squashed text and the places in it where something was dropped,
+    which are the only places a word can start or end.
     """
     text = re.sub(r"[\u2010-\u2015\u2212]", "-", unicodedata.normalize("NFKC", text)).casefold()
     text = re.sub(r"(?:^|(?<=[\s(\[=<>,^\u2264\u2265\u2260\u00b1\u2248~])|(?<=\de))-\s?(?=\d|\.\d)", "\u00ac", text)
     text = re.sub(r"(?<=\d)\.(?=\d)", "\u00b7", text)
-    return "".join(ch for ch in text if ch.isalnum() or ch in KEPT)
+    kept, edges = [], {0}
+    for ch in text:
+        if ch.isalnum() or ch in KEPT:
+            kept.append(ch)
+        else:
+            edges.add(len(kept))
+    edges.add(len(kept))
+    return "".join(kept), edges
+
+
+def _find(paper, edges, part, start):
+    """Where part sits in paper as whole words, at or after start. -1 when it doesn't."""
+    at = paper.find(part, start)
+    while at >= 0 and not (at in edges and at + len(part) in edges):
+        at = paper.find(part, at + 1)
+    return at
 
 
 def look_up(quote, texts):
     """found or not found. An ellipsis splits a quote, and its parts must appear in order."""
-    parts = [part for part in re.split(r"\s*(?:\[\s*(?:\.{3}|…)\s*\]|\.{3,}|…)\s*", quote) if squash(part)]
+    parts = [part for part in re.split(r"\s*(?:\[\s*(?:\.{3}|…)\s*\]|\.{3,}|…)\s*", quote) if squash(part)[0]]
     if not parts:
         raise ValueError("a quote has no words in it")
     if any(len(part.split()) < MIN_WORDS for part in parts):
         raise ValueError(f"each part of a quote needs at least {MIN_WORDS} words, or it could match anywhere: {quote!r}")
+    wanted = [squash(part)[0] for part in parts]
     for text in texts:
-        paper, start = squash(text), 0
-        for part in parts:
-            at = paper.find(squash(part), start)
+        (paper, edges), start = squash(text), 0
+        for part in wanted:
+            at = _find(paper, edges, part, start)
             if at < 0:
                 break
-            start = at + len(squash(part))
+            start = at + len(part)
         else:
             return FOUND
     return NOT_FOUND
