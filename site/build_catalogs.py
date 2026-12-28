@@ -6,6 +6,7 @@ from pathlib import Path
 from ledger_markdown import cells, source_link
 from build_priorities import identified_rows
 import build_lineage as lineage
+import claim_evidence
 import build_scope_map as scope_map
 import collaboration_rubric as rubric
 from intake_state import AUTOMATED, IntakeState, validate_catalog_semantics
@@ -165,7 +166,7 @@ def repository_catalog(docs: Path | None = None) -> list[dict[str, object]]:
     return output
 
 
-def claim_catalog() -> list[dict[str, str]]:
+def claim_catalog() -> list[dict[str, object]]:
     text = (DOCS / "collaborative-intelligence-claim-register.md").read_text(encoding="utf-8")
     themes = {
         "CI-001": "Outcomes and burden", "CI-004": "Outcomes and burden", "CI-005": "Outcomes and burden", "CI-015": "Outcomes and burden", "CI-016": "Outcomes and burden",
@@ -189,8 +190,10 @@ def claim_catalog() -> list[dict[str, str]]:
             "supports": field("Supports"), "profile": field("Profile"),
             "disposition": field("Disposition").replace("`", ""),
             "nullCase": field("Null case"), "nextTest": field("Next test"),
+            "against": [{"label": label, "text": claim_evidence.absolute_links(field(label))}
+                        for label in claim_evidence.AGAINST if field(label)],
         })
-    return output
+    return claim_evidence.attach(output, claim_evidence.load(DOCS))
 
 
 def write(name: str, value: object) -> None:
@@ -204,7 +207,9 @@ if __name__ == "__main__":
     validate_catalog_semantics(research, repositories)
     write("research.json", research)
     write("repositories.json", repositories)
-    write("claims.json", claim_catalog())
+    claims = claim_catalog()
+    claim_evidence.check_papers(claims, {row["id"] for row in research})
+    write("claims.json", claims)
     write("scorecards.json", rubric.export_web_scorecards(DOCS, repositories))
     loaded_scope = scope_map.load()
     scope_map.WEB_VIEW.parent.mkdir(parents=True, exist_ok=True)

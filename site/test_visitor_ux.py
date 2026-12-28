@@ -253,7 +253,7 @@ async function chartDeepLink(search) {
     chartDeep: await chartDeepLink("?kind=repositories&claim=ci-007&depth=readme-screened"),
     deepLinkResearch: await runCatalogDeepLink("research", "?claim=ci-007&q=authority&filter=NOPE"),
     deepLinkRepo: await runCatalogDeepLink("repositories", "?claim=CI-007"),
-    claimsView: await runClaims("#ci-007"),
+    claimsView: await runClaims("#ci-007"), claimsReasons: await runClaims("#ci-001"),
     detailResearch: await detail("?type=research&id=012"), detailRepo: await detail("?type=repositories&id=R-242"),
     detailRubricRepo: await detail("?type=repositories&id=R-031"),
     detailGuidedRepo: await detail("?type=repositories&id=R-336"),
@@ -652,6 +652,20 @@ class BehaviorTests(unittest.TestCase):
         visible_primary = re.sub(r"<[^>]+>", " ", primary)
         self.assertNotRegex(visible_primary, r"\bCI-\d{3}\b")
         self.assertIn("<code>CI-007</code>", reference)
+
+    def test_claims_page_shows_what_limits_a_claim_with_safe_links(self):
+        limited = self.result["claimsView"]["inspectorHtml"]
+        self.assertIn("Evidence against or limiting it", limited)
+        self.assertIn('<a href="https://doi.org/10.1177/0018720820901957">Wickens et al.</a>', limited)
+        self.assertIn("staletoast-claim-source-check-2026-12-25.md", limited)
+        self.assertIn('href="detail.html?type=research&amp;id=029"', limited)
+        self.assertNotIn("](", limited)
+        reasoned = self.result["claimsReasons"]["inspectorHtml"]
+        titles = {row["id"]: row["title"] for row in self.research}
+        self.assertIn(f">{titles['010']}</a>", reasoned)
+        self.assertIn("The most direct test here.", reasoned)
+        self.assertIn("Main text read", reasoned)
+        self.assertIn("Papers we left out, and why", reasoned)
 
     def test_chart_deep_links_and_detail_rubric_scorecard_render_cleanly(self):
         deep = self.result["chartDeep"]

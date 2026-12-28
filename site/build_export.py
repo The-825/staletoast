@@ -19,6 +19,7 @@ INPUTS = ['catalog-contract.json', 'docs/collaborative-intelligence-research-led
           'docs/collaborative-intelligence-source-appraisals.md',
           'docs/collaborative-intelligence-repository-landscape.json',
           'docs/collaborative-intelligence-claim-register.md',
+          'docs/staletoast-claim-evidence.json', 'site/claim_evidence.py',
           'docs/staletoast-appraisal-priorities.json', 'docs/staletoast-chart-history',
           'docs/staletoast-chart-link-corrections.json', 'site/build_catalogs.py',
           'docs/staletoast-expansion-2026-11-01.json', 'docs/staletoast-source-dispositions.json',
