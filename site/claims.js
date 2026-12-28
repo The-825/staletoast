@@ -45,8 +45,50 @@ function renderClaimComponents(scopeMap, claimId) {
   return `<dt>Scope components</dt><dd><ul class="plain-list scope-component-list">${items}</ul><small class="scope-note">${escClaim(meaning)}</small></dd>`;
 }
 
+const READ_LABELS = {"main text": "Main text read", "part": "Part of the paper read", "record": "From our catalog record"};
+
+function paperLink(id, titles) {
+  const title = titles && titles[id];
+  return title ? `<a href="detail.html?type=research&amp;id=${encodeURIComponent(id)}">${escClaim(title)}</a>` : `Paper ${escClaim(id)}`;
+}
+
+/* Register text with its links and known paper IDs made clickable. Everything else is escaped. */
+function evidenceText(value, titles) {
+  const withPapers = text => escClaim(EvidenceTopics.text(text)).replace(/\b(?:C-\d{3,}|\d{3})\b/g, id =>
+    titles && titles[id] ? `<a href="detail.html?type=research&amp;id=${id}" title="${escClaim(titles[id])}">${id}</a>` : id);
+  const source = String(value ?? "");
+  let output = "", last = 0;
+  for (const match of source.matchAll(/\[([^\]]+)\]\((https:\/\/[^\s()"<>]+)\)/g)) {
+    output += withPapers(source.slice(last, match.index)) + `<a href="${escClaim(match[2])}">${escClaim(match[1])}</a>`;
+    last = match.index + match[0].length;
+  }
+  return output + withPapers(source.slice(last));
+}
+
+function paperReasons(rows, titles) {
+  return `<ul class="plain-list">${rows.map(row =>
+    `<li>${paperLink(row.id, titles)}${row.read ? ` <span class="pill">${escClaim(READ_LABELS[row.read] || row.read)}</span>` : ""}<br>${escClaim(row.reason)}</li>`).join("")}</ul>`;
+}
+
+function renderSupport(item, titles) {
+  return `<dt>Support</dt><dd>${item.reasons ? paperReasons(item.reasons.supports, titles) : evidenceText(item.supports, titles)}</dd>`;
+}
+
+function renderAgainst(item, titles) {
+  const rows = Array.isArray(item.against) ? item.against : [];
+  const reasons = item.reasons;
+  const text = rows.filter(row => row.label !== "Source check" && !(reasons && row.label.startsWith("Contrary")))
+    .map(row => `<p>${row.label.startsWith("Contrary") ? "" : `<strong>${escClaim(row.label)}:</strong> `}${evidenceText(row.text, titles)}</p>`).join("");
+  const papers = reasons && reasons.limits.length ? paperReasons(reasons.limits, titles) : "";
+  const leftOut = reasons && reasons.leftOut.length
+    ? `<details class="reference"><summary>Papers we left out, and why</summary>${paperReasons(reasons.leftOut, titles)}</details>` : "";
+  const check = rows.find(row => row.label === "Source check");
+  return `<dt>Evidence against or limiting it</dt><dd>${papers}${text || papers ? text : "<p>None recorded.</p>"}${leftOut}</dd>`
+    + (check ? `<dt>Sources we read</dt><dd>${evidenceText(check.text, titles)}</dd>` : "");
+}
+
 function inspector(item, context = {}) {
-  return `<p class="eyebrow">${escClaim(item.theme)}</p><h2>${escClaim(item.readerLabel)}</h2><p>${escClaim(item.title)}</p><p class="lede">${escClaim(EvidenceTopics.text(item.claim))}</p>${renderClaimActions(item.id, context.counts)}<dl><dt>Evidence profile</dt><dd>${escClaim(EvidenceTopics.text(item.profile))}</dd><dt>Disposition</dt><dd>${escClaim(EvidenceTopics.text(item.disposition))}</dd><dt>Support</dt><dd>${escClaim(EvidenceTopics.text(item.supports))}</dd><dt>What would disprove it</dt><dd>${escClaim(EvidenceTopics.text(item.nullCase))}</dd><dt>Next test</dt><dd>${escClaim(EvidenceTopics.text(item.nextTest))}</dd>${renderClaimComponents(context.scopeMap, item.id)}</dl><details class="reference"><summary>Evidence reference</summary><p>Topic ID: <code>${escClaim(item.id)}</code></p></details>`;
+  return `<p class="eyebrow">${escClaim(item.theme)}</p><h2>${escClaim(item.readerLabel)}</h2><p>${escClaim(item.title)}</p><p class="lede">${escClaim(EvidenceTopics.text(item.claim))}</p>${renderClaimActions(item.id, context.counts)}<dl><dt>Evidence profile</dt><dd>${escClaim(EvidenceTopics.text(item.profile))}</dd><dt>Disposition</dt><dd>${escClaim(EvidenceTopics.text(item.disposition))}</dd>${renderSupport(item, context.titles)}${renderAgainst(item, context.titles)}<dt>What would disprove it</dt><dd>${escClaim(EvidenceTopics.text(item.nullCase))}</dd><dt>Next test</dt><dd>${escClaim(EvidenceTopics.text(item.nextTest))}</dd>${renderClaimComponents(context.scopeMap, item.id)}</dl><details class="reference"><summary>Evidence reference</summary><p>Topic ID: <code>${escClaim(item.id)}</code></p></details>`;
 }
 
 function renderScopeMapSection(scopeMap) {
@@ -91,6 +133,7 @@ async function loadClaimsPage() {
         research: countRecordsByClaim(research),
         repositories: countRecordsByClaim(repositories)
       } : null,
+      titles: Array.isArray(research) ? Object.fromEntries(research.map(record => [record.id, record.title])) : null,
       scopeMap
     };
     const themes = [...new Set(claims.map(item => item.theme))];
