@@ -99,7 +99,8 @@ sources, a second checks them, and the first settles the differences. Papers are
 [scored on four questions](docs/staletoast-paper-scoring.md) by two scorers from
 different model families, and the results are in
 [scored papers](docs/staletoast-scored-papers.md). Repositories are not scored on
-that rubric yet. After adding a score file run `python site/source_rubric.py --write`.
+that rubric yet. After adding a score file run `python site/source_rubric.py --write`,
+then `python site/quote_check.py` to confirm its quoted sentences are in the paper.
 
 The [scope map](docs/staletoast-scope-map.md) names the components of
 collaborative intelligence a round can search for. On November 27 it added

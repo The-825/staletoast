@@ -34,6 +34,7 @@ A careful "it didn't work" scores the same as a careful "it worked". Someone who
 3. **Copy both answers in unchanged.** Each paper gets one file, `docs/staletoast-paper-scores/<record ID>.json`. `answer` links to where the scorer first gave the ratings: the comment, or the commit.
 4. **Settle every gap together,** even one point, or a rating against `unknown`. Read the passage again and quote the sentence that settles it (`"by": "proof"`), then ask the other scorer on the issue. `agreed` links to its yes. If it disagrees or doesn't answer, the lower rating stands (`"by": "lower stands"`, with `quote` and `agreed` left empty). A rating against `unknown` needs proof, and can't end higher than the known rating. If both are `unknown`, it stays `unknown`. Never change a scorer's own rating.
 5. **Run** `python site/source_rubric.py --write`, which checks the files and rewrites the list.
+6. **Check the quotes.** Run `python site/quote_check.py C-000` with the paper's record ID and paste its output in the pull request. It opens the exact arXiv version and says whether each quoted sentence is there: `found`, `not found` or `couldn't open`. Only `found` passes. If a settling quote isn't in the paper, the gap is open again. If a warning quote isn't, ask that scorer for the exact sentence and never fix it for them. If the paper couldn't be opened, save its text at the exact version and add `--text copy.txt`. Finding a sentence proves it was written, not that it settles the gap, so the other scorer still has to agree.
 
 ## A scorer that can't open links
 
