@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'site'))
 from build_priorities import identified_rows
-from intake_state import IntakeState, SCREEN_METHODS
+from intake_state import READING_DEPTH, IntakeState, SCREEN_METHODS
 from ledger_markdown import source_link
 from repository_landscape import validate as validate_landscape
 
@@ -76,6 +76,23 @@ def near_duplicate_titles(titles, threshold=0.9):
             if matcher.real_quick_ratio() >= threshold and matcher.quick_ratio() >= threshold and matcher.ratio() >= threshold:
                 pairs.append((first_id, second_id))
     return pairs
+
+def reading_errors(identity, app, paper, url):
+    """A backlog record read in full names its pinned version and depth, and still carries no claim."""
+    if app is None or paper is None:
+        return [identity + ': backlog reading has no ledger or appraisal row']
+    errors = []
+    if not app[5].startswith(READING_DEPTH + ': '):
+        errors.append(identity + ': backlog reading does not state its read depth')
+    if url.rsplit('/', 1)[1] + ')' not in app[1]:
+        errors.append(identity + ': backlog reading does not link the pinned paper version')
+    if not re.match(r'D[0-3] (?!unappraised)', app[2]):
+        errors.append(identity + ': backlog reading has no directness')
+    if app[6].strip():
+        errors.append(identity + ': backlog reading gained a claim')
+    if paper[2].startswith('Automated primary-abstract') or 'have not been appraised' in paper[3]:
+        errors.append(identity + ': ledger row still describes the automated screen')
+    return errors
 
 def check():
     docs = ROOT / 'docs'
@@ -153,7 +170,9 @@ def check():
         if not valid_date(row.get('observed_date'), batch_date):
             errors.append(identity + ': observation date is missing or invalid')
         app = apps.get(identity)
-        if app is None or app[6].strip() or not app[5].startswith('abstract-only: automated relevance screen'):
+        if identity in state.readings:
+            errors += reading_errors(identity, app, papers.get(identity), row['url'])
+        elif app is None or app[6].strip() or not app[5].startswith('abstract-only: automated relevance screen'):
             errors.append(identity + ': appraisal gained a claim or lost screening limit')
     for row in batch['repositories']:
         identity = row['id']

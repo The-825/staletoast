@@ -49,6 +49,7 @@ def write_sources(docs, papers):
         research=[dict(id='C-026', kind='research', screen_method='automated-abstract-topic-screen-v1')],
         repositories=[dict(id='R-AUTO', kind='repository', screen_method='automated-readme-relevance-screen-v1')])))
     put(docs / 'staletoast-source-dispositions.json', json.dumps(dict(schema_version=1, records=[])))
+    put(docs / 'staletoast-backlog-readings.json', json.dumps(dict(schema_version=1, records=[])))
 
 
 def write_sidecar(docs):

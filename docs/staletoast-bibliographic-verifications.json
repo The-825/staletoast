@@ -6260,6 +6260,50 @@
       "verified_date": "2026-12-24",
       "verification_basis": "primary-publication-record",
       "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-482",
+      "verified_first_author": "Ruhan Wang",
+      "verified_title": "More Memory, Worse Agents: Error Reproduction and Anti-Persistence in LLM Agents",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2610.27406v1",
+      "verified_date": "2026-12-25",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-483",
+      "verified_first_author": "Rayaan Sheikh",
+      "verified_title": "Same Stale Fact, Different Carrier: Where Outdated Repository Context Misleads Coding Agents",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.33355v1",
+      "verified_date": "2026-12-25",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-484",
+      "verified_first_author": "Max Ruiz Luyten",
+      "verified_title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.28759v1",
+      "verified_date": "2026-12-25",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-485",
+      "verified_first_author": "Hongyong Zeng",
+      "verified_title": "Less Effort, More Gains: Back-Briefing for Efficient Human-AI Collaboration",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.18539v1",
+      "verified_date": "2026-12-25",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
     }
   ]
 }

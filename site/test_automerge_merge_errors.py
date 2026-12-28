@@ -72,6 +72,8 @@ async function scenario(status, message, afterMerge, moveHead = false) {
   const context = { repo: { owner: 'The-825', repo: 'staletoast' },
     eventName: 'workflow_run', payload: { workflow_run: { pull_requests: [{ number: 7 }] } } };
   const runtimeRequire = name => {
+    // The PR body passes here; ci-kit/workflows/tests covers a refusal.
+    if (name === 'child_process') return { execFileSync: () => 'The PR body says what it relied on.' };
     // Injected instant delay: records requested waits, never really waits.
     if (name === 'timers/promises') return { setTimeout: async (ms) => { sleeps.push(ms); } };
     return require(name);

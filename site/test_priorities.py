@@ -18,6 +18,7 @@ class PriorityTests(unittest.TestCase):
         records = [dict(id=value, kind='research', state='held', reason='synthetic') for value in held]
         (root / 'staletoast-expansion-2026-11-01.json').write_text(json.dumps(batch), encoding='utf-8')
         (root / 'staletoast-source-dispositions.json').write_text(json.dumps(dict(schema_version=1, records=records)), encoding='utf-8')
+        (root / 'staletoast-backlog-readings.json').write_text(json.dumps(dict(schema_version=1, records=[])), encoding='utf-8')
         values = {
             'research_source_sha256': '## Source ledger\n| 001 | ["One"](https://example.org/one) | scope | finding | impact | limit |\n' + extra + '### Entry metadata\n| 001 | repeated metadata | a | b | c |\n',
             'appraisal_source_sha256': '| 001 | design | D2 adjacent | SYNTHETIC | single | limits | CI-006 |\n' + app_extra,

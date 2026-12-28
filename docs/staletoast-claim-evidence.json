@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "purpose": "Why each paper listed under a claim counts for or limits it. The claim register holds the lists; this file must give a reason for every paper on them.",
+  "read_levels": {
+    "main text": "The paper's main text was read for a dated source check in docs/.",
+    "part": "Part of the paper was read for a dated source check in docs/.",
+    "record": "The reason rests on this catalog's record of the paper, not a full reading."
+  },
+  "claims": {
+    "CI-001": {
+      "reviewed": "2026-12-28",
+      "supports": {
+        "002": {"read": "record", "reason": "Treats automating, assisting and leaving work to people as choices, and finds that which one pays off depends on how the two sides' strengths fit the task."},
+        "010": {"read": "main text", "reason": "The most direct test here. Across many experiments, people with AI did worse on average than the better of the two alone, and the result changed with which side was stronger."},
+        "013": {"read": "record", "reason": "Compares people and teams, each with and without AI. One person with AI matched a team without it, so the added teammate has to beat that option too."},
+        "018": {"read": "record", "reason": "Support agents resolved more issues with AI than in the usual way of working. The gain was smaller, with some quality loss, for the most skilled. There was no AI-alone comparison."},
+        "019": {"read": "record", "reason": "People writing with AI were faster and rated better than people writing without it. That beats the human baseline on short tasks. There was no AI-alone comparison."},
+        "023": {"read": "record", "reason": "Developers given an AI assistant completed more tasks than those without one, mostly the less experienced. It counts tasks, not code quality or upkeep."},
+        "039": {"read": "record", "reason": "Shows that a model built for the combined result can beat one built only to be accurate alone, so the gain comes from the fit between the two."},
+        "085": {"read": "record", "reason": "Shows in theory that a combination can't always beat its better half, and that a better average can still be worse for some groups."}
+      },
+      "limits": {
+        "005": {"read": "main text", "reason": "Teams did beat both the person and the AI, but the tasks were chosen so both were about equally good. Adding explanations didn't raise the gain."},
+        "014": {"read": "record", "reason": "Work improved while people had AI, with no lasting gain once they worked alone, and motivation fell. Beating the baseline once can hide a later cost."},
+        "020": {"read": "part", "reason": "AI helped on tasks it was good at and hurt on one it wasn't, though the tasks looked similar. One result doesn't carry over to the next task."},
+        "022": {"read": "main text", "reason": "Experienced developers were slower with early-2025 AI tools but believed they were faster. Feeling a benefit isn't proof of one. The authors' later update found no clear effect either way, so don't quote the slowdown as current."},
+        "024": {"read": "main text", "reason": "Several agents helped when work could be split up and hurt when steps depended on each other. It is a benchmark of AI agents with no people in it."},
+        "042": {"read": "record", "reason": "A slightly less accurate but more predictable AI can make a better partner, so the strongest AI alone isn't always the right starting point."}
+      },
+      "left_out": {
+        "001": "An overview built on company examples. It says work should be redesigned around AI but compares nothing with a baseline.",
+        "011": "Compares two ways for pairs to use AI. It never compares working with AI against working without it."
+      }
+    }
+  }
+}

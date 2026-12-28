@@ -14,7 +14,9 @@ The 001 through 100 source pass is screened, not a complete full-text
 risk-of-bias review. Validity therefore remains bounded even when a design looks
 strong from the reviewed record. A claim with a `Source check` line had its
 strongest supporting and contrary sources read, at the versions and to the extent
-named there. Its validity value covers those sources only.
+named there. Its validity value covers those sources only. For the claims it covers,
+[the evidence file](staletoast-claim-evidence.json) says why each listed paper counts,
+and the catalog build fails if a listed paper has no reason.
 
 ## Active claims
 
@@ -24,8 +26,8 @@ named there. Its validity value covers those sources only.
 only when it beats the best relevant individual or established-workflow baseline
 on the outcome that matters for the bounded task.
 
-- **Supports:** 001, 002, 010, 013, 018, 019, 023, 039, 085
-- **Contrary or limiting evidence:** 005, 011, 014, 020, 022, 024, 042
+- **Supports:** 002, 010, 013, 018, 019, 023, 039, 085
+- **Contrary or limiting evidence:** 005, 014, 020, 022, 024, 042
 - **Boundary:** the relevant baseline is the best option actually available. Where
   law, ethics or safety rules out full automation, that can be the human alone.
 - **Source check:** [December 24, 2026](staletoast-claim-source-check-2026-12-24.md),
