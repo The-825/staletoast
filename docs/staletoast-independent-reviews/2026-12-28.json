@@ -2,8 +2,8 @@
   "review_date": "2026-12-28",
   "pull_request": 279,
   "scope": "C-486 to C-489, from the relay draft of December 28.",
-  "status": "reading committed, comparison pending",
-  "status_note": "The reviewer's own reading. The scout's records for these papers had not been opened when it was committed. A second commit adds the comparison.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in 1b28f1f.",
   "reviewer": {
     "agent": "Claude",
     "model_family": "Claude (Anthropic)",
@@ -286,5 +286,86 @@
         }
       }
     }
-  ]
+  ],
+  "comparison_with_scout": {
+    "covers": [
+      "C-486",
+      "C-487",
+      "C-488",
+      "C-489"
+    ],
+    "checked": "The ledger row, appraisal and bibliographic record for each paper, as they stand on this branch at daa0515, against the same extracted text used for the reading above. Titles, first authors, versions, dates and licences match the arXiv pages. The four linked HTML pages load.",
+    "not_checked": [
+      "The appraisals' comparisons with C-479, C-480 and C-483. This review did not read those papers.",
+      "The scout log's search counts and its lists of other leads.",
+      "The public data and code of C-486 and C-489."
+    ],
+    "errors": [
+      {
+        "record_id": "C-489",
+        "point": "The ledger says the defence brought it to 0 percent on one task type and 0 to 17.5 on the other, where \"it\" reads as the 41.79 percent failure rate. Those figures are the paper's AILD, the rise in failures over the honest service. They cover only the two settings where the controller enforces the cutoff, and four of the five models. The row should say all three. The appraisal says excess failure on four models for the web task."
+      }
+    ],
+    "differences": [
+      {
+        "record_id": "C-486",
+        "point": "The scout says no placebo or other wording was tried. The reviewer adds that the one sentence does two jobs: it says which side wins and asks the agent to report the conflict. The study cannot say which part did the work, so the 160 of 160 reports are partly the agent doing as asked."
+      },
+      {
+        "record_id": "C-486",
+        "point": "Both note that the file was always the wrong side. The scout also proposes a test with the code outdated. The reviewer only lists the gap."
+      },
+      {
+        "record_id": "C-487",
+        "point": "The scout says a company with three engineers. The paper describes a technical lead and two software engineers. The reviewer says three people."
+      },
+      {
+        "record_id": "C-487",
+        "point": "The scout does not say how the 657 agent-linked pull requests were found. Most of that link is inferred: 428 of the 657. A check confirmed 330 of 342 cases."
+      },
+      {
+        "record_id": "C-487",
+        "point": "The scout does not say that the author chose the incidents and that the 45 corrections were sorted with a model's help and no second coder. The 3, 7 and 35 rest on that sorting."
+      },
+      {
+        "record_id": "C-487",
+        "point": "The scout reports the platform audit log as unavailable and that no auditor assessed the evidence. Both are in the paper, and the reviewer's reading left them out."
+      },
+      {
+        "record_id": "C-488",
+        "point": "The scout found two references that do not match, 17 and 18. The reviewer found a third: reference 20 gives arXiv 2010.05245, which is a paper on knot theory."
+      },
+      {
+        "record_id": "C-488",
+        "point": "The scout says the size of the planned study was chosen from the simulation. The reviewer adds that it looks too small for the plan's own corrected significance level: about 50 percent power with 18 differing pairs, where 31 would be needed. That is the reviewer's calculation, not the paper's."
+      },
+      {
+        "record_id": "C-488",
+        "point": "The appraisal says the recovery rates for the second check are missing from the paper's table. That is right for Verifier C, the check that starts from the records. Table 3 does give rates for Verifier B. \"Second check\" elsewhere in the row means either one, so naming Verifier C would be clearer."
+      },
+      {
+        "record_id": "C-488",
+        "point": "The scout gives 6.94 for always using one check. That is the better of two. Always using the other check costs 7.13."
+      },
+      {
+        "record_id": "C-489",
+        "point": "The scout says a budget cap did not help. The paper goes further: it raised hostile-run failures in 14 table cells, all in settings where the cutoff was not enforced."
+      },
+      {
+        "record_id": "C-489",
+        "point": "The scout does not mention that Llama 3.1 8B gave very different results in the attack and defence runs on the web task with the plain prompt, 17.35 against 77.0. See the reviewer correction below."
+      },
+      {
+        "record_id": "C-489",
+        "point": "The scout says the pool always held known honest alternatives. The reviewer records a related limit: on the document task confidence followed the test condition and not the source, so changing the source was not really tested there."
+      }
+    ],
+    "agreement": "Apart from the error above, the figures checked in the four ledger rows and appraisals match the papers. Both readings reach the same main conclusion for each paper: C-486 tests only an outdated file, C-487 shows what a merge record cannot prove, C-488 is a simulation and not a test, and much of the C-489 headline is built into the setup. Both leave all four as candidates.",
+    "reviewer_corrections": [
+      {
+        "record_id": "C-489",
+        "point": "The reading above says the Llama 3.1 8B gap, 17.35 against 77.0, is in prompt-only results and has no explanation. Both parts are wrong. It is in the plain-prompt setting, called Baseline. Section VII-D traces it to one task that also looped with the honest service in the attack runs, which lowered the measured rise. The authors say they did not find what made that task behave differently between runs. The reading is left as committed."
+      }
+    ]
+  }
 }
