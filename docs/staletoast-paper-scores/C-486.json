@@ -1,0 +1,42 @@
+{
+  "id": "C-486",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2610.30571v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-28",
+      "answer": "https://github.com/The-825/staletoast/commit/1b28f1fd59df0c2eae8577cc5bfdd837d39abce7",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Coding agents follow a stale instruction file over the code, and one user-level sentence reverses that.",
+      "result": "The share of choices that follow the code with and without the sentence, on the same projects.",
+      "ratings": {
+        "fair": {
+          "rating": 2,
+          "evidence": "The sentence is compared with no sentence on the same 40 projects, scored the same way, with intervals. No other practical fix was tried, so not 3."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "Forty projects written by the authors for the test."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "The effect appears separately on two tools with different models: +86.9 points on Claude Code and +87.5 on Codex CLI."
+        },
+        "checkable": {
+          "rating": "unknown",
+          "evidence": "The paper links a public GitHub repository. This review does not open other people's repositories, so the link was not checked."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "We attribute this to the file reaching the model as an instruction while the code reaches it as tool output.",
+        "unsupported_by": "No experiment varied how the file or the code was delivered, so the cause is a guess. The results only show that the file wins and that the sentence reverses it."
+      }
+    }
+  ],
+  "settled": {}
+}
