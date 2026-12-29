@@ -64,8 +64,24 @@ Source: `docs/staletoast-daily-relay.md`.
 Ruling: The relay records evidence in full and gives no scores until the rebuilt rubric is approved. Searching, reading and recording continue, and nothing is removed from the lead bank.
 Why: Full records can be scored later without reading the source again.
 Source: `docs/staletoast-daily-relay.md`, "Scoring is off for now" and "Intake does not stop".
+Superseded by D-13
 
 ## D-12 · 2026-12-25 · Decisions are handed over at the start, and a pull request names the one it relied on
 Ruling: This ledger starts here. `AGENTS.md` carries a generated list of every decision in force, so each coding tool loads it without being asked. An agent pull request merges only when its body quotes the text of a decision in this ledger that is still in force and says how it shaped the work.
 Why: An instruction to go and read a file is easy to skip, and nothing showed whether it had been followed. The check proves a real entry was opened, not that it was understood, so a reviewer still judges whether it fits.
 Source: Owner's direction of 2026-12-25, following Breadcrumbs D-99.
+
+## D-13 · 2026-12-26 · Papers are scored by two model families, repositories are not yet
+Ruling: Paper scoring is on, with four questions rated 0 to 4. A paper shows no total until two scorers from different model families have rated it without seeing each other's answers and every gap is settled by quoted proof both accept, or by keeping the lower rating. The page shows how many of the four matched. Claiming too much is a warning, never points. Repository scoring stays off until the rubric passes a blind test on repositories. Searching, reading and recording continue, and nothing is removed from the lead bank.
+Why: The wording passed a blind test on eight papers, 25 of 32 ratings matched with 24 needed, and it has never been tried on repositories. Two families catch what one misses.
+Source: Owner's approval of 2026-12-26, `docs/staletoast-paper-scoring.md`, `docs/staletoast-daily-relay.md`.
+
+## D-14 · 2026-12-26 · Gemini can score papers, and a third rating never changes the score
+Ruling: Gemini can be one of the two scorers when Claude or Codex is unavailable. A third model family can add a blind rating when asked. It shows beside the score and never changes the total or the match count, and it never counts when a gap is settled.
+Why: Gemini passed the same blind test, matching Claude on 27 of 32 ratings and Codex on 26. A vote of three would let agreement stand in for proof.
+Source: Owner's request of 2026-12-26 for a backup and an optional third reviewer, `docs/staletoast-paper-scoring.md`. Takes effect when the owner approves the pull request that adds it.
+
+## D-15 · 2026-12-26 · Agent pull requests merge themselves in a trial through January 31, 2027
+Ruling: Through January 31, 2027, Pacific, the owner approves only changes to the merge rules, automated checks or agent rules, deletions and renames, and secrets, deploy settings, database changes and new dependencies. Every other agent pull request merges once its checks pass and Codex reviewed that exact version with nothing unresolved. A line this ledger adds to the generated list in `AGENTS.md` is not an agent rule change during the trial. `ci-kit/` and `scripts/` count as merge rules and checks, and stay with the owner after the trial too, as do the tests that guard the merge gate. The other tests beside the code they cover do not: they change with the code, and the review reads both. After the last day the list change needs the owner's label again, unless a later ruling extends it.
+Why: Recording a ruling should not need a second approval of its own copy, and the label was often missed because nothing looked again once the checks passed.
+Source: Owner's decision-card answer of 2026-12-26, "Trial through January 31". The list exception and the line about tests are the agent's reading, put to the owner with the pull request. `.github/workflows/auto-greenlight.yml`, following Breadcrumbs D-102.
