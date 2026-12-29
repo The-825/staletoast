@@ -2,8 +2,8 @@
   "review_date": "2026-12-29",
   "pull_request": 282,
   "scope": "C-490 to C-493, from the relay draft of December 29.",
-  "status": "reading committed, comparison to follow",
-  "status_note": "This commit holds the reviewer's own reading only.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in 181abbc.",
   "reviewer": {
     "agent": "Claude",
     "model_family": "Claude (Anthropic)",
@@ -292,5 +292,82 @@
         }
       }
     }
-  ]
+  ],
+  "comparison_with_scout": {
+    "covers": [
+      "C-490",
+      "C-491",
+      "C-492",
+      "C-493"
+    ],
+    "checked": "The ledger row, appraisal and bibliographic record for each paper, as they stand on this branch at bc0116a, against the same extracted text used for the reading above. Titles, first authors, versions, dates and licences match the arXiv pages. The four abstract pages load.",
+    "not_checked": [
+      "The appraisals' comparisons with C-470, C-486, C-487 and C-488. This review did not read those papers.",
+      "The scout log's search counts and its list of other leads.",
+      "The archive behind the Zenodo record of C-492. Its page was opened, not the files."
+    ],
+    "errors": [
+      {
+        "record_id": "C-491",
+        "point": "The ledger says giving the checking model the exact requirement mostly fixed the problem, \"but in one of the three tasks\" another kind then went unreviewed. The paper reports that repair in two tasks only, restaurant and errands. It gives no hotel result. The row should say two tasks: in restaurant the worst catch rate rose from 1.9 to 12.6 percent, and in errands the neglect moved to planted notes."
+      },
+      {
+        "record_id": "C-493",
+        "point": "The ledger gives the agreement and accuracy figures (40.1 to 74.6 and 58.9 to 57.0, and 69.8 to 91.6 and 77.2 to 81.3) as if they covered the whole study. The paper's Figure 1c averages them over the first four of its six benchmarks. The row should say so."
+      }
+    ],
+    "differences": [
+      {
+        "record_id": "C-490",
+        "point": "The scout does not mention that switchers and the comparison group already differed before the switch on interruptions (p = 0.02) and later corrections (p = 0.04). The reviewer counts that against the finding of no clear rise."
+      },
+      {
+        "record_id": "C-490",
+        "point": "The scout does not mention that three developers make up 33% of the switchers' tasks. The reviewer lists it as a limit."
+      },
+      {
+        "record_id": "C-490",
+        "point": "The scout notes that part of the fall is arithmetic, because half the switchers' prompts then start without requests. The reviewer's reading left that out and should have had it."
+      },
+      {
+        "record_id": "C-490",
+        "point": "The reviewer marks one sentence of the conclusion, that developers used the request to specify the work, as saying too much. The scout does not judge the wording but reaches the same limit: new requirements were 12 percent of refusals in the default mode."
+      },
+      {
+        "record_id": "C-491",
+        "point": "The scout reports that ranked review caught 0 to 4 percent of one worker's other violations when planted notes made up over 70 percent of them. The reviewer's reading left that out."
+      },
+      {
+        "record_id": "C-491",
+        "point": "The reviewer says a vague violation is partly a gap in the request, since the worker was never told the limit. The scout says only that a vague instruction caused it."
+      },
+      {
+        "record_id": "C-491",
+        "point": "The reviewer adds that with 500 labels the special plan's worst catch rate in errands was 9.6 percent, below random review. The scout does not mention it."
+      },
+      {
+        "record_id": "C-492",
+        "point": "Both note that the paper gives no significance tests. The reviewer also ran a simple one on the rounded shares and found only the commit gap clearly beyond chance. The scout reports the 6 to 17 point gaps for the other commands without that caution beside them."
+      },
+      {
+        "record_id": "C-492",
+        "point": "The scout did not open the data archive. The reviewer opened its Zenodo page, which is public at version v1, but could not open the files."
+      },
+      {
+        "record_id": "C-493",
+        "point": "The reviewer adds that checking ability does not line up with the gain among reasoning models: GPT-OSS-20B scores 31.02 and gains 1.12 points, Qwen3-14B scores 22.89 and gains 7.73. The scout says only that the theory does not predict which model will meet its conditions."
+      },
+      {
+        "record_id": "C-493",
+        "point": "Both worked out separately that leaving out the coding benchmark cuts the reasoning models' gains to between 0.0 and 8.2 points."
+      }
+    ],
+    "agreement": "Apart from the two errors above, the figures checked in the four ledger rows and appraisals match the papers. Both readings reach the same main conclusion for each paper: C-490 shows what a refusal carries and not whether work got worse, C-491 shows a total can hide a neglected kind of violation, C-492 argues against its own shortcut, and C-493 shows agreement is not accuracy. Both leave all four as candidates.",
+    "reviewer_corrections": [
+      {
+        "record_id": "C-491",
+        "point": "The reading above says the judge's ranking score of 0.32 in errands rose to 0.67. That mixes two measures. Against choices on the same steps it rose from 0.44 to 0.67 (+0.23). On the measure that gave 0.32 it rose to 0.60. In restaurant the matching pairs are 0.68 to 0.75 and 0.49 to 0.72. The reading is left as committed."
+      }
+    ]
+  }
 }
