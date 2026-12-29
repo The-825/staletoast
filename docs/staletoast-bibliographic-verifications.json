@@ -6348,6 +6348,50 @@
       "verified_date": "2026-12-28",
       "verification_basis": "primary-publication-record",
       "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-490",
+      "verified_first_author": "Zihan Chen",
+      "verified_title": "Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.36092v1",
+      "verified_date": "2026-12-29",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-491",
+      "verified_first_author": "Aymen Fakhreddine",
+      "verified_title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.41276v1",
+      "verified_date": "2026-12-29",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-492",
+      "verified_first_author": "Christoph Treude",
+      "verified_title": "Canaries in the Harness: Investigating Instruction Compliance in Coding Agents",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.30697v1",
+      "verified_date": "2026-12-29",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-493",
+      "verified_first_author": "Qiaohong Zhang",
+      "verified_title": "Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.20577v1",
+      "verified_date": "2026-12-29",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
     }
   ]
 }

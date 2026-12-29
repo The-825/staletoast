@@ -1,0 +1,373 @@
+{
+  "review_date": "2026-12-29",
+  "pull_request": 282,
+  "scope": "C-490 to C-493, from the relay draft of December 29.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in 181abbc.",
+  "reviewer": {
+    "agent": "Claude",
+    "model_family": "Claude (Anthropic)",
+    "wrote_the_records_under_review": false
+  },
+  "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, scout log, scoring issue or rating for these papers was opened.",
+  "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licence and submission date come from each abstract page on December 29 UTC. Each page listed v1 only. The Zenodo page was read through Firecrawl.",
+  "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
+  "sources": [
+    {
+      "record_id": "C-490",
+      "url": "https://arxiv.org/abs/2612.36092v1",
+      "version": "v1",
+      "submitted": "2026-12-22",
+      "licence": "CC BY 4.0",
+      "title": "Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated",
+      "read_depth": "Full text and appendices, 27 pages, as extracted text.",
+      "design": "Log study of SWE-chat, sessions of Claude Code shared by open-source developers who opted in: 88,787 tasks, 1,142,417 tool calls, 10,322 sessions and 579 repositories, January 22 to September 4, 2026. The authors inferred refusals from log markers, coded the typed text in four studies, each coded twice, and compared 47 developers who moved to automatic approval with developers who had not yet moved, eight weeks before and after.",
+      "directness": "Direct for open-source developers using Claude Code's permission prompts. Indirect for company teams, other agents and other approval classifiers.",
+      "horizon": "About seven months of logs. The switching comparison covers eight weeks on each side.",
+      "findings": [
+        "3.5% of 12,693 inferred edit requests were refused.",
+        "In the default mode, 71% of 944 refusals (668) only stopped the agent and 29% (276) carried typed text.",
+        "Of 437 typed texts, 64% redirect the agent. Danger is the main point in 1%.",
+        "Of 280 redirecting texts, 88% state something not said earlier in the session, 69% choose among options that would have worked and 20% correct an error. The agent's next relevant action followed 86% and went against 2%.",
+        "Per 1,000 ordinary commands, people refused 9.7 and the classifier blocked 1.7. For commands that are both destructive and outward the figures are 16.2 and 11.2, and the interval on that ratio (0.43 to 1.42) includes no difference.",
+        "After developers switched, tasks with a refusal fell 2.3 points from 4.0%. Interruptions (-0.1) and plan feedback (0.0) did not clearly change. Later corrections rose 1.4 points with an interval of -3.9 to 6.8.",
+        "Tasks with 30 or more tool calls rose 5.6 points, but that measure was already moving before the switch (p = 0.01)."
+      ],
+      "limits": [
+        "Self-selected developers in public repositories, one agent and one classifier.",
+        "The log does not say which calls were really shown to a person. Requests are inferred from a wait of at least a second.",
+        "\"Not stated earlier\" means not in this session's prompts. Instruction files and earlier sessions were not checked, and only 153 of 280 episodes showed every earlier prompt.",
+        "The method section does not say whether people or a model did the two coding passes, so the agreement figures are hard to weigh.",
+        "The person and the classifier see different calls, so their rates are not a like-for-like test.",
+        "Developers chose when to switch. Three of them make up 33% of the switchers' tasks, and typed refusals come from 9 switchers before and 4 after.",
+        "The periods before the switch already differ for interruptions (p = 0.02) and corrections (p = 0.04), which weakens the finding of no clear increase."
+      ],
+      "does_not_show": [
+        "That code or projects got worse after approval was automated.",
+        "Whether the classifier or the person is safer.",
+        "Where the lost instructions went. The authors say this is open.",
+        "That being asked is what makes people give the instruction. They might have given it another way."
+      ],
+      "contrary_evidence": [
+        "Most refusals in the default mode carried no instruction at all, which limits how often a permission prompt works as a place to specify the work."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-29",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text and appendices, 27 pages, as extracted text",
+        "claim": "Developers use permission prompts to give new instructions, and automating approval removes that moment.",
+        "result": "The content of typed refusals, and the change in refusals among developers who switched against those who had not yet.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "Switchers are compared with developers who had not switched, measured the same way, with intervals. Nobody was assigned, and the only alternative is the usual mode, so not 3."
+          },
+          "setting": {
+            "rating": 4,
+            "evidence": "Developers doing their own work, in logs that span about seven months."
+          },
+          "holds": {
+            "rating": 1,
+            "evidence": "Several checks and repeat codings, all on the same dataset."
+          },
+          "checkable": {
+            "rating": 1,
+            "evidence": "The method is described in detail. No analysis code or coded labels are linked. The SWE-chat dataset the paper cites asks for sign-in and acceptance on its Hugging Face page, checked December 29, so it does not count as public under the rubric."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "They used it to specify the work.",
+          "unsupported_by": "In the default mode 71% of refusals carried no text, and refusals were about 3.5% of edit requests. A minority of a rare event specified the work. The next sentence of the conclusion narrows this, but this one is stated flatly."
+        }
+      }
+    },
+    {
+      "record_id": "C-491",
+      "url": "https://arxiv.org/abs/2612.41276v1",
+      "version": "v1",
+      "submitted": "2026-12-24",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+      "read_depth": "Full text, 9 pages, as extracted text.",
+      "design": "Simulation of picking which agent decisions to audit under a fixed budget. Two small models (Qwen2.5-7B and Llama-3.1-8B, 4-bit) made 10,800 labelled decisions in three synthetic booking tasks. Two monitors, semantic entropy and a Qwen2.5-7B judge, ranked the decisions. Violations were spontaneous, buried, vague or injected. The usual top-score audit was compared with random audits, mixtures and a robust allocation at budgets of 5, 10 and 20%, with intervals that resample tasks.",
+      "directness": "Direct for score-ranked audits of small models in synthetic booking tasks. Indirect for larger agents, real records and people who audit.",
+      "horizon": "Single decisions, and three-step errands in one task. No follow-up over time.",
+      "findings": [
+        "At a 10% budget, auditing the highest scores caught 3.4%, 1.9% and 7.5% of vague violations in the hotel, restaurant and errands tasks. Random audits would catch 10%. Overall recall was 0.20 to 0.22, so the total hides it.",
+        "The judge ranked vague violations worse than chance: AUROC 0.34, 0.49 and 0.32.",
+        "Telling the judge the true limit raised that to 0.67 in errands (+0.23, interval 0.12 to 0.34). In the restaurant task the gain of 0.07 includes zero. In errands the neglect then moved to injected notes.",
+        "The robust allocation's worst type reached 0.142, 0.152 and 0.115 at 10%, for about 0.05 less overall recall in the hotel and restaurant tasks.",
+        "It beat the best mixture of ranking and random audits at every budget in the hotel and restaurant tasks. In errands the margins were not clear, and in the planned test on new seeds all three included zero.",
+        "Policies learned on one model did not carry over to the other."
+      ],
+      "limits": [
+        "The tasks are synthetic, each answer picks one option and the models are small.",
+        "The judge is the same model as one of the workers.",
+        "A vague violation breaks a limit the worker was never told, so it is partly a gap in the request.",
+        "Audits are assumed to find the right answer every time.",
+        "The first seeds were analysed before any plan was fixed. The plan for the later seeds is described with two dated changes, but not linked.",
+        "In errands the robust worst type (0.115) is close to random audits (0.10)."
+      ],
+      "does_not_show": [
+        "That larger agents, real records or an adversary who adapts give the same pattern.",
+        "That the robust allocation is worth it over simply adding some random audits when the neglect is mild.",
+        "That a person auditing would miss the same types."
+      ],
+      "contrary_evidence": [
+        "The planned test in errands found no clear margin for the robust allocation over the best mixture.",
+        "With 500 labels, the robust worst type in errands was 0.096, below random audits."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-29",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text, 9 pages, as extracted text",
+        "claim": "Auditing the highest-scored decisions neglects whole types of violation, and allocating the budget for the worst type fixes much of it.",
+        "result": "Recall of each violation type at the same audit budget under each way of choosing.",
+        "ratings": {
+          "fair": {
+            "rating": 3,
+            "evidence": "The robust allocation is tested against random audits, the usual ranking and the best mixture picked with hindsight, at equal budgets, and the loss in overall recall is shown."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "Three synthetic booking tasks."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "The neglect of vague violations appears separately in three tasks. The one test on new seeds did not confirm the fix, so not 3."
+          },
+          "checkable": {
+            "rating": 1,
+            "evidence": "The method is described. No code, data or plan is linked."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    },
+    {
+      "record_id": "C-492",
+      "url": "https://arxiv.org/abs/2612.30697v1",
+      "version": "v1",
+      "submitted": "2026-12-18",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "Canaries in the Harness: Investigating Instruction Compliance in Coding Agents",
+      "read_depth": "Full text, 5 pages, as extracted text. The Zenodo record page was opened, but not the archive in it.",
+      "design": "Early observational study. A small planted instruction, make a marker file and call a tool before finishing, was put in the rules of GPT-4.1 mini on 42 tasks taken from real commits in nine Python libraries. Rule files were synthetic, 8 to 43 lines. Of 336 runs, 311 finished. Scripts checked seven obligations. Two models labelled three judgment rules on 140 runs and the author settled 99 of 420 labels.",
+      "directness": "Direct for one small model and one planted instruction. Indirect for stronger agents and real rule files.",
+      "horizon": "Single runs. No follow-up over time.",
+      "findings": [
+        "The planted instruction failed in 93 of 311 runs (30%).",
+        "At least one scripted obligation was broken in 63% of runs where it failed and 48% where it held.",
+        "The gap was largest for the commit rule, 85% (n = 46) against 39% (n = 83). Lint was 33 against 16 and test 33 against 19.",
+        "It was small for formatting (33 against 25), type checks (21 against 15) and changelog (95 against 85), and reversed for adding a test file (22 against 26).",
+        "The three judgment rules barely differed: 84 against 79, 80 against 78 and 32 against 30."
+      ],
+      "limits": [
+        "One model, chosen because it breaks many rules, and one planted instruction, chosen because it fails at a middling rate.",
+        "The paper gives no intervals or tests. The reviewer's own simple test on the rounded shares finds only the commit gap clearly beyond chance after allowing for ten rules, and it ignores that runs repeat within tasks.",
+        "Policy length, content and the position of the planted instruction vary together.",
+        "No run lacked the planted instruction, so its own effect on behaviour is unknown.",
+        "A command counted if it ran, not if it passed.",
+        "Two judgment rules were broken in about 80% of runs either way, which leaves little room to see a difference.",
+        "The author was the only person settling label disputes."
+      ],
+      "does_not_show": [
+        "That a planted instruction can warn a team that other rules are being ignored.",
+        "Why the commit rule moved with it: both come at the end of a run, and both are simple actions.",
+        "Anything about other models."
+      ],
+      "contrary_evidence": [
+        "Most rules other than commit moved little or not at all with the planted instruction. The author says the results do not support it as a general stand-in."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-29",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text, 5 pages, as extracted text. The Zenodo record page was opened, but not the archive in it",
+        "claim": "A planted instruction tracks some end-of-run rules but is not a general sign of whether an agent follows its instructions.",
+        "result": "How often each other rule was broken in runs where the planted instruction failed and where it held.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "Runs where it failed and runs where it held are scored the same way. There is no comparison with another warning sign, and no intervals."
+          },
+          "setting": {
+            "rating": 2,
+            "evidence": "Tasks come from real commits in nine libraries. The rule files are synthetic."
+          },
+          "holds": {
+            "rating": 1,
+            "evidence": "Eight seeds per task, one model and one planted instruction."
+          },
+          "checkable": {
+            "rating": 2,
+            "evidence": "The Zenodo record (10.5281/zenodo.23597530, version v1, 13.8 MB, CC BY 4.0) is open and its page lists the tasks, harness, logs, labels and scripts. The archive itself could not be opened from this session, so its completeness was not confirmed and it does not get 3."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    },
+    {
+      "record_id": "C-493",
+      "url": "https://arxiv.org/abs/2612.20577v1",
+      "version": "v1",
+      "submitted": "2026-12-13",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?",
+      "read_depth": "Full text, 9 pages, as extracted text. The paper cites Appendices A to D, which are not in the PDF or the HTML.",
+      "design": "Benchmark test. Five copies of one model answered, then debated for three rounds, and the result was compared with a majority vote on their first answers. Fourteen models (seven instruction-tuned, seven reasoning), six benchmarks and three seeds. The authors add a theorem on when debate shifts beliefs toward the right answer, a controlled test of how models react to peers on ten models, and a selective version of debate.",
+      "directness": "Direct for same-model debate on short benchmark questions. Indirect for mixed models and longer agent work.",
+      "horizon": "Single questions. No follow-up over time.",
+      "findings": [
+        "All seven instruction-tuned models scored lower on average after debate, by 0.03 to 4.43 points. All seven reasoning models scored higher, by 0.20 to 11.53.",
+        "On four benchmarks, agreement among instruction-tuned agents rose from 40.1% to 74.6% while accuracy fell from 58.9% to 57.0%. For reasoning models agreement rose from 69.8% to 91.6% and accuracy from 77.2% to 81.3%.",
+        "In the controlled test reasoning models were less swayed by peers (5.70 against 14.75) and better at telling right support from wrong (23.08 against 2.88).",
+        "Selective debate beat standard debate on 12 of 14 models and used 73.34% fewer tokens, or 65.70% fewer for the reasoning models.",
+        "With the same compute, selective debate beat majority voting on all seven reasoning models, by 4.05 points on average. Voting beat it on six of the seven instruction-tuned models."
+      ],
+      "limits": [
+        "Three seeds were run but no intervals are given. Three reasoning models gained 1.12 points or less.",
+        "The headline comparison gives debate more compute than the vote. Only the selective version is compared with a vote of equal compute.",
+        "By the reviewer's arithmetic, much of the largest gains comes from one coding benchmark, HumanEval. Without it the Qwen3 4B, 14B and 30B gains drop from 11.5, 7.7 and 7.8 points to 8.2, 4.8 and 4.2, and GLM's gain disappears.",
+        "On that benchmark answers are grouped by matching code structure, so correct programs written differently can split the first vote. That may make the vote look weaker.",
+        "The settings, prompts, data split and full proof sit in appendices that are missing from this version.",
+        "Reasoning and instruction-tuned models also differ in size and family."
+      ],
+      "does_not_show": [
+        "That debate between different models behaves this way.",
+        "That better checking of peers is what causes the gain.",
+        "Anything about agents that use tools or work over many steps."
+      ],
+      "contrary_evidence": [
+        "Among the reasoning models the measured checking ability does not line up neatly with the gain. GPT-OSS-20B has the second highest value of the six the reviewer compared (31.02) and gained 1.12 points. Qwen3-14B has 22.89 and gained 7.73."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-29",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text, 9 pages, as extracted text. The paper cites Appendices A to D, which are not in the PDF or the HTML",
+        "claim": "Debate between copies of a model beats majority voting mostly for reasoning models, and more agreement does not mean more accuracy.",
+        "result": "Accuracy after debate against a majority vote on the same first answers, and selective debate against a vote with equal compute.",
+        "ratings": {
+          "fair": {
+            "rating": 3,
+            "evidence": "Selective debate is compared with majority voting at the same compute, and token use is shown. No plan or random assignment and no intervals, so not 4."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "Standard question and coding benchmarks."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "The split appears separately across seven instruction-tuned and seven reasoning models from seven families."
+          },
+          "checkable": {
+            "rating": 1,
+            "evidence": "The method is described, though its appendices are missing. No code or data is linked."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    }
+  ],
+  "comparison_with_scout": {
+    "covers": [
+      "C-490",
+      "C-491",
+      "C-492",
+      "C-493"
+    ],
+    "checked": "The ledger row, appraisal and bibliographic record for each paper, as they stand on this branch at bc0116a, against the same extracted text used for the reading above. Titles, first authors, versions, dates and licences match the arXiv pages. The four abstract pages load.",
+    "not_checked": [
+      "The appraisals' comparisons with C-470, C-486, C-487 and C-488. This review did not read those papers.",
+      "The scout log's search counts and its list of other leads.",
+      "The archive behind the Zenodo record of C-492. Its page was opened, not the files."
+    ],
+    "errors": [
+      {
+        "record_id": "C-491",
+        "point": "The ledger says giving the checking model the exact requirement mostly fixed the problem, \"but in one of the three tasks\" another kind then went unreviewed. The paper reports that repair in two tasks only, restaurant and errands. It gives no hotel result. The row should say two tasks: in restaurant the worst catch rate rose from 1.9 to 12.6 percent, and in errands the neglect moved to planted notes."
+      },
+      {
+        "record_id": "C-493",
+        "point": "The ledger gives the agreement and accuracy figures (40.1 to 74.6 and 58.9 to 57.0, and 69.8 to 91.6 and 77.2 to 81.3) as if they covered the whole study. The paper's Figure 1c averages them over the first four of its six benchmarks. The row should say so."
+      }
+    ],
+    "differences": [
+      {
+        "record_id": "C-490",
+        "point": "The scout does not mention that switchers and the comparison group already differed before the switch on interruptions (p = 0.02) and later corrections (p = 0.04). The reviewer counts that against the finding of no clear rise."
+      },
+      {
+        "record_id": "C-490",
+        "point": "The scout does not mention that three developers make up 33% of the switchers' tasks. The reviewer lists it as a limit."
+      },
+      {
+        "record_id": "C-490",
+        "point": "The scout notes that part of the fall is arithmetic, because half the switchers' prompts then start without requests. The reviewer's reading left that out and should have had it."
+      },
+      {
+        "record_id": "C-490",
+        "point": "The reviewer marks one sentence of the conclusion, that developers used the request to specify the work, as saying too much. The scout does not judge the wording but reaches the same limit: new requirements were 12 percent of refusals in the default mode."
+      },
+      {
+        "record_id": "C-491",
+        "point": "The scout reports that ranked review caught 0 to 4 percent of one worker's other violations when planted notes made up over 70 percent of them. The reviewer's reading left that out."
+      },
+      {
+        "record_id": "C-491",
+        "point": "The reviewer says a vague violation is partly a gap in the request, since the worker was never told the limit. The scout says only that a vague instruction caused it."
+      },
+      {
+        "record_id": "C-491",
+        "point": "The reviewer adds that with 500 labels the special plan's worst catch rate in errands was 9.6 percent, below random review. The scout does not mention it."
+      },
+      {
+        "record_id": "C-492",
+        "point": "Both note that the paper gives no significance tests. The reviewer also ran a simple one on the rounded shares and found only the commit gap clearly beyond chance. The scout reports the 6 to 17 point gaps for the other commands without that caution beside them."
+      },
+      {
+        "record_id": "C-492",
+        "point": "The scout did not open the data archive. The reviewer opened its Zenodo page, which is public at version v1, but could not open the files."
+      },
+      {
+        "record_id": "C-493",
+        "point": "The reviewer adds that checking ability does not line up with the gain among reasoning models: GPT-OSS-20B scores 31.02 and gains 1.12 points, Qwen3-14B scores 22.89 and gains 7.73. The scout says only that the theory does not predict which model will meet its conditions."
+      },
+      {
+        "record_id": "C-493",
+        "point": "Both worked out separately that leaving out the coding benchmark cuts the reasoning models' gains to between 0.0 and 8.2 points."
+      }
+    ],
+    "agreement": "Apart from the two errors above, the figures checked in the four ledger rows and appraisals match the papers. Both readings reach the same main conclusion for each paper: C-490 shows what a refusal carries and not whether work got worse, C-491 shows a total can hide a neglected kind of violation, C-492 argues against its own shortcut, and C-493 shows agreement is not accuracy. Both leave all four as candidates.",
+    "reviewer_corrections": [
+      {
+        "record_id": "C-491",
+        "point": "The reading above says the judge's ranking score of 0.32 in errands rose to 0.67. That mixes two measures. Against choices on the same steps it rose from 0.44 to 0.67 (+0.23). On the measure that gave 0.32 it rose to 0.60. In restaurant the matching pairs are 0.68 to 0.75 and 0.49 to 0.72. The reading is left as committed."
+      }
+    ]
+  }
+}
