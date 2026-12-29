@@ -1,0 +1,365 @@
+{
+  "review_date": "2026-12-28",
+  "pull_request": 274,
+  "scope": "C-055, C-066, C-071 and C-153, from the backlog reading draft of December 26.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in 5c3876f.",
+  "reviewer": {
+    "agent": "Claude",
+    "model_family": "Claude (Anthropic)",
+    "wrote_the_records_under_review": false
+  },
+  "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, scout log, scoring issue or rating for these papers was opened.",
+  "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licence and submission date come from each abstract page on December 28 UTC. Each page listed v1 only. The Zenodo record for C-055 was read through Firecrawl, because the network here blocks zenodo.org.",
+  "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
+  "sources": [
+    {
+      "record_id": "C-055",
+      "url": "https://arxiv.org/abs/2610.10352v1",
+      "version": "v1",
+      "submitted": "2026-10-07",
+      "licence": "CC BY-NC-ND 4.0",
+      "title": "The Handover Problem: Governing Autonomy Transitions in Human-AI Collaboration",
+      "read_depth": "Full text, 10 pages, and the 8-page supplement on Zenodo (10.5281/zenodo.20798977). The record's codebook and three of its data files were read. The scripts were not run.",
+      "design": "A formal rule for when an AI should gain, keep or give back control, tested only in simulation. A readiness score combines operator state, trust, learning stability and performance, with hard safety limits beside it. The authors' own simulator ran 100-cycle episodes with 50 seeds in software and manufacturing settings, plus a healthcare variant. Three policies: no governance, hard limits only, and limits plus the score. No people took part.",
+      "directness": "Direct as a design for handing control back. Indirect as evidence, since the operators, skill loss and trust are all simulated.",
+      "horizon": "100 simulated cycles.",
+      "findings": [
+        "Both governed policies cut the share of fully autonomous work from 63% to 42%, with quality the same at 0.533 to 0.534.",
+        "In software the score did not lower skill-loss risk: 0.060 with no governance, 0.058 with limits, 0.061 with limits plus the score.",
+        "When readiness wore down slowly below every hard limit, the score handed control back in 50 of 50 runs, with a median delay of 18.5 cycles. Limits alone did so in 0 of 50. Manufacturing showed the same pattern at 22.0 cycles.",
+        "Using operator state alone also caught 50 of 50, but it gave back control in 50 of 50 healthy runs too. Dropping the slow-to-escalate rule changed nothing in detection.",
+        "In sudden shocks the full policy handed back control in 50, 48 and 50 of 50 runs. Limits alone managed 1, 0 and 0. Without the limits, the score also failed: 2, 0 and 0 (supplement, Table S1).",
+        "When the AI quietly got worse, the original score wrongly gave it more control in 17 of 50 runs. A corrected trust term cut that to 0 of 50."
+      ],
+      "limits": [
+        "The slow-decline scenario was set to stay under the hard limits, so limits alone could not act. The headline gap is built into the test.",
+        "The threshold for handing back was raised from the default 0.40 to 0.55 for that test. The default is not shown to catch the decline.",
+        "Operator state alone did as well as the full score on the sudden shocks (50, 49 and 50 of 50). The supplement says this test does not show the other parts are needed.",
+        "No comparison with lower hard limits or a standard drift detector.",
+        "Accuracy is judged by the authors' own rule inside the same simulator, and one weight matters a lot: cutting the performance weight from 0.20 to 0.10 drops it to 0.703, while every other weight change left it at 1.00.",
+        "The simulator code is available only on request."
+      ],
+      "does_not_show": [
+        "That real operators lose readiness this way, or that the score would detect it.",
+        "That the score improves quality or protects skill in normal running. It did neither in software.",
+        "That four signals beat one for sudden problems."
+      ],
+      "contrary_evidence": [
+        "The abstract says the limits enforce immediate action when one indicator crosses a critical threshold. In the sudden-shock test, limits alone acted in 1 of 150 runs.",
+        "A diagnostic file in the data record shows limits alone doing as well as the full policy under another way of forcing the shocks. The codebook says it is included for transparency and is not the source of the reported table."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-28",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text, supplement, codebook and three data files",
+        "claim": "A combined readiness score catches slow loss of operator readiness that hard limits miss.",
+        "result": "Runs in which each policy handed control back during a slow decline, with a healthy control.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "Limits alone and two cut-down versions are measured the same way. The strongest simple alternative, tighter limits or a drift detector, was not tried, and limits alone could not act in this scenario."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "Simulation only, stated in the results section."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "The same pattern appears separately in the software and manufacturing settings. Both use the authors' simulator, so this is a low 2."
+          },
+          "checkable": {
+            "rating": 2,
+            "evidence": "The Zenodo record has the result files, a codebook and scripts. The simulator itself is only on request."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "the HRS detects the slow, multi-signal erosion of operator readiness that no individual guard can observe.",
+          "unsupported_by": "The result comes from a simulated decline set to stay under every limit, with the hand-back threshold raised for the test. No operator was observed, and the abstract does not say the results are simulated."
+        }
+      }
+    },
+    {
+      "record_id": "C-066",
+      "url": "https://arxiv.org/abs/2410.11860v1",
+      "version": "v1",
+      "submitted": "2024-10-06",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "Comparing Zealous and Restrained AI Recommendations in a Real-World Human-AI Collaboration Task",
+      "read_depth": "Full text, 15 pages. The paper links no data or code.",
+      "design": "Between-groups study with 78 professional annotators at one company, 26 per group. They marked faces in 36 thirty-second videos for blurring. In part 1 (24 videos) one group had no AI, one had a restrained AI that suggests only likely faces, and one had a zealous AI that suggests more and misses less. In part 2 (12 videos) nobody had AI. 2,780 submissions and 3,466 hours over three to four weeks. Groups were balanced on annotator profile. The paper does not say assignment was random.",
+      "directness": "Direct for review work where a miss costs more than a false alarm. Indirect for judgment, writing or coding tasks.",
+      "horizon": "Three to four weeks, including a short period with the AI removed.",
+      "findings": [
+        "Time per video was 1.05 hours with no AI, 0.91 with the restrained AI and 0.73 with the zealous AI, 20% less than the restrained one.",
+        "Recall was higher with the zealous AI than with the restrained one (p < 0.01).",
+        "On the combined F1 measure the two AIs came out level, 96.9 and 96.8, against 94.5 with no AI.",
+        "On its own the zealous AI scored lower than the restrained one, 90.9 against 93.4. People added more to it.",
+        "After the AI was removed, the restrained group was slower than both others, and had lower recall than the zealous group. The zealous group was no slower than the group that never had AI.",
+        "On easy videos the methods did not differ in time."
+      ],
+      "limits": [
+        "The two AIs used different tracking methods as well as different settings, so the effect cannot be put down to tuning alone.",
+        "Assignment was not described as random, and no plan was registered.",
+        "One task, one company. One author was employed there and another had interned there.",
+        "15.11% of completion times were dropped as outliers.",
+        "Each annotator did many videos, but the tests treat videos as separate, which can make differences look firmer.",
+        "The answer key was built from the same participants' work plus expert review."
+      ],
+      "does_not_show": [
+        "That more suggestions help where false alarms are costly.",
+        "That a restrained AI wears down skill over the long run. The follow-up was 12 videos.",
+        "That the zealous AI was better on every measure."
+      ],
+      "contrary_evidence": [
+        "F1 was level between the two AIs. The case for the zealous one rests on time and recall."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-28",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text and appendices, as extracted text",
+        "claim": "For work where misses matter most, an AI that suggests more makes people faster and more complete than one that suggests only likely items.",
+        "result": "Time and recall per video across the three groups.",
+        "ratings": {
+          "fair": {
+            "rating": 3,
+            "evidence": "No AI and a restrained AI with similar F1 are both compared, with time, precision and recall for all. Random assignment is not stated, so not 4."
+          },
+          "setting": {
+            "rating": 3,
+            "evidence": "Professional annotators doing their usual kind of paid work for three to four weeks, on videos chosen for the study."
+          },
+          "holds": {
+            "rating": 0,
+            "evidence": "One experiment. The splits by difficulty and experience are parts of the same data, and part 2 tests a different question."
+          },
+          "checkable": {
+            "rating": 1,
+            "evidence": "The method is described. No data, code or tool is public."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    },
+    {
+      "record_id": "C-071",
+      "url": "https://arxiv.org/abs/2208.07960v1",
+      "version": "v1",
+      "submitted": "2022-08-16",
+      "licence": "CC BY 4.0",
+      "title": "Advancing Human-AI Complementarity: The Impact of User Expertise and Algorithmic Tuning on Joint Decision Making",
+      "read_depth": "Full text, 30 pages. The paper links no data or code.",
+      "design": "Online experiment with 58 volunteers from a citizen-science game, who judged whether blood vessels in short videos were flowing or stalled. Each did a practice stage, a stage without AI, one that introduced it and one with it. The AI was simulated at 75% accuracy. Volunteers were randomly given one of three versions: balanced, few false alarms, or few misses.",
+      "directness": "Direct for advice from an AI of fixed accuracy on a yes or no visual task. Indirect for open-ended work or current models.",
+      "horizon": "One session of 140 videos.",
+      "findings": [
+        "Average accuracy rose from 66% without AI to 73% with it (p < 0.001), still below the AI's own 75%.",
+        "Which version people got made no significant difference overall (p = 0.55). The paper gives the power of that test as 0.15.",
+        "Grouped by starting accuracy, the lowest 16 went from 51% to 67%, the middle 33 from 68% to 74%, and the top 9 stayed at 88%.",
+        "Only in the middle group did the version matter (p = 0.043). The few-misses version took eight people from 70% to 80% (p = 0.015). The other two gains were not significant.",
+        "In the middle group 20 people improved, 2 did not change and 11 got worse.",
+        "People accepted wrong advice less often in the few-misses version than in the few-false-alarms version (p = 0.009)."
+      ],
+      "limits": [
+        "The tuning result rests on eight people in a group formed from their results.",
+        "Groups were formed on the stage 2 score and gains measured from it, so low scorers would rise and high scorers fall partly by chance.",
+        "The stage with AI always came last, after practice and feedback, so some of the gain may be learning.",
+        "Half of the study's videos were stalled. In the original game, flowing ones are shown four times as often.",
+        "Some figures disagree. The abstract says 150 trials and the method adds up to 140. Two of the learning tests have different p values in the text and the table."
+      ],
+      "does_not_show": [
+        "That people with AI beat the AI alone on average.",
+        "That tuning an AI to people's weak spots helps in general.",
+        "Anything about real model advice or long use."
+      ],
+      "contrary_evidence": [
+        "For the nine strongest people the AI added nothing on average.",
+        "Eleven of the 33 middle performers did worse with AI."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-28",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text and appendices, as extracted text",
+        "claim": "AI advice helps people whose skill is near or below the AI's, and how its errors are tuned changes the benefit.",
+        "result": "Accuracy with and without AI, by starting skill and by AI version.",
+        "ratings": {
+          "fair": {
+            "rating": 3,
+            "evidence": "Three versions with equal accuracy were randomly assigned, and gains and losses are shown for each. The main with and without AI comparison was always in the same order and has no intervals, so not 4."
+          },
+          "setting": {
+            "rating": 2,
+            "evidence": "Real volunteers in a practice copy of the game, with a simulated AI."
+          },
+          "holds": {
+            "rating": 1,
+            "evidence": "The overall gain shows up across the three versions in one study. The tuning result was seen once, in one subgroup."
+          },
+          "checkable": {
+            "rating": 1,
+            "evidence": "The method is described. No data or code is linked."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "tuning an AI algorithm to complement users’ strengths and weaknesses also significantly impacted users’ performance.",
+          "unsupported_by": "There was no significant effect of version across all 58 people (p = 0.55). It appears only in the middle group, and the one significant gain is from eight people."
+        }
+      }
+    },
+    {
+      "record_id": "C-153",
+      "url": "https://arxiv.org/abs/2603.26942v1",
+      "version": "v1",
+      "submitted": "2026-03-27",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "The Observability Gap: Why Output-Level Human Feedback Fails for LLM Coding Agents",
+      "read_depth": "Full text, 4-page workshop paper. The linked code repository was not opened.",
+      "design": "Small diagnostic study. A coding agent on one Claude model built its own function library to make one 3D scene in Blender. One person saw only the picture and gave feedback. A scene passed if it met four conditions together. Groups A, B and C differed in how detailed the instructions were, with 10 results each from two cycles of five runs. Group D was told to leave the ground out of overlap checks and had three tests of up to three cycles.",
+      "directness": "Direct only for this scene and this bug. Suggestive for feedback based on the final output alone.",
+      "horizon": "Two or three feedback cycles.",
+      "findings": [
+        "None of the 30 scenes in groups A to C passed all four conditions. The overlap condition always failed, while the others were often met.",
+        "The agent swung between two faults: counting the ground as an overlap, or ignoring overlaps with the house.",
+        "With the added hint, all three group D tests reached a passing scene within three cycles.",
+        "The agent rebuilt helper functions like those in a human version."
+      ],
+      "limits": [
+        "One task, one person giving feedback and one model family, with the version not named.",
+        "The hint in group D states the fix for the one bug that blocked the others. It shows the fix works, not that seeing inside the code was the missing piece.",
+        "Group D had up to three cycles and the others had two.",
+        "No condition gave the person logs, code or intermediate states, which is what the paper recommends.",
+        "Pass rates for each condition are described, not tabled."
+      ],
+      "does_not_show": [
+        "That feedback on output fails for coding agents in general.",
+        "That showing people more of the agent's internal state would help.",
+        "That better or longer output feedback could not have solved it."
+      ],
+      "contrary_evidence": [
+        "Three of the four conditions were regularly met on output feedback alone."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-28",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text and appendices, as extracted text",
+        "claim": "People who see only an agent's output cannot steer it past bugs that sit in the code.",
+        "result": "No full passes under output-only feedback, and passes once a code-level hint was added.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "Output-only groups are compared with a group given a code-level hint, on the same task and pass rule. The hint group had more cycles and was handed the fix."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "One made-up scene task."
+          },
+          "holds": {
+            "rating": 1,
+            "evidence": "The failure repeats over three instruction levels and several runs, with the same task and model."
+          },
+          "checkable": {
+            "rating": "unknown",
+            "evidence": "The paper links a public GitHub repository. This review does not open other people's repositories, so the link was not checked."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "A diagnostic intervention that injected minimal code-level knowledge restored convergence, strongly supporting the interpretation that the main bottleneck lies in feedback observability rather than programming competence.",
+          "unsupported_by": "Group D was told the fix for the one failing check, in three tests with more cycles. No condition changed what the person could see, so observability was never tested."
+        }
+      }
+    }
+  ],
+  "comparison_with_scout": {
+    "covers": [
+      "C-055",
+      "C-066",
+      "C-071",
+      "C-153"
+    ],
+    "checked": "The ledger row, appraisal and backlog reading entry for each paper, as they stand on this branch at d3e5d98, against the same extracted text used for the reading above. Versions, dates, links and licences match the arXiv pages.",
+    "not_checked": [
+      "The priority list's ranks. They follow from the record states and were left to the repository's own checks.",
+      "The code repository linked by C-153 and the simulator scripts of C-055."
+    ],
+    "errors": [],
+    "differences": [
+      {
+        "record_id": "C-055",
+        "point": "The scout did not read the supplement and says so. The reviewer did. On sudden shocks the human readiness part alone reverted in 50, 49 and 50 of 50 runs, as good as the full score. The supplement says this test does not show that the other parts are needed."
+      },
+      {
+        "record_id": "C-055",
+        "point": "The ledger says the score added nothing in normal operation, and the appraisal supports it with skill loss. The scout does not mention that changing the performance weight from 0.20 to 0.10 dropped accuracy to 0.703, so the result depends on that weight."
+      },
+      {
+        "record_id": "C-055",
+        "point": "The scout notes that the authors built the simulator. The reviewer adds that its code is available only on request and that no lower fixed limit or standard drift detector was compared."
+      },
+      {
+        "record_id": "C-066",
+        "point": "The ledger gives the similar F1 and the speed gain, but not that the zealous AI led to higher recall. The appraisal gives it. Recall is the reason to choose that setting, so it belongs in the short row."
+      },
+      {
+        "record_id": "C-066",
+        "point": "The scout says three groups of 26, as the text does. Table 1 lists 25 in the group without AI, after one worker was rejected for repeated bad submissions."
+      },
+      {
+        "record_id": "C-066",
+        "point": "The scout does not mention that assignment is not described as random, that the tests treat each person's many videos as separate, or that two authors had ties to the company studied."
+      },
+      {
+        "record_id": "C-066",
+        "point": "The scout says marked objects. The task was drawing boxes around faces."
+      },
+      {
+        "record_id": "C-066",
+        "point": "The scout reports two things the reviewer's reading left out: the pilot dropped the certain and uncertain labels because they confused people, and people preferred the manual method on several points after trying both."
+      },
+      {
+        "record_id": "C-071",
+        "point": "The scout does not mention that groups were formed on the stage 2 score and gains measured from that same score. Low scorers would rise and high scorers fall partly by chance, which bears on the 16 weakest, the 11 of 33 who got worse, and the advice to fit the AI to a person's weak spot."
+      },
+      {
+        "record_id": "C-071",
+        "point": "The scout does not mention that the stage with AI always came last, after practice and feedback, so some of the gain may be learning."
+      },
+      {
+        "record_id": "C-071",
+        "point": "The ledger's Measure line advises choosing the AI's error type to cover a person's weak spot. The support is one cell of about eight people, which the row's limits do say. The reviewer reads this as an idea to test, not advice."
+      },
+      {
+        "record_id": "C-071",
+        "point": "The scout gives no overall difference between tunings (p = .55) without the test's low power, so it is weak evidence that tuning makes no difference overall."
+      },
+      {
+        "record_id": "C-153",
+        "point": "The scout says one model family. The reviewer adds that the exact model version is not named and that pass rates for each condition are described, not tabled."
+      },
+      {
+        "record_id": "C-153",
+        "point": "The ledger says one correction led to success in 3 of 3 tests. The paper's wording is that each test converged within three cycles. The other groups had two cycles. The appraisal says both."
+      }
+    ],
+    "agreement": "No factual error was found in the four ledger rows and appraisals. Their figures match the papers. Both readings reach the same main conclusion for each paper and leave all four as candidates.",
+    "reviewer_corrections": []
+  }
+}
