@@ -1,0 +1,90 @@
+{
+  "id": "C-484",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.28759v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/issues/281#issuecomment-8193767001",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "On the newest models tested, one well-tuned agent matches or beats multi-agent systems, usually at lower cost.",
+      "result": "Table 2 differences (multi-agent minus single) are mostly negative: -4.0 and -4.0 on BBEH, -1.7 and -2.7 for hand-designed systems on BrowseComp-Plus, -1.7 and -3.0 on SWE-bench Lite. Section 5 also compares against published systems.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "Both sides were tuned under matched budgets, and published multi-agent systems were added. Intervals, Holm correction, cost and time are shown. No dated plan a reviewer can check; data splits are random but assignment to conditions is not."
+        },
+        "setting": {
+          "rating": 2,
+          "evidence": "SWE-bench Lite uses real GitHub issues; the other tasks are benchmarks or simulations. Nobody used the systems in their own work."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "Shown separately on six benchmark families and several models. Same team, and nothing shows the material was chosen after the method was fixed."
+        },
+        "checkable": {
+          "rating": 2,
+          "evidence": "The paper says all benchmarks and evaluators it uses are public. It releases no code or run records of its own; appendices give settings and prompt excerpts. Two rests only on the public benchmarks and evaluators."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "More generally, on these models, no MAS outperforms running the same workflow in one context, provided the SAS uses the same test-time compute.",
+        "unsupported_by": "Appendix D: with the same limits per phase, three BrowseComp-Plus researchers in separate contexts still beat one context on Sonnet 5 by 5.8 points (interval 0.8 to 11.3). The gap closed only with a different continuation agent, not the same workflow."
+      }
+    },
+    {
+      "agent": "Codex",
+      "family": "openai",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/issues/281#issuecomment-8193766460",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "on modern backbones, optimized single-agent systems generally match or beat optimized multi-agent systems at lower cost/latency; separate contexts help mainly on older/weaker models or reduce tail latency through parallelism.",
+      "result": "the paper compares optimized systems across BBEH, AutomationBench, BrowseComp-Plus, SWE-bench Lite, WideSearch, ADRS, and SkyDiscover.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "Evidence: matched SAS/MAS optimization, shared starting agents, compute comparisons, and published-MAS comparisons with cost/latency. Exact excerpt: “Both sides are optimized from the same starting agent.” The 4 step is not met: I found no dated preregistered plan or external random assignment sufficient to establish the highest rung."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "Evidence: benchmark and repository-task evaluation. Exact excerpt: “three benchmarks.” The 2 step is not met: no staged or ordinary human work."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "Evidence: the conclusion reports the same broad pattern across newer models and several task families. Exact excerpt: “no optimized MAS significantly outperforms the best SAS.” The 3 step is not met: no outside-team replication or post-fixed retest."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "Evidence: methods and systems are described, but I found no study code/data URL in the paper. Exact excerpt: “In a controlled setting, we first compare…” The 2 step is not met because the paper does not provide public code or data for rerunning its experiments."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {
+    "setting": {
+      "rating": 2,
+      "by": "proof",
+      "quote": "SWE-bench Lite tests repository-level software engineering on all 300 of its test instances across 12 Python repositories",
+      "agreed": "https://github.com/The-825/staletoast/issues/281#issuecomment-8201795390",
+      "note": "Those tasks come from real GitHub issues, which is what 2 asks for. The paper's other benchmarks include simulated ones."
+    },
+    "checkable": {
+      "rating": 2,
+      "by": "proof",
+      "quote": "All benchmarks and evaluators we use are public.",
+      "agreed": "https://github.com/The-825/staletoast/issues/281#issuecomment-8201795390",
+      "note": "Public data used in the study can earn 2. The authors released none of their own code or run records, so not 3."
+    }
+  }
+}

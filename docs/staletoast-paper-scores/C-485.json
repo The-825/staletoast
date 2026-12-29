@@ -1,0 +1,90 @@
+{
+  "id": "C-485",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.18539v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/issues/281#issuecomment-8193767001",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Pairing each answer with a short brief of the task as understood improves results and cuts what the user has to read and write.",
+      "result": "Against direct answering, task performance rose 19.5% and read-plus-reply tokens fell 62.0% on average (Table 1). A study with 20 people is in Table 5 and Figure 4.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "Compared with direct answering, proactive questioning, trained CollabLLM and STaR-GATE, and a plain content summary. Performance, tokens, turns and time are shown for all. Order was randomized in the user study, but no uncertainty is reported there and only means of 3 runs elsewhere, so not 4."
+        },
+        "setting": {
+          "rating": 2,
+          "evidence": "Benchmarks with a simulated user, plus staged tasks done by 20 paid participants."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "Shown separately on coding and document editing, two models, a second user simulator and a human study. Same team."
+        },
+        "checkable": {
+          "rating": 2,
+          "evidence": "The repository github.com/XMUDeepLIT/BackBriefing was opened at commit 2f5e9966c2e4ed57c1d856f75457b07d96429f14. Evaluation and training code are public. The Medium dataset, trained checkpoints, simulator outputs and user-study data are not there, and there is no tag."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "Evaluating on two typical collaborative tasks, coding and document editing, we show that Back-Briefing simultaneously maximizes task performance and minimizes user effort.",
+        "unsupported_by": "Table 9: a plain content summary needs fewer read tokens (1133 against 1312, and 1026 against 1108). In Table 1 one trained version only ties CollabLLM on Medium with Llama. The human coding result is 8% against 4% on 50 tasks with no uncertainty shown."
+      }
+    },
+    {
+      "agent": "Codex",
+      "family": "openai",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/issues/281#issuecomment-8193766460",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "pairing an answer with a concise task brief improves task performance while reducing interaction effort for underspecified requests.",
+      "result": "automatic evaluations across two task datasets and a human study of 20 domain-experienced participants found Back-Briefing ahead of direct-answering and proactive-questioning baselines on the reported measures.",
+      "ratings": {
+        "fair": {
+          "rating": 4,
+          "evidence": "Evidence: direct answering, proactive questioning, and Back-Briefing variants are compared; the human-study system order was randomized. Exact excerpt: “System order was randomized for each instance.” The paper reports task and effort outcomes and uncertainty through study/sample details."
+        },
+        "setting": {
+          "rating": 3,
+          "evidence": "Evidence: people with relevant domain experience completed document-editing and coding tasks and rated each interaction. Exact excerpt: “20 participants with relevant domain experience.” The 4 step is not met: the study lasted roughly one to two hours per participant, not a month or more."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "Evidence: the direction is reported across four model–dataset settings plus the human study. Exact excerpt: “Across four model–dataset settings.” The 3 step is not met: no outside-team replication or retest on newly selected material after the method was fixed."
+        },
+        "checkable": {
+          "rating": 2,
+          "evidence": "Evidence: public implementation repository. Exact excerpt: “Our code is available at” [BackBriefing](https://github.com/XMUDeepLIT/BackBriefing). The 3 step is not met because the paper links an unpinned repository and does not make every dataset/participant artifact public."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "Both automatic and human evaluations demonstrate that Back-Briefing improves task performance while consistently reducing interaction costs across model families and real interactions.",
+        "unsupported_by": "The reported evidence is promising but limited to two benchmark datasets, selected models, and a short 20-person study; it does not establish that broad “real interactions” consistently improve outside those settings."
+      }
+    }
+  ],
+  "settled": {
+    "fair": {
+      "rating": 3,
+      "by": "lower stands",
+      "quote": "",
+      "agreed": "",
+      "note": "Order was randomized in the study with people, but no uncertainty is reported."
+    },
+    "setting": {
+      "rating": 2,
+      "by": "lower stands",
+      "quote": "",
+      "agreed": "",
+      "note": "The 20 participants did set tasks, not their own work."
+    }
+  }
+}

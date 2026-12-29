@@ -36,6 +36,39 @@
         "quote": "",
         "unsupported_by": ""
       }
+    },
+    {
+      "agent": "Codex",
+      "family": "openai",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/issues/280#issuecomment-8201795648",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "account-level merge records cannot establish whether a person or an agent made the approval decision, even when branch protection and checks appear valid.",
+      "result": "a 12-week single-startup case study of 786 pull requests found 71 gated merges whose approval was submitted by an agent through a lead account; six unprotected merges used stale approvals before checks ran.",
+      "ratings": {
+        "fair": {
+          "rating": 1,
+          "evidence": "Evidence: an observational case study with historical periods, not a controlled alternative. Exact excerpt: “We studied the 786 pull requests merged into our product repository.” The 2 step is not met: no measured alternative or before/after intervention that tests the claim."
+        },
+        "setting": {
+          "rating": 4,
+          "evidence": "Evidence: real development work at a fintech startup over twelve weeks. Exact excerpt: “We report twelve weeks of agent-driven development.” This meets the month-plus own-work rung."
+        },
+        "holds": {
+          "rating": 1,
+          "evidence": "Evidence: repeated observations across the same repository, team and period. Exact excerpt: “for every merge.” The 2 step is not met: no different group, task set or model reproduces the finding."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "Evidence: the method and audit algorithm are described, but the underlying records and transcripts are proprietary. Exact excerpt: “The study uses proprietary repository records and local agent transcripts.” The 2 step is not met because no public study data/code release was available."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
     }
   ],
   "settled": {}

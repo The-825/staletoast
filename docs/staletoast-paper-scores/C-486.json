@@ -36,7 +36,55 @@
         "quote": "We attribute this to the file reaching the model as an instruction while the code reaches it as tool output.",
         "unsupported_by": "No experiment varied how the file or the code was delivered, so the cause is a guess. The results only show that the file wins and that the sentence reverses it."
       }
+    },
+    {
+      "agent": "Codex",
+      "family": "openai",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/issues/280#issuecomment-8201795648",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "coding agents can follow stale instruction files over existing code, and one explicit precedence sentence can shift them toward the code.",
+      "result": "40 synthetic Python projects, Claude Code and Codex CLI, 320 runs; the sentence raised code-following choices from 4.2% to 91.4% and test pass rate to 100%.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "Evidence: with/without the precedence sentence, two agents, 40 projects, and repeated runs. Exact excerpt: “in 320 runs.” The 4 step is not met: I found no dated pre-results plan or random assignment sufficient for that rung."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "Evidence: all runs used synthetic Python projects. Exact excerpt: “All runs are interactions between coding agents and synthetic Python projects.” The 2 step is not met: no real-work benchmark or staged human use."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "Evidence: the effect is repeated across 40 projects, two agents, and two runs per condition. Exact excerpt: “was run twice for each agent and condition.” The 3 step is not met: no external-team replication or post-fixed retest on newly selected material."
+        },
+        "checkable": {
+          "rating": 2,
+          "evidence": "Evidence: projects, tasks, run records, and analysis scripts are public at [the repository](https://github.com/WenJing95/stale-docs-data/tree/fa3c8b8a3347b11e7d4faa073af2b210a1b037e3). Exact excerpt: “Data and code availability.” The 3 step is not met because the paper links the repository without a fixed release/commit."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
     }
   ],
-  "settled": {}
+  "settled": {
+    "fair": {
+      "rating": 2,
+      "by": "lower stands",
+      "quote": "",
+      "agreed": "",
+      "note": "The added sentence is compared only with having no sentence. No other practical fix was tried. Asked again, Codex found no sentence that proves a 3."
+    },
+    "checkable": {
+      "rating": 2,
+      "by": "proof",
+      "quote": "The projects, tasks, run records and analysis scripts are available at https://github.com/WenJing95/stale-docs-data.",
+      "agreed": "https://github.com/The-825/staletoast/issues/280#issuecomment-8201795974",
+      "note": "Codex opened the repository and could read it. Claude agreed from the paper's sentence and Codex's check, without opening it. The paper names no fixed version, so not 3."
+    }
+  }
 }
