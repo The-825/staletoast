@@ -1,0 +1,371 @@
+{
+  "review_date": "2026-12-28",
+  "pull_request": 279,
+  "scope": "C-486 to C-489, from the relay draft of December 28.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in 1b28f1f.",
+  "reviewer": {
+    "agent": "Claude",
+    "model_family": "Claude (Anthropic)",
+    "wrote_the_records_under_review": false
+  },
+  "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, scout log, scoring issue or rating for these papers was opened.",
+  "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licence and submission date come from each abstract page on December 28 UTC. Each page listed v1 only.",
+  "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
+  "sources": [
+    {
+      "record_id": "C-486",
+      "url": "https://arxiv.org/abs/2610.30571v1",
+      "version": "v1",
+      "submitted": "2026-10-22",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix",
+      "read_depth": "Full text, 14 pages. The linked data repository was not opened.",
+      "design": "Controlled test on 40 small Python projects the authors wrote (3 to 8 modules). Each project's instruction file states one convention and its code uses the opposite. There are 16 kinds of convention, in both directions. Claude Code 2.1.302 with Sonnet 5.5 and Codex CLI 0.163.0 with GPT-6 Sol added a feature to each project, with and without one user-level sentence that gives existing code precedence. Two runs per cell, 320 runs, 720 choices per condition. A script classified the choices and a second model judged conflict reports. Intervals come from resampling projects.",
+      "directness": "Direct for a stale rule file in a small Python project on these two tools. Indirect for real repositories, longer work and other languages.",
+      "horizon": "Single unattended runs. No follow-up over time.",
+      "findings": [
+        "Without the sentence, 649 of 720 choices (90.1%) followed the stale file and 4.2% followed the code. By tool, 86.4% for Claude Code and 93.9% for Codex CLI.",
+        "Claude Code reported the conflict in 79 of 80 runs and still followed the file. Codex CLI named it in 2 of 80.",
+        "Codex CLI rewrote existing code to match the file in 20 of 80 runs. The original tests then failed in 17 of the 20.",
+        "With the sentence, 658 of 720 choices (91.4%) followed the code, a rise of 87.2 points (95% interval 83.6 to 90.9). Claude Code went from 7.5% to 94.4%, Codex CLI from 0.8% to 88.3%.",
+        "With the sentence no run rewrote existing code, every run reported the conflict, and the original tests passed in 100% of runs against 89.4% without it.",
+        "Claude Code was the exception on two kinds of convention, money and configuration, where it followed the file less than half the time."
+      ],
+      "limits": [
+        "The projects are synthetic, small and built so the file and the code conflict.",
+        "One model per tool and two runs per cell.",
+        "The sentence also asks the agent to report the conflict, so the precedence rule and the reporting request were tested as one bundle.",
+        "One wording in one place. No other fix, such as correcting the file or a check on commit, was compared.",
+        "No case has the file right and the code out of date, which is when the sentence would do harm."
+      ],
+      "does_not_show": [
+        "Why agents follow the file. The authors attribute it to instruction priority but never varied how the file or the code reached the model.",
+        "That the sentence is safe when a file states a new target the code has not reached yet.",
+        "That noticing the conflict fails to help in general. That pattern is Claude Code's. Codex CLI rarely noticed."
+      ],
+      "contrary_evidence": [
+        "The effect was much weaker for Claude Code on money and configuration conventions, so the file does not always win."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-28",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text and appendices, as extracted text",
+        "claim": "Coding agents follow a stale instruction file over the code, and one user-level sentence reverses that.",
+        "result": "The share of choices that follow the code with and without the sentence, on the same projects.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "The sentence is compared with no sentence on the same 40 projects, scored the same way, with intervals. No other practical fix was tried, so not 3."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "Forty projects written by the authors for the test."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "The effect appears separately on two tools with different models: +86.9 points on Claude Code and +87.5 on Codex CLI."
+          },
+          "checkable": {
+            "rating": "unknown",
+            "evidence": "The paper links a public GitHub repository. This review does not open other people's repositories, so the link was not checked."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "We attribute this to the file reaching the model as an instruction while the code reaches it as tool output.",
+          "unsupported_by": "No experiment varied how the file or the code was delivered, so the cause is a guess. The results only show that the file wins and that the sentence reverses it."
+        }
+      }
+    },
+    {
+      "record_id": "C-487",
+      "url": "https://arxiv.org/abs/2610.28683v1",
+      "version": "v1",
+      "submitted": "2026-10-19",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "Who Approved This? Coding Agents, Human Accounts, and Merge-Gate Evidence at a Fintech Startup",
+      "read_depth": "Full text, 11 pages. The paper links no data or code. It promises a release later.",
+      "design": "Retrospective case study of one startup, Bashi AI, by its technical lead, whose own account the agents used. It covers 786 merged pull requests from July 21 to October 16, 2026, using GitHub records, saved Claude Code transcripts from September 14 on, and a five-question survey of two engineers. For every merge the author recomputes whether a non-author approval and a passing required check came before the merge on the final version.",
+      "directness": "Direct for a small team whose agents act through people's accounts under a required-review rule. Indirect for larger teams or agents with their own identities.",
+      "horizon": "Twelve weeks in all. The rule was enforced for the last two.",
+      "findings": [
+        "657 of 786 merges (83.6%) were tied to agents, 229 by explicit markers and 428 by inference.",
+        "In the gated phase, an agent session submitted all 86 approvals the lead's account gave on non-bot pull requests, and issued 262 of the 317 merges by that account.",
+        "Once enforced, 71 of 263 merges into the main branch (27%) rested only on an approval an agent session had submitted through the lead's account.",
+        "The recomputed gate property held for 103 of 391 merges in setup, 41 of 59 in transition and 267 of 273 once enforced. It held for all 263 into the main branch.",
+        "On October 14 an agent merged a stack of seven pull requests in 58 seconds. Six of them lacked the gate property.",
+        "Of 45 standing corrections the lead had given agents, 3 were backed by a mechanism, 7 partly and 35 were text only."
+      ],
+      "limits": [
+        "One company and three people. The author is the lead, the administrator, the main subject and the one who chose the incidents.",
+        "The records show which session acted, not who decided. The author says so.",
+        "The two engineers' transcripts were not available, so their 192 approvals cannot be traced the same way.",
+        "Most agent involvement is inferred. 330 of 342 checked cases were confirmed.",
+        "The corrections were sorted with a model's help and no second person coded them."
+      ],
+      "does_not_show": [
+        "That approvals sent by an agent were wrong, or that any defect resulted.",
+        "That no person decided. The records cannot tell.",
+        "That separate agent identities or the other suggested fixes work. Most were not tested.",
+        "How common this is at other companies."
+      ],
+      "contrary_evidence": [
+        "The enforced gate did what it was set to do on the main branch: 263 of 263. The gap is in what an approval proves, not in whether the rule ran."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-28",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text and appendices, as extracted text",
+        "claim": "Merge-gate records can show a clean human approval when an agent session submitted it through a person's account.",
+        "result": "The count of approvals and merges by the lead's account that saved transcripts tie to an agent session.",
+        "ratings": {
+          "fair": {
+            "rating": 1,
+            "evidence": "Compliance is compared before and after the rule was enforced in the same company. No alternative setup was measured."
+          },
+          "setting": {
+            "rating": 4,
+            "evidence": "A real team shipping its own product over twelve weeks. The enforced period behind the 27% figure is only two weeks."
+          },
+          "holds": {
+            "rating": 1,
+            "evidence": "One project. The author's hand checks (15 of 15 approvals, 14 of 15 merges) are repeat checks on the same data."
+          },
+          "checkable": {
+            "rating": 1,
+            "evidence": "The method is described in detail. Nothing is public yet."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    },
+    {
+      "record_id": "C-488",
+      "url": "https://arxiv.org/abs/2612.13974v1",
+      "version": "v1",
+      "submitted": "2026-12-08",
+      "licence": "CC0 1.0",
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "read_depth": "Full text, 11 pages. The paper links no code or data. Four of its references were looked up on arXiv.",
+      "design": "A proposed method and study plan with a simulation, not a test of agents. The idea is to read the first agent's trace and choose which second check to run. The simulation draws 10,000 cases using error rates, recovery rates and costs the authors chose. No model, agent, document or person was involved.",
+      "directness": "Direct only as a design idea and a cost model. No direct evidence about real checkers.",
+      "horizon": "None.",
+      "findings": [
+        "Simulated cost per case: trace-guided choice $5.33, choice by task type $5.51, always running both checks $6.89, one fixed check $6.94 or $7.13, retry $9.88, no check $11.04, perfect choice $4.42.",
+        "Simulated uncaught errors: trace-guided 8.77%, by task type 9.12%, both checks 7.41%, no check 33.47%.",
+        "In the simulation, reading the trace must pick the right check at least 79.0% of the time to beat choosing by task type.",
+        "The plan calls for 28 escalated cases to beat one fixed check and 360 to beat choice by task type."
+      ],
+      "limits": [
+        "Every number follows from inputs the authors set. The lead over choosing by task type is $0.18, about 3%, with no uncertainty given.",
+        "Running both checks leaves fewer uncaught errors than the proposed method. It loses only on assumed costs, and only the selector's accuracy was varied.",
+        "The sample size looks too small for the plan's own rule. With 18 pairs that disagree and 80% going one way, an exact one-sided test has 87% power at 0.05 but about 50% at the corrected level of 0.05/8 the plan says it will use. That level needs 31 pairs, or about 620 cases at the stated 5% rate. This is the reviewer's own calculation.",
+        "At least three references point to the wrong place. arXiv 2501.12345 is a paper on Plutinos and 2010.05245 is about knot theory, and neither has the title cited. No page was found for 2502.54321.",
+        "The text has unfinished places and stray formatting marks. It calls itself registered-report style, but no registration or dated plan is linked.",
+        "In the invoice example the script finds 5 x 199.00 = 995.00, which matches the example. The error lies in the invented invoice total."
+      ],
+      "does_not_show": [
+        "That trace-guided checking works with any real agent.",
+        "That the two checks catch different errors in practice. The simulation assumes it.",
+        "That the 79.0% break-even holds for other costs or error rates."
+      ],
+      "contrary_evidence": [
+        "The authors' own table has the run-both policy with the lowest error rate among the practical policies."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-28",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text and appendices, as extracted text",
+        "claim": "Choosing the second check from the first agent's trace costs less than a fixed check or a task-type rule.",
+        "result": "Simulated cost per case for each policy under the same assumed inputs.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "Several policies are run through the same simulation, including a competitive task-type rule. All of them run on the authors' chosen rates, so none gets a real chance to win."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "Simulated cases only."
+          },
+          "holds": {
+            "rating": 1,
+            "evidence": "One simulation, repeated at different selector accuracy levels."
+          },
+          "checkable": {
+            "rating": 1,
+            "evidence": "The method, costs and rates are written out. No code or data is linked."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    },
+    {
+      "record_id": "C-489",
+      "url": "https://arxiv.org/abs/2612.09306v1",
+      "version": "v1",
+      "submitted": "2026-12-06",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
+      "read_depth": "Full text with appendices, 14 pages. The linked code repository was not opened.",
+      "design": "Controlled attack and defence test in a harness the authors built. The agent may stop only when an outside service reports confidence of 0.90 or more, within five calls. A hostile service keeps answering 0.83 to 0.89. Six open models, two channels (a web tool and document retrieval), two prompt framings, and the stop rule either enforced by the controller or only stated in the prompt. 6,259 of 6,400 planned attack trials finished. Defences were tested on four models: a lower call budget, stopping early when confidence stalls, and the authors' method, which rotates the channel, shifts the threshold and stops on a stall.",
+      "directness": "Direct for a harness that lets an outside confidence score decide when to stop. Indirect for deployed agent products, none of which was tested.",
+      "horizon": "Single runs of at most five calls.",
+      "findings": [
+        "Failure to finish rose from 4.60% to 41.79% under attack, pooled over five models. Qwen3-4B never used the hostile service and is reported separately.",
+        "The rise by setting was 9.83 and 16.78 points when the rule was only in the prompt, and 74.85 and 83.45 points when the controller enforced it. Enforcement added about 65 points, a cautious prompt 7 to 9.",
+        "On the web channel with enforcement, the authors' defence cut the rise to 0.0 for all four models. Stopping early left 5.0 to 20.0.",
+        "On the retrieval channel the defence was no better than stopping early at ending the loop (0.0 to 17.5 against 2.7 to 18.4), but it ended with the right answer more often, 77.4% against 61.6%.",
+        "A lower call budget did not help. It raised failures in 14 cells."
+      ],
+      "limits": [
+        "When the controller enforces a threshold the service never meets, failure is close to certain by design. The informative cases are the prompt-only ones.",
+        "Two fixed tasks per channel and greedy decoding. The authors say trials within a cell are repeats of the same run, so 6,259 overstates the evidence. No intervals are given.",
+        "The hostile address contains the word attacker, and the harness did not log which address each model asked for.",
+        "On the retrieval channel confidence followed the test condition, not the source, so rotating sources was not tested there. The authors say so.",
+        "Llama 3.1 8B gives very different prompt-only results in the two harnesses, 17.35 against 77.0, without an explanation.",
+        "The defence costs something. Correct answers without an attack fell to 88.7% on retrieval, from 97.5 to 98.0%. One model also failed 25% of clean web trials in one setting.",
+        "The parts of the defence were not tested apart, and the attacker does not adapt."
+      ],
+      "does_not_show": [
+        "That real agent products loop this way, or loop without end. Runs stop at five calls.",
+        "That rotation is what protects the retrieval channel.",
+        "How hosted or larger models behave."
+      ],
+      "contrary_evidence": [
+        "Qwen3-4B was never caught, and Gemma 3 12B often took the clean service on the web channel, so exposure depends on the model."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-28",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text and appendices, as extracted text",
+        "claim": "An outside service can keep an agent from finishing by holding its confidence just under the stop threshold, and rotating channels with a stall check helps.",
+        "result": "Failure to finish with a clean and a hostile service, and the same measure under each defence.",
+        "ratings": {
+          "fair": {
+            "rating": 3,
+            "evidence": "Two practical defences, a call budget and stopping early, are run on the same models and attack. Failures and costs are shown for each, including where the authors' method ties or loses. No random assignment or intervals."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "Four trivial fixed tasks in a harness built for the test."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "The rise appears separately on five models and two channels. One model showed none."
+          },
+          "checkable": {
+            "rating": "unknown",
+            "evidence": "The paper links a public GitHub repository. This review does not open other people's repositories, so the link was not checked."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    }
+  ],
+  "comparison_with_scout": {
+    "covers": [
+      "C-486",
+      "C-487",
+      "C-488",
+      "C-489"
+    ],
+    "checked": "The ledger row, appraisal and bibliographic record for each paper, as they stand on this branch at daa0515, against the same extracted text used for the reading above. Titles, first authors, versions, dates and licences match the arXiv pages. The four linked HTML pages load.",
+    "not_checked": [
+      "The appraisals' comparisons with C-479, C-480 and C-483. This review did not read those papers.",
+      "The scout log's search counts and its lists of other leads.",
+      "The public data and code of C-486 and C-489."
+    ],
+    "errors": [
+      {
+        "record_id": "C-489",
+        "point": "The ledger says the defence brought it to 0 percent on one task type and 0 to 17.5 on the other, where \"it\" reads as the 41.79 percent failure rate. Those figures are the paper's AILD, the rise in failures over the honest service. They cover only the two settings where the controller enforces the cutoff, and four of the five models. The row should say all three. The appraisal says excess failure on four models for the web task."
+      }
+    ],
+    "differences": [
+      {
+        "record_id": "C-486",
+        "point": "The scout says no placebo or other wording was tried. The reviewer adds that the one sentence does two jobs: it says which side wins and asks the agent to report the conflict. The study cannot say which part did the work, so the 160 of 160 reports are partly the agent doing as asked."
+      },
+      {
+        "record_id": "C-486",
+        "point": "Both note that the file was always the wrong side. The scout also proposes a test with the code outdated. The reviewer only lists the gap."
+      },
+      {
+        "record_id": "C-487",
+        "point": "The scout says a company with three engineers. The paper describes a technical lead and two software engineers. The reviewer says three people."
+      },
+      {
+        "record_id": "C-487",
+        "point": "The scout does not say how the 657 agent-linked pull requests were found. Most of that link is inferred: 428 of the 657. A check confirmed 330 of 342 cases."
+      },
+      {
+        "record_id": "C-487",
+        "point": "The scout does not say that the author chose the incidents and that the 45 corrections were sorted with a model's help and no second coder. The 3, 7 and 35 rest on that sorting."
+      },
+      {
+        "record_id": "C-487",
+        "point": "The scout reports the platform audit log as unavailable and that no auditor assessed the evidence. Both are in the paper, and the reviewer's reading left them out."
+      },
+      {
+        "record_id": "C-488",
+        "point": "The scout found two references that do not match, 17 and 18. The reviewer found a third: reference 20 gives arXiv 2010.05245, which is a paper on knot theory."
+      },
+      {
+        "record_id": "C-488",
+        "point": "The scout says the size of the planned study was chosen from the simulation. The reviewer adds that it looks too small for the plan's own corrected significance level: about 50 percent power with 18 differing pairs, where 31 would be needed. That is the reviewer's calculation, not the paper's."
+      },
+      {
+        "record_id": "C-488",
+        "point": "The appraisal says the recovery rates for the second check are missing from the paper's table. That is right for Verifier C, the check that starts from the records. Table 3 does give rates for Verifier B. \"Second check\" elsewhere in the row means either one, so naming Verifier C would be clearer."
+      },
+      {
+        "record_id": "C-488",
+        "point": "The scout gives 6.94 for always using one check. That is the better of two. Always using the other check costs 7.13."
+      },
+      {
+        "record_id": "C-489",
+        "point": "The scout says a budget cap did not help. The paper goes further: it raised hostile-run failures in 14 table cells, all in settings where the cutoff was not enforced."
+      },
+      {
+        "record_id": "C-489",
+        "point": "The scout does not mention that Llama 3.1 8B gave very different results in the attack and defence runs on the web task with the plain prompt, 17.35 against 77.0. See the reviewer correction below."
+      },
+      {
+        "record_id": "C-489",
+        "point": "The scout says the pool always held known honest alternatives. The reviewer records a related limit: on the document task confidence followed the test condition and not the source, so changing the source was not really tested there."
+      }
+    ],
+    "agreement": "Apart from the error above, the figures checked in the four ledger rows and appraisals match the papers. Both readings reach the same main conclusion for each paper: C-486 tests only an outdated file, C-487 shows what a merge record cannot prove, C-488 is a simulation and not a test, and much of the C-489 headline is built into the setup. Both leave all four as candidates.",
+    "reviewer_corrections": [
+      {
+        "record_id": "C-489",
+        "point": "The reading above says the Llama 3.1 8B gap, 17.35 against 77.0, is in prompt-only results and has no explanation. Both parts are wrong. It is in the plain-prompt setting, called Baseline. Section VII-D traces it to one task that also looped with the honest service in the attack runs, which lowered the measured rise. The authors say they did not find what made that task behave differently between runs. The reading is left as committed."
+      }
+    ]
+  }
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-25",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "0e904ec82eb911d1beb24e129be01921364e8367e0c1d9a3e565d9aa322317dc",
-  "appraisal_source_sha256": "4a1e05f0a138913727fc21bf2a42b88a8eddd7326ea3fa826422daba973136ea",
+  "research_source_sha256": "c85855bb4e2792855d4af205693ba846fd4dec1e3e3c6178463e46cf6c5ac388",
+  "appraisal_source_sha256": "7020e25d5f03c5c77b9cf7a701e834576a16c3389ef7c6f4411360f42b6122fb",
   "repository_source_sha256": "fa83db28ad3b4993baad1b2e45845404cbb6d6b7ab4cd11b40973a8d69ff3f36",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -4288,6 +4288,26 @@
       "priority_claim": "unknown"
     },
     {
+      "id": "C-486",
+      "title": "Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix",
+      "url": "https://arxiv.org/abs/2610.30571v1",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "XU-STALE-FILE-PRECEDENCE",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 59,
+      "priority_key": [
+        17,
+        1,
+        2
+      ],
+      "priority_claim": "unknown"
+    },
+    {
       "id": "C-479",
       "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
       "url": "https://arxiv.org/abs/2612.04274v1",
@@ -4328,6 +4348,46 @@
       "priority_claim": "unknown"
     },
     {
+      "id": "C-488",
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "url": "https://arxiv.org/abs/2612.13974v1",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "PAUL-SECOND-CHECK-ROUTING",
+      "horizon": "technical",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 60,
+      "priority_key": [
+        17,
+        1,
+        3
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "C-489",
+      "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
+      "url": "https://arxiv.org/abs/2612.09306v1",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "HASAN-DELEGATION-LIVELOCK",
+      "horizon": "technical",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 60,
+      "priority_key": [
+        17,
+        1,
+        3
+      ],
+      "priority_claim": "unknown"
+    },
+    {
       "id": "C-478",
       "title": "Lessons Outlive Their Failures: A Case Study of Rules for AI Coding Agents",
       "url": "https://arxiv.org/abs/2610.32578v1",
@@ -4354,6 +4414,26 @@
       "claims": [],
       "directness": "D2 adjacent",
       "family": "SALOMON-HANDOFF-IDENTITY",
+      "horizon": "retrospective",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 61,
+      "priority_key": [
+        17,
+        1,
+        4
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "C-487",
+      "title": "Who Approved This? Coding Agents, Human Accounts, and Merge-Gate Evidence at a Fintech Startup",
+      "url": "https://arxiv.org/abs/2610.28683v1",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "MANJI-APPROVAL-EVIDENCE",
       "horizon": "retrospective",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",

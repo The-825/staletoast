@@ -1,0 +1,42 @@
+{
+  "id": "C-487",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2610.28683v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-28",
+      "answer": "https://github.com/The-825/staletoast/commit/1b28f1fd59df0c2eae8577cc5bfdd837d39abce7",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Merge-gate records can show a clean human approval when an agent session submitted it through a person's account.",
+      "result": "The count of approvals and merges by the lead's account that saved transcripts tie to an agent session.",
+      "ratings": {
+        "fair": {
+          "rating": 1,
+          "evidence": "Compliance is compared before and after the rule was enforced in the same company. No alternative setup was measured."
+        },
+        "setting": {
+          "rating": 4,
+          "evidence": "A real team shipping its own product over twelve weeks. The enforced period behind the 27% figure is only two weeks."
+        },
+        "holds": {
+          "rating": 1,
+          "evidence": "One project. The author's hand checks (15 of 15 approvals, 14 of 15 merges) are repeat checks on the same data."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "The method is described in detail. Nothing is public yet."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {}
+}

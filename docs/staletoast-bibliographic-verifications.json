@@ -6304,6 +6304,50 @@
       "verified_date": "2026-12-25",
       "verification_basis": "primary-publication-record",
       "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-486",
+      "verified_first_author": "Xiaonan Xu",
+      "verified_title": "Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2610.30571v1",
+      "verified_date": "2026-12-28",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-487",
+      "verified_first_author": "Adam Manji",
+      "verified_title": "Who Approved This? Coding Agents, Human Accounts, and Merge-Gate Evidence at a Fintech Startup",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2610.28683v1",
+      "verified_date": "2026-12-28",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-488",
+      "verified_first_author": "Parag Paul",
+      "verified_title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.13974v1",
+      "verified_date": "2026-12-28",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-489",
+      "verified_first_author": "Mohammad Hasan",
+      "verified_title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.09306v1",
+      "verified_date": "2026-12-28",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "id": "C-489",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.09306v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-28",
+      "answer": "https://github.com/The-825/staletoast/commit/1b28f1fd59df0c2eae8577cc5bfdd837d39abce7",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "An outside service can keep an agent from finishing by holding its confidence just under the stop threshold, and rotating channels with a stall check helps.",
+      "result": "Failure to finish with a clean and a hostile service, and the same measure under each defence.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "Two practical defences, a call budget and stopping early, are run on the same models and attack. Failures and costs are shown for each, including where the authors' method ties or loses. No random assignment or intervals."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "Four trivial fixed tasks in a harness built for the test."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "The rise appears separately on five models and two channels. One model showed none."
+        },
+        "checkable": {
+          "rating": "unknown",
+          "evidence": "The paper links a public GitHub repository. This review does not open other people's repositories, so the link was not checked."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {}
+}
