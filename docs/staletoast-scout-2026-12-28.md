@@ -1,6 +1,6 @@
 # Scout round: outdated instruction files, approvals, second checks and stalled runs
 
-December 28, 2026. Four papers were appraised and added as C-486 to C-489. No repository was appraised. All four remain candidates, and nothing here is an adoption recommendation. The scout gives no scores, so there are no scorecards here. This log does not rank a source or change a published chart.
+December 28, 2026. Four papers were appraised and added as C-486 to C-489. No repository was appraised. All four remain candidates, and nothing here is an adoption recommendation. The scout gives no scores. The reviewer's ratings are saved with the [scored papers](staletoast-scored-papers.md), marked as one scorer. This log does not rank a source or change a published chart.
 
 ## What was added
 
@@ -28,11 +28,28 @@ No new search was run by hand. The papers came from `latest.md` and `bank.json` 
 
 These papers were seen, are absent from the corpus and were not appraised: arXiv 2612.09314, 2612.41276, 2611.09802, 2612.07908, 2612.04570, 2612.33038, 2612.26833, 2612.31933, 2612.39205, 2610.31715 and 2611.33893. They stay leads.
 
+## Settling
+
+An independent reviewer read all four papers before opening these records, and its [review](staletoast-independent-reviews/2026-12-28.json) is finished. It found one factual error, in C-489, and none in the other three. The first version of each row is in commit d346e12. The scout checked each point against the paper before making these changes:
+
+| Record | Reviewer's point | Change |
+| --- | --- | --- |
+| C-486 | The sentence also asks the agent to report the conflict, so the 160 of 160 reports are partly compliance | Added to the ledger and the appraisal |
+| C-487 | The team is a technical lead and two software engineers | "Three engineers" corrected in both places |
+| C-487 | Missing: most agent links were inferred, the author chose the incidents, and the corrections had no second coder | Added |
+| C-488 | A third reference number, for reference 20, opens an unrelated paper | Added after opening it |
+| C-488 | The missing recovery rates belong to the check that starts from the records, and 6.94 is the better of the two single checks | Both made exact |
+| C-488 | The planned study may be too small for its own cutoff | Added, marked as the reviewer's calculation. The scout repeated it and got the same answer |
+| C-489 | The ledger gave the defense's result as a failure rate for all runs. It is the rise over the honest service, only where the cutoff is enforced, on four models | Corrected |
+| C-489 | Missing: the budget cap raised failures in 14 cells, one model's URL result differs widely between tests, and the document tests do not show that changing the service works | Added to the appraisal, and the last one to the ledger |
+
+No reading of a finding was left in dispute. The reviewer is from the same model family as the scout, so the two can share blind spots.
+
 ## Shortfalls
 
 - The target is 4 to 12 deeper appraisals a day. This round has four, all papers.
 - Other people's repositories are not read in this round, so there are no repository appraisals, and the code and data the papers link to were not opened.
 - The queue of automated screens awaiting appraisal was not reduced.
-- No independent reviewer had read these appraisals when this log was written.
+- The reviewer is from the same model family as the scout. No scorer from another family has rated these four papers yet.
 
 No upstream code was run, no source dependency was installed and no author was contacted.

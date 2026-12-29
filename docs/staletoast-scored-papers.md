@@ -6,4 +6,9 @@ Papers rated on the source rubric (`source-rubric-v4`). [How a paper is scored](
 
 A total appears only after two scorers from different model families have rated the paper and every gap is settled. **Matched** is how many of the four ratings agreed before settling, so a low number means the total is less certain. **Read** is the least that either scorer read. **Claims too much** is a warning and never changes the total. **Third rating** is an optional extra opinion from another model family. It never changes any other column.
 
-No paper has been scored on this rubric yet.
+| Paper | Score of 100 | Matched | Fair comparison | Real setting | Holds up | Checkable | Read | Claims too much | Third rating |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| C-486: [Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix](https://arxiv.org/abs/2610.30571v1) (v1) | No total: one scorer | one scorer | 2 | 1 | 2 | unknown | full text and appendices | Yes, said 1 of 1: "We attribute this to the file reaching the model as an instruction while the code reaches it as tool output." | None |
+| C-487: [Who Approved This? Coding Agents, Human Accounts, and Merge-Gate Evidence at a Fintech Startup](https://arxiv.org/abs/2610.28683v1) (v1) | No total: one scorer | one scorer | 1 | 4 | 1 | 1 | full text and appendices | No | None |
+| C-488: [Choosing the Second Check: Provenance-Guided Verification for AI Agents](https://arxiv.org/abs/2612.13974v1) (v1) | No total: one scorer | one scorer | 2 | 1 | 1 | 1 | full text and appendices | No | None |
+| C-489: [Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems](https://arxiv.org/abs/2612.09306v1) (v1) | No total: one scorer | one scorer | 3 | 1 | 2 | unknown | full text and appendices | No | None |
