@@ -1,0 +1,42 @@
+{
+  "id": "C-491",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.41276v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/commit/181abbc53eacb0e069b13cd8a11e648488feaad4",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Auditing the highest-scored decisions neglects whole types of violation, and allocating the budget for the worst type fixes much of it.",
+      "result": "Recall of each violation type at the same audit budget under each way of choosing.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "The robust allocation is tested against random audits, the usual ranking and the best mixture picked with hindsight, at equal budgets, and the loss in overall recall is shown."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "Three synthetic booking tasks."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "The neglect of vague violations appears separately in three tasks. The one test on new seeds did not confirm the fix, so not 3."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "The method is described. No code, data or plan is linked."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {}
+}

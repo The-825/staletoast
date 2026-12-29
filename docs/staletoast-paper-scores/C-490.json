@@ -1,0 +1,42 @@
+{
+  "id": "C-490",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.36092v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/commit/181abbc53eacb0e069b13cd8a11e648488feaad4",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Developers use permission prompts to give new instructions, and automating approval removes that moment.",
+      "result": "The content of typed refusals, and the change in refusals among developers who switched against those who had not yet.",
+      "ratings": {
+        "fair": {
+          "rating": 2,
+          "evidence": "Switchers are compared with developers who had not switched, measured the same way, with intervals. Nobody was assigned, and the only alternative is the usual mode, so not 3."
+        },
+        "setting": {
+          "rating": 4,
+          "evidence": "Developers doing their own work, in logs that span about seven months."
+        },
+        "holds": {
+          "rating": 1,
+          "evidence": "Several checks and repeat codings, all on the same dataset."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "The method is described in detail. No analysis code or coded labels are linked. The SWE-chat dataset the paper cites asks for sign-in and acceptance on its Hugging Face page, checked December 29, so it does not count as public under the rubric."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "They used it to specify the work.",
+        "unsupported_by": "In the default mode 71% of refusals carried no text, and refusals were about 3.5% of edit requests. A minority of a rare event specified the work. The next sentence of the conclusion narrows this, but this one is stated flatly."
+      }
+    }
+  ],
+  "settled": {}
+}
