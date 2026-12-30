@@ -47,7 +47,9 @@ An independent reviewer read all four papers before opening these records, and i
 
 The field study's token share and cost, which only the reviewer noted, were left out because they do not bear on the design questions. Points that only the scout had were left as they were.
 
-The score files use fixed words for how much was read. C-494 is saved as full text without appendices, because the reviewer read its main text and only part of its supplement. The other three are saved as full text. No rating or reason was changed.
+The score files use fixed words for how much was read. C-494 is saved as full text without appendices, because the reviewer read its main text and only part of its supplement. The other three are saved as full text. The scout changed no rating.
+
+After settling, Codex's code review of the pull request pointed out that the reviewer had rated C-495's code and data without opening a GitHub repository the paper links. The scoring guide asks for `unknown` in that case. The reviewer agreed and corrected its own rating in commit 129e4da, where the first one is still visible. The same check led it to open the rest of C-494's registrations and update that evidence, with no change to the rating. Both score files link to that commit.
 
 No reading of a finding was left in dispute. The reviewer is from the same model family as the scout, so the two can share blind spots.
 

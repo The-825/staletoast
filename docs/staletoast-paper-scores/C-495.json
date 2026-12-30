@@ -8,7 +8,7 @@
       "agent": "Claude",
       "family": "anthropic",
       "date": "2026-12-30",
-      "answer": "https://github.com/The-825/staletoast/commit/3be82c75bcd39dc30c82d5cf30f4d5631224f151",
+      "answer": "https://github.com/The-825/staletoast/commit/129e4daa9bb0015491f24a0b7777b45b2bb1f118",
       "saw_other_rating": false,
       "read": "full text and appendices",
       "claim": "Whether handing work to a subagent adds security risk depends on the model and the attack.",
@@ -27,8 +27,8 @@
           "evidence": "The instruction-file result on Qwen held on new scenarios written after the method was fixed, and the difference between models held too. Same authors."
         },
         "checkable": {
-          "rating": 2,
-          "evidence": "The Zenodo archive (10.5281/zenodo.25582379, v1.0.0) is public and holds the harness, cleaned records, analysis scripts and tests. It withholds the attack text and says what cannot be rebuilt. The linked GitHub repository was not opened, under this review's rules."
+          "rating": "unknown",
+          "evidence": "The paper links a public GitHub repository. This review does not open other people's repositories, so the link was not checked. The Zenodo archive (10.5281/zenodo.25582379, v1.0.0) is public and holds the harness, cleaned records, analysis scripts and tests, without the attack text."
         }
       },
       "claims_too_much": {

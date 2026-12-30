@@ -8,7 +8,7 @@
       "agent": "Claude",
       "family": "anthropic",
       "date": "2026-12-30",
-      "answer": "https://github.com/The-825/staletoast/commit/3be82c75bcd39dc30c82d5cf30f4d5631224f151",
+      "answer": "https://github.com/The-825/staletoast/commit/129e4daa9bb0015491f24a0b7777b45b2bb1f118",
       "saw_other_rating": false,
       "read": "full text without appendices",
       "claim": "Counting agent pull requests opened from people's accounts as human work inflates the measured effect of adopting a coding agent.",
@@ -28,7 +28,7 @@
         },
         "checkable": {
           "rating": 2,
-          "evidence": "AIDev is public on Hugging Face and the plan is public on OSF, both opened December 30. The replication package is only promised on acceptance. The paper's verification tool has no link and a search found none. The files inside the OSF archive and the other six registrations were not opened."
+          "evidence": "All seven OSF registrations are public (xy5us, krwtn, 3vdsb, wzv67, xd623, yfr5g and vt2k3), and so are the Hugging Face pages of both datasets, AIDev and CodAGE. The replication package is only promised on acceptance. The files inside the OSF archives were not opened."
         }
       },
       "claims_too_much": {
