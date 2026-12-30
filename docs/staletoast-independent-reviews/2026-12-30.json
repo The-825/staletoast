@@ -102,6 +102,26 @@
       }
     ]
   },
+  "rating_corrections": [
+    {
+      "record_id": "C-495",
+      "question": "checkable",
+      "date": "2026-12-30",
+      "first_rating": 2,
+      "rating": "unknown",
+      "evidence": "The paper links a public GitHub repository. This review does not open other people's repositories, so the link was not checked. The Zenodo archive (10.5281/zenodo.25582379, v1.0.0) is public and holds the harness, cleaned records, analysis scripts and tests, without the attack text.",
+      "reason": "The rubric says to open every code or data link the paper gives and to mark unknown if an available link was not checked. The first rating broke that rule. C-486 and C-489 were marked unknown for the same reason. Codex's code review of the pull request found it, and the scout's session passed it on. The reviewer has seen no other score for this paper."
+    },
+    {
+      "record_id": "C-494",
+      "question": "checkable",
+      "date": "2026-12-30",
+      "first_rating": 2,
+      "rating": 2,
+      "evidence": "All seven OSF registrations are public (xy5us, krwtn, 3vdsb, wzv67, xd623, yfr5g and vt2k3), and so are the Hugging Face pages of both datasets, AIDev and CodAGE. The replication package is only promised on acceptance. The files inside the OSF archives were not opened.",
+      "reason": "The same check showed that the first rating left six registrations unopened, and it did not mention CodAGE. The reviewer opened those seven pages on December 30, after the first rating. The rating stays at 2."
+    }
+  ],
   "sources": [
     {
       "record_id": "C-494",
