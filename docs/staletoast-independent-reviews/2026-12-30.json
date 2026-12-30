@@ -2,8 +2,8 @@
   "review_date": "2026-12-30",
   "pull_request": 286,
   "scope": "C-494 to C-497, from the relay draft of December 30.",
-  "status": "reading only",
-  "status_note": "This commit holds the reviewer's own reading. The comparison with the scout's records comes in a later commit.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in 3be82c7.",
   "reviewer": {
     "agent": "Claude",
     "model_family": "Claude (Anthropic)",
@@ -12,6 +12,96 @@
   "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, scout log, scoring issue or rating for these papers was opened.",
   "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licence and submission date come from each abstract page on December 30 UTC. Each page listed v1 only. The Zenodo, OSF and Hugging Face pages were read through Firecrawl.",
   "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
+  "comparison_with_scout": {
+    "covers": [
+      "C-494",
+      "C-495",
+      "C-496",
+      "C-497"
+    ],
+    "checked": "The ledger row, appraisal and priority entry for each paper, and the scout log, as they stand on this branch at 26120ac, against the same extracted text used for the reading above. Every number in the four ledger rows and appraisals was looked up in the paper, and the main claims were read in their context. Titles, authors, versions, dates and licences match the arXiv pages.",
+    "not_checked": [
+      "The appraisals' comparisons with C-483, C-486, C-487, C-489 and C-493. This review did not read those papers.",
+      "The scout log's bank counts and its list of papers not selected.",
+      "Supplement sections S24 to S28 of C-494 were searched for the scout's figures, not read in full.",
+      "The reasons behind the priority ranks. Only the title, link, depth and state in each entry were compared."
+    ],
+    "errors": [
+      {
+        "record_id": "C-496",
+        "point": "The ledger says all three agents were tested \"on Python bug fixes only\". That holds for the main experiment. The repair test, which gives the 45.7, 39.1, 34.7 and 25.3 percent figures, ran on a separate held-out benchmark, Multi-SWE-bench Flash. The paper it cites for that set calls it multilingual. The row should limit the Python statement to the main experiment and name the separate set for the repair test."
+      }
+    ],
+    "differences": [
+      {
+        "record_id": "C-494",
+        "point": "The scout reports the exploratory split (2.10 of 2.24 points from whose work was merged, 0.14 from people reviewing the same authors differently), the registered test on AI-traced work (-0.77 points) and the same-person comparison in the supplement. The reviewer's reading left all three out. The last one matters most, because it suggests the gap is partly about who uses agents."
+      },
+      {
+        "record_id": "C-494",
+        "point": "The scout says three of the adoption results no longer pass after correction across all 42 tests. That is right for the adoption stages (H32, H34 and H36). The paper lists five results in all, with H14 and H15 from the earlier stages."
+      },
+      {
+        "record_id": "C-494",
+        "point": "The reviewer opened the public OSF registration of the retest and counts it toward the fairness rating. The scout says the later stages were registered and does not say it opened the page."
+      },
+      {
+        "record_id": "C-494",
+        "point": "Different parts of the supplement were read: S24 to S28 by the scout, and S30, S31, S34 and part of S32 by the reviewer. Neither read all of it."
+      },
+      {
+        "record_id": "C-495",
+        "point": "Both say the attack text is withheld and the hashes cannot be checked. The reviewer adds that a public Zenodo archive holds the harness, cleaned records, analysis scripts and tests. The scout's record does not mention it, so a reader could think nothing was released."
+      },
+      {
+        "record_id": "C-495",
+        "point": "The reviewer gives the size of the forced-delegation effect: extra harm on one model fell from 18 of 72 runs to 4 when the main agent could also do the work. The scout says most of it went away."
+      },
+      {
+        "record_id": "C-495",
+        "point": "The scout reports that a rule on the main agent alone did nothing once helpers acted, that the inherited rule finished 83 and 86 of 96 harmless tasks, and that a third model failed the entry check. The reviewer's reading left these out."
+      },
+      {
+        "record_id": "C-496",
+        "point": "The scout reports that results were worse when the stale fact was about another part of the code (51.7 against 64.2 percent solved) and when more copies were stale. The reviewer's reading left both out."
+      },
+      {
+        "record_id": "C-496",
+        "point": "The reviewer adds that putting back real outdated documentation in the pilot cost less, 13.4 and 7.7 percent. The scout does not mention it. It is the closest the paper comes to everyday stale docs."
+      },
+      {
+        "record_id": "C-496",
+        "point": "The reviewer adds that the repair test has no plain retry to compare with, so some repaired runs may have passed on a second try anyway. The scout notes the missing set size, the missing cost and that only failed runs were used."
+      },
+      {
+        "record_id": "C-496",
+        "point": "The reviewer adds that failed runs used 12.0 to 47.7 percent more tokens. The scout gives the figure for solved runs only."
+      },
+      {
+        "record_id": "C-497",
+        "point": "The scout reports that counting the 8 runs that failed the start-up check as failures removes the significance of the main result. The paper says this. The reviewer's reading says only that the 8 were left out, and should have given the result."
+      },
+      {
+        "record_id": "C-497",
+        "point": "The reviewer adds that a two-reviewer result (p = .054) did not repeat (p = .58), and that one small comparison with a single agent found no clear difference. The scout mentions neither."
+      },
+      {
+        "record_id": "C-497",
+        "point": "The scout did not open the data. The reviewer opened its Zenodo page, which is public at v1.0.1, but did not download the files."
+      },
+      {
+        "record_id": "C-497",
+        "point": "The scout reports that joined code can hide a disagreement (23 percent of 496 runs), that people's answers fell from 97 to 78 percent, and that 15 of 153 criteria were reported met. The reviewer's reading left these out. The reviewer adds the token share and cost of the field study."
+      }
+    ],
+    "agreement": "Apart from the one error above, the figures checked in the four ledger rows and appraisals match the papers. Both readings reach the same main conclusion for each paper: C-494 is about a measuring error more than about adoption, C-495 gives no single answer on delegation, C-496 shows harm under chosen conditions and not how often it happens, and C-497's main drop just misses significance after correction. Both leave all four as candidates.",
+    "reviewer_corrections": [
+      {
+        "record_id": "C-496",
+        "point": "The reading above describes the benchmarks of the main experiment only. It should have said that the repair test used a different, held-out benchmark, Multi-SWE-bench Flash. The reading is left as committed."
+      }
+    ]
+  },
   "sources": [
     {
       "record_id": "C-494",
