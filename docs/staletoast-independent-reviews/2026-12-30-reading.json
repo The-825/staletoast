@@ -2,8 +2,8 @@
   "review_date": "2026-12-30",
   "pull_request": 287,
   "scope": "C-036, C-041, C-044 and C-067, from the backlog reading draft of December 30.",
-  "status": "reading only",
-  "status_note": "This is the reviewer's own reading, committed before opening the scout's records. The comparison follows in a second commit.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in 157aa1b.",
   "reviewer": {
     "agent": "Claude",
     "model_family": "Claude (Anthropic)",
@@ -12,6 +12,78 @@
   "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, reading entry, scout log, scoring issue or rating for these papers was opened. The description also held a short table describing each paper, which the reviewer saw before reading them. It called C-036 a position paper with no study, C-041 an experiment with 24 evaluators, C-044 a concept paper with nothing built or tested, and C-067 an experiment with 750 people where neither hypothesis held. It also said the abstracts of C-041 and C-067 say more than their results show. No ratings were in it. The claims-too-much answers for those two papers are therefore not fully independent, though each rests on the passage and result named here.",
   "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licences and dates come from each abstract page on December 30 UTC. C-036, C-041 and C-044 list v1 only, and C-067 lists v2 as the latest. The Kaggle page for C-067 did not load directly, so its description, licence and first rows were read through Firecrawl's Kaggle reader.",
   "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
+  "comparison_with_scout": {
+    "covers": [
+      "C-036",
+      "C-041",
+      "C-044",
+      "C-067"
+    ],
+    "checked": "The ledger row, appraisal, priority entry and backlog reading entry for each paper, as they stand on this branch at 8104b7d, against the same extracted text used for the reading above. Every number in the C-041, C-044 and C-067 rows was looked up in the paper. C-036 reports no figures. Titles, versions, dates and licences match the arXiv pages.",
+    "not_checked": [
+      "The earlier abstract-only wording these rows replaced.",
+      "The studies the two concept papers cite, such as the translation service attack in C-044. Only the papers' own accounts of them were read.",
+      "The reasons behind the priority ranks."
+    ],
+    "errors": [],
+    "differences": [
+      {
+        "record_id": "C-036",
+        "point": "Both say the paper has no data. The scout points to the abstract's talk of real-world port scenarios. The reviewer marks a sentence in the conclusion as saying too much, because it says the paper showed how the problems appear in real settings."
+      },
+      {
+        "record_id": "C-036",
+        "point": "The scout adds that the paper sets no limit on what the AI may do while nobody can reach it. The reviewer says only that the fallback idea is untested."
+      },
+      {
+        "record_id": "C-036",
+        "point": "The scout notes that this paper shares an author with C-044, so the two are not independent. The reviewer checked the author lists and agrees. The reading left it out."
+      },
+      {
+        "record_id": "C-041",
+        "point": "The reviewer adds that, on average, people with explanations and as-played suggestions did worse than people with as-played suggestions alone: 0.56 against 0.66 of the known problems, and recall of 0.475 against 0.589. The scout lists the four recall figures but does not draw this out."
+      },
+      {
+        "record_id": "C-041",
+        "point": "The scout points to the abstract for saying explanations helped whatever the timing. The reviewer marks a stronger sentence in the conclusion, which also claims better satisfaction although that result was p = 0.20."
+      },
+      {
+        "record_id": "C-041",
+        "point": "The scout reports the p = 0.06 result on problems the AI missed, reached after three outliers were removed. The reviewer's reading left it out."
+      },
+      {
+        "record_id": "C-044",
+        "point": "The scout says the abstract claims these attacks significantly impair teams. The abstract's words are that they \"significantly impair decision-making capabilities\". The point stands. The reviewer marks a sentence in the conclusion instead."
+      },
+      {
+        "record_id": "C-044",
+        "point": "The scout reports the authors' warning that explanations also cost time and attention. The reviewer's reading left it out."
+      },
+      {
+        "record_id": "C-067",
+        "point": "The reviewer notes that the group sizes in Table 1 add up to 749, not the 750 recruited. The scout uses both numbers without saying they differ."
+      },
+      {
+        "record_id": "C-067",
+        "point": "The scout warns that dropping people for failed checks after assignment can bias the comparison. The reviewer says only that more than half failed a check. The scout's point is the more useful one."
+      },
+      {
+        "record_id": "C-067",
+        "point": "The scout says the abstract's finding on identity rests on one of three samples at a loose cutoff. The reviewer goes further and marks the wording as saying too much."
+      },
+      {
+        "record_id": "C-067",
+        "point": "The reviewer adds that the candidate data is public and can be read without signing in. The scout calls it a public dataset and does not say whether it was opened."
+      }
+    ],
+    "agreement": "No error was found in the scout's four records. The figures checked match the papers. Both readings reach the same conclusion for each: C-036 and C-044 are arguments with nothing tested, C-041 cannot say the assistant helped because nobody worked without it, and C-067 supported neither of its hypotheses. Both leave all four as candidates.",
+    "reviewer_corrections": [
+      {
+        "record_id": "C-041",
+        "point": "The reading above gives the title as printed in the PDF, \"Effects of Explanations and Synchronization\". The arXiv listing, which the scout uses, says \"Explanation\". Both are the same paper. The reading is left as committed."
+      }
+    ]
+  },
   "sources": [
     {
       "record_id": "C-036",
