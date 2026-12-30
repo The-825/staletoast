@@ -29,10 +29,10 @@ A careful "it didn't work" scores the same as a careful "it worked". Someone who
 
 ## Steps
 
-1. **Ask for the first score before anyone else scores.** Open an issue titled "Score papers: YYYY-MM-DD" and post the request below on it, starting with `@codex`. It carries only links to exact versions, never a rating, a record or a link to the pull request. If the reviewer is Codex, ask an agent from another model family instead. If Codex or Claude is unavailable, Gemini can be one of the two.
-2. **Score it separately.** A scorer from another model family rates the same version from the paper. It doesn't open the issue, the records or the first score until its own ratings are committed. Each scorer says whether it saw any other rating (`saw_other_rating`). If one did, there's no total. This rests on their word, since nothing can prove what an agent didn't read.
+1. **Ask Codex through its own list.** Codex can't take scoring requests from issues in this repository, so nothing starts with `@codex` there. Each paper goes on a list kept outside the repository that holds the rubric, the request below and links to exact versions, never a rating, a record ID or a link to the pull request. Codex works through it on Tuesdays, Thursdays and Saturdays. Its answer is copied unchanged to a public issue titled "Score papers: YYYY-MM-DD" on Sunday, without private links. If Codex or Claude is unavailable, Gemini can be one of the two.
+2. **Score it separately.** A scorer from another model family rates the same version from the paper. It doesn't open the issue, the records or the other score until its own ratings are committed or saved. Each scorer says whether it saw any other rating (`saw_other_rating`). If one did, there's no total. This rests on their word, since nothing can prove what an agent didn't read.
 3. **Copy both answers in unchanged.** Each paper gets one file, `docs/staletoast-paper-scores/<record ID>.json`. `answer` links to where the scorer first gave the ratings: the comment, or the commit.
-4. **Settle every gap together,** even one point, or a rating against `unknown`. Read the passage again and quote the sentence that settles it (`"by": "proof"`), then ask the other scorer on the issue. `agreed` links to its yes. If it disagrees or doesn't answer, the lower rating stands (`"by": "lower stands"`, with `quote` and `agreed` left empty). A rating against `unknown` needs proof, and can't end higher than the known rating. If both are `unknown`, it stays `unknown`. Never change a scorer's own rating.
+4. **Settle every gap together,** even one point, or a rating against `unknown`. Read the passage again and quote the sentence that settles it (`"by": "proof"`), then ask the other scorer. For Codex, that is a question it answers on its next run, copied to the issue. `agreed` links to its yes there. If it disagrees, or hasn't answered after three runs, the lower rating stands (`"by": "lower stands"`, with `quote` and `agreed` left empty). A rating against `unknown` needs proof, and can't end higher than the known rating. If both are `unknown`, it stays `unknown`. Never change a scorer's own rating.
 5. **Run** `python site/source_rubric.py --write`, which checks the files and rewrites the list.
 6. **Check the quotes.** Run `python site/quote_check.py C-000` with the paper's record ID and paste its output in the pull request. It opens the exact arXiv version and says whether each quoted sentence is there: `found`, `not found` or `couldn't open`. Only `found` passes. If a settling quote isn't in the paper, the gap is open again. If a warning quote isn't, ask that scorer for the exact sentence and never fix it for them. If the paper couldn't be opened, save its text at the exact version and add `--text copy.txt`. Finding a sentence proves it was written, not that it settles the gap, so the other scorer still has to agree.
 
@@ -100,12 +100,12 @@ A settled gap looks like `"fair": {"rating": 2, "by": "proof", "quote": "the sen
 
 ## The request
 
-> @codex Please score the papers below on the rubric in `docs/staletoast-paper-scoring.md` on `main`. Answer in a comment and don't change any files.
+> Please score the papers below on the rubric on this page. Save your answer as a new document and don't change any files.
 >
-> This is a blind score. Use only the rubric and the papers. Don't open pull requests, records or any earlier rating, review or note about these papers. Start by saying whether you have seen any rating for them.
+> This is a blind score. Use only the rubric and the papers. Don't open this repository, its pull requests, records or any earlier rating, review or note about these papers. Start by saying whether you have seen any rating for them.
 >
 > Use the exact versions linked. Read the full text with its appendices, and open every code and data link. If you can't open something, say exactly what and write `unknown`. Don't guess.
 >
-> For each paper give: the main claim, the result that would support it, a 0 to 4 or `unknown` rating for each question with the evidence for it, whether any sentence claims too much with the quote and the result that doesn't support it, and how much you read.
+> For each paper give: the main claim, the result that would support it, the main findings with their exact numbers, the limits, a 0 to 4 or `unknown` rating for each question with the exact sentence that earned it, whether any sentence claims too much with the quote and the result that doesn't support it, and how much you read.
 
-Then list each paper's title, link and version.
+Then list each paper's title, link and version, and copy the rubric in word for word.

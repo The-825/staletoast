@@ -93,4 +93,5 @@ entries that touch your work before you start. The ledger wins if the two differ
 - D-13 (2026-12-26): Papers are scored by two model families, repositories are not yet
 - D-14 (2026-12-26): Gemini can score papers, and a third rating never changes the score
 - D-15 (2026-12-26): Agent pull requests merge themselves in a trial through January 31, 2027
+- D-16 (2026-12-30): Codex scores on its own days, and Sunday settles the week
 <!-- decisions in force: end -->
