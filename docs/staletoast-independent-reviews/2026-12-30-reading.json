@@ -1,0 +1,280 @@
+{
+  "review_date": "2026-12-30",
+  "pull_request": 287,
+  "scope": "C-036, C-041, C-044 and C-067, from the backlog reading draft of December 30.",
+  "status": "reading only",
+  "status_note": "This is the reviewer's own reading, committed before opening the scout's records. The comparison follows in a second commit.",
+  "reviewer": {
+    "agent": "Claude",
+    "model_family": "Claude (Anthropic)",
+    "wrote_the_records_under_review": false
+  },
+  "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, reading entry, scout log, scoring issue or rating for these papers was opened. The description also held a short table describing each paper, which the reviewer saw before reading them. It called C-036 a position paper with no study, C-041 an experiment with 24 evaluators, C-044 a concept paper with nothing built or tested, and C-067 an experiment with 750 people where neither hypothesis held. It also said the abstracts of C-041 and C-067 say more than their results show. No ratings were in it. The claims-too-much answers for those two papers are therefore not fully independent, though each rests on the passage and result named here.",
+  "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licences and dates come from each abstract page on December 30 UTC. C-036, C-041 and C-044 list v1 only, and C-067 lists v2 as the latest. The Kaggle page for C-067 did not load directly, so its description, licence and first rows were read through Firecrawl's Kaggle reader.",
+  "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
+  "sources": [
+    {
+      "record_id": "C-036",
+      "url": "https://arxiv.org/abs/2504.14996v1",
+      "version": "v1",
+      "submitted": "2025-04-21",
+      "licence": "CC BY 4.0",
+      "title": "Distributed Cognition for AI-supported Remote Operations: Challenges and Research Directions",
+      "read_depth": "Read in full as extracted text. Seven pages.",
+      "design": "Workshop position paper with no data. It uses theory about how teams share thinking, and imagined scenes from a highly automated port, to name three concerns: how the AI should take part in the team's shared picture, what it should remember and forget, and when it should run things if the remote operator loses connection.",
+      "directness": "Direct for people designing remote control rooms with AI. For other human-AI teams it is a list of questions, not evidence.",
+      "horizon": "None. Nothing was observed over time.",
+      "findings": [
+        "No findings from a study. The three concerns are argued from earlier work and imagined scenes.",
+        "On communication, it asks for AI that raises issues early and discusses plans with the team, not only AI that explains a decision afterwards.",
+        "On memory, it proposes that the AI forget outdated or misleading information, suggest what to forget, and keep a shared record that people can edit.",
+        "On lost connections, it proposes a gradual handover to the AI, stated confidence, and a log people can review once they are back."
+      ],
+      "limits": [
+        "No operator, port or system was studied. The port scenes begin with \"Imagine\".",
+        "The keywords name survey and interview methods, but the paper reports none.",
+        "The risks of overload and lost awareness come from cited studies, not from this work.",
+        "It proposes the AI as a fallback operator without testing whether that is safe."
+      ],
+      "does_not_show": [
+        "That any of the proposed designs helps a remote operator.",
+        "That these three concerns are the main ones in real ports."
+      ],
+      "contrary_evidence": [
+        "None is given. The paper raises the risks of its own proposals as open questions."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-30",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full paper, as extracted text",
+        "claim": "AI support for remote operators should be designed around the whole team's shared thinking, and three areas need research: communication, memory and fallback control.",
+        "result": "A study of real remote operators showing these problems occur, or that a design built this way helps. The paper has neither.",
+        "ratings": {
+          "fair": {
+            "rating": 0,
+            "evidence": "Nothing is compared."
+          },
+          "setting": {
+            "rating": 0,
+            "evidence": "Argued from theory and imagined port scenes. No operator or system was observed."
+          },
+          "holds": {
+            "rating": 0,
+            "evidence": "There is no result to repeat."
+          },
+          "checkable": {
+            "rating": 0,
+            "evidence": "It is an argument with no study method, data or code to check."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "Using intelligent ports as a case study, we illustrated how these challenges manifest in real-world settings, where the potential benefits of AI-driven decision-making must be balanced against risks to situational awareness and team coordination.",
+          "unsupported_by": "No port was studied. The scenes are imagined, so they do not show how the challenges appear in real settings."
+        }
+      }
+    },
+    {
+      "record_id": "C-041",
+      "url": "https://arxiv.org/abs/2112.12387v1",
+      "version": "v1",
+      "submitted": "2021-12-23",
+      "licence": "CC BY-NC-ND 4.0",
+      "title": "Human-AI Collaboration for UX Evaluation: Effects of Explanations and Synchronization",
+      "read_depth": "Main text read in full as extracted text. The reference list was not read.",
+      "design": "Online lab study with 24 UX evaluators, each with at least a year of experience. Each looked for usability problems in two recorded test videos, of 214 and 682 seconds, with a simulated AI marking possible problems. Half were randomly assigned to see explanations. Everyone used both timings: all suggestions at the start, or suggestions revealed as the video played. Interviews followed.",
+      "directness": "Direct for UX evaluators reviewing recorded sessions with AI suggestions. Indirect for other expert work, as the authors say.",
+      "horizon": "One session of about 75 minutes per person.",
+      "findings": [
+        "Timing and explanations interacted. Without explanations, people found more of the known problems when suggestions appeared as the video played: recall 0.589 against 0.448 (p = 0.04). With explanations the gap between timings was not significant (0.475 against 0.560, p = 0.17).",
+        "For the number of problems found the interaction was significant (p < 0.05), but the follow-up comparison without explanations was only marginal (p = 0.10).",
+        "There was no main effect of explanations on the number of problems found, precision or recall.",
+        "Without explanations, suggestions revealed along the way also led people to accept more of the AI's suggestions (56.5% against 40.6%) and more of its false ones (19.7% against 3.0%), and to spend more time.",
+        "Explanations raised people's own rating of how well they understood the AI (p = 0.05). Effects on satisfaction (p = 0.20) and trust were not significant.",
+        "People found few of the problems the AI had missed, between 12.1% and 23.3% across the four versions."
+      ],
+      "limits": [
+        "Small sample: 12 people per explanation group, two short videos, and five task results lost to technical faults.",
+        "The AI was simulated. Its suggestions came from a list of problems agreed by people, with 5 false ones added and 4 true ones removed. Its explanations were partly written by hand.",
+        "There was no group working without AI, so the study cannot say whether the AI helped.",
+        "Many outcomes were tested with no stated correction. Results between 0.05 and 0.10 are called marginally significant.",
+        "Extra time spent is read as better engagement, though it is also a cost."
+      ],
+      "does_not_show": [
+        "That any version beats working without AI.",
+        "That a real AI could give suggestions or explanations this good.",
+        "That explanations by themselves improve performance over the plain version. No such comparison is reported as significant."
+      ],
+      "contrary_evidence": [
+        "In the averages, people with both explanations and gradual suggestions found fewer problems than people with gradual suggestions alone (0.56 against 0.66 of the known total, recall 0.475 against 0.589). The paper does not test or discuss this gap."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-30",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "main text in full, as extracted text",
+        "claim": "How an AI's suggestions are timed and explained changes how well UX evaluators find problems in test videos.",
+        "result": "Problems found, recall, false suggestions accepted and time spent, compared across the four versions with the same videos.",
+        "ratings": {
+          "fair": {
+            "rating": 4,
+            "evidence": "Four versions with the same simulated AI are compared, with time and accepted false suggestions shown for each. People were randomly assigned to explanations or none, and timing order was balanced. Standard errors are given. There is no group without AI, so this rating covers only the comparison between versions."
+          },
+          "setting": {
+            "rating": 2,
+            "evidence": "Practising evaluators did a staged task on supplied videos in one online session."
+          },
+          "holds": {
+            "rating": 0,
+            "evidence": "One study with one group. The two videos are analysed together, so nothing is shown twice."
+          },
+          "checkable": {
+            "rating": 1,
+            "evidence": "The method is described in detail. The paper gives no link to its videos, tool, logs or analysis code, and the arXiv page lists no attached files."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "Specifically, AI with explanations, regardless of being presented synchronously or asynchronously, helped to improve UX evaluators’ performance of and engagement in their analysis, as well as perception of the tool (e.g., understanding and satisfaction), compared to the baseline AI (i.e., asynchronous AI without explanations); when without explanations, synchronous AI improved UX evaluators’ performance and engagement more than the asynchronous baseline AI.",
+          "unsupported_by": "Section 5.1 found no main effect of explanations on problems found, precision or recall, and reports no significant direct comparison of the explained versions with the baseline. The satisfaction effect was not significant (p = 0.20)."
+        }
+      }
+    },
+    {
+      "record_id": "C-044",
+      "url": "https://arxiv.org/abs/2212.03980v1",
+      "version": "v1",
+      "submitted": "2022-12-07",
+      "licence": "CC BY-NC-ND 4.0",
+      "title": "DDoD: Dual Denial of Decision Attacks on Human-AI Teams",
+      "read_depth": "Read in full as extracted text. Ten pages.",
+      "design": "Concept paper. It extends a known attack that makes a model slow and costly to run, and argues that inputs could also be built to land in the model's low-confidence zone so that they are passed to a person and use up that person's attention. Six imagined scenes, from medical diagnosis to passport control, show how this might look.",
+      "directness": "Direct as a warning for teams where the AI passes uncertain cases to a person. It holds no evidence on how likely the attack is.",
+      "horizon": "None. Nothing was observed over time.",
+      "findings": [
+        "No findings from a study. The attack is named and described, not carried out.",
+        "It lists vigilance, mental load and stress as the human weak points, based on cited studies.",
+        "It suggests watching the person's load as well as the machine's, for example with sensors, and slipping in questions with known answers to check the person's performance."
+      ],
+      "limits": [
+        "No attack was built and no person or model was tested.",
+        "The paper says it remains to be verified whether such inputs could be made to affect both the machine and the person at once.",
+        "It lists how far human-AI teams are vulnerable to these attacks as a question for future research.",
+        "Monitoring workers with sensors is proposed as a defence. The paper notes that being watched by the AI raises hard questions."
+      ],
+      "does_not_show": [
+        "That the attack is possible in practice.",
+        "How much harm it would do, or that the suggested defences would work."
+      ],
+      "contrary_evidence": [
+        "None is given, apart from the paper's own statement that feasibility is unverified."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-30",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full paper, as extracted text",
+        "claim": "Attackers could drain both the computing power and the human attention of a human-AI team with inputs built to be uncertain.",
+        "result": "A working attack, or a test in which people and a model both get worse under it. The paper has neither.",
+        "ratings": {
+          "fair": {
+            "rating": 0,
+            "evidence": "Nothing is compared."
+          },
+          "setting": {
+            "rating": 0,
+            "evidence": "Argued with imagined scenes. No team or system was observed."
+          },
+          "holds": {
+            "rating": 0,
+            "evidence": "There is no result to repeat."
+          },
+          "checkable": {
+            "rating": 0,
+            "evidence": "It is an argument with no study method, data or code to check."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "This article highlights how DDoD attacks can have severe consequences on the performance of collaborative Human-AI teams and calls for active crossdisciplinary research on this emerging topic.",
+          "unsupported_by": "No attack was run and no performance was measured. The section just before lists how far teams are vulnerable as an open question."
+        }
+      }
+    },
+    {
+      "record_id": "C-067",
+      "url": "https://arxiv.org/abs/2404.00634v2",
+      "version": "v2",
+      "submitted": "2024-11-10",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "Designing Human-AI Systems: Anthropomorphism and Framing Bias on Human-AI Collaboration",
+      "read_depth": "Read in full as extracted text. Twenty-three pages. The submitted date is that of v2. The first version is dated 2024-03-31 and was not read.",
+      "design": "Online experiment with 750 people from the US and UK, recruited on Prolific and randomly assigned to one of nine versions. The AI adviser was shown as a person called Maya, a robot or a plain tool, and its advice as a chance of success, a chance of failure or a neutral table. Each person judged ten job candidates with the AI's advice. The outcome was how often they agreed with it.",
+      "directness": "Direct for how an AI adviser's look and wording affect agreement in a short made-up hiring task. Indirect for real recruiters.",
+      "horizon": "One short online session.",
+      "findings": [
+        "Wording the advice as success, failure or a neutral table made no significant difference (p = 0.307, 0.618 and 0.604 in the three samples analysed).",
+        "The AI's look had p = 0.079 among the people who passed both attention checks, fewer than half of the total. In the wider samples it was 0.226 and 0.236. The paper uses 0.10 as its cutoff.",
+        "In that smaller group, people agreed with the human-like AI about 4 points less than with the plain one (p = 0.0987).",
+        "Look and wording did not interact.",
+        "The author states that none of the hypotheses was validated. The effect of a human-like look ran opposite to the one predicted."
+      ],
+      "limits": [
+        "The one positive result appears in only one of three samples, at a loose cutoff, with no correction for testing three.",
+        "More than half of the participants failed at least one attention check.",
+        "Nobody asked whether people saw Maya as more human, or the wording as more positive or negative.",
+        "One name and one photo stood for human-like, so the effect could come from that image.",
+        "Agreement is not accuracy. Whether people chose better candidates is not reported.",
+        "The group sizes in Table 1 add up to 749, not 750."
+      ],
+      "does_not_show": [
+        "That a human-like look makes hiring decisions better or worse.",
+        "That the wording of advice never matters.",
+        "That the effect would hold for recruiters, other faces or longer use."
+      ],
+      "contrary_evidence": [
+        "The paper's own two wider samples show no significant effect of the AI's look."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-30",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full paper, as extracted text",
+        "claim": "A human-like look lowers people's agreement with an AI adviser, and the wording of the advice does not matter.",
+        "result": "A difference in agreement between the versions that holds across the samples analysed.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "The versions are compared on the same task and the same measure, against a plain AI and neutral wording, with random assignment and 90% intervals. Only agreement is reported, not decision quality, errors or time, so the step at 3 is not met."
+          },
+          "setting": {
+            "rating": 2,
+            "evidence": "Real people in a staged online task, acting as recruiters."
+          },
+          "holds": {
+            "rating": 0,
+            "evidence": "Seen once. The effect does not appear in the paper's two wider samples."
+          },
+          "checkable": {
+            "rating": 2,
+            "evidence": "The candidate data is a public Kaggle set of 215 rows, dedicated to the public domain, and its rows can be read without signing in. No link to the study's own responses or analysis code is given."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "In contrast, anthropomorphism significantly affected subjects’ agreement with AI recommendations.",
+          "unsupported_by": "The effect has p = 0.079 with a 0.10 cutoff, only among people who passed both attention checks. In the two wider samples p is 0.226 and 0.236, and whether people saw the AI as human-like was not measured."
+        }
+      }
+    }
+  ]
+}
