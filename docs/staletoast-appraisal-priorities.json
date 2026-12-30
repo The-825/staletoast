@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-25",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "7abe25bacfbe00a9cf8327adf337903295fa49dd7b0f68623e59e70bb8df53cd",
-  "appraisal_source_sha256": "6f97e75fc00f99b73a9b0865a7c2b1f3198ce2038f110252e0b8e3ddddbf924a",
+  "research_source_sha256": "ccb26363c9d48d7642022adc3c5fe84c80b7c8a435d5a30f3b7569993c8661e2",
+  "appraisal_source_sha256": "5048b6f49d71c6da496a70e7d4790babe3da14f13ab74aa25a18d08cc5c7b66c",
   "repository_source_sha256": "fa83db28ad3b4993baad1b2e45845404cbb6d6b7ab4cd11b40973a8d69ff3f36",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -4128,6 +4128,46 @@
       "priority_claim": "unknown"
     },
     {
+      "id": "C-041",
+      "title": "Human-AI Collaboration for UX Evaluation: Effects of Explanation and Synchronization",
+      "url": "https://arxiv.org/abs/2112.12387v1",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "FAN-UX-SYNC",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 59,
+      "priority_key": [
+        17,
+        1,
+        2
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "C-067",
+      "title": "Designing Human-AI Systems: Anthropomorphism and Framing Bias on Human-AI Collaboration",
+      "url": "https://arxiv.org/abs/2404.00634v2",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "OLSZEWSKI-IDENTITY-FRAMING",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 59,
+      "priority_key": [
+        17,
+        1,
+        2
+      ],
+      "priority_claim": "unknown"
+    },
+    {
       "id": "C-071",
       "title": "Advancing Human-AI Complementarity: The Impact of User Expertise and Algorithmic Tuning on Joint Decision Making",
       "url": "https://arxiv.org/abs/2208.07960v1",
@@ -4588,6 +4628,46 @@
       "priority_claim": "unknown"
     },
     {
+      "id": "C-036",
+      "title": "Distributed Cognition for AI-supported Remote Operations: Challenges and Research Directions",
+      "url": "https://arxiv.org/abs/2504.14996v1",
+      "claims": [],
+      "directness": "D0 conceptual",
+      "family": "JACOBSEN-REMOTE-OPS",
+      "horizon": "not observed",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 65,
+      "priority_key": [
+        17,
+        3,
+        5
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "C-044",
+      "title": "DDoD: Dual Denial of Decision Attacks on Human-AI Teams",
+      "url": "https://arxiv.org/abs/2212.03980v1",
+      "claims": [],
+      "directness": "D0 conceptual",
+      "family": "TAG-DDOD",
+      "horizon": "not observed",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 65,
+      "priority_key": [
+        17,
+        3,
+        5
+      ],
+      "priority_claim": "unknown"
+    },
+    {
       "id": "C-474",
       "title": "Intelligent AI Delegation",
       "url": "https://arxiv.org/abs/2602.11865v1",
@@ -4828,26 +4908,6 @@
       "priority_claim": "intake awaiting appraisal"
     },
     {
-      "id": "C-036",
-      "title": "Distributed Cognition for AI-supported Remote Operations: Challenges and Research Directions",
-      "url": "https://arxiv.org/abs/2504.14996v1",
-      "claims": [],
-      "directness": null,
-      "family": "human-ai-collaboration",
-      "horizon": null,
-      "review_depth": "abstract-only",
-      "record_state": "candidate-not-promoted",
-      "appraisal_state": "automated-screen",
-      "automated_screen": true,
-      "appraisal_priority_rank": 66,
-      "priority_key": [
-        18,
-        0,
-        0
-      ],
-      "priority_claim": "intake awaiting appraisal"
-    },
-    {
       "id": "C-037",
       "title": "Human-Centered Human-AI Collaboration (HCHAC)",
       "url": "https://arxiv.org/abs/2505.22477v1",
@@ -4928,26 +4988,6 @@
       "priority_claim": "intake awaiting appraisal"
     },
     {
-      "id": "C-041",
-      "title": "Human-AI Collaboration for UX Evaluation: Effects of Explanation and Synchronization",
-      "url": "https://arxiv.org/abs/2112.12387v1",
-      "claims": [],
-      "directness": null,
-      "family": "human-ai-collaboration",
-      "horizon": null,
-      "review_depth": "abstract-only",
-      "record_state": "candidate-not-promoted",
-      "appraisal_state": "automated-screen",
-      "automated_screen": true,
-      "appraisal_priority_rank": 66,
-      "priority_key": [
-        18,
-        0,
-        0
-      ],
-      "priority_claim": "intake awaiting appraisal"
-    },
-    {
       "id": "C-042",
       "title": "Training Novices: The Role of Human-AI Collaboration and Knowledge Transfer",
       "url": "https://arxiv.org/abs/2207.00497v1",
@@ -4971,26 +5011,6 @@
       "id": "C-043",
       "title": "Terminal Is All You Need: Design Properties for Human-AI Agent Collaboration",
       "url": "https://arxiv.org/abs/2603.10664v1",
-      "claims": [],
-      "directness": null,
-      "family": "human-ai-collaboration",
-      "horizon": null,
-      "review_depth": "abstract-only",
-      "record_state": "candidate-not-promoted",
-      "appraisal_state": "automated-screen",
-      "automated_screen": true,
-      "appraisal_priority_rank": 66,
-      "priority_key": [
-        18,
-        0,
-        0
-      ],
-      "priority_claim": "intake awaiting appraisal"
-    },
-    {
-      "id": "C-044",
-      "title": "DDoD: Dual Denial of Decision Attacks on Human-AI Teams",
-      "url": "https://arxiv.org/abs/2212.03980v1",
       "claims": [],
       "directness": null,
       "family": "human-ai-collaboration",
@@ -5391,26 +5411,6 @@
       "id": "C-065",
       "title": "The Human-AI Handshake Framework: A Bidirectional Approach to Human-AI Collaboration",
       "url": "https://arxiv.org/abs/2502.01493v1",
-      "claims": [],
-      "directness": null,
-      "family": "human-ai-collaboration",
-      "horizon": null,
-      "review_depth": "abstract-only",
-      "record_state": "candidate-not-promoted",
-      "appraisal_state": "automated-screen",
-      "automated_screen": true,
-      "appraisal_priority_rank": 66,
-      "priority_key": [
-        18,
-        0,
-        0
-      ],
-      "priority_claim": "intake awaiting appraisal"
-    },
-    {
-      "id": "C-067",
-      "title": "Designing Human-AI Systems: Anthropomorphism and Framing Bias on Human-AI Collaboration",
-      "url": "https://arxiv.org/abs/2404.00634v2",
       "claims": [],
       "directness": null,
       "family": "human-ai-collaboration",
