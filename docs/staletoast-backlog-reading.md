@@ -2,7 +2,7 @@
 
 **Status:** reading order for abstract-only research records, set December 26, 2026. It is not a ranking of quality. The rules are in [the daily relay](staletoast-daily-relay.md#backlog-reading).
 
-The November 1 expansion added most of its research records from abstracts alone. This list holds the ones whose abstract bears on a [named design question](staletoast-brainiac-design-questions-2026-12-13.md), thinnest questions first. Titles and abstracts were read to build it, nothing more. Records not listed stay abstract-only until a question needs them.
+The November 1 expansion added most of its research records from abstracts alone. This list holds the ones whose abstract bears on a [named design question](staletoast-brainiac-design-questions-2026-12-13.md), thinnest questions first. Titles and abstracts were read to build it, nothing more. Records not listed stay abstract-only until they are added here. The list is topped up as it runs low, so the reading has no end date.
 
 The next batch is the first four IDs here that are not in [the readings file](staletoast-backlog-readings.json) or marked `Unreadable:`. Each link is the pinned version to read. A later version is a separate check.
 
