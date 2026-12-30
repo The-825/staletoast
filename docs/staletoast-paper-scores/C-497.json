@@ -1,0 +1,42 @@
+{
+  "id": "C-497",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2611.00689v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-30",
+      "answer": "https://github.com/The-825/staletoast/commit/3be82c75bcd39dc30c82d5cf30f4d5631224f151",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Rules for which messages start work reduce coordination failures in agent teams, more reliably than telling agents their roles.",
+      "result": "Total coordination failures before and after the change to the message rules.",
+      "ratings": {
+        "fair": {
+          "rating": 2,
+          "evidence": "Old and new rules run on the same task and scored the same way, with the correction reported. The runs were on different days and versions, nothing was assigned at random and the changes were bundled, so not 3."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "Small made-up build tasks. The four-week field study is real work by the authors, but it does not test this claim."
+        },
+        "holds": {
+          "rating": 0,
+          "evidence": "The drop in failures was seen once, in one block of runs. Other findings did recur: the backdoor got through in three model families."
+        },
+        "checkable": {
+          "rating": 2,
+          "evidence": "The Zenodo record (10.5281/zenodo.23755352, v1.0.1) is public, opened December 30, and lists the runs, records, analysis scripts, harness and relay code. The paper says the analyses can be rerun but the harness is not packaged to run again and new runs need adapting. The files themselves were not downloaded."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {}
+}

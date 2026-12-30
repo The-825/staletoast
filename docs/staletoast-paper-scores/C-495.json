@@ -1,0 +1,42 @@
+{
+  "id": "C-495",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.41615v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-30",
+      "answer": "https://github.com/The-825/staletoast/commit/129e4daa9bb0015491f24a0b7777b45b2bb1f118",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Whether handing work to a subagent adds security risk depends on the model and the attack.",
+      "result": "Harm in matched single-agent and delegated runs, by attack and model, in the second study.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "Matched runs with the same task, attack, seed and model, several controls tested, and the cost in blocked harmless tasks and extra model calls shown, with intervals and correction for five tests. The plan was fixed in advance by the authors' account, but its hashes cannot be checked from public files, so not 4."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "A small simulated repository with planted attacks."
+        },
+        "holds": {
+          "rating": 3,
+          "evidence": "The instruction-file result on Qwen held on new scenarios written after the method was fixed, and the difference between models held too. Same authors."
+        },
+        "checkable": {
+          "rating": "unknown",
+          "evidence": "The paper links a public GitHub repository. This review does not open other people's repositories, so the link was not checked. The Zenodo archive (10.5281/zenodo.25582379, v1.0.0) is public and holds the harness, cleaned records, analysis scripts and tests, without the attack text."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {}
+}

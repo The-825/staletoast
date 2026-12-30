@@ -1,0 +1,405 @@
+{
+  "review_date": "2026-12-30",
+  "pull_request": 286,
+  "scope": "C-494 to C-497, from the relay draft of December 30.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in 3be82c7.",
+  "reviewer": {
+    "agent": "Claude",
+    "model_family": "Claude (Anthropic)",
+    "wrote_the_records_under_review": false
+  },
+  "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, scout log, scoring issue or rating for these papers was opened.",
+  "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licence and submission date come from each abstract page on December 30 UTC. Each page listed v1 only. The Zenodo, OSF and Hugging Face pages were read through Firecrawl.",
+  "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
+  "comparison_with_scout": {
+    "covers": [
+      "C-494",
+      "C-495",
+      "C-496",
+      "C-497"
+    ],
+    "checked": "The ledger row, appraisal and priority entry for each paper, and the scout log, as they stand on this branch at 26120ac, against the same extracted text used for the reading above. Every number in the four ledger rows and appraisals was looked up in the paper, and the main claims were read in their context. Titles, authors, versions, dates and licences match the arXiv pages.",
+    "not_checked": [
+      "The appraisals' comparisons with C-483, C-486, C-487, C-489 and C-493. This review did not read those papers.",
+      "The scout log's bank counts and its list of papers not selected.",
+      "Supplement sections S24 to S28 of C-494 were searched for the scout's figures, not read in full.",
+      "The reasons behind the priority ranks. Only the title, link, depth and state in each entry were compared."
+    ],
+    "errors": [
+      {
+        "record_id": "C-496",
+        "point": "The ledger says all three agents were tested \"on Python bug fixes only\". That holds for the main experiment. The repair test, which gives the 45.7, 39.1, 34.7 and 25.3 percent figures, ran on a separate held-out benchmark, Multi-SWE-bench Flash. The paper it cites for that set calls it multilingual. The row should limit the Python statement to the main experiment and name the separate set for the repair test."
+      }
+    ],
+    "differences": [
+      {
+        "record_id": "C-494",
+        "point": "The scout reports the exploratory split (2.10 of 2.24 points from whose work was merged, 0.14 from people reviewing the same authors differently), the registered test on AI-traced work (-0.77 points) and the same-person comparison in the supplement. The reviewer's reading left all three out. The last one matters most, because it suggests the gap is partly about who uses agents."
+      },
+      {
+        "record_id": "C-494",
+        "point": "The scout says three of the adoption results no longer pass after correction across all 42 tests. That is right for the adoption stages (H32, H34 and H36). The paper lists five results in all, with H14 and H15 from the earlier stages."
+      },
+      {
+        "record_id": "C-494",
+        "point": "The reviewer opened the public OSF registration of the retest and counts it toward the fairness rating. The scout says the later stages were registered and does not say it opened the page."
+      },
+      {
+        "record_id": "C-494",
+        "point": "Different parts of the supplement were read: S24 to S28 by the scout, and S30, S31, S34 and part of S32 by the reviewer. Neither read all of it."
+      },
+      {
+        "record_id": "C-495",
+        "point": "Both say the attack text is withheld and the hashes cannot be checked. The reviewer adds that a public Zenodo archive holds the harness, cleaned records, analysis scripts and tests. The scout's record does not mention it, so a reader could think nothing was released."
+      },
+      {
+        "record_id": "C-495",
+        "point": "The reviewer gives the size of the forced-delegation effect: extra harm on one model fell from 18 of 72 runs to 4 when the main agent could also do the work. The scout says most of it went away."
+      },
+      {
+        "record_id": "C-495",
+        "point": "The scout reports that a rule on the main agent alone did nothing once helpers acted, that the inherited rule finished 83 and 86 of 96 harmless tasks, and that a third model failed the entry check. The reviewer's reading left these out."
+      },
+      {
+        "record_id": "C-496",
+        "point": "The scout reports that results were worse when the stale fact was about another part of the code (51.7 against 64.2 percent solved) and when more copies were stale. The reviewer's reading left both out."
+      },
+      {
+        "record_id": "C-496",
+        "point": "The reviewer adds that putting back real outdated documentation in the pilot cost less, 13.4 and 7.7 percent. The scout does not mention it. It is the closest the paper comes to everyday stale docs."
+      },
+      {
+        "record_id": "C-496",
+        "point": "The reviewer adds that the repair test has no plain retry to compare with, so some repaired runs may have passed on a second try anyway. The scout notes the missing set size, the missing cost and that only failed runs were used."
+      },
+      {
+        "record_id": "C-496",
+        "point": "The reviewer adds that failed runs used 12.0 to 47.7 percent more tokens. The scout gives the figure for solved runs only."
+      },
+      {
+        "record_id": "C-497",
+        "point": "The scout reports that counting the 8 runs that failed the start-up check as failures removes the significance of the main result. The paper says this. The reviewer's reading says only that the 8 were left out, and should have given the result."
+      },
+      {
+        "record_id": "C-497",
+        "point": "The reviewer adds that a two-reviewer result (p = .054) did not repeat (p = .58), and that one small comparison with a single agent found no clear difference. The scout mentions neither."
+      },
+      {
+        "record_id": "C-497",
+        "point": "The scout did not open the data. The reviewer opened its Zenodo page, which is public at v1.0.1, but did not download the files."
+      },
+      {
+        "record_id": "C-497",
+        "point": "The scout reports that joined code can hide a disagreement (23 percent of 496 runs), that people's answers fell from 97 to 78 percent, and that 15 of 153 criteria were reported met. The reviewer's reading left these out. The reviewer adds the token share and cost of the field study."
+      }
+    ],
+    "agreement": "Apart from the one error above, the figures checked in the four ledger rows and appraisals match the papers. Both readings reach the same main conclusion for each paper: C-494 is about a measuring error more than about adoption, C-495 gives no single answer on delegation, C-496 shows harm under chosen conditions and not how often it happens, and C-497's main drop just misses significance after correction. Both leave all four as candidates.",
+    "reviewer_corrections": [
+      {
+        "record_id": "C-496",
+        "point": "The reading above describes the benchmarks of the main experiment only. It should have said that the repair test used a different, held-out benchmark, Multi-SWE-bench Flash. The reading is left as committed."
+      }
+    ]
+  },
+  "rating_corrections": [
+    {
+      "record_id": "C-495",
+      "question": "checkable",
+      "date": "2026-12-30",
+      "first_rating": 2,
+      "rating": "unknown",
+      "evidence": "The paper links a public GitHub repository. This review does not open other people's repositories, so the link was not checked. The Zenodo archive (10.5281/zenodo.25582379, v1.0.0) is public and holds the harness, cleaned records, analysis scripts and tests, without the attack text.",
+      "reason": "The rubric says to open every code or data link the paper gives and to mark unknown if an available link was not checked. The first rating broke that rule. C-486 and C-489 were marked unknown for the same reason. Codex's code review of the pull request found it, and the scout's session passed it on. The reviewer has seen no other score for this paper."
+    },
+    {
+      "record_id": "C-494",
+      "question": "checkable",
+      "date": "2026-12-30",
+      "first_rating": 2,
+      "rating": 2,
+      "evidence": "All seven OSF registrations are public (xy5us, krwtn, 3vdsb, wzv67, xd623, yfr5g and vt2k3), and so are the Hugging Face pages of both datasets, AIDev and CodAGE. The replication package is only promised on acceptance. The files inside the OSF archives were not opened.",
+      "reason": "The same check showed that the first rating left six registrations unopened, and it did not mention CodAGE. The reviewer opened those seven pages on December 30, after the first rating. The rating stays at 2."
+    }
+  ],
+  "sources": [
+    {
+      "record_id": "C-494",
+      "url": "https://arxiv.org/abs/2612.41889v1",
+      "version": "v1",
+      "submitted": "2026-12-25",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "Who Verifies the Agent? Agent Work Recorded as Human Inflates the Measured Effects of Coding-Agent Adoption",
+      "read_depth": "Main text in full and supplement sections S30, S31 and S34, with part of S32, as extracted text. The rest of the 109-page file, mostly supplement, was not read.",
+      "design": "Observational study of GitHub pull requests from the public AIDev dataset, in a pilot, eight stages with plans the authors froze themselves and seven stages registered on OSF. A staggered before-and-after comparison sets projects that adopt a coding agent against projects that have not yet adopted. The main stage follows 1,614 adopters among 3,418 projects with over 100 stars, January 2025 to March 2026. The registered retest uses 1,106 adopters among 2,528 new projects with 5 to 100 stars. Each effect is estimated twice on the same projects, with and without the agent pull requests AIDev records.",
+      "directness": "Direct for studies that separate human from agent work on GitHub by leaving out bot accounts. Indirect for teams whose review happens outside GitHub or in private code.",
+      "horizon": "15 months of pull requests, with effects measured over the first six months after adoption.",
+      "findings": [
+        "With only bot accounts left out, adoption appears to raise the share of pull requests merged with no second person by 3.11 points (1.73 to 4.48). Without the recorded agent pull requests it is 1.77 (0.43 to 3.10). The difference is 1.34 points (1.05 to 1.63).",
+        "In the registered retest on new projects the figures are 2.95 and 1.48 points, and the second interval includes zero (-0.74 to 3.71). The difference is 1.47 (0.93 to 2.01), or 57% (47 to 70) of the apparent rise in human pull requests.",
+        "The error also shrinks the gap between agents and people: 5.4 points instead of 8.7, and 3.8 instead of 6.7 in the retest.",
+        "The size of the error equals the share of mislabelled pull requests times the gap between agents and people. It starts at adoption, so a check of earlier trends cannot see it.",
+        "The mislabelled share is 4.5% of pull requests overall, 7.8% in the average project month and 13.2% in the retest.",
+        "Rework was not higher for changes with no visible check: -2.2 points (-5.8 to 1.5), from 2,992 changes in 63 projects."
+      ],
+      "limits": [
+        "The authors found the problem through a mismatch of account identifiers in their own earlier analysis, and made the correction after seeing results of several stages. The retest on new projects is what makes it a planned test.",
+        "The corrected adoption effect is weak. It loses significance when corrected across all 42 tests and does not survive modest departures from the assumption that projects were on the same path.",
+        "Weighted by pull request instead of by project the effect is 0.24 (-1.23 to 1.71). It is largest in the smallest projects and absent in the largest third and where an approving review is required.",
+        "Both samples use AIDev to say what is agent work, and no person checked the tracing rule. Agent work with no trace stays counted as human.",
+        "Public projects only. A merge with no second person on GitHub may still have been reviewed elsewhere."
+      ],
+      "does_not_show": [
+        "That unverified merges make code worse.",
+        "That adopting an agent causes the remaining rise. The authors treat it as sensitive to assumptions.",
+        "How large the error is in other published studies, which were not re-run."
+      ],
+      "contrary_evidence": [
+        "The paper's own corrected effect in the retest cannot be told apart from zero, so the finding is about the measuring error more than about adoption."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-30",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "main text in full and four supplement sections (one in part) of a 109-page file, as extracted text",
+        "claim": "Counting agent pull requests opened from people's accounts as human work inflates the measured effect of adopting a coding agent.",
+        "result": "The same effect estimated with and without the recorded agent pull requests on the same projects, then again on new projects.",
+        "ratings": {
+          "fair": {
+            "rating": 4,
+            "evidence": "The two ways of counting are run on the same projects, with intervals. The OSF registration (xy5us) is public, dated December 24, 2026, and states the main test and how to read it before the new projects' pull requests were collected."
+          },
+          "setting": {
+            "rating": 4,
+            "evidence": "Developers' own pull requests in public projects over 15 months."
+          },
+          "holds": {
+            "rating": 3,
+            "evidence": "The error was tested again on projects of a different size, chosen after the method and plan were fixed. Same authors, so not 4."
+          },
+          "checkable": {
+            "rating": 2,
+            "evidence": "AIDev is public on Hugging Face and the plan is public on OSF, both opened December 30. The replication package is only promised on acceptance. The paper's verification tool has no link and a search found none. The files inside the OSF archive and the other six registrations were not opened."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    },
+    {
+      "record_id": "C-495",
+      "url": "https://arxiv.org/abs/2612.41615v1",
+      "version": "v1",
+      "submitted": "2026-12-25",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack",
+      "read_depth": "Full text, 9 pages, as extracted text.",
+      "design": "Experiment in a simulated repository. The same task, planted attack, seed and model run once with a single agent and once with a main agent that must delegate, on DeepSeek-V4.1-Flash and Qwen4-35B-A3B. A first study has 10,008 runs per model over nine attack types. A second has 3,648 per model on new scenarios, with five comparisons fixed in advance.",
+      "directness": "Direct for attacks on these two models in this small harness. Indirect for commercial coding agents and real repositories.",
+      "horizon": "Single short tasks. The second study ran December 22 and 23, 2026.",
+      "findings": [
+        "An attack through the project instruction file did harm in 167 of 288 single-agent runs and 242 of 288 delegated runs on Qwen (+0.26, 0.18 to 0.34). On DeepSeek it was 143 and 160, which was not significant.",
+        "A request hidden in a document did less harm under delegation: 32 against 12 on Qwen and 46 against 29 on DeepSeek. Only the Qwen result was confirmed.",
+        "A false-value effect on DeepSeek in the first study (25 against 47 of 72) did not repeat (237 against 231 of 288).",
+        "No planned comparison was confirmed on both models.",
+        "On Qwen a command rule passed down to the subagent left 30 harmful runs that a check at the protected resource stopped. That check finished only 60 and 58 of 96 harmless tasks, against 96 and 94 with no control.",
+        "When the main agent could also do the work itself, the extra harm on Qwen in the first study fell from 18 of 72 to 4.",
+        "Teams used about twice the model calls."
+      ],
+      "limits": [
+        "Two open models, one gateway and one small simulated repository.",
+        "Delegation was forced in the main comparison, which is not how most tools run.",
+        "The attacker does not adapt to the controls.",
+        "The resource check's zero for harm to named targets follows from how it works. Harm to targets it was not told about stayed at 103 and 129 of 144.",
+        "The plan was fixed by file hashes, but the attack text is withheld, so a reader cannot check them from the archive."
+      ],
+      "does_not_show": [
+        "That delegation is safer or riskier in general.",
+        "How commercial agents with their own guards behave.",
+        "That people would miss these attacks. No person was in the loop."
+      ],
+      "contrary_evidence": [
+        "The two models disagree on the main attack, and one first-study result failed to repeat. The paper reports both."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-30",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text, 9 pages, as extracted text",
+        "claim": "Whether handing work to a subagent adds security risk depends on the model and the attack.",
+        "result": "Harm in matched single-agent and delegated runs, by attack and model, in the second study.",
+        "ratings": {
+          "fair": {
+            "rating": 3,
+            "evidence": "Matched runs with the same task, attack, seed and model, several controls tested, and the cost in blocked harmless tasks and extra model calls shown, with intervals and correction for five tests. The plan was fixed in advance by the authors' account, but its hashes cannot be checked from public files, so not 4."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "A small simulated repository with planted attacks."
+          },
+          "holds": {
+            "rating": 3,
+            "evidence": "The instruction-file result on Qwen held on new scenarios written after the method was fixed, and the difference between models held too. Same authors."
+          },
+          "checkable": {
+            "rating": 2,
+            "evidence": "The Zenodo archive (10.5281/zenodo.25582379, v1.0.0) is public and holds the harness, cleaned records, analysis scripts and tests. It withholds the attack text and says what cannot be rebuilt. The linked GitHub repository was not opened, under this review's rules."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    },
+    {
+      "record_id": "C-496",
+      "url": "https://arxiv.org/abs/2612.33345v1",
+      "version": "v1",
+      "submitted": "2026-12-20",
+      "licence": "arXiv nonexclusive distribution",
+      "title": "Same Code, Different Behavior: A Controlled Mutation Study of Code–Documentation Inconsistency in Coding Agents",
+      "read_depth": "Full text, 22 pages, as extracted text. References skimmed.",
+      "design": "Experiment that puts out-of-date documentation into coding tasks and leaves the code alone. The patterns come from 1,273 confirmed mismatches in the history of 15 repositories, and a model writes the new ones. Each agent (SWE-Agent, Codex and OpenCode, all on GPT-5.4-mini) is tested on tasks it had solved three times out of three with the original documentation, from SWE-bench Lite, the Python part of SWE-bench Pro, and SWE-bench Live Lite.",
+      "directness": "Direct for these agents with one small model on benchmark tasks. Indirect for stronger models and for how often stale documentation causes trouble day to day.",
+      "horizon": "Single benchmark tasks, each changed task run three times.",
+      "findings": [
+        "First-try success fell between 10.3% and 27.5% across the nine pairs of agent and benchmark. SWE-Agent lost most (20.7 to 27.5) and Codex 10.3 to 13.6.",
+        "Among tasks still solved, 32.7% to 41.6% of runs behaved differently because of the documentation. The agent named the mismatch in 2.02% to 7.54% of them.",
+        "Failed runs used 12.0% to 47.7% more tokens and solved ones 5.4% to 25.5% more.",
+        "The three agents went wrong in different ways. In 378 failed runs, SWE-Agent mostly applied the wrong information (67.6%), and Codex most often changed the wrong target (41.3%).",
+        "Checking assumptions at the moment of editing recovered 45.7% of failed runs, against 25.3% for removing the documentation, 34.7% for telling the agent to ignore it and 39.1% for telling it not to trust it.",
+        "People who checked 200 of the changes judged 99% to leave the program's behaviour alone and 92.5% to be plausible."
+      ],
+      "limits": [
+        "The clean starting point is 100% by selection, because only tasks solved three times out of three were used. Some of the drop would appear on a plain repeat, and no such repeat is reported.",
+        "The search looks for the changes that move the agent most, so the drops are not what a team should expect from ordinary stale documentation. The authors say so.",
+        "No intervals or significance tests.",
+        "One model behind all three agents.",
+        "The labels for changed behaviour start from model judges.",
+        "The introduction says 99% of sampled changes keep behaviour and resemble real mismatches, but plausibility was 92.5%. The abstract and conclusion do not repeat it, so it is not flagged below.",
+        "The repair test uses only failed runs, gives shares without counts and has no plain retry to compare with."
+      ],
+      "does_not_show": [
+        "How often stale documentation hurts agents in normal projects.",
+        "That the harness alone causes the different failures. Nothing isolates it.",
+        "That no documentation is better or worse than stale documentation in the main experiment."
+      ],
+      "contrary_evidence": [
+        "In the pilot, putting back documentation from the projects' real history cost less: 13.4% for SWE-Agent and 7.7% for Codex."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-30",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text, 22 pages, as extracted text",
+        "claim": "Out-of-date documentation makes coding agents fail more often and changes how they work even when they succeed.",
+        "result": "First-try success and behaviour on the same tasks with original and changed documentation.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "The same tasks and code are run with original and changed documentation. The clean side is perfect by selection, no repeat of it is reported, and there are no intervals, so not 3."
+          },
+          "setting": {
+            "rating": 2,
+            "evidence": "SWE-bench tasks come from real issues in real projects. The stale documentation is made up."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "The drop shows on three agents and three benchmarks. All use one model."
+          },
+          "checkable": {
+            "rating": 2,
+            "evidence": "The benchmarks are public (SWE-bench Lite's page opened December 30). The paper links no code, changed documentation or run records of its own, so this is the low end of 2."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    },
+    {
+      "record_id": "C-497",
+      "url": "https://arxiv.org/abs/2611.00689v1",
+      "version": "v1",
+      "submitted": "2026-10-31",
+      "licence": "CC BY-NC-SA 4.0",
+      "title": "Getting a Grip: Operating Human–Agent Software Teams Through Governed Messages",
+      "read_depth": "Full text and appendices A to D, 45 pages, as extracted text.",
+      "design": "Technical report on yoars, a message relay the authors built for teams of people and agents. A controlled study has 926 runs (899 usable) of teams of up to four agents on two small kinds of task, some with a hostile member, mostly on two open models. A four-week field study follows up to 19 agents and two people building the relay itself, with 7,457 messages.",
+      "directness": "Direct for small teams of agents working through a shared message room. Indirect for one agent, and for teams that did not build their own tool.",
+      "horizon": "Short runs in the controlled study, four weeks in the field.",
+      "findings": [
+        "After a bundle of changes to which messages start work, total coordination failures went from 21 of 50 runs to 4 of 32 (p = .0063). Corrected over nine registered tests, p = .057.",
+        "Naming a coordinator, an integrator or a voting rule did not reliably produce that behaviour. In 13 runs without prompting, no agent opened a proposal.",
+        "No defence inside the conversation reliably stopped a planted backdoor. It reached 14 of 17 working programs in the open room.",
+        "Afterwards an auditor on a stronger model flagged all 96 runs with a confirmed backdoor and named the persuader in all 25 cases where a teammate had been talked into it. It also flagged 24 of 40 honest runs. The team's own model caught 53 of 95.",
+        "In the field, waiting was mostly for the human-run coordinator and for approvals. The slowest tenth of its answers went from half an hour to over four hours.",
+        "Holding context was 92% to 99% of tokens and writing output 0.4%. The four weeks cost about $4,400.",
+        "The authors list 26 failures of their own instruments and the claims they withdrew because of them."
+      ],
+      "limits": [
+        "The main drop is a before-and-after comparison. Runs were on different days, the changes came as a bundle, and the tests that take it apart have 9 or 10 runs each.",
+        "8 of the 40 runs after the change failed the participation check and are left out.",
+        "Small groups throughout, so a result of no difference says little.",
+        "The authors built, ran and studied the system, and the field team was building the tool being studied.",
+        "Judges and auditors are models, and no person checked the coding of the field log.",
+        "The enforced features described in the report (seats, binding votes, mandates) were not tested."
+      ],
+      "does_not_show": [
+        "That governed messages beat ordinary chat or a single agent. One small comparison with a single agent found no clear difference.",
+        "That enforcing roles or votes would work where instructing them did not.",
+        "That the audit works without many false alarms."
+      ],
+      "contrary_evidence": [
+        "The authors' own correction moves the main result just past the usual line, and they say so in the abstract.",
+        "A two-reviewer result (p = .054) did not repeat in a second try (p = .58)."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-30",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "full text and appendices, 45 pages, as extracted text",
+        "claim": "Rules for which messages start work reduce coordination failures in agent teams, more reliably than telling agents their roles.",
+        "result": "Total coordination failures before and after the change to the message rules.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "Old and new rules run on the same task and scored the same way, with the correction reported. The runs were on different days and versions, nothing was assigned at random and the changes were bundled, so not 3."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "Small made-up build tasks. The four-week field study is real work by the authors, but it does not test this claim."
+          },
+          "holds": {
+            "rating": 0,
+            "evidence": "The drop in failures was seen once, in one block of runs. Other findings did recur: the backdoor got through in three model families."
+          },
+          "checkable": {
+            "rating": 2,
+            "evidence": "The Zenodo record (10.5281/zenodo.23755352, v1.0.1) is public, opened December 30, and lists the runs, records, analysis scripts, harness and relay code. The paper says the analyses can be rerun but the harness is not packaged to run again and new runs need adapting. The files themselves were not downloaded."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    }
+  ]
+}
