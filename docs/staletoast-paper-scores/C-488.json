@@ -36,7 +36,48 @@
         "quote": "",
         "unsupported_by": ""
       }
+    },
+    {
+      "agent": "Codex",
+      "family": "openai",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/issues/280#issuecomment-8201795648",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "a provenance-guided selector can choose a complementary second verifier and defer uncertain cases to human audit more cost-effectively than static or metadata-only policies.",
+      "result": "a simulation pilot and power analysis report a 79.0% trace-selector-fidelity break-even point and compare PGV with fixed verifiers, heuristics, and oracle bounds.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "Evidence: paired simulated cases compare PGV with fixed verifiers, heuristics, run-both, and oracle policies with explicit costs. Exact excerpt: “perfect paired-case comparison.” The 4 step is not met: this is a protocol/simulation paper, not a dated preregistered empirical comparison with reported real-world uncertainty."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "Evidence: the paper calls the validation a simulation pilot. Exact excerpt: “While a simulation cannot replace empirical evaluation.” The 2 step is not met: no benchmark built from real work or staged human use."
+        },
+        "holds": {
+          "rating": 1,
+          "evidence": "Evidence: repeated simulated compliance runs test the same model and policy setup. Exact excerpt: “10,000 simulated compliance runs.” The 2 step is not met: no different group, task set, model or external replication."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "Evidence: the framework, formulas, and simulation design are described. Exact excerpt: “We formalize this framework as a cost-sensitive decision problem.” The 2 step is not met: I found no public code or data URL for the study."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
     }
   ],
-  "settled": {}
+  "settled": {
+    "fair": {
+      "rating": 2,
+      "by": "lower stands",
+      "quote": "",
+      "agreed": "",
+      "note": "Strong alternatives are included, but every result comes from a simulation run on success rates the authors chose. Asked again, Codex found no sentence that proves a 3."
+    }
+  }
 }

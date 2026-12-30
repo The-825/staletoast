@@ -1,0 +1,97 @@
+{
+  "id": "C-483",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.33355v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/issues/281#issuecomment-8193767001",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "The same outdated sentence influences coding agents more when it sits in AGENTS.md than in a code comment or docstring.",
+      "result": "On the secondary measure, detected influence was 33.3 points higher on Haiku and 37.5 on Sonnet than with an inline comment. The planned main measure, stale content in the final patch, was not significant (+11.1 and +12.5, p=0.25).",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "The same sentence is moved between four places on the same 24 tasks, with accurate-note and no-note controls. Solve rates, costs and intervals are shown. A plan exists, but the paper calls it a local file last changed 36 seconds before the first run, with no outside registration, and the first public commit is after the runs, so a reviewer can't confirm its date."
+        },
+        "setting": {
+          "rating": 2,
+          "evidence": "Tasks are real bug-fix commits from 8 public Python repositories, but the stale sentences were injected for the test and 17 of 24 were invented."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "Shown separately on Haiku and Sonnet. Same 24 tasks, one vendor and one harness."
+        },
+        "checkable": {
+          "rating": 3,
+          "evidence": "The repository was opened at commit 9a9ea6add2d968b80a3a5b0c840d0f005bf3f660. It holds the harness, injector, 24 tasks with frozen patches, Dockerfiles, 1,608 run records, labels, cost log and analysis scripts, and every file matches its SHA256SUMS list. Weak spot: there is no tag or release, and the paper names no commit."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    },
+    {
+      "agent": "Codex",
+      "family": "openai",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/issues/281#issuecomment-8193766460",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "the same stale repository sentence can influence agents differently depending on whether it arrives as AGENTS.md, README, docstring, or inline comment, but the planned patch-level primary contrast is inconclusive.",
+      "result": "1,608 runs over 24 tasks found a strong secondary carrier difference while the primary final-patch test had p = 0.25.",
+      "ratings": {
+        "fair": {
+          "rating": 4,
+          "evidence": "Evidence: accurate-note, stale-note, and no-note controls across four carriers; the paper states the analysis plan was fixed before runs. Exact excerpt: “an analysis plan fixed before the runs.” This meets the 4 step; uncertainty and the nonsignificant primary test are reported."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "Evidence: SWE-bench-form repository tasks run in a controlled harness. Exact excerpt: “24 bug-fix tasks from eight Python repositories.” The 2 step is not met: no people doing their own work."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "Evidence: repeated runs across tasks and three Claude models. Exact excerpt: “1,608 runs.” The 3 step is not met: no external replication on new material; the authors list that as future work."
+        },
+        "checkable": {
+          "rating": 2,
+          "evidence": "Evidence: public code/data repository with tasks, injector, harness, transcripts, results, and analysis files. Exact excerpt: “Data and code … are available at” [the repository](https://github.com/rayaan2003/stale-context-carriers). The 3 step is not met because the paper links an unpinned repository rather than a fixed release/commit."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {
+    "fair": {
+      "rating": 3,
+      "by": "lower stands",
+      "quote": "",
+      "agreed": "",
+      "note": "The plan was a local file last changed 36 seconds before the first run, and its first public commit came after the runs, so a reviewer can't check that it came first."
+    },
+    "setting": {
+      "rating": 2,
+      "by": "proof",
+      "quote": "We took 24 bug-fix commits merged on or after 2026-08-01 from eight Python libraries",
+      "agreed": "https://github.com/The-825/staletoast/issues/281#issuecomment-8201795390",
+      "note": "The tasks are built from real bug fixes, which is what 2 asks for. Most of the outdated sentences were invented for the test, and nobody was doing their own work, so not 3."
+    },
+    "checkable": {
+      "rating": 2,
+      "by": "lower stands",
+      "quote": "",
+      "agreed": "",
+      "note": "The code, tasks and run records are public, but the paper names no fixed version."
+    }
+  }
+}

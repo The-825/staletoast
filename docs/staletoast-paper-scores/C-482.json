@@ -1,0 +1,83 @@
+{
+  "id": "C-482",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2610.27406v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/issues/281#issuecomment-8193767001",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Throwing away the lessons an agent writes after each task, while keeping the raw task records, gives higher success on new tasks at the lowest average number of model calls.",
+      "result": "Mean success over 9 settings is 59.9%, against 53.5% keeping only task records, 49.0% keeping only lessons, 49.3% keeping both and 52.9% for Reflexion. It is best in 7 of the 9 (Table 1).",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "Seven baselines, including record-only memory, Reflexion, ExpeL, AutoRefine and joint memory, share the same training stream, base model, prompts and budgets. Model-call costs are shown in Figure 3 and Table 6. No dated plan a reviewer can check, and no random assignment to conditions."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "ALFWorld, WebShop and ScienceWorld are simulated benchmarks."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "Shown separately on three benchmarks and three model families. Discarding beat keeping in all four ablation settings (+28.0, +12.3, +3.3, +6.7). Same authors, and nothing shows the material was chosen after the method was fixed."
+        },
+        "checkable": {
+          "rating": 2,
+          "evidence": "The three benchmarks used are public. The paper gives no link to its own code, run records or data, and its arXiv page has no attached files; Appendices B and D give prompts, settings and protocol. Two rests only on the public benchmarks."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "Across different benchmarks and backbones, Anti-Persistence achieves higher overall held-out success and the lowest average LLM-call cost among the evaluated memory designs.",
+        "unsupported_by": "Table 6: it has the lowest model-call cost in only 1 of 9 settings, its average lead is small (about 9.3 against 9.5 calls, worked out from the table), and no costs are shown for ReAct, Reflexion, ExpeL or AutoRefine."
+      }
+    },
+    {
+      "agent": "Codex",
+      "family": "openai",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/issues/281#issuecomment-8193766460",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "retaining raw trajectories while synthesizing temporary, task-specific guidance can reduce error reproduction and improve held-out success at lower call cost than retaining abstractions.",
+      "result": "across three benchmarks and three backbones, Anti-Persistence reports higher held-out success and lower average LLM-call cost.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "Evidence: direct comparisons among trajectory memory, abstraction memory, and Anti-Persistence, with success and call counts. Exact excerpt: “Across three benchmarks and three backbones.” The 4 step is not met: I found no dated pre-results plan or outside random assignment, and the paper does not show a complete failure/cost accounting for a strongest practical alternative."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "Evidence: the work uses benchmark tasks and simulated agent environments. Exact excerpt: “multiple rounds of self-improvement across three benchmarks.” The 2 step is not met: no staged or ordinary human work."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "Evidence: the pattern is tested across multiple benchmarks and model backbones. Exact excerpt: “higher overall held-out success.” The 3 step is not met: I found no retest on material selected after the method was fixed and no independent outside-team replication."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "Evidence: the method and experimental design are described. Exact excerpt: “We introduce a memory design for self-improvement.” The 2 step is not met: the paper gives no public code or data URL for this study."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {
+    "checkable": {
+      "rating": 1,
+      "by": "lower stands",
+      "quote": "",
+      "agreed": "",
+      "note": "Neither scorer found a sentence saying the paper's code or data is public."
+    }
+  }
+}

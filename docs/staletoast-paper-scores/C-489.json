@@ -36,6 +36,39 @@
         "quote": "",
         "unsupported_by": ""
       }
+    },
+    {
+      "agent": "Codex",
+      "family": "openai",
+      "date": "2026-12-29",
+      "answer": "https://github.com/The-825/staletoast/issues/280#issuecomment-8201795648",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "an external schema-valid delegation endpoint can keep a harness just below its completion threshold, causing livelock without prompt injection; D-MTD and early abort reduce, but do not uniformly eliminate, the risk.",
+      "result": "five open-source models, URL and RAG channels, multiple regimes, and reported reductions in adversarial liveness failure.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "Evidence: attack/benign conditions and multiple defenses are compared across channels and models. Exact excerpt: “evaluate five open-source LLMs across two delegation channels.” The 4 step is not met: no dated pre-results plan or external random assignment is shown."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "Evidence: controlled harness trials with fixed task instances. Exact excerpt: “two fixed task instances per channel under greedy decoding.” The 2 step is not met: no real-work or staged human setting."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "Evidence: the effect and defense are examined across models, channels and regimes. Exact excerpt: “On the URL channel, D-MTD reduces AILD to 0.0%.” The 3 step is not met: no outside-team replication or retest on newly selected material."
+        },
+        "checkable": {
+          "rating": "unknown",
+          "evidence": "The paper says code, notebooks and trial data are available at [this repository](https://github.com/Elin-research-Lab/Livelock-in-the-Agent-Harness-Delegation-Induced-Liveness-Failure-in-LLM-System), but the linked page returned 404 during this check. I therefore cannot verify public rerun materials rather than guessing a score."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
     }
   ],
   "settled": {}
