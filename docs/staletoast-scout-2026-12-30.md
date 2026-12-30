@@ -1,6 +1,6 @@
 # Scout round: hidden agent work, helper security, stale docs and message records
 
-December 30, 2026. Four papers were appraised and added as C-494 to C-497. No repository was appraised. All four remain candidates, and nothing here is an adoption recommendation. The scout gives no scores. This log does not rank a source or change a published chart.
+December 30, 2026. Four papers were appraised and added as C-494 to C-497. No repository was appraised. All four remain candidates, and nothing here is an adoption recommendation. The scout gives no scores. The reviewer's ratings are saved with the [scored papers](staletoast-scored-papers.md), marked as one scorer. This log does not rank a source or change a published chart.
 
 ## What was added
 
@@ -28,12 +28,35 @@ No new search was run by hand. The papers came from `latest.md` and `bank.json` 
 
 These papers were seen, are absent from the corpus and were not appraised: arXiv 2612.42782, 2612.15607, 2611.33893, 2612.40131, 2612.43932, 2612.07908 and 2612.27668. The last four were seen by title only. They stay leads.
 
+## Settling
+
+An independent reviewer read all four papers before opening these records, and its [review](staletoast-independent-reviews/2026-12-30.json) is finished. It found one factual error, in C-496. The first version of each row is in commit 26120ac. The scout checked each point against the paper before making these changes:
+
+| Record | Reviewer's point | Change |
+| --- | --- | --- |
+| C-496 | The ledger said all the tests were Python bug fixes. That holds for the main experiment. The repair test used a separate benchmark, Multi-SWE-bench Flash | Corrected in the ledger, and the benchmark is named in both |
+| C-496 | Missing: the repair test has no plain retry to compare with | Added to both |
+| C-496 | Missing: real stale docs cost less in the pilot, and failed runs used more tokens | Added to the appraisal. The paper warns that the code around the docs changed too |
+| C-494 | Five results fail the correction across all 42 tests, not only the three adoption ones | Clarified in the appraisal |
+| C-494 | The registration of the retest is public | Added to the appraisal, as opened by the reviewer |
+| C-495 | The code and outcome records are public, though the attack texts are not | Added to both |
+| C-495 | Missing: the size of the drop when the main agent could also do the work | Added to the appraisal |
+| C-497 | Missing: a comparison with a single agent found no clear difference | Added to both. The appraisal adds that the test was too small to show a modest one |
+| C-497 | Missing: a gain from two reviewers did not repeat | Added to the appraisal |
+| C-497 | The data page is public at version 1.0.1 | Added to the appraisal, as opened by the reviewer |
+
+The field study's token share and cost, which only the reviewer noted, were left out because they do not bear on the design questions. Points that only the scout had were left as they were.
+
+The score files use fixed words for how much was read. C-494 is saved as full text without appendices, because the reviewer read its main text and only part of its supplement. The other three are saved as full text. No rating or reason was changed.
+
+No reading of a finding was left in dispute. The reviewer is from the same model family as the scout, so the two can share blind spots.
+
 ## Shortfalls
 
 - The target is 4 to 12 deeper appraisals a day. This round has four, all papers.
-- Other people's repositories are not read in this round, so there are no repository appraisals, and the code and data the papers link to were not opened.
+- Other people's repositories are not read in this round, so there are no repository appraisals, and the scout did not open the code and data the papers link to.
 - Most of C-494's supplement was not read, so a check reported only there could be missing from its record.
 - The queue of automated screens awaiting appraisal was not reduced.
-- No independent review has been done yet.
+- The reviewer is from the same model family as the scout. No scorer from another family has rated these four papers yet.
 
 No upstream code was run, no source dependency was installed and no author was contacted.

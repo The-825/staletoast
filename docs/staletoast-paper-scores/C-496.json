@@ -1,0 +1,42 @@
+{
+  "id": "C-496",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.33345v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-30",
+      "answer": "https://github.com/The-825/staletoast/commit/3be82c75bcd39dc30c82d5cf30f4d5631224f151",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Out-of-date documentation makes coding agents fail more often and changes how they work even when they succeed.",
+      "result": "First-try success and behaviour on the same tasks with original and changed documentation.",
+      "ratings": {
+        "fair": {
+          "rating": 2,
+          "evidence": "The same tasks and code are run with original and changed documentation. The clean side is perfect by selection, no repeat of it is reported, and there are no intervals, so not 3."
+        },
+        "setting": {
+          "rating": 2,
+          "evidence": "SWE-bench tasks come from real issues in real projects. The stale documentation is made up."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "The drop shows on three agents and three benchmarks. All use one model."
+        },
+        "checkable": {
+          "rating": 2,
+          "evidence": "The benchmarks are public (SWE-bench Lite's page opened December 30). The paper links no code, changed documentation or run records of its own, so this is the low end of 2."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {}
+}
