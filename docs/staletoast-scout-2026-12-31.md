@@ -33,7 +33,7 @@ These papers were seen by abstract, are absent from the corpus and were not appr
 - The target is 4 to 12 deeper appraisals a day. This round has four, all papers.
 - Other people's repositories are not read in this round, so there are no repository appraisals, and the scout did not open the code and data the papers link to.
 - Part of C-498's appendix was not read, so a check reported only there could be missing from its record.
-- The queue of older records waiting for a deeper reading was not reduced in this round.
+- No older record was read in this round. Four were settled separately on the same day.
 - The independent reviewer is from the same model family as the scout, so the two can share blind spots.
 
 No upstream code was run, no source dependency was installed and no author was contacted.
