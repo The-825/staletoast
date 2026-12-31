@@ -1,0 +1,385 @@
+{
+  "review_date": "2026-12-31",
+  "pull_request": 288,
+  "scope": "C-498 to C-501, from the relay draft of December 31.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in eed7ff7.",
+  "reviewer": {
+    "agent": "Claude",
+    "model_family": "Claude (Anthropic)",
+    "wrote_the_records_under_review": false
+  },
+  "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, scout log, scoring issue or rating for these papers was opened.",
+  "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licence and submission date come from each abstract page on December 31. Each page listed v1 only. The Zenodo page was read through Firecrawl, and the SWE-chat dataset's status through the Hugging Face connector.",
+  "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
+  "comparison_with_scout": {
+    "covers": [
+      "C-498",
+      "C-499",
+      "C-500",
+      "C-501"
+    ],
+    "checked": "The ledger row, appraisal and priority entry for each paper, and the scout log, as they stand on this branch at 35e4e7c, against the same extracted text used for the reading above. The main claims and most of the numbers in the four rows and appraisals were looked up in the papers. Titles, first authors, versions, dates and licences match the arXiv pages.",
+    "not_checked": [
+      "The scout log's bank counts, its design question numbers and its list of papers not selected.",
+      "The reasons behind the priority ranks. Only the title, link, depth and state in each entry were compared."
+    ],
+    "errors": [
+      {
+        "record_id": "C-498",
+        "point": "The appraisal says the first benchmark's gain was 2.9 points, and that with a second run averaged in it was 2.2 at 2.6 times the cost, with the sign changing on 10 of 30 tasks. The 2.9 is from NL2Repo. The 2.2, the 2.6 times and the 10 of 30 tasks are from the second benchmark, ProgramBench, where the two runs gave 3.1 and 1.2 points. The sentence should name ProgramBench for those three figures."
+      },
+      {
+        "record_id": "C-498",
+        "point": "The appraisal says code written with helpers had a median of 20 files against 1. That holds for the oldest model in the three long-run tasks. With the newest model in the same table it was 26 against 21. The row should name the model, because the paper itself says newer single agents split their code more on their own."
+      },
+      {
+        "record_id": "C-499",
+        "point": "The appraisal says failure reports rose by a similar amount after edits to files that sessions do not load. The figures are 1.5 points (standard error 0.7) for the instruction file and 0.8 (0.8) for the unloaded files. The second is about half the first and cannot be told apart from zero. The paper only says the rise is not specific to loaded files. The row should give both figures."
+      }
+    ],
+    "differences": [
+      {
+        "record_id": "C-498",
+        "point": "The reviewer read all 50 pages. The scout read the article and part of the appendix, and says so."
+      },
+      {
+        "record_id": "C-498",
+        "point": "The reviewer reports the comparison of fresh sessions with resumed ones, ahead in the first hour in all six cases. The scout's record leaves it out. It matters because the paper finds a fresh single agent gains about as much as helpers do at equal cost from the same code."
+      },
+      {
+        "record_id": "C-498",
+        "point": "The reviewer adds that two of the paper's conclusions differ in the smaller repeat with Opus 5.5, and that handing work over lost 22.3 points on one task with another model. The scout mentions a small repeat without its result."
+      },
+      {
+        "record_id": "C-498",
+        "point": "The scout says cheaper helper models cost more and scored lower than one agent. That is right on both benchmarks, but on ProgramBench the cost was close, 6.08 against 5.69 dollars a run, and the paper calls it about the same."
+      },
+      {
+        "record_id": "C-499",
+        "point": "The scout gives the hand check of failure labels, about 70 percent upheld, the bounds for missing answers and the 1.0-point gap at the first tool call. The reviewer's reading left these out."
+      },
+      {
+        "record_id": "C-499",
+        "point": "The reviewer adds that unmeasured differences 1.8 times as strong as the measured ones would remove the gap, and that the lone agent got two tries against one."
+      },
+      {
+        "record_id": "C-499",
+        "point": "The scout says no code release was found. The reviewer adds that the SWE-chat dataset behind the study is gated on Hugging Face, so reading it takes a sign-in."
+      },
+      {
+        "record_id": "C-500",
+        "point": "The scout did not open the linked records. The reviewer opened the Zenodo page: it is public, and its README says one setting's task results are missing and product names were replaced."
+      },
+      {
+        "record_id": "C-500",
+        "point": "The scout reports that agents were told to use the libraries. The reviewer puts it as a gap in the comparison: the group with no library got no matching instruction, so the gain mixes the library with the instruction."
+      },
+      {
+        "record_id": "C-500",
+        "point": "The scout reports the stricter 50 percent cutoff, where three weaker settings still gained. The reviewer's reading left it out."
+      },
+      {
+        "record_id": "C-501",
+        "point": "The scout reports the cut-off signs behind the one clear gain (19 of the 21 problems debate won) and the smaller gain of 1.8 points once unread answers are left out. The reviewer mentions the cut-off analysis only as a limit."
+      },
+      {
+        "record_id": "C-501",
+        "point": "The scout reports that a correct agent facing three peers with the same wrong answer kept its own 18 percent of the time. The reviewer's reading left it out."
+      },
+      {
+        "record_id": "C-501",
+        "point": "The reviewer adds that people checked the answer reading on 50 hard outputs per question set for one model."
+      }
+    ],
+    "agreement": "Apart from the three errors above, the figures checked in the four ledger rows and appraisals match the papers. Both readings reach the same main conclusion for each paper: C-498 shows a small, uncertain gain at several times the cost, C-499 shows fewer failure reports but no fewer corrections without random assignment, C-500 shows few gains and all on one benchmark, and C-501 shows debate rarely beating an equal-call vote. Both leave all four as candidates.",
+    "reviewer_corrections": [
+      {
+        "record_id": "C-498",
+        "point": "The reading above gives the 7-point spread between runs and the 10 of 30 tasks without naming the benchmark. Both are from ProgramBench. The reading is left as committed."
+      },
+      {
+        "record_id": "C-499",
+        "point": "The reading above says failure labels held up better, with an agreement score of 0.84. That score compares two separate codings of the same messages, not the labels with those codings. The right comparison is that about 70% of labelled failures were upheld against 51% of labelled corrections. The reading and the ratings are left as committed."
+      },
+      {
+        "record_id": "C-501",
+        "point": "The reading above says the answer reader agreed with people on 80% of 100 hard outputs on MATH. The hard set was 100 outputs in all, 50 from each of two question sets. The reading is left as committed."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "record_id": "C-498",
+      "url": "https://arxiv.org/abs/2611.33893v1",
+      "version": "v1",
+      "submitted": "2026-11-25",
+      "licence": "CC BY 4.0",
+      "title": "When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction",
+      "read_depth": "All 50 pages, appendices included, as extracted text. Figures only as extracted text.",
+      "design": "Benchmark experiment. Codex working alone is compared with Codex using parallel subagents on 30 random tasks from NL2Repo and 30 from ProgramBench, ten per difficulty level, with GPT-5.6 Sol. ProgramBench is repeated with GPT-6 and GPT-6.1 Sol. A second part gives a single agent one sentence asking it to keep testing, on 16 hard tasks. A third runs three hard tasks for up to 20 hours. A smaller repeat uses Claude Code with Opus 5.5 on ten tasks per benchmark. One to three runs per setting.",
+      "directness": "Direct for building a whole repository from a specification or a reference program. Indirect for everyday edits to existing code.",
+      "horizon": "Single task runs, the longest up to 20 hours.",
+      "findings": [
+        "On NL2Repo the average score was 67.7 alone and 70.6 with subagents, a gain of 2.9 points (-3.3 to 8.4) at 3.8 times the cost.",
+        "On ProgramBench it was 76.2 against 77.4 with GPT-5.6, 69.5 against 71.0 with GPT-6 and 79.5 against 84.2 with GPT-6.1. The last gain came at 2.6 times the cost, and one task supplied about 2.5 of its points.",
+        "Two runs of the same setting differ by about 7 points, more than the average gain. On 10 of 30 tasks the gain changed sign between runs.",
+        "At equal cost the single agent matched or beat the subagent setup on average.",
+        "On 16 hard ProgramBench tasks the gain fell from 8.8 to 6.0 to 2.8 points across the three model versions. One added sentence asking a single agent to keep testing gave 6.7, 0.8 and -1.5 points.",
+        "In the 20-hour runs, starting fresh sessions one after another was ahead in the first hour in all six comparisons. Subagents were clearly better at equal cost on one task of three."
+      ],
+      "limits": [
+        "One to three runs per setting, and intervals that include zero for the main averages.",
+        "The three long-run tasks were not a random sample. One was picked for having the largest gain.",
+        "The link between modular code and better scores is observed, not tested.",
+        "Asking an agent to keep testing relies on a reference program that most projects do not have. With visible tests on one task the difference disappeared.",
+        "The extended subagent runs also got an instruction to write modular code, so the two are not fully separated."
+      ],
+      "does_not_show": [
+        "That subagents help on ordinary maintenance work.",
+        "That the same limits apply to other agent tools. Two other models never handed work over at all.",
+        "That modular code causes the better scores."
+      ],
+      "contrary_evidence": [
+        "With Opus 5.5 on NL2Repo the single agent ended higher, 94.4 against 90.5, mostly because of one task.",
+        "With GLM-5.3, handing work over lost 22.3 points on one task."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-31",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "all 50 pages as extracted text",
+        "claim": "Parallel subagents add a small average gain in repository building at several times the cost, and help mainly in a few recognisable situations.",
+        "result": "Scores for one agent and for subagents on the same 60 tasks, with cost, then repeated on ProgramBench with two later models.",
+        "ratings": {
+          "fair": {
+            "rating": 3,
+            "evidence": "The single agent is given a fair chance: compared at equal cost, with a testing prompt, and as a chain of fresh sessions. Cost and failures are shown for both. No dated public plan, and no random assignment is claimed."
+          },
+          "setting": {
+            "rating": 2,
+            "evidence": "NL2Repo and ProgramBench are built from real repositories and programs. No people were doing their own work."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "The small average gain appears on two task sets and with three model versions. The authors chose the long-run tasks after the first results, so not 3."
+          },
+          "checkable": {
+            "rating": "unknown",
+            "evidence": "The paper says its materials will be released in a public GitHub repository and gives the address. This review does not open other people's repositories, so the link was not checked."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "We also observe similar patterns in a smaller replication with Opus 5.5 on Claude Code.",
+          "unsupported_by": "The paper's own comparison table says two of its conclusions differ in that repeat. The single agent also ended higher on NL2Repo, each setting ran once on ten tasks per benchmark, and the fresh-session runs were not repeated."
+        }
+      }
+    },
+    {
+      "record_id": "C-499",
+      "url": "https://arxiv.org/abs/2612.09314v1",
+      "version": "v1",
+      "submitted": "2026-12-06",
+      "licence": "CC BY 4.0",
+      "title": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight",
+      "read_depth": "All 23 pages as extracted text. Figures only as extracted text.",
+      "design": "Observational study of Claude Code sessions in the SWE-chat dataset, collected by other researchers: 45,471 requests in 5,719 sessions from 463 developers and 513 repositories. In 6,040 requests (13.3%) the agent handed work to subagents. The outcome is a language model's label of the developer's next message, such as a report that something failed. Regressions compare requests by the same developer in the same setting, within a session and at the same point of the work.",
+      "directness": "Direct for developers using one coding agent on their own projects. Indirect for organisations, which the title and abstract also speak to.",
+      "horizon": "January to September 2026.",
+      "findings": [
+        "Developers reported a failure after 6.3% of delegated requests and 9.2% of the rest. With controls the gap is 1.8 points, about a fifth of the 8.8% average, and 1.4 within a session.",
+        "Corrections of direction did not change: up 1%, with a range from -2.9% to 5.0%.",
+        "A delegated request took 4.4 times the time, 6.3 times the steps and 2.2 times the tokens. That is about one fewer failure report per 54 delegated requests.",
+        "Asking a lone agent again did better than delegating once: 97.0% were settled within two tries against 93.1% for one delegated try.",
+        "Sessions that followed an edit to the agent's instruction file had 1.5 points more failure reports (standard error 0.7). Edits to documents the agent never loads were followed by 0.8 more (0.8)."
+      ],
+      "limits": [
+        "The agent chose when to delegate. Nothing was assigned at random, and unmeasured differences 1.8 times as strong as the measured ones would remove the gap.",
+        "Only 51% of the audited correction labels were really changes of direction, so a flat result there says little. Failure labels held up better, with an agreement score of 0.84.",
+        "The retry comparison gives the lone agent two tries and the person's feedback, and the delegated one only a single try.",
+        "Usage records are missing for 46% of hand-offs, and subagent token counts are lower bounds.",
+        "The split between spotting errors and setting direction was formed after the first comparisons.",
+        "Developers who publish their sessions, using one family of agents."
+      ],
+      "does_not_show": [
+        "That delegated code was more correct. The code was never checked.",
+        "Why failure reports fall. What subagents reported back was not coded.",
+        "That teams of agents in organisations hit the same limit."
+      ],
+      "contrary_evidence": [
+        "In the first two requests of a session the gain was absent (-0.1 points).",
+        "Whether the last test run failed did not change (0.3 points, standard error 0.8)."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-31",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "all 23 pages as extracted text",
+        "claim": "Handing work to subagents lowers the failures developers report but not the corrections they give, and asking a lone agent again does better for less.",
+        "result": "Failure reports and corrections after delegated and other requests by the same developers, and success within two tries.",
+        "ratings": {
+          "fair": {
+            "rating": 3,
+            "evidence": "Delegation is set against a lone agent asked again and against requests with a similar budget, with cost, failures and ranges shown. The agent chose when to delegate and there is no dated plan, so not 4."
+          },
+          "setting": {
+            "rating": 4,
+            "evidence": "Developers' own work in their own repositories, January to September 2026."
+          },
+          "holds": {
+            "rating": 1,
+            "evidence": "Many checks and several comparisons, all on the same dataset. No separate group or second agent family."
+          },
+          "checkable": {
+            "rating": 1,
+            "evidence": "The method is described, but the paper links no code or data of its own. The SWE-chat dataset it uses is gated on Hugging Face (page checked December 31): a person has to sign in and accept conditions."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "Agent teams take over part of detection, not direction: collective intelligence among agents stops at the criteria the person holds, and the yardstick for agent teams in organizations is the person’s option to ask again.",
+          "unsupported_by": "The study never observed the criteria people hold or what subagents reported. The direction result rests on a label that was right about half the time, and the data are individual developers with one agent family, not organisations."
+        }
+      }
+    },
+    {
+      "record_id": "C-500",
+      "url": "https://arxiv.org/abs/2612.26833v1",
+      "version": "v1",
+      "submitted": "2026-12-16",
+      "licence": "CC BY 4.0",
+      "title": "When Skill Libraries Help Coding Agents: Lessons for Practice",
+      "read_depth": "All 12 pages as extracted text, plus the Zenodo page and the README shown there. The archive's files were not downloaded.",
+      "design": "Benchmark experiment. Three public skill libraries are each compared with no library, across three open models, two agent tools and three benchmarks, giving 54 settings with one run each. The authors check whether a skill was picked, whether it was followed and how much of the task the benchmark grades. They then edit three libraries to test that diagnosis.",
+      "directness": "Direct for teams choosing a ready-made skill library for coding agents. Indirect for skills written for one project, which were not tested.",
+      "horizon": "Single task runs.",
+      "findings": [
+        "Nine of 54 settings gained significantly, all on SWE-bench Verified. None declined significantly.",
+        "Input use rose 1.1 to 2.9 times, by the authors' estimate. A median of 20% of tasks changed outcome in one direction or the other.",
+        "Of eleven settings where all three conditions passed 30%, eight gained. Of the 43 with a weaker one, one did.",
+        "Making skills easier to find raised use from 22% to 80% and following from 32% to 86%, with a gain of 1.8 points that was not significant.",
+        "Widening one library's checking step gained 11.3 points over the original library and 9.2 over no library on SWE-bench Pro with one model. It used a median of 124 tool calls, against 65 and 39."
+      ],
+      "limits": [
+        "Each setting ran once.",
+        "Every setting with all three conditions met is on the same benchmark, so the conditions cannot be told apart from the benchmark.",
+        "The 30% line was chosen by exploring the data.",
+        "The group with no library was not told to do anything comparable, and no group was given the same extra effort. More effort alone could explain part of the 11.3 points.",
+        "Up to 44 of 500 tasks are missing for one model, and one agent tool is not named."
+      ],
+      "does_not_show": [
+        "That the three conditions cause the gains.",
+        "That a wider checking step helps beyond the one setting where it gained significantly.",
+        "That skills written for a team's own code behave the same way."
+      ],
+      "contrary_evidence": [
+        "The widened library gained 0.2 points on SWE-bench Verified. On Terminal-bench its 9.0-point lead over the original was not significant."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-31",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "all 12 pages as extracted text and the Zenodo page",
+        "claim": "Skill libraries rarely raise coding agents' success, and do so when skills are found, followed and matched to what is checked.",
+        "result": "Success with and without each library in 54 settings, sorted by the three conditions.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "Every setting is measured with no library, and edited libraries against the originals, with effort shown. No comparison gives an agent the same extra effort without a library, so the strongest practical alternative is missing."
+          },
+          "setting": {
+            "rating": 2,
+            "evidence": "SWE-bench Verified and Pro are built from real project issues. Agents worked alone."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "The main result, that few settings gain, repeats across three models, two agent tools and three benchmarks. The gain from widening the check was significant in only one setting."
+          },
+          "checkable": {
+            "rating": 2,
+            "evidence": "The Zenodo archive (10.5281/zenodo.23603765, v1) is public and lists outcomes for each task, prompts, libraries and the diagnostic tool. Its README says one setting's task results are missing and product names were replaced, so not everything needed is there. Its files were not opened."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "Examining these outcomes through the three conditions reveals that significant gains occur in when all three are sufficiently supported.",
+          "unsupported_by": "Three of the eleven supported settings did not gain, one weaker setting did, and all eleven are on the same benchmark. The quote keeps the paper's own wording."
+        }
+      }
+    },
+    {
+      "record_id": "C-501",
+      "url": "https://arxiv.org/abs/2612.04570v1",
+      "version": "v1",
+      "submitted": "2026-12-02",
+      "licence": "CC BY 4.0",
+      "title": "Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error",
+      "read_depth": "All 22 pages, appendices included, as extracted text. Figures only as extracted text.",
+      "design": "Benchmark experiment. Four published debate setups are run again, then new tests use six open models of 7 to 27 billion parameters on MATH, MMLU-Pro and SuperGPQA. Five agents debating over four rounds are compared with a vote over 20 separate answers, the same number of model calls, and with agents that revise their own answers without seeing others. 300 to 600 problems per setting.",
+      "directness": "Direct for questions with one checkable answer. Indirect for agents that use tools, write code or work over many steps.",
+      "horizon": "Single questions.",
+      "findings": [
+        "A repaired answer reader turned one published setup's 5.4-point loss into a 0.4-point gain. Fixing repeated random seeds, a missing chat marker and the reader turned another's 10.0-point gain into a 3.9-point loss.",
+        "Debate beat the equal-call vote in one setting only: Qwen3.8 on MATH, by 3.1 points (1.7 to 4.7). With twice the output limit the gain was 0.5 (-0.2 to 1.3).",
+        "In that setting debate did no better than private revision: -0.1 points (-0.8 to 0.7).",
+        "Qwen2.5 lost 6.5 points on MATH (-10.3 to -2.9). SuperGPQA showed no detectable gain.",
+        "Debate read 7 to 27 times as much input for the same number of calls."
+      ],
+      "limits": [
+        "Small and mid-sized open models with their thinking mode off.",
+        "People checked the answer reading for one model only. On MATH the reader agreed with them on 80% of 100 hard outputs.",
+        "Equal calls are not equal computing cost.",
+        "The split into causes, the bridge analysis and the cut-off analysis were developed after results were seen.",
+        "One author."
+      ],
+      "does_not_show": [
+        "That debate fails on open-ended or multi-step work.",
+        "That larger models with thinking on behave the same way.",
+        "That every published debate result has the same faults. Four setups were re-run."
+      ],
+      "contrary_evidence": [
+        "Weaker models often gained from stronger peers. One gained 44.8 points on MATH."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2026-12-31",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "all 22 pages as extracted text",
+        "claim": "Debate between copies of a model rarely beats voting over the same number of separate answers, and measuring errors explain some earlier results.",
+        "result": "Accuracy of debate, equal-call voting and private revision on the same problems, with ranges.",
+        "ratings": {
+          "fair": {
+            "rating": 3,
+            "evidence": "Debate is set against a vote with the same number of calls and against matched private revision, with ranges and computing cost shown. The paper says its plans were fixed in advance, but they are not public, so not 4."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "Exam-style math and multiple-choice questions."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "The lack of a gain repeats across models and across three question sets. The later retest used unused problems from the same set, so not 3."
+          },
+          "checkable": {
+            "rating": 1,
+            "evidence": "The method is described in detail. Code, prompts, plans and raw outputs are only promised, with no link."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    }
+  ]
+}

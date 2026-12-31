@@ -1,0 +1,42 @@
+{
+  "id": "C-500",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.26833v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-31",
+      "answer": "https://github.com/The-825/staletoast/commit/eed7ff7478efa3cf4a3a07418d50e6dcd4204cc1",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Skill libraries rarely raise coding agents' success, and do so when skills are found, followed and matched to what is checked.",
+      "result": "Success with and without each library in 54 settings, sorted by the three conditions.",
+      "ratings": {
+        "fair": {
+          "rating": 2,
+          "evidence": "Every setting is measured with no library, and edited libraries against the originals, with effort shown. No comparison gives an agent the same extra effort without a library, so the strongest practical alternative is missing."
+        },
+        "setting": {
+          "rating": 2,
+          "evidence": "SWE-bench Verified and Pro are built from real project issues. Agents worked alone."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "The main result, that few settings gain, repeats across three models, two agent tools and three benchmarks. The gain from widening the check was significant in only one setting."
+        },
+        "checkable": {
+          "rating": 2,
+          "evidence": "The Zenodo archive (10.5281/zenodo.23603765, v1) is public and lists outcomes for each task, prompts, libraries and the diagnostic tool. Its README says one setting's task results are missing and product names were replaced, so not everything needed is there. Its files were not opened."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "Examining these outcomes through the three conditions reveals that significant gains occur in when all three are sufficiently supported.",
+        "unsupported_by": "Three of the eleven supported settings did not gain, one weaker setting did, and all eleven are on the same benchmark. The quote keeps the paper's own wording."
+      }
+    }
+  ],
+  "settled": {}
+}
