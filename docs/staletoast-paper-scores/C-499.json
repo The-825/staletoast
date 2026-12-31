@@ -1,0 +1,42 @@
+{
+  "id": "C-499",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.09314v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-31",
+      "answer": "https://github.com/The-825/staletoast/commit/eed7ff7478efa3cf4a3a07418d50e6dcd4204cc1",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Handing work to subagents lowers the failures developers report but not the corrections they give, and asking a lone agent again does better for less.",
+      "result": "Failure reports and corrections after delegated and other requests by the same developers, and success within two tries.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "Delegation is set against a lone agent asked again and against requests with a similar budget, with cost, failures and ranges shown. The agent chose when to delegate and there is no dated plan, so not 4."
+        },
+        "setting": {
+          "rating": 4,
+          "evidence": "Developers' own work in their own repositories, January to September 2026."
+        },
+        "holds": {
+          "rating": 1,
+          "evidence": "Many checks and several comparisons, all on the same dataset. No separate group or second agent family."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "The method is described, but the paper links no code or data of its own. The SWE-chat dataset it uses is gated on Hugging Face (page checked December 31): a person has to sign in and accept conditions."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "Agent teams take over part of detection, not direction: collective intelligence among agents stops at the criteria the person holds, and the yardstick for agent teams in organizations is the person’s option to ask again.",
+        "unsupported_by": "The study never observed the criteria people hold or what subagents reported. The direction result rests on a label that was right about half the time, and the data are individual developers with one agent family, not organisations."
+      }
+    }
+  ],
+  "settled": {}
+}
