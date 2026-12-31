@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "4d8ce4bb328d2444c66be09caba508816245241a96573000e7733e31b274c26f",
-  "appraisal_source_sha256": "680cfce535836d3b36d48be80b16a80c6ba5cb2dc31ccc7ea929641162b62d79",
+  "research_source_sha256": "8835e259b6b632175c89dbab9fca76a816ebc09fabcb37d9215082476f2c0aa2",
+  "appraisal_source_sha256": "4ea86f3010d342890f9d859a2d142e659d15b9c13959a9f08b70ca6ae626a190",
   "repository_source_sha256": "fa83db28ad3b4993baad1b2e45845404cbb6d6b7ab4cd11b40973a8d69ff3f36",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -4108,6 +4108,26 @@
       "priority_claim": "unknown"
     },
     {
+      "id": "C-499",
+      "title": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight",
+      "url": "https://arxiv.org/abs/2612.09314v1",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "CHEN-TEAM-DELEGATION",
+      "horizon": "longitudinal",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 58,
+      "priority_key": [
+        17,
+        1,
+        0
+      ],
+      "priority_claim": "unknown"
+    },
+    {
       "id": "C-066",
       "title": "Comparing Zealous and Restrained AI Recommendations in a Real-World Human-AI Collaboration Task",
       "url": "https://arxiv.org/abs/2410.11860v1",
@@ -4134,6 +4154,26 @@
       "claims": [],
       "directness": "D2 adjacent",
       "family": "WANG-ANTI-PERSISTENCE",
+      "horizon": "repeated",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 59,
+      "priority_key": [
+        17,
+        1,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "C-498",
+      "title": "When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction",
+      "url": "https://arxiv.org/abs/2611.33893v1",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "LYU-PARALLEL-SUBAGENTS",
       "horizon": "repeated",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",
@@ -4314,6 +4354,26 @@
       "claims": [],
       "directness": "D2 adjacent",
       "family": "XU-STALE-FILE-PRECEDENCE",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 60,
+      "priority_key": [
+        17,
+        1,
+        2
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "C-500",
+      "title": "When Skill Libraries Help Coding Agents: Lessons for Practice",
+      "url": "https://arxiv.org/abs/2612.26833v1",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "THANGARAJAH-SKILL-LIBRARIES",
       "horizon": "single",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",
@@ -4634,6 +4694,26 @@
       "claims": [],
       "directness": "D2 adjacent",
       "family": "WANG-OBSERVABILITY-GAP",
+      "horizon": "short sequence",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 64,
+      "priority_key": [
+        17,
+        1,
+        6
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "C-501",
+      "title": "Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error",
+      "url": "https://arxiv.org/abs/2612.04570v1",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "LIAN-DEBATE-VS-SAMPLING",
       "horizon": "short sequence",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",
