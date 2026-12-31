@@ -2,8 +2,8 @@
   "review_date": "2026-12-31",
   "pull_request": 288,
   "scope": "C-498 to C-501, from the relay draft of December 31.",
-  "status": "reading only",
-  "status_note": "This commit holds the reviewer's own reading and ratings. The comparison with the scout's records follows in a later commit.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in eed7ff7.",
   "reviewer": {
     "agent": "Claude",
     "model_family": "Claude (Anthropic)",
@@ -12,7 +12,102 @@
   "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, scout log, scoring issue or rating for these papers was opened.",
   "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licence and submission date come from each abstract page on December 31. Each page listed v1 only. The Zenodo page was read through Firecrawl, and the SWE-chat dataset's status through the Hugging Face connector.",
   "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
-  "comparison_with_scout": {},
+  "comparison_with_scout": {
+    "covers": [
+      "C-498",
+      "C-499",
+      "C-500",
+      "C-501"
+    ],
+    "checked": "The ledger row, appraisal and priority entry for each paper, and the scout log, as they stand on this branch at 35e4e7c, against the same extracted text used for the reading above. The main claims and most of the numbers in the four rows and appraisals were looked up in the papers. Titles, first authors, versions, dates and licences match the arXiv pages.",
+    "not_checked": [
+      "The scout log's bank counts, its design question numbers and its list of papers not selected.",
+      "The reasons behind the priority ranks. Only the title, link, depth and state in each entry were compared."
+    ],
+    "errors": [
+      {
+        "record_id": "C-498",
+        "point": "The appraisal says the first benchmark's gain was 2.9 points, and that with a second run averaged in it was 2.2 at 2.6 times the cost, with the sign changing on 10 of 30 tasks. The 2.9 is from NL2Repo. The 2.2, the 2.6 times and the 10 of 30 tasks are from the second benchmark, ProgramBench, where the two runs gave 3.1 and 1.2 points. The sentence should name ProgramBench for those three figures."
+      },
+      {
+        "record_id": "C-498",
+        "point": "The appraisal says code written with helpers had a median of 20 files against 1. That holds for the oldest model in the three long-run tasks. With the newest model in the same table it was 26 against 21. The row should name the model, because the paper itself says newer single agents split their code more on their own."
+      },
+      {
+        "record_id": "C-499",
+        "point": "The appraisal says failure reports rose by a similar amount after edits to files that sessions do not load. The figures are 1.5 points (standard error 0.7) for the instruction file and 0.8 (0.8) for the unloaded files. The second is about half the first and cannot be told apart from zero. The paper only says the rise is not specific to loaded files. The row should give both figures."
+      }
+    ],
+    "differences": [
+      {
+        "record_id": "C-498",
+        "point": "The reviewer read all 50 pages. The scout read the article and part of the appendix, and says so."
+      },
+      {
+        "record_id": "C-498",
+        "point": "The reviewer reports the comparison of fresh sessions with resumed ones, ahead in the first hour in all six cases. The scout's record leaves it out. It matters because the paper finds a fresh single agent gains about as much as helpers do at equal cost from the same code."
+      },
+      {
+        "record_id": "C-498",
+        "point": "The reviewer adds that two of the paper's conclusions differ in the smaller repeat with Opus 5.5, and that handing work over lost 22.3 points on one task with another model. The scout mentions a small repeat without its result."
+      },
+      {
+        "record_id": "C-498",
+        "point": "The scout says cheaper helper models cost more and scored lower than one agent. That is right on both benchmarks, but on ProgramBench the cost was close, 6.08 against 5.69 dollars a run, and the paper calls it about the same."
+      },
+      {
+        "record_id": "C-499",
+        "point": "The scout gives the hand check of failure labels, about 70 percent upheld, the bounds for missing answers and the 1.0-point gap at the first tool call. The reviewer's reading left these out."
+      },
+      {
+        "record_id": "C-499",
+        "point": "The reviewer adds that unmeasured differences 1.8 times as strong as the measured ones would remove the gap, and that the lone agent got two tries against one."
+      },
+      {
+        "record_id": "C-499",
+        "point": "The scout says no code release was found. The reviewer adds that the SWE-chat dataset behind the study is gated on Hugging Face, so reading it takes a sign-in."
+      },
+      {
+        "record_id": "C-500",
+        "point": "The scout did not open the linked records. The reviewer opened the Zenodo page: it is public, and its README says one setting's task results are missing and product names were replaced."
+      },
+      {
+        "record_id": "C-500",
+        "point": "The scout reports that agents were told to use the libraries. The reviewer puts it as a gap in the comparison: the group with no library got no matching instruction, so the gain mixes the library with the instruction."
+      },
+      {
+        "record_id": "C-500",
+        "point": "The scout reports the stricter 50 percent cutoff, where three weaker settings still gained. The reviewer's reading left it out."
+      },
+      {
+        "record_id": "C-501",
+        "point": "The scout reports the cut-off signs behind the one clear gain (19 of the 21 problems debate won) and the smaller gain of 1.8 points once unread answers are left out. The reviewer mentions the cut-off analysis only as a limit."
+      },
+      {
+        "record_id": "C-501",
+        "point": "The scout reports that a correct agent facing three peers with the same wrong answer kept its own 18 percent of the time. The reviewer's reading left it out."
+      },
+      {
+        "record_id": "C-501",
+        "point": "The reviewer adds that people checked the answer reading on 50 hard outputs per question set for one model."
+      }
+    ],
+    "agreement": "Apart from the three errors above, the figures checked in the four ledger rows and appraisals match the papers. Both readings reach the same main conclusion for each paper: C-498 shows a small, uncertain gain at several times the cost, C-499 shows fewer failure reports but no fewer corrections without random assignment, C-500 shows few gains and all on one benchmark, and C-501 shows debate rarely beating an equal-call vote. Both leave all four as candidates.",
+    "reviewer_corrections": [
+      {
+        "record_id": "C-498",
+        "point": "The reading above gives the 7-point spread between runs and the 10 of 30 tasks without naming the benchmark. Both are from ProgramBench. The reading is left as committed."
+      },
+      {
+        "record_id": "C-499",
+        "point": "The reading above says failure labels held up better, with an agreement score of 0.84. That score compares two separate codings of the same messages, not the labels with those codings. The right comparison is that about 70% of labelled failures were upheld against 51% of labelled corrections. The reading and the ratings are left as committed."
+      },
+      {
+        "record_id": "C-501",
+        "point": "The reading above says the answer reader agreed with people on 80% of 100 hard outputs on MATH. The hard set was 100 outputs in all, 50 from each of two question sets. The reading is left as committed."
+      }
+    ]
+  },
   "sources": [
     {
       "record_id": "C-498",
