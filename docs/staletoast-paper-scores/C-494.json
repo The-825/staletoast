@@ -1,0 +1,42 @@
+{
+  "id": "C-494",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.41889v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-30",
+      "answer": "https://github.com/The-825/staletoast/commit/129e4daa9bb0015491f24a0b7777b45b2bb1f118",
+      "saw_other_rating": false,
+      "read": "full text without appendices",
+      "claim": "Counting agent pull requests opened from people's accounts as human work inflates the measured effect of adopting a coding agent.",
+      "result": "The same effect estimated with and without the recorded agent pull requests on the same projects, then again on new projects.",
+      "ratings": {
+        "fair": {
+          "rating": 4,
+          "evidence": "The two ways of counting are run on the same projects, with intervals. The OSF registration (xy5us) is public, dated December 24, 2026, and states the main test and how to read it before the new projects' pull requests were collected."
+        },
+        "setting": {
+          "rating": 4,
+          "evidence": "Developers' own pull requests in public projects over 15 months."
+        },
+        "holds": {
+          "rating": 3,
+          "evidence": "The error was tested again on projects of a different size, chosen after the method and plan were fixed. Same authors, so not 4."
+        },
+        "checkable": {
+          "rating": 2,
+          "evidence": "All seven OSF registrations are public (xy5us, krwtn, 3vdsb, wzv67, xd623, yfr5g and vt2k3), and so are the Hugging Face pages of both datasets, AIDev and CodAGE. The replication package is only promised on acceptance. The files inside the OSF archives were not opened."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {}
+}

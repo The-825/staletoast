@@ -1,0 +1,42 @@
+{
+  "id": "C-041",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2112.12387v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-30",
+      "answer": "https://github.com/The-825/staletoast/commit/157aa1b8cd3e00300e0b4ad8a198a4d445ca10a9",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "How an AI's suggestions are timed and explained changes how well UX evaluators find problems in test videos.",
+      "result": "Problems found, recall, false suggestions accepted and time spent, compared across the four versions with the same videos.",
+      "ratings": {
+        "fair": {
+          "rating": 4,
+          "evidence": "Four versions with the same simulated AI are compared, with time and accepted false suggestions shown for each. People were randomly assigned to explanations or none, and timing order was balanced. Standard errors are given. There is no group without AI, so this rating covers only the comparison between versions."
+        },
+        "setting": {
+          "rating": 2,
+          "evidence": "Practising evaluators did a staged task on supplied videos in one online session."
+        },
+        "holds": {
+          "rating": 0,
+          "evidence": "One study with one group. The two videos are analysed together, so nothing is shown twice."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "The method is described in detail. The paper gives no link to its videos, tool, logs or analysis code, and the arXiv page lists no attached files."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "Specifically, AI with explanations, regardless of being presented synchronously or asynchronously, helped to improve UX evaluators’ performance of and engagement in their analysis, as well as perception of the tool (e.g., understanding and satisfaction), compared to the baseline AI (i.e., asynchronous AI without explanations); when without explanations, synchronous AI improved UX evaluators’ performance and engagement more than the asynchronous baseline AI.",
+        "unsupported_by": "Section 5.1 found no main effect of explanations on problems found, precision or recall, and reports no significant direct comparison of the explained versions with the baseline. The satisfaction effect was not significant (p = 0.20)."
+      }
+    }
+  ],
+  "settled": {}
+}

@@ -1,0 +1,42 @@
+{
+  "id": "C-067",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2404.00634v2",
+  "version": "v2",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-30",
+      "answer": "https://github.com/The-825/staletoast/commit/157aa1b8cd3e00300e0b4ad8a198a4d445ca10a9",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "A human-like look lowers people's agreement with an AI adviser, and the wording of the advice does not matter.",
+      "result": "A difference in agreement between the versions that holds across the samples analysed.",
+      "ratings": {
+        "fair": {
+          "rating": 2,
+          "evidence": "The versions are compared on the same task and the same measure, against a plain AI and neutral wording, with random assignment and 90% intervals. Only agreement is reported, not decision quality, errors or time, so the step at 3 is not met."
+        },
+        "setting": {
+          "rating": 2,
+          "evidence": "Real people in a staged online task, acting as recruiters."
+        },
+        "holds": {
+          "rating": 0,
+          "evidence": "Seen once. The effect does not appear in the paper's two wider samples."
+        },
+        "checkable": {
+          "rating": 2,
+          "evidence": "The candidate data is a public Kaggle set of 215 rows, dedicated to the public domain, and its rows can be read without signing in. No link to the study's own responses or analysis code is given."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "In contrast, anthropomorphism significantly affected subjects’ agreement with AI recommendations.",
+        "unsupported_by": "The effect has p = 0.079 with a 0.10 cutoff, only among people who passed both attention checks. In the two wider samples p is 0.226 and 0.236, and whether people saw the AI as human-like was not measured."
+      }
+    }
+  ],
+  "settled": {}
+}
