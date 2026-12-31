@@ -1,0 +1,42 @@
+{
+  "id": "C-044",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2212.03980v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-30",
+      "answer": "https://github.com/The-825/staletoast/commit/157aa1b8cd3e00300e0b4ad8a198a4d445ca10a9",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Attackers could drain both the computing power and the human attention of a human-AI team with inputs built to be uncertain.",
+      "result": "A working attack, or a test in which people and a model both get worse under it. The paper has neither.",
+      "ratings": {
+        "fair": {
+          "rating": 0,
+          "evidence": "Nothing is compared."
+        },
+        "setting": {
+          "rating": 0,
+          "evidence": "Argued with imagined scenes. No team or system was observed."
+        },
+        "holds": {
+          "rating": 0,
+          "evidence": "There is no result to repeat."
+        },
+        "checkable": {
+          "rating": 0,
+          "evidence": "It is an argument with no study method, data or code to check."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "This article highlights how DDoD attacks can have severe consequences on the performance of collaborative Human-AI teams and calls for active crossdisciplinary research on this emerging topic.",
+        "unsupported_by": "No attack was run and no performance was measured. The section just before lists how far teams are vulnerable as an open question."
+      }
+    }
+  ],
+  "settled": {}
+}
