@@ -1,0 +1,281 @@
+{
+  "review_date": "2027-01-01",
+  "pull_request": 292,
+  "scope": "C-031, C-034, C-051 and C-056, from the backlog reading draft of January 1.",
+  "status": "reading_committed",
+  "status_note": "The reading and ratings are finished. The comparison with the scout's records comes in the next commit.",
+  "reviewer": {
+    "agent": "Claude",
+    "model_family": "Claude (Anthropic)",
+    "wrote_the_records_under_review": false
+  },
+  "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, reading entry, scout log, scoring issue or rating for these papers was opened. The description also held a short table describing each paper, and the reviewer saw the start of each entry before reading them. It called C-031 a critical review, C-034 a method paper, C-051 a workshop position paper and C-056 two randomized studies. It gave no ratings.",
+  "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licences and dates come from each abstract page on January 1. Each paper's latest listed version was read. The OSF pages for C-056 and the UCI dataset pages for C-034 were read through Firecrawl.",
+  "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
+  "comparison_with_scout": null,
+  "sources": [
+    {
+      "record_id": "C-031",
+      "url": "https://arxiv.org/abs/2206.13202v2",
+      "version": "v2",
+      "submitted": "2022-06-27, this version 2022-07-13",
+      "licence": "arXiv nonexclusive-distrib 1.0",
+      "title": "Human-AI Collaboration in Decision-Making: Beyond Learning to Defer",
+      "read_depth": "All 6 pages, appendices included where there are any, as extracted text. Figures only as extracted text.",
+      "design": "Critical review and position paper for an ICML 2022 workshop, with fraud detection as the running example. It gives no search method, runs no experiment and reports no data.",
+      "directness": "Direct for someone weighing whether to train a system that hands cases to people. Indirect for any claim about results.",
+      "horizon": "None. It is an argument, written in 2022.",
+      "findings": [
+        "It argues that learning to defer needs a human prediction for every training case, which real records rarely have.",
+        "It argues that training the classifier and the handoff together leaves the classifier untested on the cases it hands over, so it cannot advise the person or cover when nobody is free.",
+        "It says most methods ignore limits on how many cases people can take, and some leave out fairness.",
+        "It notes that records often show an outcome only for the decisions that were made, and that methods do not plan for conditions that change.",
+        "It suggests reinforcement learning with partial information, training in steps and explicit planning of human capacity."
+      ],
+      "limits": [
+        "Nothing is tested, including the alternative it prefers.",
+        "The choice of papers is not explained.",
+        "The authors include a company that sells fraud detection, which is also the example.",
+        "Methods from after mid 2022 are not covered."
+      ],
+      "does_not_show": [
+        "That the seven problems reduce results in practice, or by how much.",
+        "That training in steps works better. The paper says results of that setup are not shown."
+      ],
+      "contrary_evidence": [
+        "It cites work that fills in missing human predictions and work that learns from partial outcomes, which answer part of its first complaint."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2027-01-01",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "all 6 pages as extracted text",
+        "claim": "Learning to defer rests on requirements that real decision settings rarely meet.",
+        "result": "An argument from the literature with one running example.",
+        "ratings": {
+          "fair": {
+            "rating": 0,
+            "evidence": "Nothing is compared. The paper argues from other work."
+          },
+          "setting": {
+            "rating": 0,
+            "evidence": "Fraud detection is described as an example. Nothing was run or observed."
+          },
+          "holds": {
+            "rating": 0,
+            "evidence": "No finding is produced that could be seen again."
+          },
+          "checkable": {
+            "rating": 0,
+            "evidence": "There is no data, code or review method to check. The paper does not say how it chose the work it discusses."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    },
+    {
+      "record_id": "C-034",
+      "url": "https://arxiv.org/abs/2302.02944v2",
+      "version": "v2",
+      "submitted": "2023-02-06, this version 2025-11-03",
+      "licence": "CC BY 4.0",
+      "title": "Learning Complementary Policies for Human-AI Teams",
+      "read_depth": "All 30 pages, appendices included where there are any, as extracted text. Figures only as extracted text.",
+      "design": "Method paper with proofs. From records of past human decisions it learns both an AI policy and a rule for who decides each case, using an estimator meant to survive one wrong model. Tests use synthetic data, infant health data with simulated people and outcomes, 3,025 purchase decisions from human shopping demonstrations, and three public datasets with simulated people.",
+      "directness": "Direct for routing cases between people and a system from past records. Indirect for a live team.",
+      "horizon": "None. All tests use past or simulated decisions.",
+      "findings": [
+        "In the synthetic test the full method scored 7.01 and 6.91 under two kinds of model error. The closest version without the safeguard scored 5.41 and 6.49.",
+        "On the infant health data it scored 3.13, against 2.69 for predicting first and then collaborating, 2.30 for AI alone and -5.08 for the simulated person. Three percent of cases went to people.",
+        "On the shopping decisions it scored 0.94, against 0.95 for the version without the safeguard, 0.94 for AI with a simulated person, 0.92 for predicting first, 0.90 for AI alone and 0.89 for people.",
+        "On the three public datasets it scored 0.66, 0.60 and 0.61, against 0.65, 0.55 and 0.58 for predicting first, and sent 45 to 50% of cases to people."
+      ],
+      "limits": [
+        "It assumes people will decide the same way once the system is running, and that the records hold everything that shaped their decisions.",
+        "People are simulated in every test except the shopping one.",
+        "In two results tables a star means better than people or better than AI, not both.",
+        "No test is reported against the predict-first method, which is the closest practical rival."
+      ],
+      "does_not_show": [
+        "That a real team using this improves.",
+        "That the gain over predict-first is reliable.",
+        "What happens when people learn which cases they are sent."
+      ],
+      "contrary_evidence": [
+        "A more complex AI-only policy scored 8.29 in the synthetic test when the outcome model was right, above the full method's 7.01, although it fell to 4.01 when that model was wrong.",
+        "On the only real human decisions the full method did not have the top score."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2027-01-01",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "all 30 pages as extracted text, proofs read but not checked line by line",
+        "claim": "An AI policy and a handoff rule learned together from past decisions beat either people or AI alone.",
+        "result": "Average reward for the method, people alone, AI alone and several rival methods on one real and several simulated decision sets.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "The method is compared with people, AI alone and several rival methods on the same data, with spread reported. No cost or failures are shown for the rivals, and no test is reported against the predict-first method."
+          },
+          "setting": {
+            "rating": 2,
+            "evidence": "One test uses decisions real people made in a staged shopping task. The others simulate the person."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "The gain over people or AI alone is marked significant on four of five separate datasets with different tasks, all but the credit data. None is described as chosen after the method was fixed."
+          },
+          "checkable": {
+            "rating": 2,
+            "evidence": "Public data was used. The German Credit page at the UCI repository opened without sign-in. The DOI links for it and for Adult led to a missing page, and the Adult page did not load in time. The paper gives no link to its own code."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "Leveraging the insight that performance gains stem from divergent human and AI behavioral patterns, we demonstrate, using synthetic and real human responses, that our proposed method significantly outperforms independent human and algorithmic decision-making.",
+          "unsupported_by": "On the only real human decisions the scores are 0.94 against 0.89 and 0.90, and the star there means better than one of the two, not both. On the credit data the gain over people, 0.60 against 0.56, is not marked significant."
+        }
+      }
+    },
+    {
+      "record_id": "C-051",
+      "url": "https://arxiv.org/abs/2609.29312v2",
+      "version": "v2",
+      "submitted": "2026-09-24, this version 2026-10-03",
+      "licence": "arXiv nonexclusive-distrib 1.0",
+      "title": "When No One Owns the Judgment: Accountability Under Contribution Dissolution in Human-AI Collaboration",
+      "read_depth": "All 3 pages, appendices included where there are any, as extracted text. Figures only as extracted text.",
+      "design": "Position paper by one author for a CSCW 2026 workshop. It argues from two cases described in other people's work, a conference's rules on AI in peer review and an interview study of newsrooms. It collects no data.",
+      "directness": "Direct for writing a rule about who answers for AI-assisted work. Indirect for any claim that such a rule works.",
+      "horizon": "None. It is an argument.",
+      "findings": [
+        "It argues that the problem is a judgment nobody owns, not whether AI was used.",
+        "It argues that disclosure and records of edits show that AI took part, not who stands behind the judgment.",
+        "It argues that punishing AI use gives people a reason to hide it.",
+        "It proposes describing the AI's role, points where a named person takes ownership, and protected ways to disclose and repair mistakes."
+      ],
+      "limits": [
+        "No new data.",
+        "The two cases are picked to fit the argument and come from others.",
+        "None of the proposals has been tried."
+      ],
+      "does_not_show": [
+        "That ownership checkpoints improve accountability.",
+        "How common hidden AI use is, or that penalties cause it."
+      ],
+      "contrary_evidence": [
+        "It warns that detailed records of who did what can turn into surveillance."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2027-01-01",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "all 3 pages as extracted text",
+        "claim": "Accountability for AI-assisted work should follow who owns the judgment, not whether AI was used.",
+        "result": "An argument with two borrowed cases.",
+        "ratings": {
+          "fair": {
+            "rating": 0,
+            "evidence": "Nothing is compared. The paper is an argument."
+          },
+          "setting": {
+            "rating": 0,
+            "evidence": "The two cases come from other people's work and only illustrate the point."
+          },
+          "holds": {
+            "rating": 0,
+            "evidence": "No finding is produced that could be seen again."
+          },
+          "checkable": {
+            "rating": 0,
+            "evidence": "There is no data, code or study method to check."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    },
+    {
+      "record_id": "C-056",
+      "url": "https://arxiv.org/abs/2407.17489v3",
+      "version": "v3",
+      "submitted": "2024-07-03, this version 2026-03-20",
+      "licence": "CC BY 4.0",
+      "title": "Cognitive Spillover in Human-AI Teams",
+      "read_depth": "All 34 pages, appendices included where there are any, as extracted text. Figures only as extracted text.",
+      "design": "Two randomized lab studies. In the first, 97 people wrote complaint replies with ChatGPT 4o set to an empathic or a formal style, then had a short interview with a person who did not know the setting. In the second, 69 people in 20 teams solved a 40-minute puzzle with scripted, prerecorded AI hints that were helpful or not, in a human or robotic voice. Neither study has a group without AI.",
+      "directness": "Direct for whether an AI's wording carries into later talk between people. Indirect for lasting effects on a workplace team.",
+      "horizon": "One session each, minutes to under an hour.",
+      "findings": [
+        "After using the AI, people used 3.00 of its words per utterance, against 2.79 words typical of the other AI style (one-sided p = 0.0185). The model puts words from the AI at 16% more likely.",
+        "The before and after writing test in the first study found no difference (p = 0.442).",
+        "In the second study teams picked up the AI's puzzle terms, most with the helpful human voice. Unhelpful hints did not change use of core terms but raised use of side terms.",
+        "Attention followed the topic of the AI's hints, whether or not they helped.",
+        "77% of people did not see the AI as part of the team."
+      ],
+      "limits": [
+        "No group worked without AI, so the comparison is between kinds of AI.",
+        "Five teams per condition, and the test of shared understanding treats people in the same team as separate.",
+        "One person coded the puzzle terms.",
+        "The second study's AI was a recording, not a system that answers.",
+        "The test of shared understanding is reported as F(3,65) = 5.5 with p = 0.041. An F that large should give a much smaller p, so one of the figures looks wrong.",
+        "The text says about one extra word in a 20-word utterance, while the measured gap is 0.21 words per utterance."
+      ],
+      "does_not_show": [
+        "That AI use changes how a team talks over days or weeks.",
+        "That any change in wording helps or harms the work.",
+        "How people would have talked with no AI at all."
+      ],
+      "contrary_evidence": [
+        "The written test in the first study showed no carryover.",
+        "The authors say fixed written instructions would probably produce similar spillover, so the effect may not be special to AI."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2027-01-01",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "all 34 pages as extracted text",
+        "claim": "Words and topics from an AI carry over into how people later talk to each other, even when they do not trust it.",
+        "result": "Word overlap with the assigned AI against the other AI style, and use of the AI's terms and topics in puzzle teams.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "People and teams were randomly assigned and uncertainty is reported, but the comparison is one AI style with another. Without a no-AI group or fixed written instructions, the strongest practical alternative is missing."
+          },
+          "setting": {
+            "rating": 2,
+            "evidence": "People did staged tasks in a lab: complaint replies, an interview and a puzzle."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "Carryover of wording appears in two separate studies with different people, tasks and kinds of AI. Neither is a retest fixed after the first."
+          },
+          "checkable": {
+            "rating": 2,
+            "evidence": "The view-only OSF page that holds the puzzle recordings opened without sign-in, though its file list was not read. The preregistration page opened with no files and did not show its text. No transcripts, measurements or analysis code were found."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "Our findings show that AI exposure produces cognitive spillover into human-human interaction across multiple channels—linguistic, attentional, cognitive, and relational—even when the AI is no longer present and regardless of users’ trust or appraisal of the AI.",
+          "unsupported_by": "After the AI was gone, only word overlap in speech was shown, 3.00 against 2.79 words. The writing test in the same study found nothing (p = 0.442), and the pronoun differences behind the relational claim are counts with no test."
+        }
+      }
+    }
+  ]
+}
