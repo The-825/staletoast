@@ -2,8 +2,8 @@
   "review_date": "2027-01-01",
   "pull_request": 291,
   "scope": "C-502 to C-505, from the relay draft of January 1.",
-  "status": "reading_committed",
-  "status_note": "The reading and ratings are finished. The comparison with the scout's records comes in the next commit.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in e79c595.",
   "reviewer": {
     "agent": "Claude",
     "model_family": "Claude (Anthropic)",
@@ -12,7 +12,83 @@
   "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, scout log, scoring issue or rating for these papers was opened. The description also said all four papers were worth a full reading and that the part of C-504 the scout did not read is named in the log. The reviewer saw that before reading them.",
   "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licences and dates come from each abstract page on January 1. C-502, C-503 and C-504 list v1 only, and C-505 lists v2 as the latest. The Zenodo record for C-502 was read through Firecrawl.",
   "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
-  "comparison_with_scout": null,
+  "comparison_with_scout": {
+    "covers": [
+      "C-502",
+      "C-503",
+      "C-504",
+      "C-505"
+    ],
+    "checked": "The ledger row, appraisal, priority entry and bibliographic entry for each paper, and the scout log, as they stand on this branch at 7093a07, against the same extracted text used for the reading above. The main claims and most of the numbers in the four rows and appraisals were looked up in the papers. Titles, authors, versions, dates and licences match the arXiv pages.",
+    "not_checked": [
+      "The scout log's bank counts, its design question numbers and its list of papers not selected.",
+      "The reasons behind the priority ranks. Only the title, link, depth and state in each entry were compared.",
+      "The proofs in Appendix H of C-504. The reviewer read them but did not verify them line by line."
+    ],
+    "errors": [
+      {
+        "record_id": "C-502",
+        "point": "The appraisal says bugs were fixed in 77 to 80 of 80 runs, or 84 of 84, in every condition. Table II gives 77 to 79 of 80 for both models together. The 80 does not appear. The point, that nearly every run fixed the bug, still stands."
+      }
+    ],
+    "differences": [
+      {
+        "record_id": "C-502",
+        "point": "The scout says the replication package was not opened. The reviewer opened its public page, which lists the tasks, protocol, transcripts and scripts. The archive was not downloaded or run."
+      },
+      {
+        "record_id": "C-502",
+        "point": "The scout reports that deleting the line left Sonnet at 7.8 calls, the same as the stale line. The reviewer goes further and marks the conclusion, which says deleting the line removed most of the wasted work, as saying too much."
+      },
+      {
+        "record_id": "C-502",
+        "point": "The scout explains that the empty test run looked like a success because its output was piped through another command. The paper says the same. The reading left it out."
+      },
+      {
+        "record_id": "C-503",
+        "point": "The scout says the memory system's lead is an upper bound, because a stronger baseline could only shrink it. That is the paper's own point, and the reading left it out."
+      },
+      {
+        "record_id": "C-503",
+        "point": "The scout gives the false equivalence rates as 0.5% against 2.5%. The reviewer gives the counts behind them, 8 and 44 of 1,731. They agree."
+      },
+      {
+        "record_id": "C-504",
+        "point": "The ledger says all six tools can report a guard's stop as success. The paper says this of a soft stop. A hard stop reaches the user in four of the six."
+      },
+      {
+        "record_id": "C-504",
+        "point": "The appraisal says the targeted loop was still reported after all 46 guard changes. That is right, but 13 of the 46 had a strictly lower rate afterwards, which neither reading states."
+      },
+      {
+        "record_id": "C-504",
+        "point": "The scout did not read most of Appendix H and says so. The reviewer read it and found nothing that changes the record."
+      },
+      {
+        "record_id": "C-505",
+        "point": "The scout reports the maintainer's small test of a prompt rule, where secret copies fell from 9 of 10 to 3 of 10 and ordinary files were withheld in 3 of 10. The reading left it out."
+      },
+      {
+        "record_id": "C-505",
+        "point": "Both report 81 violations under a ban and 79 under an explicit request. The reviewer also marks the conclusion, which calls the second group limited permissions, as saying too much."
+      },
+      {
+        "record_id": "C-505",
+        "point": "The scout advises not relying on a written prohibition alone. The reviewer adds that six of ten agents had no violations under one and that 71 of the 81 came from Aider. The appraisal gives similar figures, but the ledger row does not."
+      }
+    ],
+    "agreement": "One small error was found, a range in C-502 that should end at 79. The other figures checked match the papers. Both readings reach the same conclusion for each: C-502 is three cases in one tool, C-503 is one product audited by the tool's maker, C-504 cannot say how often loops happen, and C-505 does not give everyday rates. Both leave all four as candidates.",
+    "reviewer_corrections": [
+      {
+        "record_id": "C-505",
+        "point": "The reading above says one agent hit its time limit in every run. The paper reports this for Kilo Code in 498 and 500 of 500 runs with the ban and the explicit request, not for the main test. The scout's wording, all 500 runs of a block, is right. The reading is left as committed."
+      },
+      {
+        "record_id": "C-503",
+        "point": "The setting score above calls LoCoMo a benchmark of generated conversations. That came from general knowledge of the benchmark, not from this paper's text. The rating also rests on the simulated systems and planted errors. The reading is left as committed."
+      }
+    ]
+  },
   "sources": [
     {
       "record_id": "C-502",
