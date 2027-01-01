@@ -9,6 +9,7 @@ are never derived, so those stay "not yet read" instead of scoring zero.
 """
 from __future__ import annotations
 
+import copy
 import hashlib
 import json
 from datetime import date
@@ -20,6 +21,8 @@ import research_rubric
 METHOD = discovery.METHOD_JUDGED
 FIRST_EDITION = "2026-12-04"
 DERIVED_CAP = 1
+# D-17: editions after this date judge papers only. The repository chart is carried over until its own scoring test passes.
+PAPERS_ONLY_AFTER = "2026-12-04"
 
 DIMENSION_MECHANISMS = {
     "authority": ("human_authority", "change_expiry"),
@@ -112,7 +115,7 @@ def _research_judgment(item):
                          for name, value in graded["ratings"].items()})
 
 
-def make_edition(edition_date, priorities, landscape, prior_editions, catalog, hand_cards, held_repository_ids=None):
+def make_edition(edition_date, priorities, landscape, prior_editions, catalog, hand_cards, held_repository_ids=None, carry=()):
     if date.fromisoformat(edition_date).isoformat() != edition_date:
         raise ValueError("chart dates must use YYYY-MM-DD")
     if prior_editions and edition_date <= prior_editions[-1]["edition_date"]:
@@ -146,17 +149,28 @@ def make_edition(edition_date, priorities, landscape, prior_editions, catalog, h
     ranked = dict(research=research_rows, repositories=repository_rows)
     unranked = dict(research=unranked_research, repositories=unranked_repositories)
     last = prior_editions[-1] if prior_editions else None
+    if carry and (last is None or last["method_version"] != METHOD):
+        raise ValueError("only a chart judged by this method can be carried over")
     for kind in ("research", "repositories"):
+        if kind in carry:
+            chart = copy.deepcopy(last["charts"][kind])
+            chart.setdefault("carried_from", last["edition_date"])
+            for entry in chart["entries"]:
+                entry.update(entry_state="continuing", previous_position=entry["position"], movement=0)
+            result["charts"][kind] = chart
+            continue
+        # A carried chart repeats an earlier one, so it is not another appearance.
+        judged_editions = [edition for edition in prior_editions if "carried_from" not in edition["charts"][kind]]
         rows = ranked[kind]
         group_of = (lambda row: row["rank_group"]) if kind == "repositories" else (lambda row: row["graded"]["rank_group"])
         comparable = last is not None and last["method_version"] == METHOD
         previous = {row["id"]: row for row in last["charts"][kind]["entries"]} if last else {}
         entries = []
         for position, row in enumerate(rows[:100], 1):
-            appearances = [entry for edition in prior_editions
+            appearances = [entry for edition in judged_editions
                            for entry in edition["charts"][kind]["entries"] if entry["id"] == row["id"]]
             old = previous.get(row["id"])
-            same_method = [entry["position"] for edition in prior_editions if edition["method_version"] == METHOD
+            same_method = [entry["position"] for edition in judged_editions if edition["method_version"] == METHOD
                            for entry in edition["charts"][kind]["entries"] if entry["id"] == row["id"]]
             judgment = _research_judgment(row) if kind == "research" else _repository_judgment(row)
             entry = dict(id=row["id"], position=position, title=row.get("title", row.get("repository")),
@@ -189,9 +203,10 @@ def make_edition(edition_date, priorities, landscape, prior_editions, catalog, h
 
 
 def build(docs, edition_date, priorities, landscape, earlier, state):
-    """Judged edition for a docs folder: catalog records for research, scorecards for repositories."""
+    """Judged edition for a docs folder. Papers are judged each week; see PAPERS_ONLY_AFTER for repositories."""
     import build_catalogs
     held_all = state.held_ids("research") | state.held_ids("repository")
     return make_edition(edition_date, priorities, landscape, earlier, build_catalogs.research_catalog(docs),
                         rubric.load_cards_through(docs, edition_date, held_ids=held_all),
-                        state.held_ids("repository"))
+                        state.held_ids("repository"),
+                        carry=("repositories",) if edition_date > PAPERS_ONLY_AFTER else ())

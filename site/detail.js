@@ -17,7 +17,7 @@ const backLink = (href, text) => `<p class="back-link"><a href="${href}">&larr; 
 
 function chartStanding(kind, recordId, chartsPayload) {
   if (!chartsPayload || !chartsPayload.latest || !chartsPayload.latest.charts || !chartsPayload.latest.charts[kind]) return "";
-  const latestDate = chartsPayload.latest.edition_date;
+  const latestDate = chartsPayload.latest.charts[kind].carried_from || chartsPayload.latest.edition_date;
   const current = chartsPayload.latest.charts[kind].entries.find(entry => entry.id === recordId);
   if (current) {
     return `<p class="note"><strong>Hot 100 (${esc(latestDate)}):</strong> Position #${esc(current.position)} of ${esc(chartsPayload.latest.charts[kind].entries.length)} (peak #${esc(current.peak_position)}, ${esc(current.appearances)} ${current.appearances === 1 ? "appearance" : "appearances"}). <a href="charts.html${kind === "repositories" ? "?kind=repositories" : ""}">Open the Hot 100</a>.</p>`;

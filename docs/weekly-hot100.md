@@ -4,7 +4,9 @@ See [how the Hot 100 judges](hot100-method.md) for the two rating systems and th
 
 **Ships as:** `scripts/weekly_hot100.py`, tested by `site/test_weekly_hot100.py`. Python 3.9 or newer, standard library only. It runs offline. It does not call a network, provider or GitHub, install anything, or execute source from a repository it lists.
 
-The weekly run is owned by a scheduled cloud routine, set up once the 2026-12-04 edition merges. It runs this command, opens the edition PR and drafts the weekly social post for the owner to publish himself. The earlier B003 heartbeat stopped producing editions after 2026-11-23. This command adds no GitHub Actions cron, no paid model route and no new worker. Running it is a preparation step, not a release.
+**Papers only since 2026-12-31 (D-17).** Each new edition judges the research chart. The repository chart is copied from the last edition that judged it, keeps that edition's points and counts, and names it in `carried_from`. Repositories are judged again once the scoring questions pass a blind test on repositories.
+
+No schedule published an edition between 2026-12-04 and 2026-12-31. Until one is set up, an agent or the owner starts this command by hand. The earlier B003 heartbeat stopped producing editions after 2026-11-23. This command adds no GitHub Actions cron, no paid model route and no new worker. Running it is a preparation step, not a release.
 
 ## What it does
 
@@ -98,7 +100,7 @@ The command does not commit, freeze an export or push. A person or the Codex own
 
 ## Collaborative intelligence scoring from November 23, 2026
 
-The standard weekly command scores both charts with collaborative-intelligence-v1. Historical editions retain their recorded method. The older comparison switch above replays the two earlier editorial orderings for diagnostic purposes.
+When repositories are judged, the weekly command scores them with the collaborative-intelligence rubric. Historical editions retain their recorded method. The older comparison switch above replays the two earlier editorial orderings for diagnostic purposes.
 
 | Dimension | Weight | Evidence to consider |
 | --- | ---: | --- |

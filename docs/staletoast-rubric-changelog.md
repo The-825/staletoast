@@ -8,7 +8,7 @@ an approval record names who approved it and the live weights are updated to mat
 
 ## v2 (approved, 2026-12-03)
 
-Weights blended between the v1 numbers and each dimension's share of graded research evidence. Live from the next weekly edition.
+Weights blended between the v1 numbers and each dimension's share of graded research evidence. Live from the next edition that judges repositories (D-17 carries the 2026-12-04 repository chart until then).
 
 Approved by Jovan Smith on 2026-12-05: Owner decision card, 2026-12-05: adopt the research-blended weights for collaborative-intelligence-v2
 

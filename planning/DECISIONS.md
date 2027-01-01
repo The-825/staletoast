@@ -90,3 +90,8 @@ Source: Owner's decision-card answer of 2026-12-26, "Trial through January 31". 
 Ruling: Reading research in full is ongoing and does not stop when the first queue ends. Claude reads new papers on weekdays and older ones on Monday, Wednesday and Friday. Codex reads and scores the same papers blind on Tuesday, Thursday and Saturday, and the two are compared and settled on Sunday. Four papers a day is a goal, never a quota. Codex gets its papers through its own list, not through GitHub issues.
 Why: Both readers were Claude, and two readers from one family can miss the same thing. Requests on issues never reached Codex.
 Source: Owner's direction of 2026-12-30, "let's make it our goal of 4 rather than a quota". Weekday reading of new papers and the way the list works are the agent's reading of it. `docs/staletoast-daily-relay.md`, `docs/staletoast-paper-scoring.md`.
+
+## D-17 · 2026-12-31 · The weekly chart restarts for papers only
+Ruling: The weekly Hot 100 restarts once eight papers are scored, and each new edition judges papers only. The repository chart is carried over from the 2026-12-04 edition, and the page says so, until the scoring questions pass a blind test on repositories.
+Why: The eight papers were finished on 2026-12-31. Ranking repositories with questions that have not been tested on them would publish an order nobody has checked.
+Source: Owner's approval of 2026-12-28, "Yes to all four", which included "papers only". Carrying the old repository chart over instead of hiding it is the agent's reading. The research chart still ranks on `research-evidence-v1`. The four-question paper scores do not rank it. `docs/weekly-hot100.md`, `docs/hot100-method.md`.
