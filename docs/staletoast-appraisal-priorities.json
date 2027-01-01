@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "a08bd960a3e2e416f579bf8adec5a822ff187ce01f5207006db5e054678df284",
-  "appraisal_source_sha256": "7e02980239277d08901f00f628562914f7c9235ce0e37b9969a4f222f7955d25",
+  "research_source_sha256": "8dd649ebb3b7a41b7430de4ac325ed4864e0958b9df9dcb9f27a4097372a69cc",
+  "appraisal_source_sha256": "a0756ca5e23f848452472b521165ee0d571c082ff1c3e20781312895cb1a247d",
   "repository_source_sha256": "fa83db28ad3b4993baad1b2e45845404cbb6d6b7ab4cd11b40973a8d69ff3f36",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -4188,6 +4188,66 @@
       "priority_claim": "unknown"
     },
     {
+      "id": "C-502",
+      "title": "When Instruction Files Go Stale: Documentation Debt and Hidden Cost in Coding Agents",
+      "url": "https://arxiv.org/abs/2611.09802v1",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "MEHTIYEV-STALE-INSTRUCTIONS",
+      "horizon": "repeated",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 59,
+      "priority_key": [
+        17,
+        1,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "C-504",
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.29384v1",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "XU-HARNESS-LIVELOCK",
+      "horizon": "repeated",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 59,
+      "priority_key": [
+        17,
+        1,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "C-505",
+      "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.39844v2",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "QU-DIFFSCOPE",
+      "horizon": "repeated",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 59,
+      "priority_key": [
+        17,
+        1,
+        1
+      ],
+      "priority_claim": "unknown"
+    },
+    {
       "id": "C-041",
       "title": "Human-AI Collaboration for UX Evaluation: Effects of Explanation and Synchronization",
       "url": "https://arxiv.org/abs/2112.12387v1",
@@ -4414,6 +4474,26 @@
       "claims": [],
       "directness": "D2 adjacent",
       "family": "THANGARAJAH-SKILL-LIBRARIES",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 60,
+      "priority_key": [
+        17,
+        1,
+        2
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "C-503",
+      "title": "Auditing RAG and Agent-Memory Evaluations with Measured Error Rates",
+      "url": "https://arxiv.org/abs/2612.43880v1",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "MCINERNEY-EVALUATION-AUDIT",
       "horizon": "single",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",
