@@ -1,0 +1,97 @@
+{
+  "id": "C-066",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2410.11860v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2026-12-28",
+      "answer": "https://github.com/The-825/staletoast/commit/5c3876f3838327ab6154a4d4b524a17f91e00fd1",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "For work where misses matter most, an AI that suggests more makes people faster and more complete than one that suggests only likely items.",
+      "result": "Time and recall per video across the three groups.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "No AI and a restrained AI with similar F1 are both compared, with time, precision and recall for all. Random assignment is not stated, so not 4."
+        },
+        "setting": {
+          "rating": 3,
+          "evidence": "Professional annotators doing their usual kind of paid work for three to four weeks, on videos chosen for the study."
+        },
+        "holds": {
+          "rating": 0,
+          "evidence": "One experiment. The splits by difficulty and experience are parts of the same data, and part 2 tests a different question."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "The method is described. No data, code or tool is public."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    },
+    {
+      "agent": "Codex",
+      "family": "openai",
+      "date": "2026-12-31",
+      "answer": "https://github.com/The-825/staletoast/issues/281#issuecomment-8262751631",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "In a real-world video-anonymization task, high-recall (“zealous”) AI assistance helps professional annotators complete work faster and with higher recall than no AI or high-precision (“restrained”) assistance.",
+      "result": "the paper reports 78 professional annotators, 3,466+ person-hours, and significantly shorter completion time and higher recall for the zealous team.",
+      "ratings": {
+        "fair": {
+          "rating": 4,
+          "evidence": "The paper says the three groups used no AI, restrained AI, or zealous AI; assignments were random; and it reports uncertainty/statistical tests (for example, p < 0.0001 and Games-Howell comparisons). It also reports the practical time outcome for the alternatives. The paper states: “In Part 1, all participants from Groups A, B, and C each annotated 24 videos,” and that they “were assigned in random order by the annotation platform.”"
+        },
+        "setting": {
+          "rating": 2,
+          "evidence": "The study uses 78 in-house professional data annotators on a real-world video-anonymization task, but the work was assigned study material rather than participants’ own ongoing work. The paper says participants annotated selected Ego4D videos and that the study took two to three weeks; that supports staged use by people, not the rubric’s own-work levels."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "A follow-up Part 2 removed AI assistance for the same participants and used another 12 similar videos. That is a repeat/extra check with the same people and project. I did not find a distinct outside team reproducing the result."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "The method, groups, tasks, metrics, exclusions and statistical tests are described. I found no paper-provided public code, raw data, or fixed reproduction package; the Ego4D data are referenced but not released by this paper as a runnable study package."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {
+    "fair": {
+      "rating": 3,
+      "by": "lower stands",
+      "quote": "",
+      "agreed": "",
+      "note": "Neither scorer found a sentence saying people were randomly assigned to the three groups, or a plan fixed before the results. The random order in the paper is about videos."
+    },
+    "setting": {
+      "rating": 2,
+      "by": "lower stands",
+      "quote": "",
+      "agreed": "",
+      "note": "The annotators are professionals on their usual kind of work, but neither scorer found a sentence showing the videos were their own ongoing work, not picked for the study."
+    },
+    "holds": {
+      "rating": 0,
+      "by": "lower stands",
+      "quote": "",
+      "agreed": "",
+      "note": "Neither scorer found the main result, faster work and higher recall with the zealous AI, shown a second time. Part 2 took the AI away from everyone."
+    }
+  }
+}
