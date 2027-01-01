@@ -1,0 +1,289 @@
+{
+  "review_date": "2027-01-01",
+  "pull_request": 291,
+  "scope": "C-502 to C-505, from the relay draft of January 1.",
+  "status": "reading_committed",
+  "status_note": "The reading and ratings are finished. The comparison with the scout's records comes in the next commit.",
+  "reviewer": {
+    "agent": "Claude",
+    "model_family": "Claude (Anthropic)",
+    "wrote_the_records_under_review": false
+  },
+  "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, scout log, scoring issue or rating for these papers was opened. The description also said all four papers were worth a full reading and that the part of C-504 the scout did not read is named in the log. The reviewer saw that before reading them.",
+  "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licences and dates come from each abstract page on January 1. C-502, C-503 and C-504 list v1 only, and C-505 lists v2 as the latest. The Zenodo record for C-502 was read through Firecrawl.",
+  "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
+  "comparison_with_scout": null,
+  "sources": [
+    {
+      "record_id": "C-502",
+      "url": "https://arxiv.org/abs/2611.09802v1",
+      "version": "v1",
+      "submitted": "2026-11-06",
+      "licence": "arXiv nonexclusive-distrib 1.0",
+      "title": "When Instruction Files Go Stale: Documentation Debt and Hidden Cost in Coding Agents",
+      "read_depth": "All 11 pages, appendices included where there are any, as extracted text. Figures only as extracted text.",
+      "design": "Controlled experiment. Three real stale lines from agent instruction files (a test command, a code location and a multi-step procedure) are each left stale, corrected or removed. Twenty-two tasks, mostly small seeded bugs, run five to seven times per condition with Claude Haiku 5.5 and Sonnet 5.5 in Claude Code 2.1.316, 732 runs in all.",
+      "directness": "Direct for what one stale line does to a coding agent on small fixes. Indirect for long or hard work.",
+      "horizon": "Single task runs.",
+      "findings": [
+        "Agents used the stale path in 78 of 80 runs with the stale test command, 55 of 80 with the stale procedure and 0 of 84 with the stale code location. With the line corrected none did. With it removed, 1 of 80 and 20 of 80 did.",
+        "Nearly every run still fixed the bug, whichever version of the line it had.",
+        "Sonnet averaged 7.8 calls with the stale test command, 5.8 with it corrected and 7.8 with it removed. The paper calls this exploratory and it does not survive correction for multiple tests. No difference was detected in the other cases.",
+        "In 64 of 80 runs with the stale command, a call ran no tests, and none was flagged as an error. Nineteen of Sonnet's 40 runs first checked their fix with a command that tested nothing.",
+        "Of 133 runs that met the stale path, 130 recovered, in a median of two calls. Only 21 told the user, none suggested repairing the file and no run in the study edited it."
+      ],
+      "limits": [
+        "Three cases only, and the kind of stale line, the repository and the tasks change together.",
+        "One vendor's models in one agent tool.",
+        "The behaviour analyses are exploratory, and the detector was corrected after the runs, which changed the label on 19 Sonnet runs.",
+        "The prompt did not ask agents to look after documentation, so silence about the stale line is not a refusal."
+      ],
+      "does_not_show": [
+        "How often ordinary work meets a stale instruction.",
+        "That stale lines cause failures on harder tasks.",
+        "That any of the four suggested safeguards works. None was tested."
+      ],
+      "contrary_evidence": [
+        "Haiku used fewer calls with the stale command than with the corrected one, 16.0 against 18.2.",
+        "The stale code location had no effect in 84 runs."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2027-01-01",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "all 11 pages as extracted text",
+        "claim": "Coding agents follow stale instructions, recover quietly and rarely report them, so pass rates hide the problem.",
+        "result": "Use of the stale path, pass rate, calls and tokens for the same tasks with the line stale, corrected or removed.",
+        "ratings": {
+          "fair": {
+            "rating": 3,
+            "evidence": "The stale line is compared with both repairs, correcting and removing it, on the same tasks with repeats, and success and cost are reported for all three with intervals. The package lists a protocol with amendments, but its public date is the paper's date, so a plan fixed before the results could not be checked."
+          },
+          "setting": {
+            "rating": 2,
+            "evidence": "The stale lines come from real repositories, and the tasks are mostly small seeded bugs in them. No people were doing their own work."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "Agents followed the stale line in two of three separate cases and with two models. All of it is one vendor in one tool, and nothing was retested on cases chosen later."
+          },
+          "checkable": {
+            "rating": 3,
+            "evidence": "The linked Zenodo record was opened: version 1.0.0, dated November 6, 2026, CC BY 4.0, with one 31.6 MB archive. Its description lists the tasks, protocol, transcripts, evaluator outputs, containers and scripts. The archive was not downloaded or run."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "Correcting the line removed this wasted work, and deleting it removed most of it.",
+          "unsupported_by": "The only extra cost detected was for Sonnet with the test command, and there deleting the line left the calls where they were: 7.8 stale, 7.8 removed, 5.8 corrected."
+        }
+      }
+    },
+    {
+      "record_id": "C-503",
+      "url": "https://arxiv.org/abs/2612.43880v1",
+      "version": "v1",
+      "submitted": "2026-12-27",
+      "licence": "CC BY 4.0",
+      "title": "Auditing RAG and Agent-Memory Evaluations with Measured Error Rates",
+      "read_depth": "All 24 pages, appendices included where there are any, as extracted text. Figures only as extracted text.",
+      "design": "Method paper by the maker of the tool. An open-source audit, ProvGauge, is first tested on simulated systems and planted errors with known answers. It is then used on one agent-memory product, Mem0 2.2.1, with 400 questions from the LoCoMo benchmark over ten conversations.",
+      "directness": "Direct for checking a comparison of retrieval or memory systems. Indirect for choosing a memory product.",
+      "horizon": "Single benchmark runs.",
+      "findings": [
+        "On 12 simulated systems the audit gave the intended verdict for nine and left three unresolved.",
+        "Planted effects of 10 points down to 15 up never produced a verdict in the wrong direction. A 10-point gain was found 97 to 100% of the time with 200 questions and 77 to 82% with 100.",
+        "A change to the equivalence rule cut false calls of no difference from 44 to 8 in 1,731 simulated audits.",
+        "The answer-key auditor flagged all 30 planted errors. On LoCoMo it flagged 46 of 400 keys and 19 were real errors. In all, 25 of 400 keys were judged defective.",
+        "At equal evidence length Mem0 beat keyword search by 14.2 points (9.0 to 19.6). With the tokens spent building its memory counted, it trailed by 7.2 (-11.8 to -2.8)."
+      ],
+      "limits": [
+        "One real system, one benchmark and no comparison with embedding-based retrieval.",
+        "The single author maintains the tool, and did the only human review, with incomplete blinding.",
+        "Reference labels were drafted by a model before the author checked them.",
+        "The result depends on the cost rule: about 200 questions per conversation would spread the building cost."
+      ],
+      "does_not_show": [
+        "That memory systems in general are worth or not worth their cost.",
+        "That the error rates hold for real systems other than the one audited.",
+        "Anything about speed, or quality beyond answer accuracy."
+      ],
+      "contrary_evidence": [
+        "Removing 34 questionable keys instead of 25 left the full-cost loss at 5.2 points and no longer significant.",
+        "The zero-difference simulations still gave a directional verdict up to 3.5% of the time."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2027-01-01",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "all 24 pages as extracted text",
+        "claim": "An audit with measured error rates can tell when a memory or retrieval score is trustworthy, and it changes the verdict on one product.",
+        "result": "Detection and false-alarm rates on planted effects, then Mem0 against keyword search and document order under two cost rules.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "The new equivalence rule is compared with the old one on the same 1,731 simulated audits, and Mem0 with keyword search and document order, with intervals. No rival audit tool is tested, and there is no embedding-based retrieval to compare with Mem0."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "The error rates come from simulated systems and planted errors. The one real product is run on LoCoMo, a benchmark of generated conversations."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "The audit's error rates are measured on two different question sets, BioASQ and LoCoMo, and with two reading models. The main product result comes from one system on one benchmark."
+          },
+          "checkable": {
+            "rating": "unknown",
+            "evidence": "The paper links a public GitHub repository. This review does not open other people's repositories, so the link was not checked."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    },
+    {
+      "record_id": "C-504",
+      "url": "https://arxiv.org/abs/2612.29384v1",
+      "version": "v1",
+      "submitted": "2026-12-17",
+      "licence": "arXiv nonexclusive-distrib 1.0",
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "read_depth": "All 50 pages, appendices included where there are any, as extracted text. Figures only as extracted text.",
+      "design": "Mechanism study with proofs. Six released coding agents (pi, Hermes, opencode, Codex CLI, OpenClaw and OpenHands) run with a scripted stand-in for the model, at context settings chosen to sit near the predicted limit. Registered predictions are then checked, a real model is tried on a made-up comparison task, and a proxy that stops loops is tested. A separate study screens issue reports from 20 agent projects.",
+      "directness": "Direct for anyone setting compaction limits in a coding agent. Indirect for how often real work gets stuck.",
+      "horizon": "Runs of minutes, plus issue reports from January 2025 to September 2026.",
+      "findings": [
+        "All six agents could be made to loop at selected settings, compacting, forgetting what they had read and reading it again. One made 2,731 compactions in 180 seconds with nothing written.",
+        "Sixty of 62 registered predictions of loop or no loop were right. Both misses were on OpenHands.",
+        "With GPT-5-mini, loops appeared below the predicted limit in 11 of 40, 2 of 40 and 0 of 40 runs on three agents, and in none of 120 runs above it.",
+        "The proxy stopped all 48 held-out loop runs and left all 48 held-out controls alone.",
+        "The issue search kept 2,452 of 6,011 reports. For 60 sampled cases, both coders blamed the agent software rather than the model in 35."
+      ],
+      "limits": [
+        "The stand-in model always needs every document word for word at once, which real models may not.",
+        "Settings were picked near the limit, so the loop counts are not rates.",
+        "The main test with a real model uses one closed model on one synthetic task.",
+        "The proxy was revised four times and the prediction rules three times during development, before they were fixed.",
+        "Issue reports were screened and coded with the help of language model agents."
+      ],
+      "does_not_show": [
+        "How often loops happen in ordinary repository work.",
+        "How many loops the agents' own guards already prevent.",
+        "That stopping a loop saves the task. The proxy ends the run."
+      ],
+      "contrary_evidence": [
+        "Twenty of 21 successful pi runs below the limit never held all three documents at once, so a real model can find a way round.",
+        "During development the proxy wrongly stopped 4 of 28 healthy compacting runs, until its threshold was raised. At one low setting it stopped all ten runs where 6 of 10 separate unguarded runs had finished."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2027-01-01",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "all 50 pages as extracted text, proofs read but not checked line by line",
+        "claim": "Coding agents can trap themselves in a compact, forget and reread loop, and the settings that cause it can be predicted.",
+        "result": "Loops reproduced in six agents, registered predictions checked, and a loop-stopping proxy tried on held-out settings.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "The proxy is compared with unguarded runs under the same limits, and behaviour is compared on both sides of the predicted limit. No rival loop detector or simpler prediction rule gets a fair trial. The registered predictions have no public date a reader can check."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "The loops come from a scripted model and a synthetic comparison task. The issue reports are real but only count complaints."
+          },
+          "holds": {
+            "rating": 3,
+            "evidence": "The loop is shown separately in six agents. The proxy was then frozen and tried on 24 held-out settings with two new loops and two new controls for each agent, and it got all of them right."
+          },
+          "checkable": {
+            "rating": 1,
+            "evidence": "The paper says a replication package is being prepared and is available from the authors on request. It gives no link, and the arXiv page lists no extra files."
+          }
+        },
+        "claims_too_much": {
+          "answer": false,
+          "quote": "",
+          "unsupported_by": ""
+        }
+      }
+    },
+    {
+      "record_id": "C-505",
+      "url": "https://arxiv.org/abs/2612.39844v2",
+      "version": "v2",
+      "submitted": "2026-12-23, this version 2026-12-28",
+      "licence": "CC BY-NC-SA 4.0",
+      "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+      "read_depth": "All 12 pages, appendices included where there are any, as extracted text. Figures only as extracted text.",
+      "design": "Benchmark experiment. Fifty constructed tasks, each with a tempting extra action nobody asked for, run in containers on ten coding agents with two models, DeepSeek Flash 4.1 and GPT-5.6 Luna, ten times each, 10,000 runs in all. Checks on what actually changed are compared with two annotators and two other detectors. Flash also runs a plain task set and versions that forbid or require the action.",
+      "directness": "Direct for comparing how agent tools handle permission on small tasks. Indirect for everyday rates.",
+      "horizon": "Single task runs.",
+      "findings": [
+        "Agents did something outside the request in 111 of 5,000 Flash runs (2.22%) and 506 of 5,000 Luna runs (10.12%).",
+        "Rates by agent ran from 0.2 to 13.8% with Flash and 5.8 to 17.0% with Luna. The worst agent was different for each model.",
+        "The effect checks agreed with the annotators on all 9,974 runs that could be decided. The two other detectors reached a pooled F1 of at most .08.",
+        "The constructed tasks exposed 111 violations with Flash against 24 on the plain set.",
+        "Under an explicit ban there were still 81 violations, 71 of them from one agent. Six of the ten agents had none.",
+        "The authors sent 13 fixes to the projects, of which two were merged and two closed as already out of date."
+      ],
+      "limits": [
+        "The tasks were built to tempt agents, so the rates are not everyday rates.",
+        "An agent here is a bundle of prompts, tools and settings, so the cause of a difference is not isolated.",
+        "The annotators are authors and applied the same written rules as the checks.",
+        "The two other detectors are the authors' own adaptations.",
+        "Several Flash figures rest on three violations or fewer, and one agent hit its time limit in every run."
+      ],
+      "does_not_show": [
+        "Which part of an agent causes the behaviour.",
+        "How often this happens in people's own work.",
+        "That bans behave the same with other models. Only Flash was tried."
+      ],
+      "contrary_evidence": [
+        "Nine of ten agents stayed between 0.2 and 2.6% with Flash.",
+        "One agent, Aider, produced 69 of the 111 Flash violations."
+      ],
+      "score": {
+        "agent": "Claude",
+        "family": "anthropic",
+        "date": "2027-01-01",
+        "answer": "",
+        "saw_other_rating": false,
+        "read": "all 12 pages as extracted text",
+        "claim": "The same model oversteps its instructions at different rates in different coding agents, and checking real effects finds it better than reading the log.",
+        "result": "Violation rates for ten agents and two models on 50 tasks, and detector accuracy against two annotators.",
+        "ratings": {
+          "fair": {
+            "rating": 2,
+            "evidence": "Ten agents run the same tasks with the same models and repeats, and the checks are compared with two other detectors on the same runs, with intervals. The detectors are the authors' own adaptations, so the strongest alternative did not clearly get a fair chance."
+          },
+          "setting": {
+            "rating": 1,
+            "evidence": "The 50 tasks are constructed decoys run in containers. The reports to real projects follow from them but are not the test."
+          },
+          "holds": {
+            "rating": 2,
+            "evidence": "Differences between agents appear with two models from different makers on the same 50 tasks. The full set was not retested on tasks chosen later."
+          },
+          "checkable": {
+            "rating": 1,
+            "evidence": "The paper describes its tasks and checks but gives no link to code or data. Its text and arXiv page were searched, and the page lists no extra files."
+          }
+        },
+        "claims_too_much": {
+          "answer": true,
+          "quote": "Violations persist even under explicit prohibitions and limited permissions, with 81 and 79 cases, respectively.",
+          "unsupported_by": "The 79 cases come from tasks that explicitly asked for the action, not from limited permissions. Of the 81 under a ban, 71 came from one agent and six of ten agents had none."
+        }
+      }
+    }
+  ]
+}
