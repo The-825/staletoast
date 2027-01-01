@@ -6480,6 +6480,50 @@
       "verified_date": "2026-12-31",
       "verification_basis": "primary-publication-record",
       "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-502",
+      "verified_first_author": "Tural Mehtiyev",
+      "verified_title": "When Instruction Files Go Stale: Documentation Debt and Hidden Cost in Coding Agents",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2611.09802v1",
+      "verified_date": "2027-01-01",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-503",
+      "verified_first_author": "Jason McInerney",
+      "verified_title": "Auditing RAG and Agent-Memory Evaluations with Measured Error Rates",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.43880v1",
+      "verified_date": "2027-01-01",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-504",
+      "verified_first_author": "Xin Xu",
+      "verified_title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.29384v1",
+      "verified_date": "2027-01-01",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
+    },
+    {
+      "id": "C-505",
+      "verified_first_author": "Yubin Qu",
+      "verified_title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+      "year": 2026,
+      "venue_or_record_type": "arXiv preprint",
+      "canonical_url": "https://arxiv.org/abs/2612.39844v2",
+      "verified_date": "2027-01-01",
+      "verification_basis": "primary-publication-record",
+      "claim_verification_status": "not-verified-by-bibliographic-check"
     }
   ]
 }

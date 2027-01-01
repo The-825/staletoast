@@ -1,0 +1,42 @@
+{
+  "id": "C-502",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2611.09802v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2027-01-01",
+      "answer": "https://github.com/The-825/staletoast/commit/e79c5953e7cd4b0df9da5bdb26566b29562a8c4a",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Coding agents follow stale instructions, recover quietly and rarely report them, so pass rates hide the problem.",
+      "result": "Use of the stale path, pass rate, calls and tokens for the same tasks with the line stale, corrected or removed.",
+      "ratings": {
+        "fair": {
+          "rating": 3,
+          "evidence": "The stale line is compared with both repairs, correcting and removing it, on the same tasks with repeats, and success and cost are reported for all three with intervals. The package lists a protocol with amendments, but its public date is the paper's date, so a plan fixed before the results could not be checked."
+        },
+        "setting": {
+          "rating": 2,
+          "evidence": "The stale lines come from real repositories, and the tasks are mostly small seeded bugs in them. No people were doing their own work."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "Agents followed the stale line in two of three separate cases and with two models. All of it is one vendor in one tool, and nothing was retested on cases chosen later."
+        },
+        "checkable": {
+          "rating": 3,
+          "evidence": "The linked Zenodo record was opened: version 1.0.0, dated November 6, 2026, CC BY 4.0, with one 31.6 MB archive. Its description lists the tasks, protocol, transcripts, evaluator outputs, containers and scripts. The archive was not downloaded or run."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "Correcting the line removed this wasted work, and deleting it removed most of it.",
+        "unsupported_by": "The only extra cost detected was for Sonnet with the test command, and there deleting the line left the calls where they were: 7.8 stale, 7.8 removed, 5.8 corrected."
+      }
+    }
+  ],
+  "settled": {}
+}

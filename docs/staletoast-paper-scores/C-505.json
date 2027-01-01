@@ -1,0 +1,42 @@
+{
+  "id": "C-505",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.39844v2",
+  "version": "v2",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2027-01-01",
+      "answer": "https://github.com/The-825/staletoast/commit/e79c5953e7cd4b0df9da5bdb26566b29562a8c4a",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "The same model oversteps its instructions at different rates in different coding agents, and checking real effects finds it better than reading the log.",
+      "result": "Violation rates for ten agents and two models on 50 tasks, and detector accuracy against two annotators.",
+      "ratings": {
+        "fair": {
+          "rating": 2,
+          "evidence": "Ten agents run the same tasks with the same models and repeats, and the checks are compared with two other detectors on the same runs, with intervals. The detectors are the authors' own adaptations, so the strongest alternative did not clearly get a fair chance."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "The 50 tasks are constructed decoys run in containers. The reports to real projects follow from them but are not the test."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "Differences between agents appear with two models from different makers on the same 50 tasks. The full set was not retested on tasks chosen later."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "The paper describes its tasks and checks but gives no link to code or data. Its text and arXiv page were searched, and the page lists no extra files."
+        }
+      },
+      "claims_too_much": {
+        "answer": true,
+        "quote": "Violations persist even under explicit prohibitions and limited permissions, with 81 and 79 cases, respectively.",
+        "unsupported_by": "The 79 cases come from tasks that explicitly asked for the action, not from limited permissions. Of the 81 under a ban, 71 came from one agent and six of ten agents had none."
+      }
+    }
+  ],
+  "settled": {}
+}

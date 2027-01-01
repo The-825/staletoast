@@ -1,0 +1,42 @@
+{
+  "id": "C-504",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.29384v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2027-01-01",
+      "answer": "https://github.com/The-825/staletoast/commit/e79c5953e7cd4b0df9da5bdb26566b29562a8c4a",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "Coding agents can trap themselves in a compact, forget and reread loop, and the settings that cause it can be predicted.",
+      "result": "Loops reproduced in six agents, registered predictions checked, and a loop-stopping proxy tried on held-out settings.",
+      "ratings": {
+        "fair": {
+          "rating": 2,
+          "evidence": "The proxy is compared with unguarded runs under the same limits, and behaviour is compared on both sides of the predicted limit. No rival loop detector or simpler prediction rule gets a fair trial. The registered predictions have no public date a reader can check."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "The loops come from a scripted model and a synthetic comparison task. The issue reports are real but only count complaints."
+        },
+        "holds": {
+          "rating": 3,
+          "evidence": "The loop is shown separately in six agents. The proxy was then frozen and tried on 24 held-out settings with two new loops and two new controls for each agent, and it got all of them right."
+        },
+        "checkable": {
+          "rating": 1,
+          "evidence": "The paper says a replication package is being prepared and is available from the authors on request. It gives no link, and the arXiv page lists no extra files."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {}
+}
