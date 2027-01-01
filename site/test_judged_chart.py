@@ -251,6 +251,37 @@ class EditionTests(unittest.TestCase):
         self.assertEqual(first["movement"], 0)
         self.assertEqual(first["previous_position"], first["position"])
 
+    def later(self, edition_date, prior):
+        return judged.build(DOCS, edition_date, self.priorities, self.landscape, prior, self.state)
+
+    def test_later_editions_judge_papers_and_carry_the_repository_chart(self):
+        later = self.later("2026-12-31", self.prior + [self.edition])
+        old, new = self.edition["charts"]["repositories"], later["charts"]["repositories"]
+        self.assertEqual(new["carried_from"], "2026-12-04")
+        self.assertNotIn("carried_from", later["charts"]["research"])
+        self.assertEqual([(row["id"], row["position"], row["judgment"], row["appearances"]) for row in old["entries"]],
+                         [(row["id"], row["position"], row["judgment"], row["appearances"]) for row in new["entries"]])
+        self.assertEqual({(row["movement"], row["entry_state"]) for row in new["entries"]}, {(0, "continuing")})
+        self.assertNotIn("carried_from", old)
+        discovery.verify_publishable(later)
+
+    def test_a_chart_carried_twice_names_the_edition_that_judged_it(self):
+        first = self.later("2026-12-31", self.prior + [self.edition])
+        second = self.later("2027-01-07", self.prior + [self.edition, first])
+        self.assertEqual(second["charts"]["repositories"]["carried_from"], "2026-12-04")
+
+    def test_a_carried_chart_is_not_another_appearance(self):
+        carried = self.later("2026-12-31", self.prior + [self.edition])
+        def resumed(prior):
+            edition = judged.make_edition("2027-01-07", self.priorities, self.landscape, prior, self.catalog, {},
+                                          self.state.held_ids("repository"))
+            return {row["id"]: row["appearances"] for row in edition["charts"]["repositories"]["entries"]}
+        self.assertEqual(resumed(self.prior + [self.edition]), resumed(self.prior + [self.edition, carried]))
+
+    def test_only_a_chart_from_this_method_can_be_carried(self):
+        with self.assertRaises(ValueError):
+            self.later("2026-12-31", self.prior)
+
     def test_scorecard_outside_eligibility_is_refused(self):
         stray = source("R-NOPE", **full_mechanisms("V"))
         with self.assertRaises(ValueError):

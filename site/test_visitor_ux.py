@@ -429,6 +429,8 @@ class BehaviorTests(unittest.TestCase):
         self.assertIn("ordered by design, then directness", views["latest"]["boundary"])
         self.assertNotIn("README", views["latest"]["boundary"])
         self.assertIn("how many recorded mechanisms the README shows", views["repositoriesLatest"]["boundary"])
+        self.assertIn("carried over unchanged from the 2026-12-04 edition", views["repositoriesLatest"]["boundary"])
+        self.assertNotIn("carried over", views["latest"]["boundary"] + views["repositories"]["boundary"])
         self.assertIn("Source screening depth varies", views["repositories"]["boundary"])
         self.assertEqual(views["latest"]["coverage"], views["historical"]["coverage"])
         self.assertEqual(views["repositories"]["coverage"], views["filtered"]["coverage"])
