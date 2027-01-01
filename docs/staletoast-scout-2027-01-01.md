@@ -30,15 +30,28 @@ These papers were seen by abstract, are absent from the corpus and were not appr
 
 ## Settling
 
-No earlier relay draft was open, so there was nothing to settle. This round waits for its independent review.
+No earlier relay draft was open when this round started.
+
+An independent reviewer read all four papers before opening these records, and its [review](staletoast-independent-reviews/2027-01-01.json) is finished. It found one error, in the C-502 appraisal. The first version of each row is in commit 7093a07. The scout checked each point against the paper before changing a row:
+
+| Record | Reviewer's point | Change |
+| --- | --- | --- |
+| C-502 | Bugs were fixed in 77 to 79 of 80 runs, not 77 to 80 | Corrected |
+| C-502 | The Zenodo page is public and lists the tasks, protocol, transcripts and scripts | Added to the appraisal, as opened by the reviewer |
+| C-504 | Only a soft stop looks like success in all six tools. A hard stop reaches the user in four | Ledger wording narrowed. Both are in the appraisal |
+| C-504 | 13 of the 46 guard changes had a lower rate afterwards | Added to the appraisal |
+| C-505 | Six of ten tools had no violations under a prohibition, and 71 of the 81 came from one tool | Added to both |
+
+The reviewer's other points were left out because the records already cover them or they concern its own reading. The reviewer listed two slips in that reading and left it as committed. One is in its reason for C-503's setting rating, which called a benchmark's conversations generated without support from the paper. The score file leaves that phrase out and keeps the rating. No reading of a finding was left in dispute, and the scout changed no rating.
+
+The score files use fixed words for how much was read. All four are saved as full text and appendices, because the reviewer read every page. Codex has not scored these papers yet.
 
 ## Shortfalls
 
 - The target is 4 to 12 deeper appraisals a day. This round has four, all papers.
-- Other people's repositories are not read in this round, so there are no repository appraisals, and the code and data the papers link to were not opened.
-- Part of C-504's last appendix was not read.
+- Other people's repositories are not read in this round, so there are no repository appraisals, and the scout did not open the code and data the papers link to. The reviewer opened one page, for C-502.
+- The scout did not read part of C-504's last appendix. The reviewer read it but did not check the proofs line by line.
 - No older record was read in this round.
-- Codex has not scored these papers yet.
 - The independent reviewer is from the same model family as the scout, so the two can share blind spots.
 
 No upstream code was run, no source dependency was installed and no author was contacted.

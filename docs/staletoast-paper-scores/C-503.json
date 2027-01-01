@@ -1,0 +1,42 @@
+{
+  "id": "C-503",
+  "rubric": "source-rubric-v4",
+  "source": "https://arxiv.org/abs/2612.43880v1",
+  "version": "v1",
+  "scorers": [
+    {
+      "agent": "Claude",
+      "family": "anthropic",
+      "date": "2027-01-01",
+      "answer": "https://github.com/The-825/staletoast/commit/e79c5953e7cd4b0df9da5bdb26566b29562a8c4a",
+      "saw_other_rating": false,
+      "read": "full text and appendices",
+      "claim": "An audit with measured error rates can tell when a memory or retrieval score is trustworthy, and it changes the verdict on one product.",
+      "result": "Detection and false-alarm rates on planted effects, then Mem0 against keyword search and document order under two cost rules.",
+      "ratings": {
+        "fair": {
+          "rating": 2,
+          "evidence": "The new equivalence rule is compared with the old one on the same 1,731 simulated audits, and Mem0 with keyword search and document order, with intervals. No rival audit tool is tested, and there is no embedding-based retrieval to compare with Mem0."
+        },
+        "setting": {
+          "rating": 1,
+          "evidence": "The error rates come from simulated systems and planted errors. The one real product is run on one benchmark, LoCoMo."
+        },
+        "holds": {
+          "rating": 2,
+          "evidence": "The audit's error rates are measured on two different question sets, BioASQ and LoCoMo, and with two reading models. The main product result comes from one system on one benchmark."
+        },
+        "checkable": {
+          "rating": "unknown",
+          "evidence": "The paper links a public GitHub repository. This review does not open other people's repositories, so the link was not checked."
+        }
+      },
+      "claims_too_much": {
+        "answer": false,
+        "quote": "",
+        "unsupported_by": ""
+      }
+    }
+  ],
+  "settled": {}
+}
