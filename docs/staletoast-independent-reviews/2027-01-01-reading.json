@@ -2,8 +2,8 @@
   "review_date": "2027-01-01",
   "pull_request": 292,
   "scope": "C-031, C-034, C-051 and C-056, from the backlog reading draft of January 1.",
-  "status": "reading_committed",
-  "status_note": "The reading and ratings are finished. The comparison with the scout's records comes in the next commit.",
+  "status": "finished",
+  "status_note": "All four records have a reading and a comparison. The reading was committed first, in 553c269.",
   "reviewer": {
     "agent": "Claude",
     "model_family": "Claude (Anthropic)",
@@ -12,7 +12,74 @@
   "order": "Before this commit the reviewer opened only the pull request description, its file list and its commit titles, for the sources, versions and record IDs. No appraisal, ledger row, reading entry, scout log, scoring issue or rating for these papers was opened. The description also held a short table describing each paper, and the reviewer saw the start of each entry before reading them. It called C-031 a critical review, C-034 a method paper, C-051 a workshop position paper and C-056 two randomized studies. It gave no ratings.",
   "access_note": "The version-pinned PDFs were downloaded from arxiv.org and read as text extracted with pdftotext. Figures were seen only as extracted text. Licences and dates come from each abstract page on January 1. Each paper's latest listed version was read. The OSF pages for C-056 and the UCI dataset pages for C-034 were read through Firecrawl.",
   "scoring": "source-rubric-v4. These are one scorer's ratings from the Claude family, so there is no total. The answer field is empty until the settling step links this commit.",
-  "comparison_with_scout": null,
+  "comparison_with_scout": {
+    "covers": [
+      "C-031",
+      "C-034",
+      "C-051",
+      "C-056"
+    ],
+    "checked": "The ledger row, appraisal, priority entry and backlog reading entry for each paper, as they stand on this branch at 9a47fb1, against the same extracted text used for the reading above. The main claims and nearly all the numbers in the C-034 and C-056 rows were looked up in the papers. C-031 and C-051 report no results. Titles, versions, dates and licences match the arXiv pages.",
+    "not_checked": [
+      "The earlier abstract-only wording these rows replaced.",
+      "The studies C-051 cites. Only the paper's own account of them was read.",
+      "The reasons behind the priority ranks."
+    ],
+    "errors": [],
+    "differences": [
+      {
+        "record_id": "C-031",
+        "point": "The scout notes that three of the four authors worked at the fraud detection company. The reviewer says only that the authors include the company. The title page supports the scout."
+      },
+      {
+        "record_id": "C-031",
+        "point": "The reviewer mentions that the paper itself cites work on filling in missing human predictions. The scout says only that later methods may have closed some gaps."
+      },
+      {
+        "record_id": "C-034",
+        "point": "Both caught that the paper's claim of best results on the shopping data does not match Table 5. The reviewer also marks an abstract sentence as saying too much, because the star in that table means better than people or AI alone, not both."
+      },
+      {
+        "record_id": "C-034",
+        "point": "The scout says the spreads in brackets are not defined and the number of runs was not found. The reviewer searched and did not find either. The reviewer's fair comparison score says spread is reported, which needs that caution."
+      },
+      {
+        "record_id": "C-034",
+        "point": "The scout says the paper claims cost savings but gives no cost figure in the experiments. The reading mentions only that no cost is shown for the rival methods."
+      },
+      {
+        "record_id": "C-034",
+        "point": "The reviewer opened one of the public datasets the paper used. The scout does not say whether any data link was opened."
+      },
+      {
+        "record_id": "C-051",
+        "point": "The scout notes that two organizers of the workshop are authors of C-056. The paper's reference list names both on the workshop paper. The reading left it out."
+      },
+      {
+        "record_id": "C-051",
+        "point": "The scout adds that the paper gives no way to check ownership and no estimate of what checkpoints cost. The reviewer says only that none of the proposals was tried."
+      },
+      {
+        "record_id": "C-056",
+        "point": "Both caught that the shared understanding test does not match its own p-value, and that one extra word in 20 does not match the measured gap."
+      },
+      {
+        "record_id": "C-056",
+        "point": "The reviewer adds the rise in side terms with unhelpful hints, 0.27, which the scout leaves out."
+      },
+      {
+        "record_id": "C-056",
+        "point": "The reviewer opened the two OSF pages. One holds the puzzle recordings and the other is the preregistration with no files. The scout does not mention them."
+      }
+    ],
+    "agreement": "No error was found in the scout's four records. The figures checked match the papers. Both readings reach the same conclusion for each: C-031 and C-051 are arguments with nothing tested, C-034 is not clearly best on its only real human decisions, and C-056 compares kinds of AI rather than AI with none. Both leave all four as candidates.",
+    "reviewer_corrections": [
+      {
+        "record_id": "C-056",
+        "point": "The reading above says unhelpful hints did not change use of core terms. That repeats the paper's text. Table 2 gives the coefficient the text cites, -0.16, only for the robotic unhelpful voice. For the human unhelpful voice it is -0.04 and not significant, so those teams were not shown to be unaffected. The scout caught this and the reading did not. The reading is left as committed."
+      }
+    ]
+  },
   "sources": [
     {
       "record_id": "C-031",
