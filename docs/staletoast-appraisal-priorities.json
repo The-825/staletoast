@@ -2,8 +2,8 @@
   "schema_version": 1,
   "date": "2026-12-31",
   "kind": "derived appraisal routing projection, not a second findings ledger",
-  "research_source_sha256": "a08bd960a3e2e416f579bf8adec5a822ff187ce01f5207006db5e054678df284",
-  "appraisal_source_sha256": "7e02980239277d08901f00f628562914f7c9235ce0e37b9969a4f222f7955d25",
+  "research_source_sha256": "726455e187c087907ce25a143b68023edd2dc3093b545a140dc2cab715a9e97d",
+  "appraisal_source_sha256": "356a5da76d8f2a78cfe6126ad16957ade75cbbeea384f3fd2bea6fa74d15be10",
   "repository_source_sha256": "fa83db28ad3b4993baad1b2e45845404cbb6d6b7ab4cd11b40973a8d69ff3f36",
   "disposition_source_sha256": "c5d59720d5702b4870fb816a2c7e83aee98ed395fc15e767467913911b3ad434",
   "batch_source_sha256": "4f24036774410a577c08ff1563a208dab3a22f4b7b4b9024d51b731439fd444d",
@@ -4188,12 +4188,52 @@
       "priority_claim": "unknown"
     },
     {
+      "id": "C-034",
+      "title": "Learning Complementary Policies for Human-AI Teams",
+      "url": "https://arxiv.org/abs/2302.02944v2",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "GAO-COMPLEMENTARY-POLICIES",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 60,
+      "priority_key": [
+        17,
+        1,
+        2
+      ],
+      "priority_claim": "unknown"
+    },
+    {
       "id": "C-041",
       "title": "Human-AI Collaboration for UX Evaluation: Effects of Explanation and Synchronization",
       "url": "https://arxiv.org/abs/2112.12387v1",
       "claims": [],
       "directness": "D2 adjacent",
       "family": "FAN-UX-SYNC",
+      "horizon": "single",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 60,
+      "priority_key": [
+        17,
+        1,
+        2
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "C-056",
+      "title": "Cognitive Spillover in Human-AI Teams",
+      "url": "https://arxiv.org/abs/2407.17489v3",
+      "claims": [],
+      "directness": "D2 adjacent",
+      "family": "RIEDL-LANGUAGE-SPILLOVER",
       "horizon": "single",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",
@@ -4788,6 +4828,26 @@
       "priority_claim": "unknown"
     },
     {
+      "id": "C-031",
+      "title": "Human-AI Collaboration in Decision-Making: Beyond Learning to Defer",
+      "url": "https://arxiv.org/abs/2206.13202v2",
+      "claims": [],
+      "directness": "D0 conceptual",
+      "family": "LEITAO-DEFER-CRITIQUE",
+      "horizon": "not observed",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 66,
+      "priority_key": [
+        17,
+        3,
+        5
+      ],
+      "priority_claim": "unknown"
+    },
+    {
       "id": "C-036",
       "title": "Distributed Cognition for AI-supported Remote Operations: Challenges and Research Directions",
       "url": "https://arxiv.org/abs/2504.14996v1",
@@ -4814,6 +4874,26 @@
       "claims": [],
       "directness": "D0 conceptual",
       "family": "TAG-DDOD",
+      "horizon": "not observed",
+      "review_depth": "selected-full-text",
+      "record_state": "candidate-not-promoted",
+      "appraisal_state": "source-screened",
+      "automated_screen": false,
+      "appraisal_priority_rank": 66,
+      "priority_key": [
+        17,
+        3,
+        5
+      ],
+      "priority_claim": "unknown"
+    },
+    {
+      "id": "C-051",
+      "title": "When No One Owns the Judgment: Accountability Under Contribution Dissolution in Human-AI Collaboration",
+      "url": "https://arxiv.org/abs/2609.29312v2",
+      "claims": [],
+      "directness": "D0 conceptual",
+      "family": "YE-UNOWNED-JUDGMENT",
       "horizon": "not observed",
       "review_depth": "selected-full-text",
       "record_state": "candidate-not-promoted",
@@ -4968,26 +5048,6 @@
       "priority_claim": "intake awaiting appraisal"
     },
     {
-      "id": "C-031",
-      "title": "Human-AI Collaboration in Decision-Making: Beyond Learning to Defer",
-      "url": "https://arxiv.org/abs/2206.13202v2",
-      "claims": [],
-      "directness": null,
-      "family": "human-ai-collaboration",
-      "horizon": null,
-      "review_depth": "abstract-only",
-      "record_state": "candidate-not-promoted",
-      "appraisal_state": "automated-screen",
-      "automated_screen": true,
-      "appraisal_priority_rank": 67,
-      "priority_key": [
-        18,
-        0,
-        0
-      ],
-      "priority_claim": "intake awaiting appraisal"
-    },
-    {
       "id": "C-032",
       "title": "When Does AI Augment Work? A Workflow-Level Framework for Human-Agent Collaboration",
       "url": "https://arxiv.org/abs/2609.12482v1",
@@ -5011,26 +5071,6 @@
       "id": "C-033",
       "title": "Searching for Synergy in Shared Workspace Human-AI Collaboration",
       "url": "https://arxiv.org/abs/2606.18413v3",
-      "claims": [],
-      "directness": null,
-      "family": "human-ai-collaboration",
-      "horizon": null,
-      "review_depth": "abstract-only",
-      "record_state": "candidate-not-promoted",
-      "appraisal_state": "automated-screen",
-      "automated_screen": true,
-      "appraisal_priority_rank": 67,
-      "priority_key": [
-        18,
-        0,
-        0
-      ],
-      "priority_claim": "intake awaiting appraisal"
-    },
-    {
-      "id": "C-034",
-      "title": "Learning Complementary Policies for Human-AI Teams",
-      "url": "https://arxiv.org/abs/2302.02944v2",
       "claims": [],
       "directness": null,
       "family": "human-ai-collaboration",
@@ -5308,26 +5348,6 @@
       "priority_claim": "intake awaiting appraisal"
     },
     {
-      "id": "C-051",
-      "title": "When No One Owns the Judgment: Accountability Under Contribution Dissolution in Human-AI Collaboration",
-      "url": "https://arxiv.org/abs/2609.29312v2",
-      "claims": [],
-      "directness": null,
-      "family": "human-ai-collaboration",
-      "horizon": null,
-      "review_depth": "abstract-only",
-      "record_state": "candidate-not-promoted",
-      "appraisal_state": "automated-screen",
-      "automated_screen": true,
-      "appraisal_priority_rank": 67,
-      "priority_key": [
-        18,
-        0,
-        0
-      ],
-      "priority_claim": "intake awaiting appraisal"
-    },
-    {
       "id": "C-052",
       "title": "Channelling, Coordinating, Collaborating: A Three-Layer Framework for Disability-Centered Human-Agent Collaboration",
       "url": "https://arxiv.org/abs/2603.26252v1",
@@ -5371,26 +5391,6 @@
       "id": "C-054",
       "title": "Creating Group Rules with AI: Human-AI Collaboration in WhatsApp Moderation",
       "url": "https://arxiv.org/abs/2605.12613v5",
-      "claims": [],
-      "directness": null,
-      "family": "human-ai-collaboration",
-      "horizon": null,
-      "review_depth": "abstract-only",
-      "record_state": "candidate-not-promoted",
-      "appraisal_state": "automated-screen",
-      "automated_screen": true,
-      "appraisal_priority_rank": 67,
-      "priority_key": [
-        18,
-        0,
-        0
-      ],
-      "priority_claim": "intake awaiting appraisal"
-    },
-    {
-      "id": "C-056",
-      "title": "Cognitive Spillover in Human-AI Teams",
-      "url": "https://arxiv.org/abs/2407.17489v3",
       "claims": [],
       "directness": null,
       "family": "human-ai-collaboration",
